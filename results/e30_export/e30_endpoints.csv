@@ -1,0 +1,9 @@
+id,label,arm,base,stream,n_arm,n_base,mean,delta,sd,t,p,holm_p,status
+E1,boundary F1 vs key (type),samds,bpe,grid,10,10,0.3475,0.0957,0.0,2.0687735248289096e+16,0.0001,0.0007,PENDING_CONFIRMATION
+E2,held-out combination BPC,samds,bpe,recomb,10,10,3.4618,0.1303,0.1539,2.234,0.05236549684026038,0.20946198736104152,null
+E3,held-out combination exact completion,samds,bpe,recomb,10,10,0.0,0.0,0.0,0.0,1.0,1.0,null
+E4,held-out stem BPC,samds,bpe,stemhold,10,10,3.4472,0.158,0.1607,3.111,0.012493529430267322,0.06246764715133661,null
+E5,overall BPC (lm_test),samds,bpe,grid,10,10,2.5657,0.1319,0.045,7.262,4.754511914812663e-05,0.000380360953185013,null
+E6,ending-offset cosine,samds,bpe,grid,10,10,0.2504,-0.0101,0.0046,-3.539,0.006319301775547349,0.037915810653284095,null
+E7,"ablation: B1, samds vs no-proposal",samds,samds_no_prop,recomb,10,10,3.4618,0.0441,0.1539,1.884,0.09218179452378765,0.27654538357136293,null
+E8,"ablation: B1, samds vs no-reuse",samds,samds_no_reuse,recomb,10,10,3.4618,0.0304,0.1539,1.807,0.10418940226920427,0.27654538357136293,null

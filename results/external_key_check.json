@@ -1,0 +1,56 @@
+{
+  "experiment": "E25 external answer-key check",
+  "generated_by": "code/external_key_check.py",
+  "external_source": {
+    "name": "UniMorph cre (Plains Cree)",
+    "url": "https://github.com/unimorph/cre",
+    "licence": "CC BY-SA 3.0",
+    "citation": "Hunter, J. (1875/1923). A lecture on the grammatical construction of the Cree language and Paradigms of the Cree Verb. Data prepared by Eleanor Chodroff for UniMorph; see Batsuren et al. (2022), UniMorph 4.0.",
+    "file": "data/external/unimorph_cre.tsv",
+    "sha256": "07a939a8cb715b825877ed6de35459c4e7fc325839773bc63eeb11d2c8522906",
+    "bytes": 512873
+  },
+  "unimorph": {
+    "rows": 9577,
+    "unique_forms": 6443,
+    "unique_lemmas": 32,
+    "single_word_rows": 1527,
+    "multiword_rows": 8050,
+    "pos_bundles": {
+      "V": 7112,
+      "V.PTCP": 2465
+    },
+    "segmentation_markers": {
+      "pipe": 0,
+      "middle_dot": 0,
+      "double_at": 0,
+      "hyphen": 0
+    },
+    "has_boundary_annotation": false
+  },
+  "benchmark": {
+    "items": 1578,
+    "overlap_raw": 0,
+    "overlap_folded": 0,
+    "examples": []
+  },
+  "lexicon": {
+    "forms": 61872,
+    "unimorph_single_words_present_raw": 2,
+    "unimorph_lemmas_present_folded": 1
+  },
+  "analyser_on_external_forms": {
+    "single_word_forms": 1527,
+    "analysed_any": 69,
+    "analysed_strict": 36,
+    "analysed_any_rate": 0.0452,
+    "analysed_strict_rate": 0.0236,
+    "lemma_matches": 0,
+    "lemma_match_rate_of_analysed": 0.0,
+    "lookup_errors": 0
+  },
+  "verdict": {
+    "usable_as_boundary_key": false,
+    "why": "UniMorph stores lemma+features+surface form and no morpheme boundaries; it also has zero overlap with the 1,578-item benchmark, so it cannot grade a segmentation."
+  }
+}

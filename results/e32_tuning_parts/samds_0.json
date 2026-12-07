@@ -1,0 +1,10 @@
+{
+ "arm": "samds",
+ "idx": 0,
+ "dropout": 0.0,
+ "width": 128,
+ "weight_decay": 0.01,
+ "dev_bpc": 3.8598639729439363,
+ "epochs_run": 2,
+ "seconds": 586.2
+}

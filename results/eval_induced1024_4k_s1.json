@@ -1,0 +1,20 @@
+{
+  "arm": "induced1024_4k",
+  "final_step": 4000,
+  "vocab": 1066,
+  "merges": 1024,
+  "bits_per_char_all": 3.443,
+  "bits_per_char_unseen": 3.9882,
+  "next_token_acc_all": 0.2405,
+  "next_token_acc_unseen": 0.011,
+  "word_completion_exact": 0.0,
+  "word_completion_exact_unseen": 0.0,
+  "chars": 244779,
+  "chars_unseen": 83207,
+  "unseen_tokens": 32384,
+  "completion_items": 1775,
+  "completion_items_unseen": 726,
+  "seed": 1,
+  "d_model": 188,
+  "parameters": 1931136
+}

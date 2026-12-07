@@ -1,0 +1,69 @@
+row_id,field,old_value,new_value,reason,evidence
+HK0237,page_or_table,p.47 (nimaskisinihk 'in my shoes' (locative ending -ihk)),p.48 (nimaskisinihk 'in my shoes' (locative ending -ihk)),"form is printed on p.48, not p.47",p.48: ni|maskisin|ihk
+HK0240,page_or_table,p.47 (nimaskisininânihk 'in our (excl) shoes'),p.48 (nimaskisininânihk 'in our (excl) shoes'),"form is printed on p.48, not p.47",p.48: ni|maskisin|inân|ihk
+HK0320,word,omaskisiniwawa,omaskisiniwâwa,source prints omaskisiniwˆawa and analyses o-maskisin-iwˆaw-a; the circumflex on w is the length mark of the following â,"Snoek 2014, example (1), p.2: o-maskisin-iwˆaw-a 'their shoes'"
+HK0320,split,o|maskisin|iwaw|a,o|maskisin|iwâw|a,source prints omaskisiniwˆawa and analyses o-maskisin-iwˆaw-a; the circumflex on w is the length mark of the following â,"Snoek 2014, example (1), p.2: o-maskisin-iwˆaw-a 'their shoes'"
+HK0320,page_or_table,"examples (1)-(2), (9), p.0","example (1), p.2 (o-maskisin-iwˆaw-a)",source prints omaskisiniwˆawa and analyses o-maskisin-iwˆaw-a; the circumflex on w is the length mark of the following â,"Snoek 2014, example (1), p.2: o-maskisin-iwˆaw-a 'their shoes'"
+HK0410,page_or_table,"Table 1, example (20), p.6","Table 1, example (20), p.7","wâpaht-a is printed on p.7, not p.6","Harrigan et al. 2017, p.7: b. wâpaht-a 'See it (inanimate)!'"
+HK0444,word,âcinêhiyawêwin,mâcinêhiyawêwin,"harvester dropped the capital M of the title Mâci-nêhiyawêwin, producing a non-word; the hyphen is printed","Harrigan et al. 2017, references: Mâci-nêhiyawêwin = Beginning Cree"
+HK0444,split,âci|nêhiyawêwin,mâci|nêhiyawêwin,"harvester dropped the capital M of the title Mâci-nêhiyawêwin, producing a non-word; the hyphen is printed","Harrigan et al. 2017, references: Mâci-nêhiyawêwin = Beginning Cree"
+HK0473,page_or_table,"interlinear example, p.142","interlinear example, p.144","form is printed on p.144, not p.142",s) beaver(ɴᴀ)-ᴅɪᴍ - amiskw-ak > amiskwak (not *am
+HK0474,page_or_table,"interlinear example, p.142","interlinear example, p.144","form is printed on p.144, not p.142",a-initial suffix - amiskw-is > amiskos (not *ami
+HK0476,page_or_table,"interlinear example, p.142;running text, p.178","interlinear example, p.178;running text, p.178","form is printed on p.178, not p.142","’ and ‘Rocky Cree’ (asinîskâwi-nîhithawîwin) are two further, p"
+HK0477,page_or_table,"interlinear example, p.142","interlinear example, p.144","form is printed on p.144, not p.142",es reducing to Vː - athapiy-is > athapîs (not *ath
+HK0496,word,eemeetchisot,îmîcisot,"ee-meetchisot is CMO input to a conversion rule, not an SRO word; the rule prints the SRO output î-mîcisot","Dacanay 2024, p.163: - ee-meetchisot > î-mîcisot"
+HK0496,split,ee|meetchisot,î|mîcisot,"ee-meetchisot is CMO input to a conversion rule, not an SRO word; the rule prints the SRO output î-mîcisot","Dacanay 2024, p.163: - ee-meetchisot > î-mîcisot"
+HK0496,page_or_table,"interlinear example, p.142","orthography rule, p.163 (- ee-meetchisot > î-mîcisot)","ee-meetchisot is CMO input to a conversion rule, not an SRO word; the rule prints the SRO output î-mîcisot","Dacanay 2024, p.163: - ee-meetchisot > î-mîcisot"
+HK0497,word,eemeetsisot,îmîcisot,second CMO spelling of the same SRO form; duplicate after correction,"Dacanay 2024, p.163: - ee-meetsisot > î-mîcisot"
+HK0497,split,ee|meetsisot,î|mîcisot,second CMO spelling of the same SRO form; duplicate after correction,"Dacanay 2024, p.163: - ee-meetsisot > î-mîcisot"
+HK0497,page_or_table,"interlinear example, p.142","orthography rule, p.163 (- ee-meetsisot > î-mîcisot)",second CMO spelling of the same SRO form; duplicate after correction,"Dacanay 2024, p.163: - ee-meetsisot > î-mîcisot"
+HK0499,page_or_table,"interlinear example, p.82","interlinear example, p.83","form is printed on p.83, not p.82",b. iskwîsis iskwîw-is-is woman(ɴᴀ)-ᴅɪᴍ-ᴅɪᴍ ‘
+HK0502,page_or_table,"interlinear example, p.93;interlinear example, p.109","interlinear example, p.94;interlinear example, p.109","printed analysis ithiniw-ak is on p.94, not p.93","Dacanay 2024, p.94: ithiniw-ak kâ-wîkihito-cik"
+HK0505,page_or_table,"interlinear example, p.106;running text, p.107","interlinear example, p.107;running text, p.107","form is printed on p.107, not p.106",tîhkahk itohtî-itân itohtî-ihkahk flee(ᴠᴀɪ)-12ᴘʟ.ɪᴍᴘ.
+HK0508,page_or_table,"interlinear example, p.106;running text, p.107","interlinear example, p.107;running text, p.107","form is printed on p.107, not p.106",tîtân > itohtîhkahk itohtî-itân itohtî-ihkahk flee(
+HK0533,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142","ampy Cree, as would kika-itohtân be grammatical in P"
+HK0545,page_or_table,"interlinear example, p.142;running text, p.151","interlinear example, p.151;running text, p.151","form is printed on p.151, not p.142",Oxford 2023b) but - ki-nakat-itin > kinakatitin (not
+HK0554,page_or_table,"interlinear example, p.30;running text, p.48","interlinear example, p.48;running text, p.48","form is printed on p.48, not p.30",si-kinîpikwa athisk kita-kôkîthiwa CMO: numwach wehtum
+HK0563,page_or_table,"interlinear example, p.142;running text, p.145","interlinear example, p.145;running text, p.145","form is printed on p.145, not p.142",âpisk(w) (‘oven’) - kotawânâpiskw-ihk > kotawânâpiskohk (
+HK0576,page_or_table,"interlinear example, p.188;running text, p.189","interlinear example, p.189;running text, p.189","form is printed on p.189, not p.188",-ᴘʟ ᴅᴇᴍ-ᴍᴇᴅ-ᴀɴɪᴍ-ᴘʟ kâ-kanawîthiht-amwat anihi ayhâwak ᴄɴᴊ-l
+HK0579,page_or_table,"interlinear example, p.194;running text, p.195","interlinear example, p.195;running text, p.195","form is printed on p.195, not p.194",>Stem>Person/Number kâ-kî-pî-isi-nîhithawi-pimâtisiyân kâ-kî-pî-isi-nîhith
+HK0582,page_or_table,"interlinear example, p.93;running text, p.94","interlinear example, p.94;running text, p.94","form is printed on p.94, not p.93",b. kâ-kî-wâskânapicik mâna ayahâwak ithin
+HK0611,page_or_table,"interlinear example, p.93;running text, p.94","interlinear example, p.94;running text, p.94","form is printed on p.94, not p.93",ayahâwak ithiniwak kâ-wîkihitocik kâ-kî-wâskânapi-cik
+HK0623,page_or_table,"interlinear example, p.142;running text, p.186","interlinear example, p.186;running text, p.186","form is printed on p.186, not p.142","ns Cree (which uses kêkâ-mitâtaht), but not by Swampy"
+HK0630,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142","ee. P: môya cêskwa, kî-kisinâw. wîpac niwî-sipwêht"
+HK0631,page_or_table,"interlinear example, p.142;running text, p.186","interlinear example, p.186;running text, p.186","form is printed on p.186, not p.142",ânîw ayinânîwâ(w) 9 kîkâ-mitâtaht kîkâc mitâtaht kîkâ
+HK0632,page_or_table,"interlinear example, p.142;running text, p.187","interlinear example, p.187;running text, p.187","form is printed on p.187, not p.142",ânîwomitanawâ(w) 90 kîkâ-mitâtahtomitanaw kîkâc mitâtahtomita
+HK0648,page_or_table,"interlinear example, p.142","interlinear example, p.151","form is printed on p.151, not p.142",i/ rounded to /o/ - kîskisw-in > kîskison (not *kî
+HK0650,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142","? W: namwâc cîskwa, kî-tahkâyâw. wîpac niwî-sipwîht"
+HK0662,page_or_table,"interlinear example, p.142","interlinear example, p.145","form is printed on p.145, not p.142",hkiy (‘medicine’) - maskihkiy-is > maskihkîs (not *m
+HK0673,page_or_table,"interlinear example, p.30;running text, p.48","interlinear example, p.48;running text, p.48","form is printed on p.48, not p.30",: namwâc wîhtamawîw misi-kinîpikwa athisk kita-kôkîthi
+HK0674,page_or_table,"interlinear example, p.142;running text, p.172","interlinear example, p.172;running text, p.172","form is printed on p.172, not p.142",", A. (forthcoming). misi-mîkiwâhp pêsêkinosa ohci: A"
+HK0675,page_or_table,"interlinear example, p.30;running text, p.31","interlinear example, p.31;running text, p.31","form is printed on p.31, not p.30",en seen in the term misi-môhkahosiw (lit. ‘large crane’
+HK0678,page_or_table,"interlinear example, p.142;running text, p.145","interlinear example, p.145;running text, p.145","form is printed on p.145, not p.142",otâkay (‘jacket’) - mi-skotâkay-ihk > miskotâkâhk (not
+HK0679,page_or_table,"interlinear example, p.142","interlinear example, p.145","form is printed on p.145, not p.142",skîsik(w) (‘eye’) - mi-skîsikw-is > miskîsikos (not *
+HK0682,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142","at Big Stone Lake (mistasiniy-sâkahikan), Saskatchewan76 Ap"
+HK0688,page_or_table,"interlinear example, p.79;running text, p.80","interlinear example, p.80;running text, p.80","form is printed on p.80, not p.79",. mistîs c. mitânis mi-stîs mi-tânis X.ᴘᴏss-mot
+HK0693,page_or_table,"interlinear example, p.79;running text, p.80","interlinear example, p.80;running text, p.80","form is printed on p.80, not p.79",c. mitânis mi-stîs mi-tânis X.ᴘᴏss-mother(ɴᴅᴀ)
+HK0703,page_or_table,"interlinear example, p.87;running text, p.88","interlinear example, p.88;running text, p.88","form is printed on p.88, not p.87",c. mîtho-itithîhcikîwin d. môsosiniy mîtho-
+HK0708,page_or_table,"interlinear example, p.87;running text, p.88","interlinear example, p.88;running text, p.88","form is printed on p.88, not p.87",îtho-itithîhcikîwin môso-asiniy good(ᴘɴ)-thought(ɴɪ
+HK0711,page_or_table,"interlinear example, p.142;running text, p.159","interlinear example, p.159;running text, p.159","form is printed on p.159, not p.142",; - d1ay2-<nipâw > na-nipâw - d1âh-<nipâw > nâh
+HK0714,page_or_table,"interlinear example, p.142;running text, p.159","interlinear example, p.159;running text, p.159","form is printed on p.159, not p.142",d2ay3-d1âh-<nipâw > na-nâh-nipâw 141
+HK0722,page_or_table,"interlinear example, p.194;running text, p.195","interlinear example, p.195;running text, p.195","form is printed on p.195, not p.194",-Stem-Person/Number nika-ati-mitho-pimohtân ni-ka-ati-mitho-pim
+HK0738,page_or_table,"interlinear example, p.30;running text, p.47","interlinear example, p.47;running text, p.47","form is printed on p.47, not p.30",on of the wordform ⟨nikî-ati-nisitohtîn⟩ (‘I began understa
+HK0745,page_or_table,"interlinear example, p.121;running text, p.122","interlinear example, p.122;running text, p.122","form is printed on p.122, not p.121",b. nikî-nitawi-kimotinân iyakoni wîsakipicik
+HK0755,page_or_table,"interlinear example, p.194;running text, p.195","interlinear example, p.195;running text, p.195","form is printed on p.195, not p.194",>Stem>Person/Number ninohtî-pakaski-nihithawân ni-nohtî-pakaski-ni
+HK0778,page_or_table,"interlinear example, p.142;running text, p.144","interlinear example, p.144;running text, p.144","form is printed on p.144, not p.142",hkosiy (‘kidney’) - ni-tihtihkosiy-ihk > nitihtihkosîhk (n
+HK0779,page_or_table,"interlinear example, p.142","interlinear example, p.150","form is printed on p.150, not p.142",the /awi/ to /aː/ - nitonaw-ikow > nitonâkow (not *n
+HK0780,page_or_table,"interlinear example, p.142","interlinear example, p.150","form is printed on p.150, not p.142",Oxford 2023b) but - nitonaw-in > nitonawin (not *n
+HK0786,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142",", kî-kisinâw. wîpac niwî-sipwêhtân. kîkway cî kinitawê"
+HK0787,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142",kî-tahkâyâw. wîpac niwî-sipwîhtân. kinitawîthihtîn nâ
+HK0797,page_or_table,"interlinear example, p.142;running text, p.159","interlinear example, p.159;running text, p.159","form is printed on p.159, not p.142",pâw - d1âh-<nipâw > nâh-nipâw - d2ay3-d1âh-<nipâw
+HK0799,page_or_table,"interlinear example, p.142;running text, p.2","interlinear example, p.2;running text, p.2","form is printed on p.2, not p.142","anihk nikiskinwahîn nîhithawi-pîkiskwîwin, tânisi îtihtâkwahk"
+HK0802,page_or_table,"interlinear example, p.142;running text, p.180","interlinear example, p.180;running text, p.180","form is printed on p.180, not p.142",e given at the 2018 nîhithaw-âcathôhkâniwin kapîsiwin (Cree Sto
+HK0810,page_or_table,"interlinear example, p.142","interlinear example, p.181","form is printed on p.181, not p.142",kisîpêkinikan êkwa oski-maskisina W: sîpîkinikan ikwa
+HK0826,page_or_table,"interlinear example, p.142;running text, p.179","interlinear example, p.179;running text, p.179","form is printed on p.179, not p.142",heard this word! … pâh-pitos mâna nipîkiskwânân
+HK0834,page_or_table,"interlinear example, p.142;running text, p.178","interlinear example, p.178;running text, p.178","form is printed on p.178, not p.142","ted Woods Cree term sakâw-ithiniwak, which may be vario"
+HK0835,page_or_table,"interlinear example, p.142;running text, p.178","interlinear example, p.178;running text, p.178","form is printed on p.178, not p.142",ns Cree equivalent (sakâw-iyiniwak) is used to refer b
+HK0884,page_or_table,"interlinear example, p.80;running text, p.81","interlinear example, p.81;running text, p.81","form is printed on p.81, not p.80",âpahtamwak micihciy wâpahtam-wak mi-cihciy see(ᴠᴛɪ)-
+HK0896,word,âcinêhiyawêwin,mâcinêhiyawêwin,"same title, harvested without its initial m","Dacanay 2024, p.28: mâci-nêhiyawêwin:"
+HK0896,split,âci|nêhiyawêwin,mâci|nêhiyawêwin,"same title, harvested without its initial m","Dacanay 2024, p.28: mâci-nêhiyawêwin:"

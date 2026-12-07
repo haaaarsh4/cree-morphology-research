@@ -1,0 +1,70 @@
+{
+ "rows": 24,
+ "table": [
+  {
+   "arm": "bpe",
+   "epochs": 1,
+   "seeds": 3,
+   "dev_bpc": 2.7535,
+   "sd": 0.0825
+  },
+  {
+   "arm": "bpe",
+   "epochs": 2,
+   "seeds": 3,
+   "dev_bpc": 2.619,
+   "sd": 0.0707
+  },
+  {
+   "arm": "bpe",
+   "epochs": 4,
+   "seeds": 3,
+   "dev_bpc": 2.3358,
+   "sd": 0.079
+  },
+  {
+   "arm": "bpe",
+   "epochs": 8,
+   "seeds": 3,
+   "dev_bpc": 2.0075,
+   "sd": 0.0453
+  },
+  {
+   "arm": "samds",
+   "epochs": 1,
+   "seeds": 3,
+   "dev_bpc": 2.7003,
+   "sd": 0.0575
+  },
+  {
+   "arm": "samds",
+   "epochs": 2,
+   "seeds": 3,
+   "dev_bpc": 2.6615,
+   "sd": 0.0216
+  },
+  {
+   "arm": "samds",
+   "epochs": 4,
+   "seeds": 3,
+   "dev_bpc": 2.4332,
+   "sd": 0.0214
+  },
+  {
+   "arm": "samds",
+   "epochs": 8,
+   "seeds": 3,
+   "dev_bpc": 2.1929,
+   "sd": 0.0304
+  }
+ ],
+ "complete": true,
+ "chosen": 8,
+ "reason": "no doubling met the tolerance for both arms",
+ "samds_minus_bpe": {
+  "1": -0.0532,
+  "2": 0.0425,
+  "4": 0.0974,
+  "8": 0.1854
+ }
+}

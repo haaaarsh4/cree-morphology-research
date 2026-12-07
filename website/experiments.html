@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiments &middot; Cree Morphology Without A Key</title>
+<meta name="description" content="How the comparison was built: the text, the seven systems, the training, the two scores and the five gates a result has to clear.">
+<link rel="stylesheet" href="assets/css/site.css?v=20261219s">
+</head>
+<body class="is-paper">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">PLAINS CREE</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="overview">Overview</a>
+      <a href="data">Data</a>
+      <a href="experiments" aria-current="page">Experiments</a>
+      <a href="results">Results</a>
+      <a href="demos">Demos</a>
+      <a href="future">Future</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <header class="paper-head">
+    <h1>How the comparison was built</h1>
+  </header>
+
+  <article class="paper-body">
+
+    <p class="paper-abstract">Does cutting Plains Cree words into their meaningful parts help a language model? This page sets out the text, the systems, the training and the two scores, so the answer on the <a href="results">results page</a> can be checked rather than trusted.</p>
+
+    <section id="question">
+      <h2>The question</h2>
+
+      <p>Does splitting Plains Cree words into their meaningful parts help a language model more than splitting them by frequency? One small model, one body of text, only the cuts inside each word changed, and every version scored the same way.</p>
+
+      <p>A <strong>tokenizer</strong> decides where a word is cut before the model sees it. The usual method, <strong>BPE</strong>, repeatedly merges the most frequent neighbouring pair, so its pieces are whatever is common in the text, not whatever is meaningful. A Cree word is often a stem with a chain of endings, so a morphology-aware tokenizer would cut at the seams between them.</p>
+
+      <figure class="figure is-plain" data-fig="F1"><div class="fig-body"></div></figure>
+
+      <h3>What it means to split a word</h3>
+
+      <p>Every system is scored against a <strong>human key</strong>: 469 printed splits over 463 Plains Cree words, transcribed from published grammars and dictionaries. One is <em>asamihk</em>, printed as <em>asam</em> + <em>ihk</em> and glossed "Feed him/her/it."</p>
+
+      <figure class="figure is-plain" data-fig="F2"><div class="fig-body"></div></figure>
+    </section>
+
+    <section id="subquestions">
+      <h2>Three questions in one</h2>
+
+      <p>Three questions, kept separate because one number cannot answer all of them.</p>
+
+      <ul>
+        <li><strong>Discovery.</strong> Does the system find recurring parts at all, and agree with printed splits more often than a frequency tokenizer?</li>
+        <li><strong>Reuse.</strong> Can it use those parts in combinations it has never seen?</li>
+        <li><strong>Benefit.</strong> Does Cree text get modelled better overall, measured in <strong>bits per character</strong> on text it has never seen? Lower is better.</li>
+      </ul>
+
+    </section>
+
+    <section id="data">
+      <h2>The text and the key</h2>
+
+      <p>The training text is openly published Plains Cree prose: 1,048,555 words in 66,361 sentences, gathered into 1,410 documents. A <strong>document</strong> is one whole text, an article or a story, and it matters because sentences from the same document are not independent.</p>
+
+      <p>The first split of this study cut by sentence, which put parts of the same document on both sides. It was rebuilt by document: 69 documents and 1,338 sentences, sharing nothing. The 18 test documents that also appeared in training were dropped, with their 552 sentences.</p>
+
+      <figure class="figure is-plain" data-fig="F3"><div class="fig-body"></div></figure>
+
+      <p>The key is 469 printed splits over 463 words. Its "stem" is every piece but the last, so prefixes stay inside the stem and the splits are not a full analysis. 48 of its words come from sources independent of the analyser's authors, and the analyser can read 42 of those. That subset is reported separately throughout.</p>
+    </section>
+
+    <section id="systems">
+      <h2>The systems compared</h2>
+
+      <p>Every system is a rule for where the cuts fall. <strong>Needs</strong> says what each one is allowed to see; only the text-alone systems are dictionary-free discovery, while the others are comparison points, a follow-up, or were not run.</p>
+
+      <div class="table-card">
+        <table class="system-table">
+          <caption>Every system in the comparison</caption>
+          <thead>
+            <tr>
+              <th scope="col">System</th>
+              <th scope="col">Needs</th>
+              <th scope="col">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="System"><strong>BPE</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">Starts from single letters and merges the most frequent neighbouring pair. The reference every other system is measured against.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>Unigram</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">Chooses a vocabulary by how well whole words rebuild from it, then cuts along the most probable path.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>Morfessor</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">Trades the cost of storing pieces against the cost of combining them, and finds stems and endings that way.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>SAMDS</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">The project's own method: prices a prefix, stem and suffix shape, and proposes a cut where a stem already has many endings.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>BPE with dropout</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">BPE, but merges are dropped at random while cutting, so one word can be split more than one way.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>Sampled unigram</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">Unigram, but the split is sampled from its distribution instead of always taking the best path.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>The E29 chunker</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">A learned model that decides its own cuts with no vocabulary fixed in advance. It was scored on the withdrawn test file, so no cost is reported.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>SAMDS without the slot template</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">An ablation of SAMDS with the slot template left out, so a stem with many endings is not rewarded. Scored with the count model on the key only.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>SAMDS without the MDL term</strong></td>
+              <td data-label="Needs">Text alone</td>
+              <td data-label="Description">An ablation of SAMDS with the MDL term removed, so the cost of storing pieces no longer counts. Scored with the count model on the key only.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>Seam-blocked BPE</strong></td>
+              <td data-label="Needs">Morfessor boundaries</td>
+              <td data-label="Description">Standard BPE merges, forbidden from crossing a boundary that Morfessor found. It cannot cut a word by itself, so its score is not dictionary-free discovery.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>The analyser (FST)</strong></td>
+              <td data-label="Needs">Dictionary and grammar</td>
+              <td data-label="Description">A hand-built dictionary and grammar that returns the morphemes of a word it knows. It is the ceiling the others are measured against, not a competitor.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>Position and boundary features</strong></td>
+              <td data-label="Needs">BPE pieces plus features</td>
+              <td data-label="Description">BPE pieces, plus where each piece sits inside a morpheme, whether it ends at a boundary, or both. Scored on language-model cost only.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>StateMorph</strong></td>
+              <td data-label="Needs">Not run</td>
+              <td data-label="Description">A published tool that needs an old Java stack with no available licence file. A re-implementation would not be the published system.</td>
+            </tr>
+            <tr>
+              <td data-label="System"><strong>FlatCat</strong></td>
+              <td data-label="Needs">Not run</td>
+              <td data-label="Description">Another published induction tool, with no distribution that can be installed.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="training">
+      <h2>How the models are trained</h2>
+
+      <p>Every system trains the same model, on the same text in the same order, for the same number of epochs. A <strong>seed</strong> fixes the random choices in a run; ten seeds show how much of a difference is luck.</p>
+
+      <p>The model has 4 layers, 4 attention heads, a context of 128 pieces and a vocabulary of 1,024. Each system is trained 8 epochs on ten seeds and scored on text that shares no document with training.</p>
+
+      <p>One thing is not constant, and it is recorded rather than hidden: width and dropout were tuned per system on development text, from a 12-point grid, in 84 short runs, before the test text was opened. A system therefore holds 941,312 or 3,455,488 parameters depending on which width won.</p>
+
+      <figure class="figure is-plain" data-fig="F5"><div class="fig-body"></div></figure>
+    </section>
+
+    <section id="scoring">
+      <h2>How each system is scored</h2>
+
+      <p>Two scores, answering different questions. One asks whether the cuts match the key; the other whether the pieces predict text well. A system can do well on one and badly on the other, which is the finding at the centre of the <a href="results">results page</a>.</p>
+
+      <div class="scoregrid">
+        <article class="scorecard">
+          <h3>Segmentation against the key</h3>
+          <p class="scorecard-lede">Higher is better; 1 is a perfect match.</p>
+
+          <div class="scorecard-formula" role="math" aria-label="F one equals two P R divided by P plus R. P equals correct cuts divided by correct plus invented cuts. R equals correct cuts divided by correct plus missed cuts.">
+            <div class="formula-main">
+              <span class="formula-lhs">F<sub>1</sub></span>
+              <span class="formula-op">=</span>
+              <span class="formula-frac">
+                <span class="formula-num">2<i>P</i><i>R</i></span>
+                <span class="formula-den"><i>P</i> + <i>R</i></span>
+              </span>
+            </div>
+            <div class="formula-defs">
+              <span><i>P</i> = correct cuts / (correct cuts + invented cuts)</span>
+              <span><i>R</i> = correct cuts / (correct cuts + missed cuts)</span>
+            </div>
+          </div>
+
+          <div class="scorecard-example">
+            <div class="table-card">
+              <table>
+                <caption>A made-up string, illustrative only and not a Cree claim</caption>
+                <thead>
+                  <tr><th scope="col">Row</th><th scope="col">Splits</th><th scope="col" class="num">Cuts</th><th scope="col" class="num">Correct</th><th scope="col" class="num">Invented</th><th scope="col" class="num">Missed</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Row">Key</td>
+                    <td class="splits" data-label="Splits">zu | mari | no</td>
+                    <td class="num" data-label="Cuts">2</td>
+                    <td class="num" data-label="Correct">2</td>
+                    <td class="num" data-label="Invented">0</td>
+                    <td class="num" data-label="Missed">0</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Row">System</td>
+                    <td class="splits" data-label="Splits">zu | ma | ri | no</td>
+                    <td class="num" data-label="Cuts">3</td>
+                    <td class="num" data-label="Correct">2</td>
+                    <td class="num" data-label="Invented">1</td>
+                    <td class="num" data-label="Missed">0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="scorecard-result"><i>P</i> = 2/3, <i>R</i> = 1, F<sub>1</sub> = 4/5.</p>
+          </div>
+        </article>
+
+        <article class="scorecard">
+          <h3>Bits per character on held-out text</h3>
+          <p class="scorecard-lede">Lower is better.</p>
+
+          <div class="scorecard-formula" role="math" aria-label="Bits per character equals one over C times the sum over pieces i of minus log base two of the probability of piece i given its context. C is the number of characters covered by the scored pieces, and nats convert to bits by dividing by the natural logarithm of two.">
+            <div class="formula-main">
+              <span class="formula-lhs">BPC</span>
+              <span class="formula-op">=</span>
+              <span class="formula-frac">
+                <span class="formula-num">1</span>
+                <span class="formula-den"><i>C</i></span>
+              </span>
+              <span class="formula-sum-term">
+                <span class="formula-sum">Σ<sub><i>i</i></sub></span>
+                <span class="formula-term">−log<sub>2</sub> <i>p</i>(<i>t</i><sub><i>i</i></sub> | context)</span>
+              </span>
+            </div>
+            <div class="formula-defs">
+              <span><i>C</i> = characters covered by the scored pieces</span>
+              <span><i>t</i><sub><i>i</i></sub> = one scored piece; only the pieces change between systems</span>
+              <span>bits = nats / ln 2</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="validation">
+      <h2>How a result is counted</h2>
+
+      <p>A difference is reported only if it clears five gates at once. Each exists because a cheaper rule would have produced a false positive somewhere in this programme.</p>
+
+      <ul>
+        <li><strong>Ten seeds.</strong> The same seed list for every system, so two systems are compared run for run.</li>
+        <li><strong>A paired test.</strong> Compared seed by seed, which removes the effect of easy and hard seeds.</li>
+        <li><strong>A minimum effect, fixed first.</strong> 0.02 bits for the main comparison, 0.03 F1 on the key, 0.09 bits for the follow-up. Anything smaller is too small to count, even when it is detectable.</li>
+        <li><strong>A correction for many comparisons.</strong> 16 comparisons at once in the main block, 10 in the follow-up.</li>
+        <li><strong>An interval that excludes zero.</strong> Resampled by word on the key and by document on the text.</li>
+      </ul>
+
+      <figure class="figure is-plain" data-fig="F6"><div class="fig-body"></div></figure>
+
+      <p>The key is used only for scoring. It never enters training, a vocabulary, a proposal or a threshold.</p>
+    </section>
+
+  </article>
+</main>
+
+<script src="assets/js/site.js?v=20261219c" defer></script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+{
+  "rows": 1578,
+  "rows_changed": 50,
+  "benchmark_files_patched": 39,
+  "changes": [
+    {
+      "word": "kikamo",
+      "before": "kikamo|",
+      "after": "kikamo",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "sîpîwan",
+      "before": "sîpîwan|",
+      "after": "sîpîwan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "itâciho",
+      "before": "itâciho|",
+      "after": "itâciho",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "têhamâ",
+      "before": "têhamâ|",
+      "after": "têhamâ",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "cimâsin",
+      "before": "cimâsin|",
+      "after": "cimâsin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "miyosi",
+      "before": "miyosi|",
+      "after": "miyosi",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "mâhiska",
+      "before": "mâhiska|",
+      "after": "mâhiska",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "kîsôsi",
+      "before": "kîsôsi|",
+      "after": "kîsôsi",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "osîmisi",
+      "before": "osîmisi|",
+      "after": "osîmisi",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "kînikamon",
+      "before": "kînikamon|",
+      "after": "kînikamon",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "akwâyâhan",
+      "before": "akwâyâhan|",
+      "after": "akwâyâhan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "kîspêkan",
+      "before": "kîspêkan|",
+      "after": "kîspêkan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "atimwêwêsin",
+      "before": "atimwêwêsin|",
+      "after": "atimwêwêsin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "kâcinâkwan",
+      "before": "kâcinâkwan|",
+      "after": "kâcinâkwan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "sôhkatin",
+      "before": "sôhkatin|",
+      "after": "sôhkatin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "napakâsin",
+      "before": "napakâsin|",
+      "after": "napakâsin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "kîhkâspakwan",
+      "before": "kîhkâspakwan|",
+      "after": "kîhkâspakwan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "atimitiyêsin",
+      "before": "atimitiyêsin|",
+      "after": "atimitiyêsin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "oyosîmihtômakan",
+      "before": "oyosîmihtômakan|",
+      "after": "oyosîmihtômakan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "kiskinowâcinâkwan",
+      "before": "kiskinowâcinâkwan|",
+      "after": "kiskinowâcinâkwan",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "iyîhkwaskamikatin",
+      "before": "iyîhkwaskamikatin|",
+      "after": "iyîhkwaskamikatin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "tihtipicêskiwakisin",
+      "before": "tihtipicêskiwakisin|",
+      "after": "tihtipicêskiwakisin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "pâpakwasakayêsin",
+      "before": "pâpakwasakayêsin|",
+      "after": "pâpakwasakayêsin",
+      "n_before": 1,
+      "n_after": 0
+    },
+    {
+      "word": "ma-mâto",
+      "before": "ma-|mâto|",
+      "after": "ma-|mâto",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "âh-itwê",
+      "before": "âh-|itwê|",
+      "after": "âh-|itwê",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "pê-kito",
+      "before": "pê-|kito|",
+      "after": "pê-|kito",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "pê-kapâ",
+      "before": "pê-|kapâ|",
+      "after": "pê-|kapâ",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "pê-pêho",
+      "before": "pê-|pêho|",
+      "after": "pê-|pêho",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "pê-ayâ",
+      "before": "pê-|ayâ|",
+      "after": "pê-|ayâ",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "na-nipâ",
+      "before": "na-|nipâ|",
+      "after": "na-|nipâ",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ta-tôta",
+      "before": "ta-|tôta|",
+      "after": "ta-|tôta",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ati-ayâ",
+      "before": "ati-|ayâ|",
+      "after": "ati-|ayâ",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "mâh-miyosi",
+      "before": "mâh-|miyosi|",
+      "after": "mâh-|miyosi",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "tita-astâ",
+      "before": "tita-|astâ|",
+      "after": "tita-|astâ",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "pôni-nôkwan",
+      "before": "pôni-|nôkwan|",
+      "after": "pôni-|nôkwan",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ta-takopayi",
+      "before": "ta-|takopayi|",
+      "after": "ta-|takopayi",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "na-nîpawi",
+      "before": "na-|nîpawi|",
+      "after": "na-|nîpawi",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "kî-itamon",
+      "before": "kî-|itamon|",
+      "after": "kî-|itamon",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "wâ-wâpahta",
+      "before": "wâ-|wâpahta|",
+      "after": "wâ-|wâpahta",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ay-iskwasta",
+      "before": "ay-|iskwasta|",
+      "after": "ay-|iskwasta",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ka-wanisin",
+      "before": "ka-|wanisin|",
+      "after": "ka-|wanisin",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "pê-pônisin",
+      "before": "pê-|pônisin|",
+      "after": "pê-|pônisin",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "kî-miywâsin",
+      "before": "kî-|miywâsin|",
+      "after": "kî-|miywâsin",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ka-kaskikwâso",
+      "before": "ka-|kaskikwâso|",
+      "after": "ka-|kaskikwâso",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "matwê-âhtohtê",
+      "before": "matwê-|âhtohtê|",
+      "after": "matwê-|âhtohtê",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "mâh-misikiti",
+      "before": "mâh-|misikiti|",
+      "after": "mâh-|misikiti",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "ka-kanawêyimâwaso",
+      "before": "ka-|kanawêyimâwaso|",
+      "after": "ka-|kanawêyimâwaso",
+      "n_before": 2,
+      "n_after": 1
+    },
+    {
+      "word": "kâhkî-ihkin",
+      "before": "kâh|kî-|ihkin|",
+      "after": "kâh|kî-|ihkin",
+      "n_before": 3,
+      "n_after": 2
+    },
+    {
+      "word": "pê-tâh-takohtê",
+      "before": "pê-|tâh-|takohtê|",
+      "after": "pê-|tâh-|takohtê",
+      "n_before": 3,
+      "n_after": 2
+    },
+    {
+      "word": "ka-kakwê-pimâciho",
+      "before": "ka-|kakwê-|pimâciho|",
+      "after": "ka-|kakwê-|pimâciho",
+      "n_before": 3,
+      "n_after": 2
+    }
+  ],
+  "note": "Only stray outer separators and the derived boundary count changed. Words, analyses and morph content are untouched."
+}

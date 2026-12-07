@@ -1,0 +1,54 @@
+{
+  "benchmark_items": 1578,
+  "arms": {
+    "standard": {
+      "vocab": 642,
+      "boundary_f1": 0.393,
+      "precision": 0.258,
+      "recall": 0.826,
+      "morph_coverage": 0.349,
+      "mean_pieces_per_word": 6.866
+    },
+    "standard1024": {
+      "vocab": 1066,
+      "boundary_f1": 0.42,
+      "precision": 0.283,
+      "recall": 0.812,
+      "morph_coverage": 0.427,
+      "mean_pieces_per_word": 6.255
+    },
+    "morphvocab1024": {
+      "vocab": 1066,
+      "boundary_f1": 0.41,
+      "precision": 0.267,
+      "recall": 0.88,
+      "morph_coverage": 0.663,
+      "mean_pieces_per_word": 7.042
+    },
+    "standard4096": {
+      "vocab": 4138,
+      "boundary_f1": 0.4,
+      "precision": 0.296,
+      "recall": 0.619,
+      "morph_coverage": 0.549,
+      "mean_pieces_per_word": 4.831
+    },
+    "morphvocab4096": {
+      "vocab": 4138,
+      "boundary_f1": 0.538,
+      "precision": 0.386,
+      "recall": 0.889,
+      "morph_coverage": 0.779,
+      "mean_pieces_per_word": 5.22
+    },
+    "morphvocab_full": {
+      "vocab": 7588,
+      "boundary_f1": 0.6,
+      "precision": 0.453,
+      "recall": 0.89,
+      "morph_coverage": 0.826,
+      "mean_pieces_per_word": 4.605
+    }
+  },
+  "note": "Greedy longest-match encoder, same rule as every other arm. morphvocab_full is the 7,559-surface ceiling, not deployable at a matched parameter count."
+}

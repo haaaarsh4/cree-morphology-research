@@ -1,0 +1,10 @@
+{
+ "selected_lambda": 0.1,
+ "dev_bpc": {
+  "0.01": 2.5521,
+  "0.03": 2.5395,
+  "0.1": 2.5224
+ },
+ "rule": "argmin dev bits/char at r=5, seed 0; frozen for all seeds",
+ "frozen_at": "2026-12-02T01:26:08Z"
+}

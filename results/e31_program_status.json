@@ -1,0 +1,14 @@
+{
+ "done": 192,
+ "total": 192,
+ "last": {
+  "arm": "bpe_dropout",
+  "seed": 6,
+  "stream": "stemhold",
+  "epochs": 8,
+  "status": "ok",
+  "seconds": 4559.5,
+  "gpu": "3"
+ },
+ "at": "2026-12-06T06:02:15Z"
+}

@@ -1,0 +1,947 @@
+{
+  "types": 29966,
+  "budget": 1024,
+  "alphabet": 37,
+  "tuning": {
+    "bpe": {
+      "merges": 987
+    },
+    "induced_fert": {
+      "temperature": 0.5,
+      "target_fertility": 5.12,
+      "gap": 0.15
+    },
+    "barrier_unigram": {
+      "merges": 987
+    },
+    "morfessor": {
+      "corpusweight": 0.05,
+      "grid": {
+        "0.01": {
+          "dev_f1": 0.2491,
+          "stats": {
+            "morphs": 741,
+            "filler_pieces": 283,
+            "mean_morph_len": 2.284,
+            "share_one_char": 0.3066
+          }
+        },
+        "0.05": {
+          "dev_f1": 0.3028,
+          "stats": {
+            "morphs": 3122,
+            "filler_pieces": 0,
+            "mean_morph_len": 3.151,
+            "share_one_char": 0.1798
+          }
+        },
+        "0.1": {
+          "dev_f1": 0.2622,
+          "stats": {
+            "morphs": 5850,
+            "filler_pieces": 0,
+            "mean_morph_len": 3.775,
+            "share_one_char": 0.1314
+          }
+        },
+        "0.5": {
+          "dev_f1": 0.2681,
+          "stats": {
+            "morphs": 22068,
+            "filler_pieces": 0,
+            "mean_morph_len": 7.496,
+            "share_one_char": 0.0447
+          }
+        },
+        "1.0": {
+          "dev_f1": 0.2619,
+          "stats": {
+            "morphs": 27316,
+            "filler_pieces": 0,
+            "mean_morph_len": 8.965,
+            "share_one_char": 0.0124
+          }
+        }
+      },
+      "stats": {
+        "morphs": 3122,
+        "filler_pieces": 0,
+        "mean_morph_len": 3.151,
+        "share_one_char": 0.1798
+      }
+    },
+    "paradigm": {
+      "threshold": 10,
+      "dev_f1": 0.3014,
+      "stats": {
+        "paradigm_stems": 3170,
+        "endings": 31174,
+        "signatures": 3020,
+        "threshold": 10
+      }
+    }
+  },
+  "arms": {
+    "bpe": {
+      "dev": {
+        "words": 100,
+        "tp": 73,
+        "fp": 339,
+        "fn": 70,
+        "precision": 0.1772,
+        "recall": 0.5105,
+        "f1": 0.2631,
+        "exact_match": 0.01,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.01,
+        "f1_ci95": [
+          0.2073,
+          0.3149
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 251,
+        "fp": 1175,
+        "fn": 307,
+        "precision": 0.176,
+        "recall": 0.4498,
+        "f1": 0.253,
+        "exact_match": 0.0028,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0028,
+        "f1_ci95": [
+          0.226,
+          0.2817
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 14,
+        "fp": 128,
+        "fn": 74,
+        "precision": 0.0986,
+        "recall": 0.1591,
+        "f1": 0.1217,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.0633,
+          0.186
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 237,
+        "fp": 1047,
+        "fn": 233,
+        "precision": 0.1846,
+        "recall": 0.5043,
+        "f1": 0.2702,
+        "exact_match": 0.0031,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0031,
+        "f1_ci95": [
+          0.2394,
+          0.2989
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 254,
+        "fp": 1162,
+        "fn": 299,
+        "precision": 0.1794,
+        "recall": 0.4593,
+        "f1": 0.258,
+        "exact_match": 0.0055,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0055,
+        "f1_ci95": [
+          0.2292,
+          0.2859
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 980,
+      "active_share": 0.957,
+      "fertility_dev": 5.12,
+      "fertility_test": 4.9284,
+      "tuning": {
+        "merges": 987
+      }
+    },
+    "unigram": {
+      "dev": {
+        "words": 100,
+        "tp": 94,
+        "fp": 303,
+        "fn": 49,
+        "precision": 0.2368,
+        "recall": 0.6573,
+        "f1": 0.3481,
+        "exact_match": 0.01,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.01,
+        "f1_ci95": [
+          0.2874,
+          0.4057
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 354,
+        "fp": 1000,
+        "fn": 204,
+        "precision": 0.2614,
+        "recall": 0.6344,
+        "f1": 0.3703,
+        "exact_match": 0.011,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.011,
+        "f1_ci95": [
+          0.3419,
+          0.399
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 39,
+        "fp": 98,
+        "fn": 49,
+        "precision": 0.2847,
+        "recall": 0.4432,
+        "f1": 0.3467,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2829,
+          0.4107
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 315,
+        "fp": 902,
+        "fn": 155,
+        "precision": 0.2588,
+        "recall": 0.6702,
+        "f1": 0.3734,
+        "exact_match": 0.0126,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0126,
+        "f1_ci95": [
+          0.3401,
+          0.4046
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 350,
+        "fp": 996,
+        "fn": 203,
+        "precision": 0.26,
+        "recall": 0.6329,
+        "f1": 0.3686,
+        "exact_match": 0.0138,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0138,
+        "f1_ci95": [
+          0.3389,
+          0.3964
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 1019,
+      "active_share": 0.9951,
+      "fertility_dev": 4.97,
+      "fertility_test": 4.73,
+      "tuning": null
+    },
+    "induced_fert": {
+      "dev": {
+        "words": 100,
+        "tp": 94,
+        "fp": 303,
+        "fn": 49,
+        "precision": 0.2368,
+        "recall": 0.6573,
+        "f1": 0.3481,
+        "exact_match": 0.01,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.01,
+        "f1_ci95": [
+          0.2874,
+          0.4057
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 354,
+        "fp": 1000,
+        "fn": 204,
+        "precision": 0.2614,
+        "recall": 0.6344,
+        "f1": 0.3703,
+        "exact_match": 0.011,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.011,
+        "f1_ci95": [
+          0.3419,
+          0.399
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 39,
+        "fp": 98,
+        "fn": 49,
+        "precision": 0.2847,
+        "recall": 0.4432,
+        "f1": 0.3467,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2829,
+          0.4107
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 315,
+        "fp": 902,
+        "fn": 155,
+        "precision": 0.2588,
+        "recall": 0.6702,
+        "f1": 0.3734,
+        "exact_match": 0.0126,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0126,
+        "f1_ci95": [
+          0.3401,
+          0.4046
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 350,
+        "fp": 996,
+        "fn": 203,
+        "precision": 0.26,
+        "recall": 0.6329,
+        "f1": 0.3686,
+        "exact_match": 0.0138,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0138,
+        "f1_ci95": [
+          0.3389,
+          0.3964
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 1019,
+      "active_share": 0.9951,
+      "fertility_dev": 4.97,
+      "fertility_test": 4.73,
+      "tuning": {
+        "temperature": 0.5,
+        "target_fertility": 5.12,
+        "gap": 0.15
+      }
+    },
+    "barrier_unigram": {
+      "dev": {
+        "words": 100,
+        "tp": 90,
+        "fp": 309,
+        "fn": 53,
+        "precision": 0.2256,
+        "recall": 0.6294,
+        "f1": 0.3321,
+        "exact_match": 0.01,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.01,
+        "f1_ci95": [
+          0.2796,
+          0.3823
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 299,
+        "fp": 1092,
+        "fn": 259,
+        "precision": 0.215,
+        "recall": 0.5358,
+        "f1": 0.3068,
+        "exact_match": 0.0083,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0083,
+        "f1_ci95": [
+          0.2815,
+          0.3345
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 27,
+        "fp": 110,
+        "fn": 61,
+        "precision": 0.1971,
+        "recall": 0.3068,
+        "f1": 0.24,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.1751,
+          0.3
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 272,
+        "fp": 982,
+        "fn": 198,
+        "precision": 0.2169,
+        "recall": 0.5787,
+        "f1": 0.3155,
+        "exact_match": 0.0094,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0094,
+        "f1_ci95": [
+          0.2862,
+          0.345
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 298,
+        "fp": 1083,
+        "fn": 255,
+        "precision": 0.2158,
+        "recall": 0.5389,
+        "f1": 0.3082,
+        "exact_match": 0.011,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.011,
+        "f1_ci95": [
+          0.281,
+          0.3359
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 995,
+      "active_share": 0.9717,
+      "fertility_dev": 4.99,
+      "fertility_test": 4.832,
+      "tuning": {
+        "merges": 987
+      }
+    },
+    "morfessor": {
+      "dev": {
+        "words": 100,
+        "tp": 86,
+        "fp": 339,
+        "fn": 57,
+        "precision": 0.2024,
+        "recall": 0.6014,
+        "f1": 0.3028,
+        "exact_match": 0.0,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2491,
+          0.3544
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 343,
+        "fp": 1124,
+        "fn": 215,
+        "precision": 0.2338,
+        "recall": 0.6147,
+        "f1": 0.3388,
+        "exact_match": 0.0275,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0275,
+        "f1_ci95": [
+          0.3119,
+          0.3658
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 41,
+        "fp": 98,
+        "fn": 47,
+        "precision": 0.295,
+        "recall": 0.4659,
+        "f1": 0.3612,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2957,
+          0.422
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 302,
+        "fp": 1026,
+        "fn": 168,
+        "precision": 0.2274,
+        "recall": 0.6426,
+        "f1": 0.3359,
+        "exact_match": 0.0314,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0314,
+        "f1_ci95": [
+          0.3051,
+          0.3643
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 339,
+        "fp": 1123,
+        "fn": 214,
+        "precision": 0.2319,
+        "recall": 0.613,
+        "f1": 0.3365,
+        "exact_match": 0.0249,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0249,
+        "f1_ci95": [
+          0.3082,
+          0.3617
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 978,
+      "active_share": 0.9551,
+      "fertility_dev": 5.25,
+      "fertility_test": 5.0413,
+      "tuning": {
+        "corpusweight": 0.05,
+        "grid": {
+          "0.01": {
+            "dev_f1": 0.2491,
+            "stats": {
+              "morphs": 741,
+              "filler_pieces": 283,
+              "mean_morph_len": 2.284,
+              "share_one_char": 0.3066
+            }
+          },
+          "0.05": {
+            "dev_f1": 0.3028,
+            "stats": {
+              "morphs": 3122,
+              "filler_pieces": 0,
+              "mean_morph_len": 3.151,
+              "share_one_char": 0.1798
+            }
+          },
+          "0.1": {
+            "dev_f1": 0.2622,
+            "stats": {
+              "morphs": 5850,
+              "filler_pieces": 0,
+              "mean_morph_len": 3.775,
+              "share_one_char": 0.1314
+            }
+          },
+          "0.5": {
+            "dev_f1": 0.2681,
+            "stats": {
+              "morphs": 22068,
+              "filler_pieces": 0,
+              "mean_morph_len": 7.496,
+              "share_one_char": 0.0447
+            }
+          },
+          "1.0": {
+            "dev_f1": 0.2619,
+            "stats": {
+              "morphs": 27316,
+              "filler_pieces": 0,
+              "mean_morph_len": 8.965,
+              "share_one_char": 0.0124
+            }
+          }
+        },
+        "stats": {
+          "morphs": 3122,
+          "filler_pieces": 0,
+          "mean_morph_len": 3.151,
+          "share_one_char": 0.1798
+        }
+      }
+    },
+    "position": {
+      "dev": {
+        "words": 100,
+        "tp": 74,
+        "fp": 347,
+        "fn": 69,
+        "precision": 0.1758,
+        "recall": 0.5175,
+        "f1": 0.2624,
+        "exact_match": 0.02,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.02,
+        "f1_ci95": [
+          0.2082,
+          0.3176
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 278,
+        "fp": 1186,
+        "fn": 280,
+        "precision": 0.1899,
+        "recall": 0.4982,
+        "f1": 0.275,
+        "exact_match": 0.0275,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0275,
+        "f1_ci95": [
+          0.2454,
+          0.303
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 33,
+        "fp": 115,
+        "fn": 55,
+        "precision": 0.223,
+        "recall": 0.375,
+        "f1": 0.2797,
+        "exact_match": 0.0222,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0222,
+        "f1_ci95": [
+          0.2091,
+          0.3552
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 245,
+        "fp": 1071,
+        "fn": 225,
+        "precision": 0.1862,
+        "recall": 0.5213,
+        "f1": 0.2744,
+        "exact_match": 0.0283,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0283,
+        "f1_ci95": [
+          0.2412,
+          0.3045
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 276,
+        "fp": 1174,
+        "fn": 277,
+        "precision": 0.1903,
+        "recall": 0.4991,
+        "f1": 0.2756,
+        "exact_match": 0.0331,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0331,
+        "f1_ci95": [
+          0.2477,
+          0.3032
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 937,
+      "active_share": 0.915,
+      "fertility_dev": 5.21,
+      "fertility_test": 5.0331,
+      "tuning": null
+    },
+    "paradigm": {
+      "dev": {
+        "words": 100,
+        "tp": 88,
+        "fp": 353,
+        "fn": 55,
+        "precision": 0.1995,
+        "recall": 0.6154,
+        "f1": 0.3014,
+        "exact_match": 0.0,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2573,
+          0.3433
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 335,
+        "fp": 1284,
+        "fn": 223,
+        "precision": 0.2069,
+        "recall": 0.6004,
+        "f1": 0.3078,
+        "exact_match": 0.0,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2836,
+          0.3315
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 34,
+        "fp": 119,
+        "fn": 54,
+        "precision": 0.2222,
+        "recall": 0.3864,
+        "f1": 0.2822,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2096,
+          0.3482
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 301,
+        "fp": 1165,
+        "fn": 169,
+        "precision": 0.2053,
+        "recall": 0.6404,
+        "f1": 0.311,
+        "exact_match": 0.0,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2836,
+          0.3359
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 334,
+        "fp": 1270,
+        "fn": 219,
+        "precision": 0.2082,
+        "recall": 0.604,
+        "f1": 0.3097,
+        "exact_match": 0.0,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2854,
+          0.3323
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 958,
+      "active_share": 0.9355,
+      "fertility_dev": 5.41,
+      "fertility_test": 5.4601,
+      "tuning": {
+        "threshold": 10,
+        "dev_f1": 0.3014,
+        "stats": {
+          "paradigm_stems": 3170,
+          "endings": 31174,
+          "signatures": 3020,
+          "threshold": 10
+        }
+      },
+      "stem_to_ending": {
+        "words": 363,
+        "accuracy_at_1": 0.0028,
+        "accuracy_at_5": 0.1846
+      }
+    },
+    "unigram_sample": {
+      "dev": {
+        "words": 100,
+        "tp": 94,
+        "fp": 303,
+        "fn": 49,
+        "precision": 0.2368,
+        "recall": 0.6573,
+        "f1": 0.3481,
+        "exact_match": 0.01,
+        "words_with_boundary": 100,
+        "exact_match_on_boundary_words": 0.01,
+        "f1_ci95": [
+          0.2874,
+          0.4057
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test": {
+        "words": 363,
+        "tp": 354,
+        "fp": 1000,
+        "fn": 204,
+        "precision": 0.2614,
+        "recall": 0.6344,
+        "f1": 0.3703,
+        "exact_match": 0.011,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.011,
+        "f1_ci95": [
+          0.3419,
+          0.399
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_independent": {
+        "words": 45,
+        "tp": 39,
+        "fp": 98,
+        "fn": 49,
+        "precision": 0.2847,
+        "recall": 0.4432,
+        "f1": 0.3467,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "f1_ci95": [
+          0.2829,
+          0.4107
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "test_lineage": {
+        "words": 318,
+        "tp": 315,
+        "fp": 902,
+        "fn": 155,
+        "precision": 0.2588,
+        "recall": 0.6702,
+        "f1": 0.3734,
+        "exact_match": 0.0126,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0126,
+        "f1_ci95": [
+          0.3401,
+          0.4046
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "v2_test": {
+        "words": 362,
+        "tp": 350,
+        "fp": 996,
+        "fn": 203,
+        "precision": 0.26,
+        "recall": 0.6329,
+        "f1": 0.3686,
+        "exact_match": 0.0138,
+        "words_with_boundary": 362,
+        "exact_match_on_boundary_words": 0.0138,
+        "f1_ci95": [
+          0.3389,
+          0.3964
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "pieces": 1024,
+      "active_pieces": 1019,
+      "active_share": 0.9951,
+      "fertility_dev": 4.97,
+      "fertility_test": 4.73,
+      "tuning": null
+    }
+  }
+}

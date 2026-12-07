@@ -1,0 +1,186 @@
+{
+  "baseline_parameters": 1927680,
+  "arms": {
+    "standard": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "standard1024": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    },
+    "morphvocab1024": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    },
+    "standard4096": {
+      "vocab": 4138,
+      "d_model": 160,
+      "parameters": 1920000,
+      "restriction": "none"
+    },
+    "morphvocab4096": {
+      "vocab": 4138,
+      "d_model": 160,
+      "parameters": 1920000,
+      "restriction": "none"
+    },
+    "induced1024": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    },
+    "induced4096": {
+      "vocab": 4138,
+      "d_model": 160,
+      "parameters": 1920000,
+      "restriction": "none"
+    },
+    "induced1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    },
+    "barrier": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "fstbarrier": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "fstseg": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "induced_fert": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "induced_fert_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "morphvocab": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "morphvocab1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    },
+    "morphvocab_allo": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "standard1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    },
+    "standard1024_drop": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "merge_dropout"
+    },
+    "standard1024_drop_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "merge_dropout"
+    },
+    "standard1024_fine": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "rank_cut"
+    },
+    "standard1024_fine_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "rank_cut"
+    },
+    "standard2k": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "verified": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "verifiedcontrol": {
+      "vocab": 642,
+      "d_model": 192,
+      "parameters": 1927680,
+      "restriction": "none"
+    },
+    "morphallo1024": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "morphallo1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "morphhybrid1024": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "morphhybrid1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "swap_hybrid1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "active_list"
+    },
+    "swap_standard1024_4k": {
+      "vocab": 1066,
+      "d_model": 188,
+      "parameters": 1931136,
+      "restriction": "none"
+    }
+  },
+  "note": "d_model chosen by solving V*d + k*d^2 = measured baseline; divisibility by 4 heads decides the last step. All arms are within 0.5% of the baseline. `restriction` names how the encoder, not the vocabulary, is limited in the E20 controls."
+}

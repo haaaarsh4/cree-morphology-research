@@ -1,0 +1,26 @@
+{
+ "units": {
+  "order": 4,
+  "dev_bpc": {
+   "1": 2.109,
+   "2": 1.4908,
+   "3": 1.2004,
+   "4": 1.1819,
+   "5": 1.2255,
+   "6": 1.2255
+  },
+  "rule": "argmin dev nats/char on the 2,000-sentence carve-out"
+ },
+ "words": {
+  "order": 3,
+  "dev_bpc": {
+   "1": 1.2527,
+   "2": 1.0734,
+   "3": 1.063,
+   "4": 1.0662,
+   "5": 1.0684,
+   "6": 1.0684
+  },
+  "rule": "argmin dev nats/char on the 2,000-sentence carve-out"
+ }
+}

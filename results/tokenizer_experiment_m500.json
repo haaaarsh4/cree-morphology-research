@@ -1,0 +1,73 @@
+{
+  "config": {
+    "merges": 500,
+    "learning_types": 19982,
+    "barrier": "training only; inference on unmarked words",
+    "gold": "heuristic prefix/suffix inventory (not the FST)"
+  },
+  "character": {
+    "fertility": 8.71,
+    "long_word_fertility": 13.812,
+    "boundary_precision": 0.0,
+    "boundary_recall": 0.0,
+    "boundary_f1": 0.0,
+    "note": "no internal boundaries by construction"
+  },
+  "bpe_standard": {
+    "fertility": 3.698,
+    "long_word_fertility": 5.788,
+    "boundary_precision": 0.155,
+    "boundary_recall": 0.33,
+    "boundary_f1": 0.211,
+    "morpheme_consistency": 0.509,
+    "morpheme_types_scored": 152,
+    "unseen_form_fertility": 4.974,
+    "unseen_tokens_reusing_seen_pieces": 1.0,
+    "unseen_types_fully_covered_by_seen_pieces": 1.0,
+    "merges_learned": 500,
+    "seen_pieces": 535
+  },
+  "bpe_barrier": {
+    "fertility": 4.034,
+    "long_word_fertility": 6.399,
+    "boundary_precision": 0.264,
+    "boundary_recall": 0.632,
+    "boundary_f1": 0.372,
+    "morpheme_consistency": 0.531,
+    "morpheme_types_scored": 152,
+    "unseen_form_fertility": 5.296,
+    "unseen_tokens_reusing_seen_pieces": 1.0,
+    "unseen_types_fully_covered_by_seen_pieces": 0.999,
+    "merges_learned": 500,
+    "seen_pieces": 528
+  },
+  "pipeline_tokenizers": {
+    "qwen_base": {
+      "skipped": "external tokenizer directory not present in the standalone project"
+    },
+    "cree_extended": {
+      "skipped": "external tokenizer directory not present in the standalone project"
+    }
+  },
+  "composition": {
+    "null_control": "letters shuffled within each unseen word",
+    "null_unseen_token_share": {
+      "suffix_seen_stem_new": 0.665,
+      "neither_seen": 0.323,
+      "stem_and_suffix_seen": 0.009,
+      "stem_seen_suffix_new": 0.003
+    },
+    "unseen_test_tokens": 6822,
+    "unseen_test_types": 5589,
+    "unseen_token_share": {
+      "stem_and_suffix_seen": 0.749,
+      "suffix_seen_stem_new": 0.24,
+      "neither_seen": 0.008,
+      "stem_seen_suffix_new": 0.003
+    },
+    "lexicon_forms": 61872,
+    "lexicon_forms_absent_from_train_text": 46493,
+    "test_types_in_lexicon": 84,
+    "test_types_absent_from_lexicon": 5505
+  }
+}

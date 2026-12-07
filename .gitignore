@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model checkpoints: 12-30 MB each and fully regenerable from the seeds in the
+# scripts. See docs/REPO_GUIDE.md. Uncomment the next line to keep them.
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# E29 grading pack: contains key-derived proposals; not released pending OCAP/CARE.
+results/e29_grading/
+results/e29_grading_small/
+results/e29_seg/
+
+# Local research notes, run logs and build output are not part of the code release.
+docs/
+logs/
+dist/
+build/
+*.egg-info/
+*.log
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+scripts/

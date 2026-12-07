@@ -1,0 +1,456 @@
+{
+  "experiment": "E26b — analysis choice in the FST-vs-human-key score",
+  "generated_by": "code/eval_human_key_analyses.py",
+  "key_file": "data/human_key/cree_splits.csv",
+  "plains_words": 463,
+  "selection_rule_in_eval_human_key": "first analysis in transducer lookup order that (1) is not marked Err/ and (2) regenerates the surface string exactly; lookup capped at the first six analyses; the first verified one wins.",
+  "lookup_order_note": "hfst lookup order is the transducer's own path order, not by length or weight; nothing in the pipeline sorts by shortest split.",
+  "consistency": {
+    "words_where_enumeration_and_FSTIndex_disagree": 18,
+    "words_with_verified_analysis_beyond_the_six_cap": 18
+  },
+  "arms": {
+    "first": {
+      "words": 315,
+      "tp": 372,
+      "fp": 30,
+      "fn": 72,
+      "precision": 0.9254,
+      "recall": 0.8378,
+      "f1": 0.8794,
+      "exact_match": 0.7937,
+      "words_with_boundary": 315,
+      "exact_match_on_boundary_words": 0.7937,
+      "coverage": 0.6803,
+      "f1_penalising_no_analysis": 0.6745,
+      "no_analysis": 148
+    },
+    "any_match": {
+      "words": 315,
+      "tp": 376,
+      "fp": 29,
+      "fn": 68,
+      "precision": 0.9284,
+      "recall": 0.8468,
+      "f1": 0.8857,
+      "exact_match": 0.8063,
+      "words_with_boundary": 315,
+      "exact_match_on_boundary_words": 0.8063,
+      "coverage": 0.6803,
+      "f1_penalising_no_analysis": 0.6799,
+      "words_matching_some_human_split": 259,
+      "words_matching_some_human_split_rate": 0.5594
+    },
+    "best_f1": {
+      "words": 315,
+      "tp": 376,
+      "fp": 29,
+      "fn": 68,
+      "precision": 0.9284,
+      "recall": 0.8468,
+      "f1": 0.8857,
+      "exact_match": 0.8063,
+      "words_with_boundary": 315,
+      "exact_match_on_boundary_words": 0.8063,
+      "coverage": 0.6803,
+      "f1_penalising_no_analysis": 0.6799
+    }
+  },
+  "multiplicity": {
+    "words": 463,
+    "words_analysed": 315,
+    "words_with_more_than_one_analysis": 8,
+    "words_where_splits_differ": 8,
+    "words_where_only_tags_differ": 0,
+    "distribution_analyses_per_word": {
+      "0": 148,
+      "1": 307,
+      "2": 8
+    },
+    "distribution_splits_per_word": {
+      "0": 148,
+      "1": 307,
+      "2": 8
+    },
+    "examples": [
+      {
+        "word": "kimaskisininaw",
+        "human_split": "ki|maskisin|inaw",
+        "fst_splits": [
+          "ki|maskisini|naw",
+          "ki|maskisin|inaw"
+        ]
+      },
+      {
+        "word": "kinêpikos",
+        "human_split": "kinêpik|os",
+        "fst_splits": [
+          "kinêpikos",
+          "kinêpik|os"
+        ]
+      },
+      {
+        "word": "kîsisok",
+        "human_split": "kîsis|ok",
+        "fst_splits": [
+          "kîsiso|k",
+          "kîsis|ok"
+        ]
+      },
+      {
+        "word": "nimaskisininân",
+        "human_split": "ni|maskisin|inân",
+        "fst_splits": [
+          "ni|maskisini|nân",
+          "ni|maskisin|inân"
+        ]
+      },
+      {
+        "word": "omaskisiniyiwa",
+        "human_split": "o|maskisin|iyiw|a",
+        "fst_splits": [
+          "omaskisini|yiwa",
+          "o|maskisin|iyiw|a"
+        ]
+      },
+      {
+        "word": "otêmiyiwa",
+        "human_split": "o|têm|iyiw|a",
+        "fst_splits": [
+          "otêmi|yiwa",
+          "o|têm|iyiw|a"
+        ]
+      },
+      {
+        "word": "oyâkanis",
+        "human_split": "oyâkan|is",
+        "fst_splits": [
+          "oyâkanis",
+          "oyâkan|is"
+        ]
+      },
+      {
+        "word": "sikâkos",
+        "human_split": "sikâk|os",
+        "fst_splits": [
+          "sikâkos",
+          "sikâk|os"
+        ]
+      }
+    ]
+  },
+  "recovered_by_uncapped_enumeration": [
+    {
+      "word": "asamihk",
+      "human_split": "asam|ihk",
+      "fst_split": "asam|ihk",
+      "analysis": "asamêw+V+TA+Imp+Imm+2Pl+3SgO"
+    },
+    {
+      "word": "asamik",
+      "human_split": "asam|ik",
+      "fst_split": "asam|ik",
+      "analysis": "asamêw+V+TA+Imp+Imm+2Pl+1SgO"
+    },
+    {
+      "word": "asamâhkahk",
+      "human_split": "asam|âhkahk",
+      "fst_split": "asam|âhkahk",
+      "analysis": "asamêw+V+TA+Imp+Del+12Pl+3SgO"
+    },
+    {
+      "word": "atoskâta",
+      "human_split": "atoskât|a",
+      "fst_split": "atoskâta",
+      "analysis": "atoskâtam+V+TI+Imp+Imm+2Sg"
+    },
+    {
+      "word": "kanâcihtâhkahk",
+      "human_split": "kanâcihtâ|hkahk",
+      "fst_split": "kanâcihtâ|hkahk",
+      "analysis": "kanâcihtâw+V+TI+Imp+Del+12Pl"
+    },
+    {
+      "word": "kanâcihtâk",
+      "human_split": "kanâcihtâ|k",
+      "fst_split": "kanâcihtâ|k",
+      "analysis": "kanâcihtâw+V+TI+Imp+Imm+2Pl"
+    },
+    {
+      "word": "kîsisohk",
+      "human_split": "kîsis|ohk",
+      "fst_split": "kîsis|ohk",
+      "analysis": "kîsiswêw+V+TA+Imp+Imm+2Pl+3SgO"
+    },
+    {
+      "word": "kîsisok",
+      "human_split": "kîsis|ok",
+      "fst_split": "kîsiso|k",
+      "analysis": "kîsisow+V+AI+Imp+Imm+2Pl"
+    },
+    {
+      "word": "mîcik",
+      "human_split": "mîci|k",
+      "fst_split": "mîci|k",
+      "analysis": "mîciw+V+TI+Imp+Imm+2Pl"
+    },
+    {
+      "word": "nakatihk",
+      "human_split": "nakat|ihk",
+      "fst_split": "nakat|ihk",
+      "analysis": "nakatêw+V+TA+Imp+Imm+2Pl+3SgO"
+    },
+    {
+      "word": "nisitohtamâhki",
+      "human_split": "nisitoht|amâhki",
+      "fst_split": "nisitohta|mâhki",
+      "analysis": "nisitohtam+V+TI+Fut+Cond+1Pl"
+    },
+    {
+      "word": "nâtaki",
+      "human_split": "nât|aki",
+      "fst_split": "nât|aki",
+      "analysis": "nâtêw+V+TA+Fut+Cond+1Sg+3SgO"
+    },
+    {
+      "word": "nâtâyahkwâwi",
+      "human_split": "nât|âyahkwâwi",
+      "fst_split": "nât|âyahkwâwi",
+      "analysis": "nâtêw+V+TA+Fut+Cond+12Pl+3PlO"
+    },
+    {
+      "word": "nâtâyâhki",
+      "human_split": "nât|âyâhki",
+      "fst_split": "nât|âyâhki",
+      "analysis": "nâtêw+V+TA+Fut+Cond+1Pl+3SgO"
+    },
+    {
+      "word": "nâtâyâhkwâwi",
+      "human_split": "nât|âyâhkwâwi",
+      "fst_split": "nât|âyâhkwâwi",
+      "analysis": "nâtêw+V+TA+Fut+Cond+1Pl+3PlO"
+    },
+    {
+      "word": "takohtêyahko",
+      "human_split": "takohtê|yahko",
+      "fst_split": "takohtê|yahko",
+      "analysis": "takohtêw+V+AI+Fut+Cond+12Pl"
+    },
+    {
+      "word": "wâpamihk",
+      "human_split": "wâpam|ihk",
+      "fst_split": "wâpam|ihk",
+      "analysis": "wâpamêw+V+TA+Imp+Imm+2Pl+3SgO"
+    },
+    {
+      "word": "wâpamik",
+      "human_split": "wâpam|ik",
+      "fst_split": "wâpam|ik",
+      "analysis": "wâpamêw+V+TA+Imp+Imm+2Pl+1SgO"
+    }
+  ],
+  "conflict_words": {
+    "words": 6,
+    "detail": [
+      {
+        "word": "mowêw",
+        "variants": [
+          {
+            "split": "mow|êw",
+            "sources": [
+              "OKIMASIS_TEXT"
+            ]
+          },
+          {
+            "split": "mow|ê|w",
+            "sources": [
+              "HARRIGAN2017"
+            ]
+          }
+        ],
+        "fst_split": "mow|êw"
+      },
+      {
+        "word": "mowêyiwa",
+        "variants": [
+          {
+            "split": "mow|êyiwa",
+            "sources": [
+              "OKIMASIS_TEXT"
+            ]
+          },
+          {
+            "split": "mow|ê|yiwa",
+            "sources": [
+              "HARRIGAN2017"
+            ]
+          }
+        ],
+        "fst_split": "mow|êyiwa"
+      },
+      {
+        "word": "niskak",
+        "variants": [
+          {
+            "split": "niska|k",
+            "sources": [
+              "OKIMASIS_TEXT"
+            ]
+          },
+          {
+            "split": "nisk|ak",
+            "sources": [
+              "MEETCREE1981"
+            ]
+          }
+        ],
+        "fst_split": "nisk|ak"
+      },
+      {
+        "word": "niwâpahtên",
+        "variants": [
+          {
+            "split": "ni|wâpaht|ên",
+            "sources": [
+              "OKIMASIS_TEXT"
+            ]
+          },
+          {
+            "split": "ni|wâpaht|ê|n",
+            "sources": [
+              "HARRIGAN2017"
+            ]
+          }
+        ],
+        "fst_split": "ni|wâpahtê|n"
+      },
+      {
+        "word": "wâpamêw",
+        "variants": [
+          {
+            "split": "wâpam|êw",
+            "sources": [
+              "OKIMASIS_TEXT"
+            ]
+          },
+          {
+            "split": "wâpam|ê|w",
+            "sources": [
+              "HARRIGAN2017"
+            ]
+          }
+        ],
+        "fst_split": "wâpam|êw"
+      },
+      {
+        "word": "wâpamêwak",
+        "variants": [
+          {
+            "split": "wâpam|êwak",
+            "sources": [
+              "OKIMASIS_TEXT"
+            ]
+          },
+          {
+            "split": "wâpam|ê|wak",
+            "sources": [
+              "HARRIGAN2017"
+            ]
+          }
+        ],
+        "fst_split": "wâpam|êwak"
+      }
+    ],
+    "primary_variant": {
+      "words": 6,
+      "tp": 6,
+      "fp": 1,
+      "fn": 6,
+      "precision": 0.8571,
+      "recall": 0.5,
+      "f1": 0.6316,
+      "exact_match": 0.0,
+      "words_with_boundary": 6,
+      "exact_match_on_boundary_words": 0.0
+    },
+    "best_variant": {
+      "words": 6,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333,
+      "exact_match": 0.8333,
+      "chosen": {
+        "mowêw": {
+          "variant": "mow|êw",
+          "fst_split": "mow|êw",
+          "f1": 1.0
+        },
+        "mowêyiwa": {
+          "variant": "mow|êyiwa",
+          "fst_split": "mow|êyiwa",
+          "f1": 1.0
+        },
+        "niskak": {
+          "variant": "nisk|ak",
+          "fst_split": "nisk|ak",
+          "f1": 1.0
+        },
+        "niwâpahtên": {
+          "variant": "ni|wâpaht|ê|n",
+          "fst_split": "ni|wâpahtê|n",
+          "f1": 0.8
+        },
+        "wâpamêw": {
+          "variant": "wâpam|êw",
+          "fst_split": "wâpam|êw",
+          "f1": 1.0
+        },
+        "wâpamêwak": {
+          "variant": "wâpam|êwak",
+          "fst_split": "wâpam|êwak",
+          "f1": 1.0
+        }
+      }
+    },
+    "exact_match_some_variant": 5,
+    "exact_match_some_variant_rate": 0.8333,
+    "by_source": {
+      "HARRIGAN2017": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 5,
+        "exact": 0,
+        "pairs": 5,
+        "precision": 1.0,
+        "recall": 0.5455,
+        "f1": 0.7059,
+        "exact_rate": 0.0
+      },
+      "OKIMASIS_TEXT": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 2,
+        "exact": 4,
+        "pairs": 6,
+        "precision": 0.7143,
+        "recall": 0.7143,
+        "f1": 0.7143,
+        "exact_rate": 0.6667
+      },
+      "MEETCREE1981": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "exact": 1,
+        "pairs": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact_rate": 1.0
+      }
+    }
+  }
+}

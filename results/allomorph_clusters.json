@@ -1,0 +1,441 @@
+{
+  "morph_surfaces": 7559,
+  "surfaces_in_clusters": 3334,
+  "clusters": 499,
+  "pair_checks": 472626,
+  "token_share_in_clusters": 0.88,
+  "cluster_size_distribution": {
+    "2": 304,
+    "3": 89,
+    "4": 38,
+    "5": 16,
+    "6": 9,
+    "7": 6,
+    "8": 4,
+    "9": 4,
+    "10": 1,
+    "11": 4,
+    "12": 1,
+    "14": 3,
+    "16": 2,
+    "18": 2,
+    "19": 1,
+    "25": 1,
+    "29": 1,
+    "41": 1,
+    "48": 1,
+    "75": 1,
+    "78": 1,
+    "82": 1,
+    "128": 1,
+    "137": 1,
+    "156": 1,
+    "174": 1,
+    "201": 1,
+    "213": 1,
+    "220": 1,
+    "261": 1
+  },
+  "largest_clusters": [
+    {
+      "members": [
+        "mâka",
+        "mîna",
+        "mistahi",
+        "misiwê",
+        "masinahikan",
+        "mitoni",
+        "mêkwâc",
+        "mihcêt",
+        "mâna",
+        "mosis",
+        "ma",
+        "mostosw"
+      ],
+      "count": 43287
+    },
+    {
+      "members": [
+        "êkwa",
+        "êkosi",
+        "êkâ",
+        "êkota",
+        "êkâwiya",
+        "êkâya",
+        "êhê",
+        "êkotê",
+        "êha",
+        "êtokê",
+        "êyâ",
+        "êkotowa"
+      ],
+      "count": 34516
+    },
+    {
+      "members": [
+        "anima",
+        "awa",
+        "anihi",
+        "ana",
+        "aniki",
+        "awiyak",
+        "askihk",
+        "ahpô",
+        "asici",
+        "ayâw",
+        "ayiwâk",
+        "anita"
+      ],
+      "count": 34515
+    },
+    {
+      "members": [
+        "ak",
+        "ihk",
+        "wak",
+        "hk",
+        "êwak",
+        "cik",
+        "mwak",
+        "âwak",
+        "ohk",
+        "mihk",
+        "ik",
+        "yik"
+      ],
+      "count": 25967
+    },
+    {
+      "members": [
+        "niya",
+        "nama",
+        "nâpêw",
+        "nipiy",
+        "nawac",
+        "nistam",
+        "nipi",
+        "nipah",
+        "nisto",
+        "nêhiyaw",
+        "nipâ",
+        "nânitaw"
+      ],
+      "count": 15276
+    },
+    {
+      "members": [
+        "piko",
+        "pêyak",
+        "piyis",
+        "poko",
+        "pisiskiw",
+        "piyisk",
+        "pêyakwan",
+        "pimohtê",
+        "pîhtokê",
+        "pakitin",
+        "pêsiw",
+        "pôti"
+      ],
+      "count": 12539
+    },
+    {
+      "members": [
+        "kiyâm",
+        "kîspin",
+        "kîkway",
+        "kwayask",
+        "kâkikê",
+        "kêyâpic",
+        "kânata",
+        "kîsikâw",
+        "kistikân",
+        "kosis",
+        "kayâs",
+        "kinwês"
+      ],
+      "count": 11698
+    },
+    {
+      "members": [
+        "itwê",
+        "iskwêw",
+        "itohtê",
+        "itêyihta",
+        "itê",
+        "iyaw",
+        "itêhkê",
+        "ispîhk",
+        "iskotêw",
+        "ihkin",
+        "iyiniw",
+        "itastê"
+      ],
+      "count": 11678
+    },
+    {
+      "members": [
+        "êw",
+        "âw",
+        "iwâw",
+        "iyiw",
+        "yiw",
+        "mow",
+        "inaw",
+        "nâwâw",
+        "wâw",
+        "nânaw",
+        "ikonaw",
+        "imêw"
+      ],
+      "count": 10403
+    },
+    {
+      "members": [
+        "ki",
+        "kâ-",
+        "ka-",
+        "kî-",
+        "kita-",
+        "kit",
+        "kîsi-",
+        "kê-",
+        "kâh-",
+        "kika-",
+        "kapê-",
+        "kic"
+      ],
+      "count": 9986
+    }
+  ],
+  "literature_alternation_checks": [
+    {
+      "pair": "ni/nit",
+      "same_cluster": true,
+      "counts": [
+        2964,
+        208
+      ]
+    },
+    {
+      "pair": "ki/kit",
+      "same_cluster": true,
+      "counts": [
+        3368,
+        270
+      ]
+    },
+    {
+      "pair": "o/ot",
+      "same_cluster": false,
+      "counts": [
+        1370,
+        330
+      ]
+    },
+    {
+      "pair": "ihk/ohk",
+      "same_cluster": true,
+      "counts": [
+        3568,
+        663
+      ]
+    },
+    {
+      "pair": "is/sis",
+      "same_cluster": false,
+      "counts": [
+        144,
+        0
+      ]
+    }
+  ],
+  "note": "Candidate clusters from surface edit distance and slot position. A shared cluster is evidence of allomorphy, not proof of it. Single linkage chains; see complete_linkage for the control.",
+  "complete_linkage": {
+    "surfaces_in_clusters": 5024,
+    "clusters": 3555,
+    "cluster_size_distribution": {
+      "1": 2538,
+      "2": 765,
+      "3": 167,
+      "4": 44,
+      "5": 21,
+      "6": 5,
+      "7": 2,
+      "8": 5,
+      "9": 5,
+      "10": 1,
+      "16": 1,
+      "19": 1
+    },
+    "largest_clusters": [
+      {
+        "members": [
+          "mâka",
+          "mîna",
+          "mâna",
+          "ma",
+          "mâha"
+        ],
+        "count": 28424
+      },
+      {
+        "members": [
+          "ak",
+          "ihk",
+          "wak",
+          "hk",
+          "cik",
+          "ohk",
+          "ik",
+          "yik",
+          "mok",
+          "yêk",
+          "mêk",
+          "isk"
+        ],
+        "count": 19212
+      },
+      {
+        "members": [
+          "êkwa",
+          "awa",
+          "êha"
+        ],
+        "count": 15755
+      },
+      {
+        "members": [
+          "ê-",
+          "kâ-",
+          "ka-",
+          "ta-",
+          "kî-",
+          "wî-",
+          "pê-",
+          "ôh-",
+          "kê-",
+          "pa-",
+          "ay-",
+          "ma-"
+        ],
+        "count": 15505
+      },
+      {
+        "members": [
+          "êkosi",
+          "sêkisi"
+        ],
+        "count": 11626
+      },
+      {
+        "members": [
+          "anima",
+          "ana",
+          "nama"
+        ],
+        "count": 8861
+      },
+      {
+        "members": [
+          "êw",
+          "âw",
+          "yiw",
+          "mow",
+          "wâw",
+          "naw",
+          "mêw",
+          "iw",
+          "kow"
+        ],
+        "count": 8716
+      },
+      {
+        "members": [
+          "anihi",
+          "aniki",
+          "asici",
+          "nici"
+        ],
+        "count": 7264
+      },
+      {
+        "members": [
+          "ki",
+          "ni",
+          "mi"
+        ],
+        "count": 6673
+      },
+      {
+        "members": [
+          "kahkiyaw",
+          "paskiyaw"
+        ],
+        "count": 6259
+      }
+    ],
+    "literature_alternation_checks": [
+      {
+        "pair": "ni/nit",
+        "same_cluster": false
+      },
+      {
+        "pair": "ki/kit",
+        "same_cluster": false
+      },
+      {
+        "pair": "o/ot",
+        "same_cluster": false
+      },
+      {
+        "pair": "ihk/ohk",
+        "same_cluster": true
+      },
+      {
+        "pair": "is/sis",
+        "same_cluster": false
+      }
+    ],
+    "vocab_size": 600,
+    "benchmark": {
+      "precision": 0.19,
+      "recall": 0.916,
+      "f1": 0.314,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 13967,
+      "morph_coverage": 0.372,
+      "distinct_morphs": 1442
+    },
+    "delta_f1": -0.052,
+    "delta_coverage": -0.236
+  },
+  "vocab_size": 600,
+  "distinct_clusters_in_vocab": 499,
+  "benchmark": {
+    "precision": 0.187,
+    "recall": 0.898,
+    "f1": 0.31,
+    "words": 1578,
+    "skipped_no_gold": 0,
+    "gold_boundaries": 2892,
+    "predicted_boundaries": 13864,
+    "morph_coverage": 0.417,
+    "distinct_morphs": 1442
+  },
+  "plain_morphvocab_benchmark": {
+    "precision": 0.232,
+    "recall": 0.863,
+    "f1": 0.366,
+    "words": 1578,
+    "skipped_no_gold": 0,
+    "gold_boundaries": 2892,
+    "predicted_boundaries": 10751,
+    "morph_coverage": 0.608,
+    "distinct_morphs": 1442
+  },
+  "delta_f1": -0.056,
+  "delta_coverage": -0.191
+}

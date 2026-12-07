@@ -1,0 +1,11 @@
+{
+ "arm": "unigram_sample",
+ "idx": 2,
+ "dropout": 0.0,
+ "width": 256,
+ "weight_decay": 0.01,
+ "dev_bpc": 2.386401526655889,
+ "epochs_run": 2.0,
+ "seconds": 557.2,
+ "windows": 67600
+}

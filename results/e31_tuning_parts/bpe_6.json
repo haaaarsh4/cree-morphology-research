@@ -1,0 +1,11 @@
+{
+ "arm": "bpe",
+ "idx": 6,
+ "dropout": 0.1,
+ "width": 256,
+ "weight_decay": 0.01,
+ "dev_bpc": 2.496825663323942,
+ "epochs_run": 2.0,
+ "seconds": 279.5,
+ "windows": 67710
+}

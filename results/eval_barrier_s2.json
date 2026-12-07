@@ -1,0 +1,18 @@
+{
+  "arm": "barrier",
+  "final_step": 4000,
+  "vocab": 642,
+  "merges": 600,
+  "bits_per_char_all": 3.5554,
+  "bits_per_char_unseen": 4.0792,
+  "next_token_acc_all": 0.214,
+  "next_token_acc_unseen": 0.0315,
+  "word_completion_exact": 0.0006,
+  "word_completion_exact_unseen": 0.0,
+  "chars": 238318,
+  "chars_unseen": 80867,
+  "unseen_tokens": 37518,
+  "completion_items": 1694,
+  "completion_items_unseen": 695,
+  "seed": 2
+}

@@ -1,0 +1,12 @@
+{
+ "file": "docs/PREREGISTRATION_E31.md",
+ "sha256": "d7acf09880b3252624f3e6e80554883dabcacd48c810d102f064745a7ccd56fc",
+ "bytes": 24925,
+ "lines": 444,
+ "frozen_at_utc": "2026-12-05T17:38:54Z",
+ "frozen_budget_epochs": 8,
+ "ladder_complete": true,
+ "ladder_rule": "no doubling met the tolerance for both arms",
+ "holm_family_m": 16,
+ "note": "Frozen after the sign audit and the dev-only epoch ladder, before any primary or neural run. The SHA-256 is of this file at freeze time; the file is not edited after this point except in the run-time Deviations section, which is appended and recorded with a second hash."
+}

@@ -1,0 +1,20 @@
+# Cree examples printed with hyphens in Oxford, "Algonquian" (Routledge
+# handbook chapter, PDF at home.cc.umanitoba.ca/~oxfordwr/papers/).  The
+# chapter is the printing venue; its examples cite Wolfart 1973 (16, 20),
+# Dahlstrom 1991 (18) and Russell & Reinholtz 1995 (6, Swampy Cree).
+# `marked` is the word exactly as the chapter prints it, hyphens included;
+# the builder splits on those hyphens only and drops the row unless the pieces
+# concatenate to the line's word.  The '=' boundary in example (18) is a
+# proclitic boundary, not a hyphen, and is not used as a split.
+#
+# page	marked	gloss	dialect	page_text
+8	ta-wâpaht-am	FUT-see-3SG>INAN	Swampy Cree	(6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.
+8	kêkwân-iniw	anything-OBV.INAN	Swampy Cree	(6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.
+17	ki-wâpam-â-wâw	2-see-DIR-2PL	Plains Cree	(16) a. INDEPENDENT ki-wâpam-â-wâw
+17	wâpam-â-yêk	see-DIR-2PL	Plains Cree	(16) b. CONJUNCT wâpam-â-yêk
+17	wâpam-ihk	see-2PL>3	Plains Cree	(16) c. IMPERATIVE wâpam-ihk
+18	ni-kiskêyiht-ên	1-know.TI-1SG>INAN	Plains Cree	(18) a. Ni-kiskêyiht-ên ê=nôhtê-sipwêhtê-t.
+18	ni-kiskêyim-âw	1-know.TA-1SG>3.AN.SG	Plains Cree	(18) b. Ni-kiskêyim-âw ê=nôhtê-sipwêhtê-t.
+18	nôhtê-sipwêhtê-t	want-leave-3SG	Plains Cree	(18) a. Ni-kiskêyiht-ên ê=nôhtê-sipwêhtê-t.
+19	ni-wâpam-â-nân-ak	1-see-DIR-1PL-3.AN.PL	Plains Cree	(20) a. ni-wâpam-â-nân-ak
+19	ni-têm-inân-ak	1-horse-1PL-3.AN.PL	Plains Cree	(20) b. ni-têm-inân-ak

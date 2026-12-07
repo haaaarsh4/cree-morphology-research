@@ -1,0 +1,34 @@
+{
+  "items": 80,
+  "seeds_measurable": 3,
+  "accuracy": {
+    "bpe": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "morfessor": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "accuracy_mean": {
+    "bpe": 0.0,
+    "morfessor": 0.0
+  },
+  "paired_delta_seeds": [
+    0,
+    0,
+    0
+  ],
+  "discordance_rate": 0.0,
+  "var_d_observed": 0,
+  "se_item_analytic": 0.0,
+  "se_item_bootstrap": 0.0,
+  "mde_item_bootstrap": 0.0,
+  "mde_item_analytic": 0.0,
+  "sd_seed_delta": 0.0,
+  "mde_seed_t9": 0.0,
+  "note": "variance only; E28 models saw these words, so accuracies are an upper bound and are not a B2 prediction"
+}

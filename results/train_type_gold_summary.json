@@ -1,0 +1,13 @@
+{
+  "train_types": 186815,
+  "train_types_verified": 23568,
+  "train_type_share_verified": 0.1262,
+  "train_tokens": 1048555,
+  "train_tokens_verified": 282007,
+  "train_token_share_verified": 0.2689,
+  "distinct_morph_surfaces": 7559,
+  "distinct_lemmas": 5428,
+  "seconds": 43.9,
+  "workers": 8,
+  "note": "verified = no +Err/ analysis and exact surface reproduction by the border generator; absence means unverifiable, not non-word"
+}

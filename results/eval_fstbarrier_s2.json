@@ -1,0 +1,18 @@
+{
+  "arm": "fstbarrier",
+  "final_step": 4000,
+  "vocab": 642,
+  "merges": 600,
+  "bits_per_char_all": 3.5414,
+  "bits_per_char_unseen": 4.0754,
+  "next_token_acc_all": 0.2132,
+  "next_token_acc_unseen": 0.0198,
+  "word_completion_exact": 0.0,
+  "word_completion_exact_unseen": 0.0,
+  "chars": 240191,
+  "chars_unseen": 81632,
+  "unseen_tokens": 36632,
+  "completion_items": 1721,
+  "completion_items_unseen": 707,
+  "seed": 2
+}

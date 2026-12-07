@@ -1,0 +1,10 @@
+{
+ "arm": "bpe_charcomp",
+ "idx": 4,
+ "dropout": 0.1,
+ "width": 128,
+ "weight_decay": 0.01,
+ "dev_bpc": 3.6459311436797956,
+ "epochs_run": 2,
+ "seconds": 220.0
+}

@@ -1,0 +1,478 @@
+{
+ "rows": [
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E1 \u0394",
+   "endpoint": "E1",
+   "raw_arm_minus_base": 0.0957,
+   "printed": 0.0957,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.0957,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E2 \u0394",
+   "endpoint": "E2",
+   "raw_arm_minus_base": 0.1303,
+   "printed": -0.1303,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.1303,
+   "class": "header_wrong",
+   "note": "printed value equals the oriented number, not the header's formula"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E3 \u0394",
+   "endpoint": "E3",
+   "raw_arm_minus_base": 0.0,
+   "printed": 0.0,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.0,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E4 \u0394",
+   "endpoint": "E4",
+   "raw_arm_minus_base": 0.158,
+   "printed": -0.158,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.158,
+   "class": "header_wrong",
+   "note": "printed value equals the oriented number, not the header's formula"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E5 \u0394",
+   "endpoint": "E5",
+   "raw_arm_minus_base": 0.1319,
+   "printed": -0.1319,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.1319,
+   "class": "header_wrong",
+   "note": "printed value equals the oriented number, not the header's formula"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E6 \u0394",
+   "endpoint": "E6",
+   "raw_arm_minus_base": -0.0101,
+   "printed": -0.0101,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": -0.0101,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E7 \u0394",
+   "endpoint": "E7",
+   "raw_arm_minus_base": 0.0441,
+   "printed": -0.0441,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.0441,
+   "class": "header_wrong",
+   "note": "printed value equals the oriented number, not the header's formula"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "primary endpoints (Holm m = 8)",
+   "column": "E8 \u0394",
+   "endpoint": "E8",
+   "raw_arm_minus_base": 0.0304,
+   "printed": -0.0304,
+   "stated_formula": "\u0394 (samds \u2212 base)",
+   "recomputed": 0.0304,
+   "class": "header_wrong",
+   "note": "printed value equals the oriented number, not the header's formula"
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E1 delta",
+   "endpoint": "E1",
+   "raw_arm_minus_base": 0.0957,
+   "printed": 0.0957,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.0957,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E2 delta",
+   "endpoint": "E2",
+   "raw_arm_minus_base": 0.1303,
+   "printed": 0.1303,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.1303,
+   "class": "agree",
+   "note": "same quantity as the markdown column, opposite sign"
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E3 delta",
+   "endpoint": "E3",
+   "raw_arm_minus_base": 0.0,
+   "printed": 0.0,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.0,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E4 delta",
+   "endpoint": "E4",
+   "raw_arm_minus_base": 0.158,
+   "printed": 0.158,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.158,
+   "class": "agree",
+   "note": "same quantity as the markdown column, opposite sign"
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E5 delta",
+   "endpoint": "E5",
+   "raw_arm_minus_base": 0.1319,
+   "printed": 0.1319,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.1319,
+   "class": "agree",
+   "note": "same quantity as the markdown column, opposite sign"
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E6 delta",
+   "endpoint": "E6",
+   "raw_arm_minus_base": -0.0101,
+   "printed": -0.0101,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": -0.0101,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E7 delta",
+   "endpoint": "E7",
+   "raw_arm_minus_base": 0.0441,
+   "printed": 0.0441,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.0441,
+   "class": "agree",
+   "note": "same quantity as the markdown column, opposite sign"
+  },
+  {
+   "document": "results/e30_export/e30_endpoints.csv",
+   "table": "endpoints export",
+   "column": "E8 delta",
+   "endpoint": "E8",
+   "raw_arm_minus_base": 0.0304,
+   "printed": 0.0304,
+   "stated_formula": "delta (no direction column)",
+   "recomputed": 0.0304,
+   "class": "agree",
+   "note": "same quantity as the markdown column, opposite sign"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "unigram / overall BPC (lm_test) \u0394",
+   "endpoint": "overall BPC (lm_test)",
+   "raw_arm_minus_base": 0.0803,
+   "printed": -0.0803,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": 0.0803,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "unigram / boundary F1 vs key (type) \u0394",
+   "endpoint": "boundary F1 vs key (type)",
+   "raw_arm_minus_base": 0.1111,
+   "printed": 0.1111,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": 0.1111,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "morfessor / overall BPC (lm_test) \u0394",
+   "endpoint": "overall BPC (lm_test)",
+   "raw_arm_minus_base": 0.0937,
+   "printed": -0.0937,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": 0.0937,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "morfessor / boundary F1 vs key (type) \u0394",
+   "endpoint": "boundary F1 vs key (type)",
+   "raw_arm_minus_base": 0.0774,
+   "printed": 0.0774,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": 0.0774,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "unigram / 0.3629 \u0394",
+   "endpoint": "0.3629",
+   "raw_arm_minus_base": null,
+   "printed": 0.2782,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": null,
+   "class": "undocumented",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "morfessor / 0.3292 \u0394",
+   "endpoint": "0.3292",
+   "raw_arm_minus_base": null,
+   "printed": 0.3398,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": null,
+   "class": "undocumented",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "morfessor / 249.3 \u0394",
+   "endpoint": "249.3",
+   "raw_arm_minus_base": null,
+   "printed": 44.2,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": null,
+   "class": "undocumented",
+   "note": ""
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "table": "secondary comparisons",
+   "column": "unigram / 256.6 \u0394",
+   "endpoint": "256.6",
+   "raw_arm_minus_base": null,
+   "printed": 48.3,
+   "stated_formula": "(no header formula stated)",
+   "recomputed": null,
+   "class": "undocumented",
+   "note": ""
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "table": "primary endpoints",
+   "column": "A1 \u0394 vs BPE",
+   "endpoint": "A1",
+   "raw_arm_minus_base": -0.1709,
+   "printed": -0.1709,
+   "stated_formula": "\u0394 = arm \u2212 BPE (negative better for B1/C1/C2)",
+   "recomputed": -0.1709,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "table": "primary endpoints",
+   "column": "A2 \u0394 vs BPE",
+   "endpoint": "A2",
+   "raw_arm_minus_base": 0.3938,
+   "printed": 0.3938,
+   "stated_formula": "\u0394 = arm \u2212 BPE (negative better for B1/C1/C2)",
+   "recomputed": 0.3938,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "table": "primary endpoints",
+   "column": "B1 \u0394 vs BPE",
+   "endpoint": "B1",
+   "raw_arm_minus_base": -0.5514,
+   "printed": -0.5514,
+   "stated_formula": "\u0394 = arm \u2212 BPE (negative better for B1/C1/C2)",
+   "recomputed": -0.5514,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "table": "primary endpoints",
+   "column": "B2 \u0394 vs BPE",
+   "endpoint": "B2",
+   "raw_arm_minus_base": 0.0,
+   "printed": 0.0,
+   "stated_formula": "\u0394 = arm \u2212 BPE (negative better for B1/C1/C2)",
+   "recomputed": 0.0,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "table": "primary endpoints",
+   "column": "C1 \u0394 vs BPE",
+   "endpoint": "C1",
+   "raw_arm_minus_base": 0.0396,
+   "printed": 0.0396,
+   "stated_formula": "\u0394 = arm \u2212 BPE (negative better for B1/C1/C2)",
+   "recomputed": 0.0396,
+   "class": "agree",
+   "note": ""
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "table": "primary endpoints",
+   "column": "C2 \u0394 vs BPE",
+   "endpoint": "C2",
+   "raw_arm_minus_base": -0.3858,
+   "printed": -0.3858,
+   "stated_formula": "\u0394 = arm \u2212 BPE (negative better for B1/C1/C2)",
+   "recomputed": -0.3858,
+   "class": "agree",
+   "note": ""
+  }
+ ],
+ "narrative": [
+  {
+   "document": "docs/BENCHMARK_AND_EVALUATION.md",
+   "line": 112,
+   "text": "| `bpc_target` | bits per character of the novel form in context | lower is better; **primary** |"
+  },
+  {
+   "document": "docs/E28_FINAL_REPORT.md",
+   "line": 150,
+   "text": "Mean over seeds 0\u20139; bits per character, lower is better. \u0394 and t are paired"
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "line": 26,
+   "text": "Direction: \u0394 = arm \u2212 BPE; **negative is better** for B1, C1, C2 and bits/char, positive for A1, A2 and B2 exact match."
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "line": 32,
+   "text": "(nats/char, lower is better). The tokenizer comparisons are relative"
+  },
+  {
+   "document": "docs/E29_FINAL_REPORT.md",
+   "line": 120,
+   "text": "text, target scored in characters. Lower is better. `morpheme"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "line": 7,
+   "text": "| id | endpoint | \u0394 (oriented: positive = candidate better; for BPC this is base \u2212 arm) | p | Holm p | 95 % CI (items) | verdict |"
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "line": 18,
+   "text": "\u0394 is oriented so that **positive always means the candidate (samds, or the ablation arm) is better**; for BPC endpoints the raw difference has the opposite sign."
+  },
+  {
+   "document": "docs/E30_EXPLORATION_REPORT.md",
+   "line": 90,
+   "text": "* 2026-12-05 \u2014 the primary-endpoint table's column header said `\u0394 (samds \u2212 base)`, but the column prints the oriented value the caption describes (positive = candidate better; for BPC that is `base \u2212 "
+  },
+  {
+   "document": "docs/E31_EXPLORATION_REPORT.md",
+   "line": 5,
+   "text": "**Sign convention.** \u0394 = `arm \u2212 base`, raw, everywhere in this report. For bits/char a **negative** \u0394 means the candidate is better; for boundary F1 a **positive** \u0394 is better.  There is no oriented c"
+  },
+  {
+   "document": "docs/PAPER_OUTLINE.md",
+   "line": 221,
+   "text": "| Fig 3 | `paper/figures/fig3_controls.pdf` | Seed-paired difference from matched BPE (negative is better) with standard errors over three seeds. Only the dictionary-derived vocabulary is better than "
+  },
+  {
+   "document": "docs/PREREGISTRATION_E29.md",
+   "line": 59,
+   "text": "**Direction.** For bits/char and BPC-style metrics, \u0394 = arm \u2212 baseline and"
+  },
+  {
+   "document": "docs/PREREGISTRATION_E29.md",
+   "line": 60,
+   "text": "**negative is better**. For similarity, accuracy and correlation metrics,"
+  },
+  {
+   "document": "docs/PREREGISTRATION_E29.md",
+   "line": 61,
+   "text": "**higher is better**. Each endpoint's direction is fixed in \u00a75 and no endpoint is"
+  },
+  {
+   "document": "docs/PREREGISTRATION_E29.md",
+   "line": 226,
+   "text": "**Test.** Paired two-sided t over 10 seed-paired differences (9 df), \u0394 = arm \u2212"
+  },
+  {
+   "document": "docs/PREREGISTRATION_E31.md",
+   "line": 31,
+   "text": "1. **Sign labels disagree between reports.** E29 prints \u0394 = arm \u2212 BPE and says"
+  },
+  {
+   "document": "docs/PREREGISTRATION_E31.md",
+   "line": 32,
+   "text": "\"negative is better\" for bits/char. E30 prints the *oriented* value under a"
+  },
+  {
+   "document": "docs/PREREGISTRATION_E31.md",
+   "line": 284,
+   "text": "\u0394 is always `arm \u2212 bpe`, raw: **negative is better** for bits/char. E31 prints no"
+  }
+ ],
+ "counts": {
+  "agree": 21,
+  "header_wrong": 5,
+  "undocumented": 4
+ },
+ "label_fix": {
+  "changed": false,
+  "reason": "not attempted"
+ },
+ "units": {
+  "code_divides_by_log2": {
+   "e28_lm.py": false,
+   "e29_run.py": false,
+   "e30_report.py": false,
+   "e30_run.py": false
+  },
+  "cross_check": {
+   "e30_dev_bpc_mean": 2.3824,
+   "e31_dev_bpc_ep4_mean": 2.3358,
+   "e30_seeds": 10,
+   "e31_seeds": 3,
+   "ratio": 0.9804,
+   "ln2": 0.6931,
+   "same_unit": true
+  },
+  "verdict": "nats/char labelled as bits/char"
+ }
+}

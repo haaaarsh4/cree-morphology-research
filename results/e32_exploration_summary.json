@@ -1,0 +1,495 @@
+{
+ "experiment": "E32 - does any method beat BPE on document-disjoint bits/char?",
+ "generated_by": "code/e32_report.py",
+ "preregistration": {
+  "file": "docs/PREREGISTRATION_E32.md",
+  "sha256": "049f49792ed889dd19490e5486b3dc6d9f209a7cd6b8726821735f86c2cc97b9"
+ },
+ "tuning": {
+  "file": "results/e32_tuning.json",
+  "sha256": "a18c906e9fb8fb34efd10b08c7a1f8a4e99659236099a7c2bef83aac42addd97",
+  "rows": 120,
+  "missing": []
+ },
+ "units": "bits/char (E32 multiplies nats by 1.442695 in code/e32_neural.py)",
+ "sign_convention": "delta = arm - base; negative is better for bits/char",
+ "floor": 0.09,
+ "holm_m": 10,
+ "bootstrap": {
+  "unit": "document",
+  "docs": 69,
+  "reps": 10000,
+  "seed": 32032
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "grid_arms": [
+  "bpe",
+  "bpe_off",
+  "bpe_morphpos",
+  "bpe_auxbound",
+  "bpe_morphpos_aux",
+  "bpe_charcomp",
+  "bpe_fixed",
+  "samds",
+  "samds_fixed",
+  "morf_canon",
+  "morf_samp_bestpath",
+  "morf_marg_is"
+ ],
+ "run_counts": {
+  "grid": 120,
+  "grid_expected": 120,
+  "tuning": 120,
+  "tuning_expected": 120
+ },
+ "endpoints": [
+  {
+   "id": "P1",
+   "arm": "bpe_morphpos",
+   "base": "bpe",
+   "family": "1a",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 2.83,
+   "base_mean": 2.9236,
+   "sd": 0.0332,
+   "base_sd": 0.0412,
+   "delta": -0.0936,
+   "n": 10,
+   "df": 9,
+   "t": -6.192,
+   "p": 0.00016,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": -0.0649,
+    "ci_low": -0.0718,
+    "ci_high": -0.0561,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.0008,
+   "status": "pass"
+  },
+  {
+   "id": "P2",
+   "arm": "bpe_auxbound",
+   "base": "bpe",
+   "family": "1b",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 2.9051,
+   "base_mean": 2.9236,
+   "sd": 0.0475,
+   "base_sd": 0.0412,
+   "delta": -0.0185,
+   "n": 10,
+   "df": 9,
+   "t": -0.968,
+   "p": 0.3584,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": -0.0128,
+    "ci_low": -0.0174,
+    "ci_high": -0.009,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.7168,
+   "status": "below floor (underpowered)"
+  },
+  {
+   "id": "P3",
+   "arm": "bpe_morphpos_aux",
+   "base": "bpe",
+   "family": "1c",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 2.8323,
+   "base_mean": 2.9236,
+   "sd": 0.0365,
+   "base_sd": 0.0412,
+   "delta": -0.0913,
+   "n": 10,
+   "df": 9,
+   "t": -8.174,
+   "p": 1.9e-05,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": -0.0633,
+    "ci_low": -0.0704,
+    "ci_high": -0.0549,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.0001,
+   "status": "pass"
+  },
+  {
+   "id": "P4",
+   "arm": "morf_marg_is",
+   "base": "bpe",
+   "family": "2",
+   "floor": 0.09,
+   "better": "lower",
+   "defect": "importance weight omits -log Z_1; the reported 6.38 bits/char is an implementation artefact, not evidence about morphology",
+   "metric": "c1_doc_bpc",
+   "mean": 6.3812,
+   "base_mean": 2.9236,
+   "sd": 0.031,
+   "base_sd": 0.0412,
+   "delta": 3.4576,
+   "n": 10,
+   "df": 9,
+   "t": 209.278,
+   "p": 0.0,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": 2.3966,
+    "ci_low": 2.3005,
+    "ci_high": 2.5759,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.0,
+   "status": "INVALID (implementation)",
+   "note": "Reported for completeness, not as a result: the score is inflated by a missing normaliser in the importance weight, so no verdict is drawn. It stays in the Holm family (m = 10) to avoid a post-hoc exclusion."
+  },
+  {
+   "id": "P5",
+   "arm": "morf_samp_bestpath",
+   "base": "bpe",
+   "family": "2",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 2.743,
+   "base_mean": 2.9236,
+   "sd": 0.0171,
+   "base_sd": 0.0412,
+   "delta": -0.1806,
+   "n": 10,
+   "df": 9,
+   "t": -11.509,
+   "p": 1e-06,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": -0.1252,
+    "ci_low": -0.2148,
+    "ci_high": 0.0349,
+    "p": 0.1068,
+    "excludes_zero": false
+   },
+   "holm_p": 0.0,
+   "status": "null"
+  },
+  {
+   "id": "P6",
+   "arm": "bpe_charcomp",
+   "base": "bpe",
+   "family": "3",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 2.873,
+   "base_mean": 2.9236,
+   "sd": 0.0285,
+   "base_sd": 0.0412,
+   "delta": -0.0506,
+   "n": 10,
+   "df": 9,
+   "t": -2.836,
+   "p": 0.019531,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": -0.0351,
+    "ci_low": -0.0405,
+    "ci_high": -0.0286,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.0586,
+   "status": "below floor (underpowered)"
+  },
+  {
+   "id": "P7",
+   "arm": "bpe_fixed",
+   "base": "bpe",
+   "family": "5a",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 3.0825,
+   "base_mean": 2.9236,
+   "sd": 0.0529,
+   "base_sd": 0.0412,
+   "delta": 0.1589,
+   "n": 10,
+   "df": 9,
+   "t": 8.691,
+   "p": 1.1e-05,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": 0.1101,
+    "ci_low": 0.0954,
+    "ci_high": 0.122,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.0001,
+   "status": "wrong direction"
+  },
+  {
+   "id": "P8",
+   "arm": "samds_fixed",
+   "base": "bpe_fixed",
+   "family": "5b",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_doc_bpc",
+   "mean": 3.1746,
+   "base_mean": 3.0825,
+   "sd": 0.05,
+   "base_sd": 0.0529,
+   "delta": 0.0921,
+   "n": 10,
+   "df": 9,
+   "t": 4.568,
+   "p": 0.001351,
+   "bootstrap": {
+    "status": "done",
+    "docs": 69,
+    "reps": 10000,
+    "seed": 32032,
+    "delta": 0.0639,
+    "ci_low": 0.0472,
+    "ci_high": 0.0767,
+    "p": 0.0001,
+    "excludes_zero": true
+   },
+   "holm_p": 0.0054,
+   "status": "wrong direction"
+  },
+  {
+   "id": "P9",
+   "arm": "morf_samp_bestpath",
+   "base": "bpe",
+   "family": "5c",
+   "floor": 0.09,
+   "better": "lower",
+   "metric": "c1_interp",
+   "selection": "best morphology arm by mean dev bits/char (seeds 0-9); P9 compares c1_interp values. The preregistration names the arm 'the best morphology arm by dev' but does not pin which one; this is the rule used.",
+   "mean": 2.1429,
+   "base_mean": 2.1879,
+   "sd": 0.0026,
+   "base_sd": 0.0054,
+   "delta": -0.045,
+   "n": 10,
+   "df": 9,
+   "t": -19.372,
+   "p": 0.0,
+   "bootstrap": {
+    "status": "NOT_AVAILABLE",
+    "reason": "no per-document interpolated NLL is stored; the run JSONs keep doc_items for the plain score only"
+   },
+   "holm_p": 0.0,
+   "status": "below floor (underpowered)"
+  },
+  {
+   "id": "P10",
+   "arm": null,
+   "base": null,
+   "family": "4",
+   "floor": 0.09,
+   "better": "lower",
+   "status": "NOT_RUN",
+   "note": "NOT_RUN - registered deviation D1: the vocabulary-size sweep builder was never written, so no sweep run exists.",
+   "holm_p": null
+  }
+ ],
+ "arm_summary": {
+  "bpe": {
+   "mean": 2.9236,
+   "sd": 0.0412,
+   "params": 3455488,
+   "mean_seconds": 1952,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "bpe_off": {
+   "mean": 2.9236,
+   "sd": 0.0412,
+   "params": 3455488,
+   "mean_seconds": 5480,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "bpe_morphpos": {
+   "mean": 2.83,
+   "sd": 0.0332,
+   "params": 3458816,
+   "mean_seconds": 1960,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "bpe_auxbound": {
+   "mean": 2.9051,
+   "sd": 0.0475,
+   "params": 3455745,
+   "mean_seconds": 1923,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "bpe_morphpos_aux": {
+   "mean": 2.8323,
+   "sd": 0.0365,
+   "params": 3459073,
+   "mean_seconds": 1993,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "bpe_charcomp": {
+   "mean": 2.873,
+   "sd": 0.0285,
+   "params": 5569280,
+   "mean_seconds": 1877,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "bpe_fixed": {
+   "mean": 3.0825,
+   "sd": 0.0529,
+   "params": 941312,
+   "mean_seconds": 1675,
+   "config": "fixed §E"
+  },
+  "samds": {
+   "mean": 2.9683,
+   "sd": 0.0472,
+   "params": 3455488,
+   "mean_seconds": 5598,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "samds_fixed": {
+   "mean": 3.1746,
+   "sd": 0.05,
+   "params": 941312,
+   "mean_seconds": 1733,
+   "config": "fixed §E"
+  },
+  "morf_canon": {
+   "mean": 2.9427,
+   "sd": 0.0179,
+   "params": 3455488,
+   "mean_seconds": 1759,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "morf_samp_bestpath": {
+   "mean": 2.743,
+   "sd": 0.0171,
+   "params": 3455488,
+   "mean_seconds": 1920,
+   "config": {
+    "dropout": 0.0,
+    "width": 256,
+    "weight_decay": 0.1
+   }
+  },
+  "morf_marg_is": {
+   "mean": 6.3812,
+   "sd": 0.031,
+   "params": 3455488,
+   "mean_seconds": 1902,
+   "config": "fixed §E"
+  }
+ },
+ "cost": {
+  "grid_seconds": 297729,
+  "grid_mean_seconds": 2481
+ },
+ "controls": {
+  "bpe_e32_mean_bits": 2.9236,
+  "bpe_e32_sd": 0.0412,
+  "bpe_e31_mean_bits": 3.0505,
+  "gap_vs_e31": -0.1269,
+  "e32_tuned_config": {
+   "dropout": 0.0,
+   "width": 256,
+   "weight_decay": 0.1
+  },
+  "e31_tuned_config": {
+   "dropout": 0.3,
+   "width": 128,
+   "weight_decay": 0.1
+  },
+  "note": "The §G control asks E32's bpe to reproduce E31's 3.0505 within seed noise. It does not: the two experiments tuned bpe to different configurations (E32 256/0.0/0.1, E31 128/0.3/0.1), so the gap is a tuning difference, not a replication. Reported, not asserted away.",
+  "bpe_off_max_abs_diff": 0.0,
+  "bpe_off_identical": true,
+  "bpe_morphpos_shuf": "NOT_RUN - no run file exists"
+ },
+ "status": {
+  "P10": "NOT_RUN (deviation D1)",
+  "confirmation_seeds_10_19": "NOT_RUN (by design)",
+  "secondary_streams": "NOT_RUN (no files)"
+ }
+}

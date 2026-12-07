@@ -1,0 +1,3260 @@
+{
+  "rows": 903,
+  "v1_sha256": "9eb75230da8e385a5d0c63e42be86d45ded234661142a9da6461596857a0d0d7",
+  "status": {
+    "unsupported_split": 3,
+    "verified_exact": 822,
+    "reconstructed_from_table": 3,
+    "citation_corrected": 53,
+    "corrected": 6,
+    "unverified": 3,
+    "starred_ungrammatical": 1,
+    "not_cree": 11,
+    "duplicate": 1
+  },
+  "evidence": {
+    "none": 13,
+    "template": 141,
+    "header-stem": 12,
+    "affix": 25,
+    "hyphen": 590,
+    "chart-template": 73,
+    "image": 41,
+    "tsv": 8
+  },
+  "normalisation": {
+    "rows_with_orig_form_change": 312,
+    "distinct_pairs": 312,
+    "char_map": {
+      "ā->â": 373,
+      "ē->ê": 130,
+      "ī->î": 91,
+      "ō->ô": 12
+    },
+    "examples": [
+      {
+        "orig": "amātwāwi",
+        "key": "amâtwâwi"
+      },
+      {
+        "orig": "asamisotwāwi",
+        "key": "asamisotwâwi"
+      },
+      {
+        "orig": "asamisoyāhki",
+        "key": "asamisoyâhki"
+      },
+      {
+        "orig": "asamisoyēko",
+        "key": "asamisoyêko"
+      },
+      {
+        "orig": "asamāhkahk",
+        "key": "asamâhkahk"
+      },
+      {
+        "orig": "asamāhkan",
+        "key": "asamâhkan"
+      },
+      {
+        "orig": "asamāhkēk",
+        "key": "asamâhkêk"
+      },
+      {
+        "orig": "asamātān",
+        "key": "asamâtân"
+      },
+      {
+        "orig": "asamātānik",
+        "key": "asamâtânik"
+      },
+      {
+        "orig": "atikīwē",
+        "key": "atikîwê"
+      },
+      {
+        "orig": "atikīwēwak",
+        "key": "atikîwêwak"
+      },
+      {
+        "orig": "atinihtāmasinahikēw",
+        "key": "atinihtâmasinahikêw"
+      }
+    ]
+  },
+  "dialect_mismatches": [],
+  "conflicts": {
+    "convention_granularity": 5,
+    "real_conflict": 1,
+    "convention_within_source": 54
+  },
+  "conflict_rows": [
+    {
+      "word": "mowêw",
+      "dialect": "Plains Cree",
+      "kind": "convention_granularity",
+      "splits": [
+        {
+          "split": "mow|êw",
+          "source": "OKIMASIS_TEXT",
+          "page": "vta-1 chart, p.161;vta-1 chart, p.162",
+          "evidence": "template"
+        },
+        {
+          "split": "mow|ê|w",
+          "source": "HARRIGAN2017",
+          "page": "Table 1, example (20), p.5",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "mowêyiwa",
+      "dialect": "Plains Cree",
+      "kind": "convention_granularity",
+      "splits": [
+        {
+          "split": "mow|êyiwa",
+          "source": "OKIMASIS_TEXT",
+          "page": "vta-1 chart, p.161;vta-1 chart, p.162",
+          "evidence": "template"
+        },
+        {
+          "split": "mow|ê|yiwa",
+          "source": "HARRIGAN2017",
+          "page": "Table 1, example (20), p.9",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "niskak",
+      "dialect": "Plains Cree",
+      "kind": "real_conflict",
+      "splits": [
+        {
+          "split": "niska|k",
+          "source": "OKIMASIS_TEXT",
+          "page": "paradigm table, p.35",
+          "evidence": "affix"
+        },
+        {
+          "split": "nisk|ak",
+          "source": "MEETCREE1981",
+          "page": "p.39 (niskak 'geese' (Type II animate: the final a of niska disappears and -ak is added))",
+          "evidence": "image"
+        }
+      ]
+    },
+    {
+      "word": "niwâpahtên",
+      "dialect": "Plains Cree",
+      "kind": "convention_granularity",
+      "splits": [
+        {
+          "split": "ni|wâpaht|ên",
+          "source": "OKIMASIS_TEXT",
+          "page": "vti-1 chart, p.148",
+          "evidence": "chart-template"
+        },
+        {
+          "split": "ni|wâpaht|ê|n",
+          "source": "HARRIGAN2017",
+          "page": "Table 1, example (20), p.6",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "wâpamêw",
+      "dialect": "Plains Cree",
+      "kind": "convention_granularity",
+      "splits": [
+        {
+          "split": "wâpam|êw",
+          "source": "OKIMASIS_TEXT",
+          "page": "vta-1 chart, p.163",
+          "evidence": "chart-template"
+        },
+        {
+          "split": "wâpam|ê|w",
+          "source": "HARRIGAN2017",
+          "page": "Table 1, example (20), p.8",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "wâpamêwak",
+      "dialect": "Plains Cree",
+      "kind": "convention_granularity",
+      "splits": [
+        {
+          "split": "wâpam|êwak",
+          "source": "OKIMASIS_TEXT",
+          "page": "vta-1 chart, p.163",
+          "evidence": "chart-template"
+        },
+        {
+          "split": "wâpam|ê|wak",
+          "source": "HARRIGAN2017",
+          "page": "Table 1, example (20), p.8",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "atiâyitwahîw",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ati|ây|itwah|îw",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.65;running text, p.65",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ati|ây|itwahîw",
+          "source": "DACANAY2024",
+          "page": "running text, p.65",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kawanâhtâwiht",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ka|wanâhtâwiht",
+          "source": "DACANAY2024",
+          "page": "running text, p.191",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ka|wanâhtâ|wiht",
+          "source": "DACANAY2024",
+          "page": "running text, p.191",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kihcimitâtahtomitanaw",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kihci|mitâtahtomitanaw",
+          "source": "DACANAY2024",
+          "page": "running text, p.188",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kihci|mitâtahto|mitanaw",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.188;running text, p.188",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kihcithôskitîhtapiwinihk",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kihci|thôski|tîhtapiwinihk",
+          "source": "DACANAY2024",
+          "page": "running text, p.87",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kihci|thôski|tîhtapiwin|ihk",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.87;running text, p.87",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kikakotawân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kika|kotawân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.105;running text, p.105",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ki|ka|kotaw|ân",
+          "source": "DACANAY2024",
+          "page": "running text, p.105",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kimosômpwâtinâhk",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kimosôm|pwâtinâhk",
+          "source": "DACANAY2024",
+          "page": "running text, p.68",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ki|mosôm|pwât|inâhk",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.68;running text, p.68",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kitaitohtîwâkwî",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kita|itohtîwâkwî",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.193;running text, p.193",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kita|itohtî|wâkwî",
+          "source": "DACANAY2024",
+          "page": "running text, p.193",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kitamithopathihikoyîk",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kita|mithopathihikoyîk",
+          "source": "DACANAY2024",
+          "page": "running text, p.69",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kita|mithopathih|iko|yîk",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.69;running text, p.69",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâhkisîtisahikîwak",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâh|kisîtisahikîwak",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.115;running text, p.115",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâh|kisîtisahikî|wak",
+          "source": "DACANAY2024",
+          "page": "running text, p.115",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâisisâkihitân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|isi|sâkihitân",
+          "source": "DACANAY2024",
+          "page": "running text, p.192",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|isi|sâkih|itân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.192;running text, p.192",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâkakwâtakikwîtawîthimat",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|kakwâtaki|kwîtawîthimat",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.107;running text, p.107",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|kakwâtaki|kwîtawîthim|at",
+          "source": "DACANAY2024",
+          "page": "running text, p.107",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâkîisiwanâhikoyân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|kî|isi|wanâhikoyân",
+          "source": "DACANAY2024",
+          "page": "running text, p.131",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|kî|isi|wanâh|ikoyân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.131;running text, p.131",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâkîpîisinîhithawipimâtisiyân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|kî|pî|isi|nîhithawi|pimâtisiyân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.194;running text, p.195",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|kî|pî|isi|nîhithawi|pimâtisi|yân",
+          "source": "DACANAY2024",
+          "page": "running text, p.195",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâkîwâskânapicik",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|kî|wâskânapicik",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.93;running text, p.94",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|kî|wâskânapi|cik",
+          "source": "DACANAY2024",
+          "page": "running text, p.94",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâmâwacimihcîticik",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|mâwaci|mihcîticik",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.103;running text, p.103",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|mâwaci|mihcîti|cik",
+          "source": "DACANAY2024",
+          "page": "running text, p.103",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kânitawîthihtaman",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|nitawîthihtaman",
+          "source": "DACANAY2024",
+          "page": "running text, p.29",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|nitawîthiht|aman",
+          "source": "DACANAY2024",
+          "page": "running text, p.29",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâosihtâthân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|osihtâthân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.81;running text, p.81",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|osihtâ|thân",
+          "source": "DACANAY2024",
+          "page": "running text, p.82",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâotiniht",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|otiniht",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.77;running text, p.77",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|otin|iht",
+          "source": "DACANAY2024",
+          "page": "running text, p.77",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâpâhpahkikawanithik",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|pâh|pahkikawanithik",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.114;running text, p.114",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|pâh|pahkikawan|ithik",
+          "source": "DACANAY2024",
+          "page": "running text, p.114",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâpîisikiskisiyân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|pî|isi|kiskisiyân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.113;interlinear example, p.142;running text, p.113",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|pî|isi|kiskisi|yân",
+          "source": "DACANAY2024",
+          "page": "running text, p.113",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâpôsiyân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|pôsiyân",
+          "source": "DACANAY2024",
+          "page": "running text, p.67",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|pôsi|yân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.67;running text, p.67",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâsâkihikot",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|sâkihikot",
+          "source": "DACANAY2024",
+          "page": "running text, p.15",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|sâkih|ikot",
+          "source": "DACANAY2024",
+          "page": "running text, p.15",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâtîpwâtiht",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|tîpwâtiht",
+          "source": "DACANAY2024",
+          "page": "running text, p.105",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|tîpwât|iht",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.105;running text, p.105",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâwâhkomâyâhkwâ",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|wâhkom|âyâhkwâ",
+          "source": "DACANAY2024",
+          "page": "running text, p.129",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|wâhkomâyâhkwâ",
+          "source": "DACANAY2024",
+          "page": "running text, p.129",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâwîkihitocik",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|wîkihitocik",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.93;running text, p.94",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|wîkihito|cik",
+          "source": "DACANAY2024",
+          "page": "running text, p.94",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâwîmîciyâ",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|wî|mîciyâ",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.111;running text, p.111",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|wî|mîci|yâ",
+          "source": "DACANAY2024",
+          "page": "running text, p.111",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâwîâcimowân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|wî|âcimowân",
+          "source": "DACANAY2024",
+          "page": "running text, p.94",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|wî|âcimo|wân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.94;running text, p.94",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kââcimat",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|âcimat",
+          "source": "DACANAY2024",
+          "page": "running text, p.92",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|âcim|at",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.92;running text, p.92",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kâôhmâtowin",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kâ|ôh|mâtowin",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.70;running text, p.70",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kâ|ôh|mâto|win",
+          "source": "DACANAY2024",
+          "page": "running text, p.70",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kîayâwak",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kî|ayâwak",
+          "source": "DACANAY2024",
+          "page": "running text, p.103",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kî|ayâ|wak",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.103;running text, p.103",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kîmîthwîthihtam",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kî|mîthwîthihtam",
+          "source": "DACANAY2024",
+          "page": "running text, p.122",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kî|mîthwîthiht|am",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.122;running text, p.122",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kînipahiyani",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kî|nipahiyani",
+          "source": "DACANAY2024",
+          "page": "running text, p.106",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kî|nipah|iyani",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.106;running text, p.106",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "kîwâpahtam",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "kî|wâpahtam",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.90;running text, p.90",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "kî|wâpaht|am",
+          "source": "DACANAY2024",
+          "page": "running text, p.90",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "macikîsikâtokwê",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "maci|kîsikâtokwê",
+          "source": "DACANAY2024",
+          "page": "running text, p.191",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "maci|kîsikâ|tokwê",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.191;running text, p.191",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "mistahisâkahikanihk",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "mistahi|sâkahikanihk",
+          "source": "DACANAY2024",
+          "page": "running text, p.30",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "mistahi|sâkahikan|ihk",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.68;running text, p.68",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "mâhmisikitithiwa",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "mâh|misikitithiwa",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.115;running text, p.115",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "mâh|misikiti|thiwa",
+          "source": "DACANAY2024",
+          "page": "running text, p.115",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "mîkwânitawipîskiskwîstamâkîci",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "mîkwâ|nitawi|pîskiskwîstamâkîci",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.194;running text, p.194",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "mîkwâ|nitawi|pîskiskwîstamâkî|ci",
+          "source": "DACANAY2024",
+          "page": "running text, p.194",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "naitôhikân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "na|itôhik|ân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.110;running text, p.110",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "na|itôhikân",
+          "source": "DACANAY2024",
+          "page": "running text, p.110",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nanitonawâw",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "na|nitonaw|âw",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.107;running text, p.107",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "na|nitonawâw",
+          "source": "DACANAY2024",
+          "page": "running text, p.107",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikawanihâw",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nika|wanihâw",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.81;running text, p.81",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|ka|wanih|âw",
+          "source": "DACANAY2024",
+          "page": "running text, p.81",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikîatimamîthoayânân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|ati|ma|mîtho|ayânân",
+          "source": "DACANAY2024",
+          "page": "running text, p.115",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|ati|ma|mîtho|ayâ|nân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.115;running text, p.115",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikîatimâciayânân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|ati|mâci|ayânân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.113;running text, p.113",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|ati|mâci|ayâ|nân",
+          "source": "DACANAY2024",
+          "page": "running text, p.113",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikîatinisitohtîn",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|ati|nisitohtîn",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.30;running text, p.47",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|ati|nisitoht|în",
+          "source": "DACANAY2024",
+          "page": "running text, p.47",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikîkakwîasotamawâw",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|kakwî|asotamawâw",
+          "source": "DACANAY2024",
+          "page": "running text, p.189",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|kakwî|asotamaw|âw",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.189;running text, p.189",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikîmithwâpisinin",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|mithwâpisinin",
+          "source": "DACANAY2024",
+          "page": "running text, p.98",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|mithwâpisin|in",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.98",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikînitawikimotinân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|nitawi|kimotinân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.121;running text, p.122",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|nitawi|kimoti|nân",
+          "source": "DACANAY2024",
+          "page": "running text, p.122",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nikîâhationikânân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nikî|âh|ati|onikânân",
+          "source": "DACANAY2024",
+          "page": "running text, p.116",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|kî|âh|ati|onikâ|nân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.116;running text, p.116",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "nipapâhpimohtân",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "nipa|pâh|pimohtân",
+          "source": "DACANAY2024",
+          "page": "running text, p.115",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ni|pa|pâh|pimoht|ân",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.115;running text, p.115",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "taatoskâtamwak",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ta|atoskâtamwak",
+          "source": "DACANAY2024",
+          "page": "running text, p.189",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ta|atoskâtam|wak",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.189;running text, p.189",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "takaotihtikonaw",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ta|ka|otihtikonaw",
+          "source": "DACANAY2024",
+          "page": "running text, p.109",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ta|ka|otiht|ikonaw",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.109;running text, p.109",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "tamanisikoyan",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ta|manisikoyan",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.131;running text, p.131",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ta|manis|ikoyan",
+          "source": "DACANAY2024",
+          "page": "running text, p.131",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "tatôtawin",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ta|tôtawin",
+          "source": "DACANAY2024",
+          "page": "running text, p.106",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ta|tôtaw|in",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.106",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "tawîmîtawâkâtat",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "ta|wî|mîtawâkâtat",
+          "source": "DACANAY2024",
+          "page": "running text, p.111",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "ta|wî|mîtawâkât|at",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.111;running text, p.111",
+          "evidence": "hyphen"
+        }
+      ]
+    },
+    {
+      "word": "wâhitohtîyâni",
+      "dialect": "Woods Cree",
+      "kind": "convention_within_source",
+      "splits": [
+        {
+          "split": "wâh|itohtîyâni",
+          "source": "DACANAY2024",
+          "page": "running text, p.190",
+          "evidence": "hyphen"
+        },
+        {
+          "split": "wâh|itohtî|yâni",
+          "source": "DACANAY2024",
+          "page": "interlinear example, p.190;running text, p.190",
+          "evidence": "hyphen"
+        }
+      ]
+    }
+  ],
+  "affix_flags": [],
+  "affix_top": {
+    "suffix": [
+      [
+        "ak",
+        28
+      ],
+      [
+        "ihk",
+        23
+      ],
+      [
+        "a",
+        21
+      ],
+      [
+        "wak",
+        16
+      ],
+      [
+        "âw",
+        13
+      ],
+      [
+        "is",
+        13
+      ],
+      [
+        "am",
+        11
+      ],
+      [
+        "n",
+        10
+      ],
+      [
+        "nân",
+        10
+      ],
+      [
+        "w",
+        9
+      ],
+      [
+        "ik",
+        8
+      ],
+      [
+        "ipan",
+        8
+      ]
+    ],
+    "prefix": [
+      [
+        "ni",
+        80
+      ],
+      [
+        "ki",
+        63
+      ],
+      [
+        "kâ",
+        62
+      ],
+      [
+        "ta",
+        47
+      ],
+      [
+        "kî",
+        28
+      ],
+      [
+        "wâpam",
+        24
+      ],
+      [
+        "ê",
+        23
+      ],
+      [
+        "ka",
+        17
+      ],
+      [
+        "kaskikwâtamaw",
+        13
+      ],
+      [
+        "kihci",
+        13
+      ],
+      [
+        "kika",
+        13
+      ],
+      [
+        "misi",
+        13
+      ]
+    ]
+  },
+  "stem_flags": [
+    {
+      "dialect": "Woods Cree",
+      "long": "wâpamihitowak",
+      "long_split": "wâpamihito|wak",
+      "short": "wâpam",
+      "short_split": "wâp|am"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "nikakînipahikohtay",
+      "long_split": "nika|kî|nipahikohtay",
+      "short": "nika",
+      "short_split": "ni|ka"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "nikanipân",
+      "long_split": "nika|nipân",
+      "short": "nika",
+      "short_split": "ni|ka"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "niwâpahtênân",
+      "long_split": "ni|wâpaht|ênân",
+      "short": "niwâpahtên",
+      "short_split": "ni|wâpaht|ê|n"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "kikawâhwanisininaw",
+      "long_split": "kika|wâh|wanisin|inaw",
+      "short": "kika",
+      "short_split": "ki|ka"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "nikawanihâw",
+      "long_split": "nika|wanihâw",
+      "short": "nika",
+      "short_split": "ni|ka"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "mowêwak",
+      "long_split": "mow|êwak",
+      "short": "mowêw",
+      "short_split": "mow|ê|w"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "wâpamikow",
+      "long_split": "wâpam|ikow",
+      "short": "wâpam",
+      "short_split": "wâp|am"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "wâpamêwak",
+      "long_split": "wâpam|êwak",
+      "short": "wâpamêw",
+      "short_split": "wâpam|ê|w"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "wâpamâyêko",
+      "long_split": "wâpam|âyêko",
+      "short": "wâpamâyêk",
+      "short_split": "wâpam|â|yêk"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "nimowânânak",
+      "long_split": "ni|mowâ|nânak",
+      "short": "nimowânân",
+      "short_split": "ni|mow|ânân"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "kikakîmiskîn",
+      "long_split": "kika|kî|miskîn",
+      "short": "kika",
+      "short_split": "ki|ka"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "wâpamêwak",
+      "long_split": "wâpam|ê|wak",
+      "short": "wâpamêw",
+      "short_split": "wâpam|êw"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "kikakotawân",
+      "long_split": "kika|kotawân",
+      "short": "kika",
+      "short_split": "ki|ka"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "nikaatimithopimohtân",
+      "long_split": "nika|ati|mitho|pimohtân",
+      "short": "nika",
+      "short_split": "ni|ka"
+    },
+    {
+      "dialect": "Plains Cree",
+      "long": "kikîsiswâwâw",
+      "long_split": "ki|kîsiswâ|wâw",
+      "short": "kikîsiswâw",
+      "short_split": "ki|kîsisw|âw"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "wâpamîw",
+      "long_split": "wâpam|îw",
+      "short": "wâpam",
+      "short_split": "wâp|am"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "kikakîsâkihisohtay",
+      "long_split": "kika|kî|sâkihisohtay",
+      "short": "kika",
+      "short_split": "ki|ka"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "kikakîitohtân",
+      "long_split": "kika|kî|itohtân",
+      "short": "kika",
+      "short_split": "ki|ka"
+    },
+    {
+      "dialect": "Woods Cree",
+      "long": "kikaitohtân",
+      "long_split": "kika|itohtân",
+      "short": "kika",
+      "short_split": "ki|ka"
+    }
+  ],
+  "spelling_variants": [
+    {
+      "loose": "kêkâmitâtaht",
+      "forms": [
+        {
+          "word": "kêkâmitâtaht",
+          "dialect": "Plains Cree",
+          "splits": [
+            "kêkâ|mitâtaht"
+          ],
+          "sources": [
+            "DACANAY2024",
+            "OKIMASIS_TEXT;OKIMASIS_WORKBOOK"
+          ]
+        },
+        {
+          "word": "kîkâmitâtaht",
+          "dialect": "Woods Cree",
+          "splits": [
+            "kîkâ|mitâtaht"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "kêkâmitâtahtomitanaw",
+      "forms": [
+        {
+          "word": "kêkâmitâtahtomitanaw",
+          "dialect": "Plains Cree",
+          "splits": [
+            "kêkâ|mitâtahtomitanaw"
+          ],
+          "sources": [
+            "OKIMASIS_TEXT"
+          ]
+        },
+        {
+          "word": "kîkâmitâtahtomitanaw",
+          "dialect": "Woods Cree",
+          "splits": [
+            "kîkâ|mitâtahtomitanaw"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "nikiskêyihtên",
+      "forms": [
+        {
+          "word": "nikiskêyihtên",
+          "dialect": "Plains Cree",
+          "splits": [
+            "ni|kiskêyiht|ên"
+          ],
+          "sources": [
+            "OXFORD2019"
+          ]
+        },
+        {
+          "word": "nikiskîthihtîn",
+          "dialect": "Woods Cree",
+          "splits": [
+            "ni|kiskîthiht|în"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "niwâpahtên",
+      "forms": [
+        {
+          "word": "niwâpahtên",
+          "dialect": "Plains Cree",
+          "splits": [
+            "ni|wâpaht|ên",
+            "ni|wâpaht|ê|n"
+          ],
+          "sources": [
+            "HARRIGAN2017",
+            "OKIMASIS_TEXT"
+          ]
+        },
+        {
+          "word": "niwâpahtîn",
+          "dialect": "Woods Cree",
+          "splits": [
+            "ni|wâpaht|în"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "taatoskêt",
+      "forms": [
+        {
+          "word": "taatoskêt",
+          "dialect": "Plains Cree",
+          "splits": [
+            "ta|atoskêt"
+          ],
+          "sources": [
+            "OKIMASIS_TEXT"
+          ]
+        },
+        {
+          "word": "taatoskît",
+          "dialect": "Woods Cree",
+          "splits": [
+            "ta|atoskît"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "wâpamêw",
+      "forms": [
+        {
+          "word": "wâpamêw",
+          "dialect": "Plains Cree",
+          "splits": [
+            "wâpam|êw",
+            "wâpam|ê|w"
+          ],
+          "sources": [
+            "HARRIGAN2017",
+            "OKIMASIS_TEXT"
+          ]
+        },
+        {
+          "word": "wâpamîw",
+          "dialect": "Woods Cree",
+          "splits": [
+            "wâpam|îw"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "kitaitohtêwâkwê",
+      "forms": [
+        {
+          "word": "kitaitohtîwâkwê",
+          "dialect": "Woods Cree",
+          "splits": [
+            "kita|itohtîwâkwê"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        },
+        {
+          "word": "kitaitohtîwâkwî",
+          "dialect": "Woods Cree",
+          "splits": [
+            "kita|itohtîwâkwî",
+            "kita|itohtî|wâkwî"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "kâosihtâyân",
+      "forms": [
+        {
+          "word": "kâosihtâthân",
+          "dialect": "Woods Cree",
+          "splits": [
+            "kâ|osihtâthân",
+            "kâ|osihtâ|thân"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        },
+        {
+          "word": "kâosihtâyân",
+          "dialect": "Woods Cree",
+          "splits": [
+            "kâ|osihtâyân"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "niwêsipwêhtân",
+      "forms": [
+        {
+          "word": "niwîsipwêhtân",
+          "dialect": "Woods Cree",
+          "splits": [
+            "niwî|sipwêhtân"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        },
+        {
+          "word": "niwîsipwîhtân",
+          "dialect": "Woods Cree",
+          "splits": [
+            "niwî|sipwîhtân"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    },
+    {
+      "loose": "sakâwiyiniwak",
+      "forms": [
+        {
+          "word": "sakâwithiniwak",
+          "dialect": "Woods Cree",
+          "splits": [
+            "sakâw|ithiniwak"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        },
+        {
+          "word": "sakâwiyiniwak",
+          "dialect": "Woods Cree",
+          "splits": [
+            "sakâw|iyiniwak"
+          ],
+          "sources": [
+            "DACANAY2024"
+          ]
+        }
+      ]
+    }
+  ],
+  "gloss_flags": [
+    {
+      "row_id": "HK0328",
+      "word": "otêma",
+      "gloss": "his horse, dog",
+      "page": 9,
+      "hit": "0/1",
+      "source": "HARRIGAN2017;MEETCREE1981"
+    },
+    {
+      "row_id": "HK0472",
+      "word": "akwanahikan",
+      "gloss": "goal of V",
+      "page": 85,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0473",
+      "word": "amiskwak",
+      "gloss": "almost ten",
+      "page": 144,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0474",
+      "word": "amiskwis",
+      "gloss": "almost ten",
+      "page": 144,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0477",
+      "word": "athapiyis",
+      "gloss": "almost ten",
+      "page": 144,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0478",
+      "word": "atihkwak",
+      "gloss": "we went to steal some of those crabapples",
+      "page": 121,
+      "hit": "0/5",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0493",
+      "word": "cîkahikan",
+      "gloss": "goal of V",
+      "page": 85,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0496",
+      "word": "eemeetchisot",
+      "gloss": "almost ten",
+      "page": 163,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0497",
+      "word": "eemeetsisot",
+      "gloss": "almost ten",
+      "page": 163,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0502",
+      "word": "ithiniwak",
+      "gloss": "they used to sit in a circle, those married people.",
+      "page": 53,
+      "hit": "2/5",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0531",
+      "word": "kihtimikan",
+      "gloss": "goal of V",
+      "page": 85,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0533",
+      "word": "kikaitohtân",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0545",
+      "word": "kinakatitin",
+      "gloss": "almost ten",
+      "page": 151,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0547",
+      "word": "kisîaya",
+      "gloss": "enjoyment",
+      "page": 87,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0561",
+      "word": "kostîw",
+      "gloss": "it rains",
+      "page": 117,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0562",
+      "word": "kotawânihk",
+      "gloss": "airplane",
+      "page": 76,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0563",
+      "word": "kotawânâpiskwihk",
+      "gloss": "almost ten",
+      "page": 145,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0591",
+      "word": "kâosihtâthân",
+      "gloss": "her soul is woven into everything I create",
+      "page": 81,
+      "hit": "1/5",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0593",
+      "word": "kâosihtâyân",
+      "gloss": "small (adult) woman",
+      "page": 82,
+      "hit": "1/3",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0618",
+      "word": "kââcimat",
+      "gloss": "whatever",
+      "page": 92,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0630",
+      "word": "kîkisinâw",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0632",
+      "word": "kîkâmitâtahtomitanaw",
+      "gloss": "almost ten",
+      "page": 187,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0637",
+      "word": "kîmâhmisikiticik",
+      "gloss": "airplane",
+      "page": 76,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0639",
+      "word": "kîmîthwîthihtam",
+      "gloss": "to hear (s.t.)",
+      "page": 122,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0648",
+      "word": "kîskiswin",
+      "gloss": "almost ten",
+      "page": 151,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0650",
+      "word": "kîtahkâyâw",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0662",
+      "word": "maskihkiyis",
+      "gloss": "almost ten",
+      "page": 145,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0669",
+      "word": "mikâwiy",
+      "gloss": "an older brother",
+      "page": 79,
+      "hit": "0/2",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0674",
+      "word": "misimîkiwâhp",
+      "gloss": "almost ten",
+      "page": 172,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0678",
+      "word": "miskotâkayihk",
+      "gloss": "almost ten",
+      "page": 145,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0679",
+      "word": "miskîsikwis",
+      "gloss": "almost ten",
+      "page": 145,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0682",
+      "word": "mistasiniysâkahikan",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0683",
+      "word": "mistikocîmân",
+      "gloss": "enjoyment",
+      "page": 87,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0684",
+      "word": "mistikonâpîw",
+      "gloss": "enjoyment",
+      "page": 87,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0685",
+      "word": "mistikwak",
+      "gloss": "airplane",
+      "page": 76,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0695",
+      "word": "mâcîtan",
+      "gloss": "we went to steal some of those crabapples",
+      "page": 121,
+      "hit": "0/5",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0711",
+      "word": "nanipâw",
+      "gloss": "almost ten",
+      "page": 159,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0714",
+      "word": "nanâhnipâw",
+      "gloss": "almost ten",
+      "page": 159,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0725",
+      "word": "nikawanihâw",
+      "gloss": "her soul is woven into everything I create",
+      "page": 81,
+      "hit": "1/5",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0728",
+      "word": "nikiskîthihtamwân",
+      "gloss": "Here, you know, those ones, [in the picture] you keep, those ones",
+      "page": 188,
+      "hit": "3/8",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0741",
+      "word": "nikîkakwîasotamawâw",
+      "gloss": "Doubtful",
+      "page": 189,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0754",
+      "word": "nimôhkomânipan",
+      "gloss": "lung",
+      "page": 73,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0766",
+      "word": "nisiwanâcihîw",
+      "gloss": "it rains",
+      "page": 117,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0772",
+      "word": "nitastotin",
+      "gloss": "almost ten",
+      "page": 12,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0778",
+      "word": "nitihtihkosiyihk",
+      "gloss": "almost ten",
+      "page": 144,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0786",
+      "word": "niwîsipwêhtân",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0787",
+      "word": "niwîsipwîhtân",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0791",
+      "word": "nondependent",
+      "gloss": "almost ten",
+      "page": 81,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0794",
+      "word": "nonsentient",
+      "gloss": "lung",
+      "page": 73,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0796",
+      "word": "nonsystematic",
+      "gloss": "lung",
+      "page": 73,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0797",
+      "word": "nâhnipâw",
+      "gloss": "almost ten",
+      "page": 159,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0799",
+      "word": "nîhithawipîkiskwîwin",
+      "gloss": "almost ten",
+      "page": 2,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0802",
+      "word": "nîhithawâcathôhkâniwin",
+      "gloss": "almost ten",
+      "page": 180,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0810",
+      "word": "oskimaskisina",
+      "gloss": "almost ten",
+      "page": 181,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0825",
+      "word": "posthoc",
+      "gloss": "almost ten",
+      "page": 146,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0826",
+      "word": "pâhpitos",
+      "gloss": "almost ten",
+      "page": 179,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0836",
+      "word": "semiindependent",
+      "gloss": "lung",
+      "page": 73,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0843",
+      "word": "sîpiyisis",
+      "gloss": "small (adult) woman",
+      "page": 82,
+      "hit": "1/3",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0848",
+      "word": "taatoskâtamwak",
+      "gloss": "Doubtful",
+      "page": 189,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0856",
+      "word": "takîmowât",
+      "gloss": "what",
+      "page": 91,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0873",
+      "word": "twoweek",
+      "gloss": "almost ten",
+      "page": 142,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0879",
+      "word": "wanikiskisiyâni",
+      "gloss": "her soul is woven into everything I create",
+      "page": 81,
+      "hit": "1/5",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0881",
+      "word": "westtoeast",
+      "gloss": "almost ten",
+      "page": 173,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    },
+    {
+      "row_id": "HK0900",
+      "word": "âpacihtikan",
+      "gloss": "goal of V",
+      "page": 85,
+      "hit": "0/1",
+      "source": "DACANAY2024"
+    }
+  ],
+  "gloss_check_counts": {
+    "empty": 314,
+    "ok": 413,
+    "not_checked": 112,
+    "flagged": 64
+  },
+  "gloss_flag_rate": 0.1087,
+  "by_source": {
+    "OKIMASIS_TEXT": {
+      "rows": 324,
+      "content_errors": 2,
+      "citation_only": 0,
+      "verified": 322,
+      "content_error_rate": 0.0062,
+      "any_change_rate": 0.0062
+    },
+    "OKIMASIS_WORKBOOK": {
+      "rows": 19,
+      "content_errors": 0,
+      "citation_only": 0,
+      "verified": 19,
+      "content_error_rate": 0.0,
+      "any_change_rate": 0.0
+    },
+    "SCHMIRLER2020": {
+      "rows": 14,
+      "content_errors": 3,
+      "citation_only": 0,
+      "verified": 11,
+      "content_error_rate": 0.2143,
+      "any_change_rate": 0.2143
+    },
+    "MEETCREE1981": {
+      "rows": 43,
+      "content_errors": 2,
+      "citation_only": 2,
+      "verified": 39,
+      "content_error_rate": 0.0465,
+      "any_change_rate": 0.093
+    },
+    "HARRIGAN2017": {
+      "rows": 61,
+      "content_errors": 2,
+      "citation_only": 0,
+      "verified": 59,
+      "content_error_rate": 0.0328,
+      "any_change_rate": 0.0328
+    },
+    "OXFORD2019": {
+      "rows": 8,
+      "content_errors": 0,
+      "citation_only": 0,
+      "verified": 8,
+      "content_error_rate": 0.0,
+      "any_change_rate": 0.0
+    },
+    "SNOEK2014": {
+      "rows": 1,
+      "content_errors": 1,
+      "citation_only": 0,
+      "verified": 0,
+      "content_error_rate": 1.0,
+      "any_change_rate": 1.0
+    },
+    "ARPPE2019": {
+      "rows": 1,
+      "content_errors": 0,
+      "citation_only": 0,
+      "verified": 1,
+      "content_error_rate": 0.0,
+      "any_change_rate": 0.0
+    },
+    "DACANAY2024": {
+      "rows": 432,
+      "content_errors": 18,
+      "citation_only": 51,
+      "verified": 363,
+      "content_error_rate": 0.0417,
+      "any_change_rate": 0.1597
+    }
+  },
+  "by_split_type": {
+    "human_paradigm": {
+      "rows": 293,
+      "content_errors": 4,
+      "content_error_rate": 0.0137
+    },
+    "human_explicit": {
+      "rows": 607,
+      "content_errors": 21,
+      "content_error_rate": 0.0346
+    },
+    "human_lexical": {
+      "rows": 3,
+      "content_errors": 3,
+      "content_error_rate": 1.0
+    }
+  },
+  "second_pass": {
+    "seed": 11,
+    "n": 100,
+    "counts": {
+      "pass_hyphen": 61,
+      "pass_slot": 21,
+      "no_page": 18
+    },
+    "rows": [
+      {
+        "row_id": "HK0469",
+        "word": "êwînitawinîmihitoyân",
+        "split": "ê|wî|nitawi|nîmihitoyân",
+        "source": "ARPPE2019",
+        "page": 4,
+        "status": "pass_hyphen",
+        "snippet": "ê-wî-nitawi-nîmihitoyân"
+      },
+      {
+        "row_id": "HK0596",
+        "word": "kâpâhpahkikawanithik",
+        "split": "kâ|pâh|pahkikawanithik",
+        "source": "DACANAY2024",
+        "page": 114,
+        "status": "pass_hyphen",
+        "snippet": "kâ-pâh-pahkikawanithik"
+      },
+      {
+        "row_id": "HK0858",
+        "word": "takîâmaciwîyan",
+        "split": "ta|kî|âmaciwîyan",
+        "source": "DACANAY2024",
+        "page": 110,
+        "status": "pass_hyphen",
+        "snippet": "ta-kî-âmaciwîyan"
+      },
+      {
+        "row_id": "HK0486",
+        "word": "ayitik",
+        "split": "ay|itik",
+        "source": "DACANAY2024",
+        "page": 70,
+        "status": "pass_hyphen",
+        "snippet": "ay-itik"
+      },
+      {
+        "row_id": "HK0468",
+        "word": "êwâpiyân",
+        "split": "ê|wâpi|yân",
+        "source": "HARRIGAN2017",
+        "page": 6,
+        "status": "pass_hyphen",
+        "snippet": "ê-wâpi-yân"
+      },
+      {
+        "row_id": "HK0537",
+        "word": "kikakîmiskîn",
+        "split": "kika|kî|miskîn",
+        "source": "DACANAY2024",
+        "page": 2,
+        "status": "pass_hyphen",
+        "snippet": "kika-kî-miskîn"
+      },
+      {
+        "row_id": "HK0626",
+        "word": "kîayâwak",
+        "split": "kî|ayâ|wak",
+        "source": "DACANAY2024",
+        "page": 103,
+        "status": "pass_hyphen",
+        "snippet": "kî-ayâ-wak"
+      },
+      {
+        "row_id": "HK0195",
+        "word": "mowêwak",
+        "split": "mow|êwak",
+        "source": "OKIMASIS_TEXT",
+        "page": 161,
+        "status": "pass_slot",
+        "snippet": "_______êwak"
+      },
+      {
+        "row_id": "HK0190",
+        "word": "miyoakohpêw",
+        "split": "miyo|akohpêw",
+        "source": "SCHMIRLER2020",
+        "page": 6,
+        "status": "pass_hyphen",
+        "snippet": "miyo-akohpêw"
+      },
+      {
+        "row_id": "HK0882",
+        "word": "wâhitohtîyâni",
+        "split": "wâh|itohtîyâni",
+        "source": "DACANAY2024",
+        "page": 190,
+        "status": "pass_hyphen",
+        "snippet": "wâh-itohtîyâni"
+      },
+      {
+        "row_id": "HK0541",
+        "word": "kimosôminâhk",
+        "split": "ki|mosôm|inâhk",
+        "source": "DACANAY2024",
+        "page": 68,
+        "status": "pass_hyphen",
+        "snippet": "ki-mosôm-inâhk"
+      },
+      {
+        "row_id": "HK0500",
+        "word": "iskwîwitik",
+        "split": "iskwîw|itik",
+        "source": "DACANAY2024",
+        "page": 70,
+        "status": "pass_hyphen",
+        "snippet": "iskwîw-itik"
+      },
+      {
+        "row_id": "HK0680",
+        "word": "mistahisâkahikanihk",
+        "split": "mistahi|sâkahikanihk",
+        "source": "DACANAY2024",
+        "page": 30,
+        "status": "pass_hyphen",
+        "snippet": "mistahi-sâkahikanihk"
+      },
+      {
+        "row_id": "HK0658",
+        "word": "mamahtawâpacihcikanihkân",
+        "split": "mamahtaw|âpacihcikanihkân",
+        "source": "DACANAY2024",
+        "page": 2,
+        "status": "pass_hyphen",
+        "snippet": "mamahtaw-âpacihcikanihkân"
+      },
+      {
+        "row_id": "HK0871",
+        "word": "tentens",
+        "split": "ten|tens",
+        "source": "DACANAY2024",
+        "page": 188,
+        "status": "pass_hyphen",
+        "snippet": "ten-tens"
+      },
+      {
+        "row_id": "HK0191",
+        "word": "miyoatoskêw",
+        "split": "miyo|atoskêw",
+        "source": "SCHMIRLER2020",
+        "page": 8,
+        "status": "pass_hyphen",
+        "snippet": "miyo-atoskêw"
+      },
+      {
+        "row_id": "HK0097",
+        "word": "kimowâw",
+        "split": "ki|mow|âw",
+        "source": "OKIMASIS_TEXT",
+        "page": 161,
+        "status": "pass_slot",
+        "snippet": "_______âw"
+      },
+      {
+        "row_id": "HK0463",
+        "word": "ênêhiyawastêki",
+        "split": "ê|nêhiyawastêki",
+        "source": "HARRIGAN2017",
+        "page": 33,
+        "status": "pass_hyphen",
+        "snippet": "ê-nêhiyawastêki"
+      },
+      {
+        "row_id": "HK0313",
+        "word": "nêhiyawêk",
+        "split": "nêhiyawê|k",
+        "source": "OKIMASIS_TEXT",
+        "page": 80,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0146",
+        "word": "kêkâmitâtahtomitanaw",
+        "split": "kêkâ|mitâtahtomitanaw",
+        "source": "OKIMASIS_TEXT",
+        "page": 193,
+        "status": "pass_hyphen",
+        "snippet": "kêkâ-mitâtahtomitanaw"
+      },
+      {
+        "row_id": "HK0093",
+        "word": "kimihtâtâwâw",
+        "split": "ki|mihtât|âwâw",
+        "source": "OKIMASIS_TEXT",
+        "page": 185,
+        "status": "pass_slot",
+        "snippet": "_______âwâw"
+      },
+      {
+        "row_id": "HK0571",
+        "word": "kâhkâkiwak",
+        "split": "kâhkâkiw|ak",
+        "source": "DACANAY2024",
+        "page": 103,
+        "status": "pass_hyphen",
+        "snippet": "kâhkâkiw-ak"
+      },
+      {
+        "row_id": "HK0757",
+        "word": "niotâpânâskwihk",
+        "split": "ni|otâpânâskw|ihk",
+        "source": "DACANAY2024",
+        "page": 67,
+        "status": "pass_hyphen",
+        "snippet": "ni-otâpânâskw-ihk"
+      },
+      {
+        "row_id": "HK0686",
+        "word": "mistikwihk",
+        "split": "mistikw|ihk",
+        "source": "DACANAY2024",
+        "page": 67,
+        "status": "pass_hyphen",
+        "snippet": "mistikw-ihk"
+      },
+      {
+        "row_id": "HK0043",
+        "word": "kanâcihtâk",
+        "split": "kanâcihtâ|k",
+        "source": "OKIMASIS_TEXT",
+        "page": 150,
+        "status": "pass_slot",
+        "snippet": "_____k"
+      },
+      {
+        "row_id": "HK0637",
+        "word": "kîmâhmisikiticik",
+        "split": "kî|mâh|misikiticik",
+        "source": "DACANAY2024",
+        "page": 76,
+        "status": "pass_hyphen",
+        "snippet": "kî-mâh-misikiticik"
+      },
+      {
+        "row_id": "HK0409",
+        "word": "taâpacihtâyân",
+        "split": "ta|âpacihtâyân",
+        "source": "OKIMASIS_TEXT",
+        "page": 103,
+        "status": "pass_hyphen",
+        "snippet": "ta-âpacihtâyân"
+      },
+      {
+        "row_id": "HK0903",
+        "word": "âyîkwwâw",
+        "split": "âyîkw|wâw",
+        "source": "DACANAY2024",
+        "page": 125,
+        "status": "pass_hyphen",
+        "snippet": "âyîkw-wâw"
+      },
+      {
+        "row_id": "HK0710",
+        "word": "naitôhikân",
+        "split": "na|itôhikân",
+        "source": "DACANAY2024",
+        "page": 110,
+        "status": "pass_hyphen",
+        "snippet": "na-itôhikân"
+      },
+      {
+        "row_id": "HK0812",
+        "word": "oskâyak",
+        "split": "osk|âyak",
+        "source": "DACANAY2024",
+        "page": 2,
+        "status": "pass_hyphen",
+        "snippet": "osk-âyak"
+      },
+      {
+        "row_id": "HK0660",
+        "word": "masinahikanithiw",
+        "split": "masinahikan|ithiw",
+        "source": "DACANAY2024",
+        "page": 66,
+        "status": "pass_hyphen",
+        "snippet": "masinahikan-ithiw"
+      },
+      {
+        "row_id": "HK0705",
+        "word": "mîthîw",
+        "split": "mîth|îw",
+        "source": "DACANAY2024",
+        "page": 82,
+        "status": "pass_hyphen",
+        "snippet": "mîth-îw"
+      },
+      {
+        "row_id": "HK0162",
+        "word": "kîsiswâhkahkok",
+        "split": "kîsisw|âhkahkok",
+        "source": "OKIMASIS_TEXT",
+        "page": 177,
+        "status": "pass_slot",
+        "snippet": "_____âhkahkok"
+      },
+      {
+        "row_id": "HK0669",
+        "word": "mikâwiy",
+        "split": "mi|kâwiy",
+        "source": "DACANAY2024",
+        "page": 79,
+        "status": "pass_hyphen",
+        "snippet": "mi-kâwiy"
+      },
+      {
+        "row_id": "HK0016",
+        "word": "astisak",
+        "split": "astis|ak",
+        "source": "OKIMASIS_TEXT",
+        "page": 36,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0560",
+        "word": "kostam",
+        "split": "kost|am",
+        "source": "DACANAY2024",
+        "page": 117,
+        "status": "pass_hyphen",
+        "snippet": "kost-am"
+      },
+      {
+        "row_id": "HK0065",
+        "word": "kihcimêskanaw",
+        "split": "kihci|mêskanaw",
+        "source": "OKIMASIS_TEXT",
+        "page": 327,
+        "status": "pass_hyphen",
+        "snippet": "kihci-mêskanaw"
+      },
+      {
+        "row_id": "HK0061",
+        "word": "kaskikwâtamawâyêkwâwi",
+        "split": "kaskikwâtamaw|âyêkwâwi",
+        "source": "OKIMASIS_TEXT",
+        "page": 174,
+        "status": "pass_slot",
+        "snippet": "________âyêkwâwi"
+      },
+      {
+        "row_id": "HK0037",
+        "word": "kanawêyimiskwêwêski",
+        "split": "kanaw|êyi|m|iskwêw|ê|ski",
+        "source": "SCHMIRLER2020",
+        "page": 4,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0895",
+        "word": "wîcîwâkan",
+        "split": "wîcîw|âkan",
+        "source": "DACANAY2024",
+        "page": 86,
+        "status": "pass_hyphen",
+        "snippet": "wîcîw-âkan"
+      },
+      {
+        "row_id": "HK0250",
+        "word": "nimâton",
+        "split": "ni|mâto|n",
+        "source": "OKIMASIS_TEXT",
+        "page": 83,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0642",
+        "word": "kînipahiyani",
+        "split": "kî|nipah|iyani",
+        "source": "DACANAY2024",
+        "page": 106,
+        "status": "pass_hyphen",
+        "snippet": "kî-nipah-iyani"
+      },
+      {
+        "row_id": "HK0031",
+        "word": "kakwêcimâyici",
+        "split": "kakwêcim|âyici",
+        "source": "OKIMASIS_TEXT",
+        "page": 167,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0855",
+        "word": "takîmanâskwîhtay",
+        "split": "ta|kî|manâskwîhtay",
+        "source": "DACANAY2024",
+        "page": 192,
+        "status": "pass_hyphen",
+        "snippet": "ta-kî-manâskwîhtay"
+      },
+      {
+        "row_id": "HK0485",
+        "word": "ayamihâniwin",
+        "split": "ayamihâ|niwin",
+        "source": "DACANAY2024",
+        "page": 119,
+        "status": "pass_hyphen",
+        "snippet": "ayamihâ-niwin"
+      },
+      {
+        "row_id": "HK0338",
+        "word": "pakamahwatwâwi",
+        "split": "pakamahw|atwâwi",
+        "source": "OKIMASIS_TEXT",
+        "page": 181,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0457",
+        "word": "ênakacihtât",
+        "split": "ê|nakacihtât",
+        "source": "SCHMIRLER2020",
+        "page": 18,
+        "status": "pass_hyphen",
+        "snippet": "ê-nakacihtât"
+      },
+      {
+        "row_id": "HK0633",
+        "word": "kîkâmitâtahtomitanawâ",
+        "split": "kîkâ|mitâtahtomitanawâ",
+        "source": "DACANAY2024",
+        "page": 187,
+        "status": "pass_hyphen",
+        "snippet": "kîkâ-mitâtahtomitanawâ"
+      },
+      {
+        "row_id": "HK0201",
+        "word": "mîcihkahk",
+        "split": "mîci|hkahk",
+        "source": "OKIMASIS_TEXT",
+        "page": 154,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0549",
+        "word": "kitaaspihikwak",
+        "split": "kita|aspih|ikwak",
+        "source": "DACANAY2024",
+        "page": 191,
+        "status": "pass_hyphen",
+        "snippet": "kita-aspih-ikwak"
+      },
+      {
+        "row_id": "HK0242",
+        "word": "nimihtâtânânak",
+        "split": "ni|mihtât|ânânak",
+        "source": "OKIMASIS_TEXT",
+        "page": 185,
+        "status": "pass_slot",
+        "snippet": "_______ânânak"
+      },
+      {
+        "row_id": "HK0694",
+        "word": "mâcinêhiyawêwin",
+        "split": "mâci|nêhiyawêwin",
+        "source": "DACANAY2024",
+        "page": 28,
+        "status": "pass_hyphen",
+        "snippet": "mâci-nêhiyawêwin"
+      },
+      {
+        "row_id": "HK0304",
+        "word": "nâtâyahkwâwi",
+        "split": "nât|âyahkwâwi",
+        "source": "OKIMASIS_TEXT",
+        "page": 188,
+        "status": "pass_slot",
+        "snippet": "______âyahkwâwi"
+      },
+      {
+        "row_id": "HK0527",
+        "word": "kihcimitâtahtomitanaw",
+        "split": "kihci|mitâtahtomitanaw",
+        "source": "DACANAY2024",
+        "page": 188,
+        "status": "pass_hyphen",
+        "snippet": "kihci-mitâtahtomitanaw"
+      },
+      {
+        "row_id": "HK0005",
+        "word": "asamik",
+        "split": "asam|ik",
+        "source": "OKIMASIS_TEXT",
+        "page": 159,
+        "status": "pass_slot",
+        "snippet": "________ik"
+      },
+      {
+        "row_id": "HK0721",
+        "word": "nika",
+        "split": "ni|ka",
+        "source": "DACANAY2024",
+        "page": 81,
+        "status": "pass_hyphen",
+        "snippet": "ni-ka"
+      },
+      {
+        "row_id": "HK0088",
+        "word": "kimaskisiniwâwa",
+        "split": "ki|maskisin|iwâw|a",
+        "source": "MEETCREE1981",
+        "page": 51,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0478",
+        "word": "atihkwak",
+        "split": "atihkw|ak",
+        "source": "DACANAY2024",
+        "page": 121,
+        "status": "pass_hyphen",
+        "snippet": "atihkw-ak"
+      },
+      {
+        "row_id": "HK0712",
+        "word": "nanitonawâw",
+        "split": "na|nitonaw|âw",
+        "source": "DACANAY2024",
+        "page": 107,
+        "status": "pass_hyphen",
+        "snippet": "na-nitonaw-âw"
+      },
+      {
+        "row_id": "HK0287",
+        "word": "niwâpamikonân",
+        "split": "ni|wâpam|iko|nân",
+        "source": "HARRIGAN2017",
+        "page": 8,
+        "status": "pass_hyphen",
+        "snippet": "ni-wâpam-iko-nân"
+      },
+      {
+        "row_id": "HK0421",
+        "word": "wâpamâci",
+        "split": "wâpam|âci",
+        "source": "OKIMASIS_TEXT",
+        "page": 166,
+        "status": "pass_slot",
+        "snippet": "______âci"
+      },
+      {
+        "row_id": "HK0587",
+        "word": "kânisitohtahk",
+        "split": "kâ|nisitohtahk",
+        "source": "DACANAY2024",
+        "page": 2,
+        "status": "pass_hyphen",
+        "snippet": "kâ-nisitohtahk"
+      },
+      {
+        "row_id": "HK0086",
+        "word": "kimaskisininawa",
+        "split": "ki|maskisin|inaw|a",
+        "source": "MEETCREE1981",
+        "page": 51,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0771",
+        "word": "nisîsîpiakohpiminânihk",
+        "split": "ni|sîsîpi|akohp|im|inân|ihk",
+        "source": "DACANAY2024",
+        "page": 89,
+        "status": "pass_hyphen",
+        "snippet": "ni-sîsîpi-akohp-im-inân-ihk"
+      },
+      {
+        "row_id": "HK0263",
+        "word": "nisitohtamâhki",
+        "split": "nisitoht|amâhki",
+        "source": "OKIMASIS_TEXT",
+        "page": 149,
+        "status": "pass_slot",
+        "snippet": "_____amâhki"
+      },
+      {
+        "row_id": "HK0326",
+        "word": "ospwâkanak",
+        "split": "ospwâkan|ak",
+        "source": "OKIMASIS_TEXT",
+        "page": 36,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0833",
+        "word": "pôtâcikanis",
+        "split": "pôtâcikan|is",
+        "source": "DACANAY2024",
+        "page": 84,
+        "status": "pass_hyphen",
+        "snippet": "pôtâcikan-is"
+      },
+      {
+        "row_id": "HK0236",
+        "word": "nimaskisina",
+        "split": "ni|maskisin|a",
+        "source": "MEETCREE1981",
+        "page": 51,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0542",
+        "word": "kimosômipaninawak",
+        "split": "ki|mosôm|ipan|inaw|ak",
+        "source": "DACANAY2024",
+        "page": 89,
+        "status": "pass_hyphen",
+        "snippet": "ki-mosôm-ipan-inaw-ak"
+      },
+      {
+        "row_id": "HK0298",
+        "word": "nâtaki",
+        "split": "nât|aki",
+        "source": "OKIMASIS_TEXT",
+        "page": 188,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0859",
+        "word": "tamanisikoyan",
+        "split": "ta|manisikoyan",
+        "source": "DACANAY2024",
+        "page": 131,
+        "status": "pass_hyphen",
+        "snippet": "ta-manisikoyan"
+      },
+      {
+        "row_id": "HK0072",
+        "word": "kikaatisipwêhtânaw",
+        "split": "kika|ati|sipwêhtânaw",
+        "source": "OKIMASIS_TEXT",
+        "page": 85,
+        "status": "pass_hyphen",
+        "snippet": "kika-ati-sipwêhtânaw"
+      },
+      {
+        "row_id": "HK0599",
+        "word": "kâpîisikiskisiyân",
+        "split": "kâ|pî|isi|kiskisi|yân",
+        "source": "DACANAY2024",
+        "page": 113,
+        "status": "pass_hyphen",
+        "snippet": "kâ-pî-isi-kiskisi-yân"
+      },
+      {
+        "row_id": "HK0111",
+        "word": "kinakiskawâwâw",
+        "split": "ki|nakiskaw|âwâw",
+        "source": "OKIMASIS_TEXT",
+        "page": 170,
+        "status": "pass_slot",
+        "snippet": "_______âwâw"
+      },
+      {
+        "row_id": "HK0415",
+        "word": "wâpamaci",
+        "split": "wâpam|aci",
+        "source": "OKIMASIS_TEXT",
+        "page": 166,
+        "status": "pass_slot",
+        "snippet": "______aci"
+      },
+      {
+        "row_id": "HK0825",
+        "word": "posthoc",
+        "split": "post|hoc",
+        "source": "DACANAY2024",
+        "page": 146,
+        "status": "pass_hyphen",
+        "snippet": "post-hoc"
+      },
+      {
+        "row_id": "HK0300",
+        "word": "nâtatwâwi",
+        "split": "nât|atwâwi",
+        "source": "OKIMASIS_TEXT",
+        "page": 188,
+        "status": "pass_slot",
+        "snippet": "______atwâwi"
+      },
+      {
+        "row_id": "HK0399",
+        "word": "tamîcisowak",
+        "split": "ta|mîcisowak",
+        "source": "OKIMASIS_TEXT",
+        "page": 90,
+        "status": "pass_hyphen",
+        "snippet": "ta-mîcisowak"
+      },
+      {
+        "row_id": "HK0069",
+        "word": "kihciôtênâhk",
+        "split": "kihci|ôtênâhk",
+        "source": "OKIMASIS_WORKBOOK",
+        "page": 122,
+        "status": "pass_hyphen",
+        "snippet": "kihci-ôtênâhk"
+      },
+      {
+        "row_id": "HK0018",
+        "word": "atikîwê",
+        "split": "ati|kîwê",
+        "source": "OKIMASIS_WORKBOOK",
+        "page": 60,
+        "status": "pass_hyphen",
+        "snippet": "ati-kîwê"
+      },
+      {
+        "row_id": "HK0747",
+        "word": "nikîohciayân",
+        "split": "nikî|ohci|ayân",
+        "source": "DACANAY2024",
+        "page": 77,
+        "status": "pass_hyphen",
+        "snippet": "nikî-ohci-ayân"
+      },
+      {
+        "row_id": "HK0001",
+        "word": "amiyici",
+        "split": "ami|yici",
+        "source": "OKIMASIS_TEXT",
+        "page": 308,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0219",
+        "word": "nakiskawêwak",
+        "split": "nakiskaw|êwak",
+        "source": "OKIMASIS_TEXT",
+        "page": 170,
+        "status": "pass_slot",
+        "snippet": "_______êwak"
+      },
+      {
+        "row_id": "HK0215",
+        "word": "nakatihkok",
+        "split": "nakat|ihkok",
+        "source": "OKIMASIS_TEXT",
+        "page": 183,
+        "status": "pass_slot",
+        "snippet": "______ihkok"
+      },
+      {
+        "row_id": "HK0054",
+        "word": "kaskikwâtamawâtwâwi",
+        "split": "kaskikwâtamaw|âtwâwi",
+        "source": "OKIMASIS_TEXT",
+        "page": 173,
+        "status": "pass_slot",
+        "snippet": "_________âtwâwi"
+      },
+      {
+        "row_id": "HK0491",
+        "word": "câhcikâstîpitamôhkan",
+        "split": "câh|cikâstîpitamôhkan",
+        "source": "DACANAY2024",
+        "page": 108,
+        "status": "pass_hyphen",
+        "snippet": "câh-cikâstîpitamôhkan"
+      },
+      {
+        "row_id": "HK0388",
+        "word": "takohtêyâni",
+        "split": "takohtê|yâni",
+        "source": "OKIMASIS_TEXT",
+        "page": 85,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0772",
+        "word": "nitastotin",
+        "split": "nit|astotin",
+        "source": "DACANAY2024",
+        "page": 12,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0411",
+        "word": "wâpahtam",
+        "split": "wâpaht|am",
+        "source": "OKIMASIS_TEXT",
+        "page": 148,
+        "status": "pass_slot",
+        "snippet": "______am"
+      },
+      {
+        "row_id": "HK0434",
+        "word": "wâpamêwak",
+        "split": "wâpam|êwak",
+        "source": "OKIMASIS_TEXT",
+        "page": 163,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0075",
+        "word": "kikanitawiwâpamânaw",
+        "split": "kika|nitawi|wâpamânaw",
+        "source": "OKIMASIS_TEXT",
+        "page": 85,
+        "status": "pass_hyphen",
+        "snippet": "kika-nitawi-wâpamânaw"
+      },
+      {
+        "row_id": "HK0602",
+        "word": "kâsakîcipathit",
+        "split": "kâ|sakîcipathit",
+        "source": "DACANAY2024",
+        "page": 70,
+        "status": "pass_hyphen",
+        "snippet": "kâ-sakîcipathit"
+      },
+      {
+        "row_id": "HK0890",
+        "word": "wâskahikanihkî",
+        "split": "wâskahikan|ihkî",
+        "source": "DACANAY2024",
+        "page": 100,
+        "status": "pass_hyphen",
+        "snippet": "wâskahikan-ihkî"
+      },
+      {
+        "row_id": "HK0204",
+        "word": "mîcik",
+        "split": "mîci|k",
+        "source": "OKIMASIS_TEXT",
+        "page": 153,
+        "status": "pass_slot",
+        "snippet": "______k"
+      },
+      {
+        "row_id": "HK0735",
+        "word": "nikîatimamîthoayânân",
+        "split": "ni|kî|ati|ma|mîtho|ayâ|nân",
+        "source": "DACANAY2024",
+        "page": 115,
+        "status": "pass_hyphen",
+        "snippet": "ni-kî-ati-ma-mîtho-ayâ-nân"
+      },
+      {
+        "row_id": "HK0279",
+        "word": "nitêm",
+        "split": "ni|têm",
+        "source": "MEETCREE1981",
+        "page": 51,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0348",
+        "word": "paskwâwipîkiskwêwin",
+        "split": "paskwâwi|pîkiskwêwin",
+        "source": "HARRIGAN2017",
+        "page": 33,
+        "status": "pass_hyphen",
+        "snippet": "paskwâwi-pîkiskwêwin"
+      },
+      {
+        "row_id": "HK0090",
+        "word": "kimihtâtânawak",
+        "split": "ki|mihtât|ânawak",
+        "source": "OKIMASIS_TEXT",
+        "page": 185,
+        "status": "pass_slot",
+        "snippet": "_______ânawak"
+      },
+      {
+        "row_id": "HK0322",
+        "word": "omaskisiniwâwa",
+        "split": "o|maskisin|iwâw|a",
+        "source": "MEETCREE1981",
+        "page": 51,
+        "status": "no_page",
+        "snippet": ""
+      },
+      {
+        "row_id": "HK0344",
+        "word": "pakamahwâyâhki",
+        "split": "pakamahw|âyâhki",
+        "source": "OKIMASIS_TEXT",
+        "page": 180,
+        "status": "pass_slot",
+        "snippet": "______âyâhki"
+      }
+    ]
+  }
+}

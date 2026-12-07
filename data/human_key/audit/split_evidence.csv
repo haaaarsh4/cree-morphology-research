@@ -1,0 +1,904 @@
+row_id,word,split,source_id,evidence_kind,evidence_page,evidence
+HK0001,amiyici,ami|yici,OKIMASIS_TEXT,none,0,
+HK0002,amâtwâwi,amâ|twâwi,OKIMASIS_TEXT,none,0,
+HK0003,asamihk,asam|ihk,OKIMASIS_TEXT,template,158,______ihk
+HK0004,asamihkok,asam|ihkok,OKIMASIS_TEXT,template,159,________ihkok
+HK0005,asamik,asam|ik,OKIMASIS_TEXT,template,159,________ik
+HK0006,asamisotwâwi,asamiso|twâwi,OKIMASIS_TEXT,header-stem,251,“asamiso –
+HK0007,asamisoyici,asamiso|yici,OKIMASIS_TEXT,header-stem,251,“asamiso –
+HK0008,asamisoyâhki,asamiso|yâhki,OKIMASIS_TEXT,header-stem,251,“asamiso –
+HK0009,asamisoyêko,asamiso|yêko,OKIMASIS_TEXT,header-stem,251,“asamiso –
+HK0010,asamâhkahk,asam|âhkahk,OKIMASIS_TEXT,template,159,______âhkahk
+HK0011,asamâhkan,asam|âhkan,OKIMASIS_TEXT,template,159,______âhkan
+HK0012,asamâhkêk,asam|âhkêk,OKIMASIS_TEXT,template,159,______âhkêk
+HK0013,asamâtân,asam|âtân,OKIMASIS_TEXT,template,158,______âtân
+HK0014,asamâtânik,asam|âtânik,OKIMASIS_TEXT,template,159,________âtânik
+HK0015,asiniyak,asiniy|ak,OKIMASIS_TEXT,affix,36,-ak
+HK0016,astisak,astis|ak,OKIMASIS_TEXT,affix,36,-ak
+HK0017,astotina,astotin|a,OKIMASIS_TEXT,affix,36,-a
+HK0018,atikîwê,ati|kîwê,OKIMASIS_WORKBOOK,hyphen,60,Go home! (sg.) 2. ati-kīwē ēkwa! Be on your wa
+HK0019,atikîwêwak,ati|kîwêwak,OKIMASIS_WORKBOOK,hyphen,79,e students? 9. āsay ati-kīwēwak. They are already
+HK0020,atimwak,atim|wak,OKIMASIS_TEXT,affix,35,-wak
+HK0021,atinihtâmasinahikêw,ati|nihtâ|masinahikêw,OKIMASIS_WORKBOOK,hyphen,61,ana nāpēsis. 14. ati-nihtā-masinahikēw That boy is on his
+HK0022,atoskâta,atoskât|a,OKIMASIS_TEXT,template,144,______a
+HK0023,atoskâtamok,atoskât|amok,OKIMASIS_TEXT,template,144,______amok
+HK0024,atoskâtêtân,atoskât|êtân,OKIMASIS_TEXT,template,144,______êtân
+HK0025,cîmâna,cîmân|a,OKIMASIS_TEXT,affix,36,-a
+HK0026,kakwêcimakwâwi,kakwêcim|akwâwi,OKIMASIS_TEXT,chart-template,166,_____akwāwi
+HK0027,kakwêcimatwâwi,kakwêcim|atwâwi,OKIMASIS_TEXT,chart-template,166,_____atwāwi
+HK0028,kakwêcimâci,kakwêcim|âci,OKIMASIS_TEXT,chart-template,166,______āci
+HK0029,kakwêcimâtwâwi,kakwêcim|âtwâwi,OKIMASIS_TEXT,chart-template,166,______ātwāwi
+HK0030,kakwêcimâyahkwâwi,kakwêcim|âyahkwâwi,OKIMASIS_TEXT,chart-template,166,_____āyahkwāwi
+HK0031,kakwêcimâyici,kakwêcim|âyici,OKIMASIS_TEXT,chart-template,166,______āyici
+HK0032,kakwêcimâyâhkwâwi,kakwêcim|âyâhkwâwi,OKIMASIS_TEXT,chart-template,166,_____āyāhkwāwi
+HK0033,kakwêcimâyêkwâwi,kakwêcim|âyêkwâwi,OKIMASIS_TEXT,chart-template,166,_____āyēkwāwi
+HK0034,kamêscihikawinaw,ka|mêscihikawinaw,OKIMASIS_TEXT,hyphen,241,iwiw anima ēkospīhk ka-mēscihikawinaw ē-itēyihtamihk.” T
+HK0035,kanawêyim,kanaw|êyi|m,SCHMIRLER2020,none,0,
+HK0036,kanawêyimiskwêwê,kanaw|êyi|m|iskwêw|ê,SCHMIRLER2020,none,0,
+HK0037,kanawêyimiskwêwêski,kanaw|êyi|m|iskwêw|ê|ski,SCHMIRLER2020,none,0,
+HK0038,kanitawiatoskêyiwa,ka|nitawi|atoskêyiwa,OKIMASIS_TEXT,hyphen,124,iyoskaminiyiki kāwi ka-nitawi-atoskēyiwa. 3p obviati
+HK0039,kanitawimâcîyiwa,ka|nitawi|mâcîyiwa,OKIMASIS_TEXT,hyphen,124,a ōma ēkosi okosisa ka-nitawi-mācīyiwa. It is late fall n
+HK0040,kanâcihtâhkahk,kanâcihtâ|hkahk,OKIMASIS_TEXT,template,150,_____hkahk
+HK0041,kanâcihtâhkan,kanâcihtâ|hkan,OKIMASIS_TEXT,template,150,_____hkan
+HK0042,kanâcihtâhkêk,kanâcihtâ|hkêk,OKIMASIS_TEXT,template,150,_____hkêk
+HK0043,kanâcihtâk,kanâcihtâ|k,OKIMASIS_TEXT,template,150,_____k
+HK0044,kanâcihtâtân,kanâcihtâ|tân,OKIMASIS_TEXT,template,150,_____tân
+HK0045,kanêhiyawânânaw,ka|nêhiyawânânaw,OKIMASIS_WORKBOOK,hyphen,43,ētikwē apisīs wīpac ka-nēhiyawānānaw. A: ahpō ētikwē.
+HK0046,kapêkîwêw,ka|pê|kîwêw,OKIMASIS_TEXT,hyphen,118,misponiyiki namōya ka-pē-kīwēw. He/she will not c
+HK0047,kapêpîhtokwêw,ka|pê|pîhtokwêw,OKIMASIS_TEXT,hyphen,136,sit. 2. mācikōtitān ka-pē-pīhtokwēw pīkopayiniyiki omēc
+HK0048,kapônimâtoyiwa,ka|pôni|mâtoyiwa,OKIMASIS_TEXT,hyphen,85,spoyici ocawāsimisa ka-pōni-mātoyiwa. You will see that
+HK0049,kaskikwâtamawaci,kaskikwâtamaw|aci,OKIMASIS_TEXT,template,173,_________aci
+HK0050,kaskikwâtamawaki,kaskikwâtamaw|aki,OKIMASIS_TEXT,template,173,_________aki
+HK0051,kaskikwâtamawakwâwi,kaskikwâtamaw|akwâwi,OKIMASIS_TEXT,template,174,________akwâwi
+HK0052,kaskikwâtamawatwâwi,kaskikwâtamaw|atwâwi,OKIMASIS_TEXT,template,174,________atwâwi
+HK0053,kaskikwâtamawâci,kaskikwâtamaw|âci,OKIMASIS_TEXT,template,173,_________âci
+HK0054,kaskikwâtamawâtwâwi,kaskikwâtamaw|âtwâwi,OKIMASIS_TEXT,template,173,_________âtwâwi
+HK0055,kaskikwâtamawâyahko,kaskikwâtamaw|âyahko,OKIMASIS_TEXT,template,173,_________âyahko
+HK0056,kaskikwâtamawâyahkwâwi,kaskikwâtamaw|âyahkwâwi,OKIMASIS_TEXT,template,174,________âyahkwâwi
+HK0057,kaskikwâtamawâyici,kaskikwâtamaw|âyici,OKIMASIS_TEXT,template,173,_________âyici
+HK0058,kaskikwâtamawâyâhki,kaskikwâtamaw|âyâhki,OKIMASIS_TEXT,template,173,_________âyâhki
+HK0059,kaskikwâtamawâyâhkwâwi,kaskikwâtamaw|âyâhkwâwi,OKIMASIS_TEXT,template,174,________âyâhkwâwi
+HK0060,kaskikwâtamawâyêko,kaskikwâtamaw|âyêko,OKIMASIS_TEXT,template,173,_________âyêko
+HK0061,kaskikwâtamawâyêkwâwi,kaskikwâtamaw|âyêkwâwi,OKIMASIS_TEXT,template,174,________âyêkwâwi
+HK0062,kihcikiskinwahamâtowikamik,kihci|kiskinwahamâtowikamik,OKIMASIS_TEXT,hyphen,327,n): big/large/great kihci-kiskinwahamātowikamik (NI): university k
+HK0063,kihcikîsik,kihci|kîsik,OKIMASIS_TEXT,hyphen,327,k (NI): university kihci-kīsik (NI): outer space k
+HK0064,kihcimitâtahtomitanaw,kihci|mitâtahtomitanaw,OKIMASIS_TEXT,hyphen,327,kanaw (NI): highway kihci-mitātahtomitanaw (P): a thousand kih
+HK0065,kihcimêskanaw,kihci|mêskanaw,OKIMASIS_TEXT,hyphen,327,k (NI): outer space kihci-mēskanaw (NI): highway kihci
+HK0066,kihcimôhkomân,kihci|môhkomân,OKIMASIS_TEXT,hyphen,40,"omān a big knife kihci-mōhkomān a big knife, an Ame"
+HK0067,kihcimôhkomâninâhk,kihci|môhkomâninâhk,OKIMASIS_TEXT,hyphen,327,naw (P): a thousand kihci-mōhkomānināhk (P)/ akāmitipahaskā
+HK0068,kihcioyâkan,kihci|oyâkan,OKIMASIS_TEXT,hyphen,47,I can work well. 9. kihci-oyākan. A large dish. The
+HK0069,kihciôtênâhk,kihci|ôtênâhk,OKIMASIS_WORKBOOK,hyphen,122,ōya ninōhtē-itohtān kihci-ōtēnāhk māka ē-kīsi-mīcisoy
+HK0070,kikaatikîwânaw,kika|ati|kîwânaw,OKIMASIS_TEXT,hyphen,74,away. 3. sēmāk ēkwa kika-ati-kīwānaw. We will be on our
+HK0071,kikaatimîcisonaw,kika|ati|mîcisonaw,OKIMASIS_WORKBOOK,hyphen,132,Solomon: sōskwāc cī kika-ati-mīcisonaw takohtētwāwi? Wi
+HK0072,kikaatisipwêhtânaw,kika|ati|sipwêhtânaw,OKIMASIS_TEXT,hyphen,85,1. takohtēci wīpac kika-ati-sipwēhtānaw. If he/she arrives
+HK0073,kikanitawipakâsimonaw,kika|nitawi|pakâsimonaw,OKIMASIS_TEXT,hyphen,107,"kimiwahki wāpahki, kika-nitawi-pakāsimonaw. If it doesn’t rai"
+HK0074,kikanitawisêsâwipahtânaw,kika|nitawi|sêsâwipahtânaw,OKIMASIS_WORKBOOK,hyphen,73,"terday. 21 kīstanaw kika-nitawi-sēsāwipahtānaw mwēstas. We, too,"
+HK0075,kikanitawiwâpamânaw,kika|nitawi|wâpamânaw,OKIMASIS_TEXT,hyphen,85,ēyani ici ōta sēmāk kika-nitawi-wāpamānaw kōhkominaw. When y
+HK0076,kikanitawiwâpamânawak,kika|nitawi|wâpamânawak,OKIMASIS_TEXT,hyphen,123,le: 1. nīpihki ici kika-nitawi-wāpamānawak kiwāhkōmākaninawak.
+HK0077,kikocîhtân,ki|kocîhtâ|n,OKIMASIS_TEXT,template,151,______n
+HK0078,kikocîhtânaw,ki|kocîhtâ|naw,OKIMASIS_TEXT,template,151,______naw
+HK0079,kikocîhtânâwâw,ki|kocîhtâ|nâwâw,OKIMASIS_TEXT,template,151,______nâwâw
+HK0080,kikîsiswânaw,ki|kîsisw|ânaw,OKIMASIS_TEXT,template,177,_______ânaw
+HK0081,kikîsiswâw,ki|kîsisw|âw,OKIMASIS_TEXT,template,177,_______âw
+HK0082,kikîsiswâwâw,ki|kîsiswâ|wâw,OKIMASIS_TEXT,template,177,_______wâw
+HK0083,kimaskisin,ki|maskisin,MEETCREE1981,image,44,p.44: ki|maskisin; p.51: ki|maskisin
+HK0084,kimaskisina,ki|maskisin|a,MEETCREE1981,image,51,p.51: ki|maskisin|a
+HK0085,kimaskisininaw,ki|maskisin|inaw,MEETCREE1981,image,44,p.44: ki|maskisin|inaw; p.51: ki|maskisin|inaw
+HK0086,kimaskisininawa,ki|maskisin|inaw|a,MEETCREE1981,image,51,p.51: ki|maskisin|inaw|a
+HK0087,kimaskisiniwâw,ki|maskisin|iwâw,MEETCREE1981,image,44,p.44: ki|maskisin|iwâw; p.51: ki|maskisin|iwâw
+HK0088,kimaskisiniwâwa,ki|maskisin|iwâw|a,MEETCREE1981,image,51,p.51: ki|maskisin|iwâw|a
+HK0089,kimihtâtânaw,ki|mihtât|ânaw,OKIMASIS_TEXT,chart-template,184,ki_______ānaw.
+HK0090,kimihtâtânawak,ki|mihtât|ânawak,OKIMASIS_TEXT,template,185,_______ânawak
+HK0091,kimihtâtâw,ki|mihtât|âw,OKIMASIS_TEXT,chart-template,184,ki_______āw.
+HK0092,kimihtâtâwak,ki|mihtât|âwak,OKIMASIS_TEXT,template,185,_______âwak
+HK0093,kimihtâtâwâw,ki|mihtât|âwâw,OKIMASIS_TEXT,chart-template,184,ki_______āwāw.
+HK0094,kimihtâtâwâwak,ki|mihtât|âwâwak,OKIMASIS_TEXT,template,185,_______âwâwak
+HK0095,kimowânaw,ki|mow|ânaw,OKIMASIS_TEXT,chart-template,160,ki_______ānaw.
+HK0096,kimowânawak,ki|mow|ânawak,OKIMASIS_TEXT,chart-template,161,ki_______ānawak.
+HK0097,kimowâw,ki|mow|âw,OKIMASIS_TEXT,chart-template,160,ki_______āw.
+HK0098,kimowâwak,ki|mow|âwak,OKIMASIS_TEXT,chart-template,161,ki_______āwak.
+HK0099,kimowâwâw,ki|mow|âwâw,OKIMASIS_TEXT,chart-template,160,ki_______āwāw.
+HK0100,kimowâwâwak,ki|mow|âwâwak,OKIMASIS_TEXT,chart-template,161,ki_______āwāwak.
+HK0101,kimâton,ki|mâto|n,OKIMASIS_TEXT,chart-template,82,ki__________n.
+HK0102,kimâtonaw,ki|mâto|naw,OKIMASIS_TEXT,chart-template,82,ki__________naw.
+HK0103,kimâtonâwâw,ki|mâto|nâwâw,OKIMASIS_TEXT,chart-template,82,ki__________nāwāw.
+HK0104,kimîcin,ki|mîci|n,OKIMASIS_TEXT,template,154,______n
+HK0105,kimîcinaw,ki|mîci|naw,OKIMASIS_TEXT,template,154,______naw
+HK0106,kimîcinâwâw,ki|mîci|nâwâw,OKIMASIS_TEXT,template,154,______nâwâw
+HK0107,kinakiskawânaw,ki|nakiskaw|ânaw,OKIMASIS_TEXT,template,170,_______ânaw
+HK0108,kinakiskawânawak,ki|nakiskaw|ânawak,OKIMASIS_TEXT,chart-template,170,ki_______ānawak.
+HK0109,kinakiskawâw,ki|nakiskaw|âw,OKIMASIS_TEXT,template,170,_______âw
+HK0110,kinakiskawâwak,ki|nakiskaw|âwak,OKIMASIS_TEXT,chart-template,170,ki_______āwak.
+HK0111,kinakiskawâwâw,ki|nakiskaw|âwâw,OKIMASIS_TEXT,template,170,_______âwâw
+HK0112,kinakiskawâwâwak,ki|nakiskaw|âwâwak,OKIMASIS_TEXT,chart-template,170,ki_______āwāwak.
+HK0113,kinêpikos,kinêpik|os,OKIMASIS_TEXT,affix,39,-os
+HK0114,kisiskâciwanisîpiy,kisiskâciwani|sîpiy,HARRIGAN2017,hyphen,10,ully modelled (e.g. kisiskâciwani-sîpiy ‘Saskatchewan River
+HK0115,kitastotin,kit|astotin,MEETCREE1981,image,44,p.44: kit|astotin
+HK0116,kitêm,ki|têm,MEETCREE1981,image,51,p.51: ki|têm
+HK0117,kitêmak,ki|têm|ak,MEETCREE1981,image,51,p.51: ki|têm|ak
+HK0118,kitêminaw,ki|têm|inaw,MEETCREE1981,image,51,p.51: ki|têm|inaw
+HK0119,kitêminawak,ki|têm|inaw|ak,MEETCREE1981,image,51,p.51: ki|têm|inaw|ak
+HK0120,kitêmiwâw,ki|têm|iwâw,MEETCREE1981,image,51,p.51: ki|têm|iwâw
+HK0121,kitêmiwâwak,ki|têm|iwâw|ak,MEETCREE1981,image,51,p.51: ki|têm|iwâw|ak
+HK0122,kiwâpahtên,ki|wâpaht|ên,OKIMASIS_TEXT,chart-template,147,ki______ēn.
+HK0123,kiwâpahtênaw,ki|wâpaht|ênaw,OKIMASIS_TEXT,chart-template,147,ki______ēnaw.
+HK0124,kiwâpahtênâwâw,ki|wâpaht|ênâwâw,OKIMASIS_TEXT,chart-template,147,ki______ēnāwāw.
+HK0125,kiwâpamik,ki|wâpam|ik,HARRIGAN2017,hyphen,8,see him/her 2s → 3s ki-wâpam-ik S/he sees you 1p EX
+HK0126,kiwâpamikonaw,ki|wâpam|iko|naw,HARRIGAN2017,hyphen,8,im/her 1p INCL → 3s ki-wâpam-iko-naw S/he sees us all 2p
+HK0127,kiwâpamikowâw,ki|wâpam|iko|wâw,HARRIGAN2017,hyphen,8,see him/her 2p → 3s ki-wâpam-iko-wâw S/he sees y’all 3s
+HK0128,kiwâpamin,ki|wâpam|i|n,HARRIGAN2017,hyphen,8,im/her (3′) 1s → 2s ki-wâpam-i-n You see me 1s → 2s
+HK0129,kiwâpamitin,ki|wâpam|iti|n,HARRIGAN2017,hyphen,8,You see me 1s → 2s ki-wâpam-iti-n I see you
+HK0130,kiwâpamânaw,ki|wâpam|â|naw,HARRIGAN2017,hyphen,8,ees us 1p INCL → 3s ki-wâpam-â-naw We all see him/her
+HK0131,kiwâpamâw,ki|wâpam|â|w,HARRIGAN2017,hyphen,8,/he sees me 2s → 3s ki-wâpam-â-w You see him/her 2s
+HK0132,kiwâpamâwâw,ki|wâpam|â|wâw,HARRIGAN2017;OXFORD2019,hyphen,8,sees us all 2p → 3s ki-wâpam-â-wâw Y’all see him/her 2
+HK0133,kocîhtâw,kocîhtâ|w,OKIMASIS_TEXT,template,151,______w
+HK0134,kocîhtâwak,kocîhtâ|wak,OKIMASIS_TEXT,template,151,______wak
+HK0135,kocîhtâyiwa,kocîhtâ|yiwa,OKIMASIS_TEXT,template,151,______yiwa
+HK0136,kâitwêt,kâ|itwêt,HARRIGAN2017,hyphen,31,"ising. For example, kâ-itwêt ‘s/he says’ is ofte"
+HK0137,kâkîisiitôtaman,kâ|kî|isi|itôtaman,OKIMASIS_TEXT,hyphen,54,es: 1. tānisi anima kā-kī-isi-itōtaman? How did you do t
+HK0138,kâkîisimiyowaskawîstamâsot,kâ|kî|isi|miyo|waskawîstamâsot,SCHMIRLER2020,hyphen,9,given in (2). (1) kâ-kî-isi-miyo-waskawîstamâsot CNJ-PST-thus-well/
+HK0139,kâkîpêisikanâcipimâtisit,kâ|kî|pê|isi|kanâci|pimâtisit,SCHMIRLER2020,hyphen,15,occur (e.g. string kâ-kî-pê-isi-kanâci-pimâtisit ‘s/he has been liv
+HK0140,kâmoscikakitâpamicik,kâ|mosci|ka|kitâpamicik,HARRIGAN2017,hyphen,28,"+ Inverse + Person, kâ-mosci-ka-kitâpamicik ‘that s/he merely l"
+HK0141,kânitawipîhtokwêyân,kâ|nitawi|pîhtokwêyân,OKIMASIS_TEXT,hyphen,240,mīcisohk ēcik ānima kā-nitawi-pīhtokwēyān ēkota. There was e
+HK0142,kâpimwêwêhahk,kâ|pimwêwêhahk,SCHMIRLER2020;ARPPE2019,hyphen,18,"têw, Jim. 1998. ana kâ-pimwêwêhahk okakêskihkêmowina /"
+HK0143,kêkâckêkâmitâtahtomitanaw,kêkâc|kêkâ|mitâtahtomitanaw,OKIMASIS_TEXT,hyphen,193,ēwomitanaw eighty kēkāc-kēkā-mitātahtomitanaw eighty-nine kēkā-m
+HK0144,kêkâmitatahtomitanaw,kêkâ|mitatahtomitanaw,OKIMASIS_TEXT,hyphen,193,ahtomitanaw ninety kēkā-mitatahtomitanaw kēkā-mitātaht ninet
+HK0145,kêkâmitâtaht,kêkâ|mitâtaht,OKIMASIS_TEXT;OKIMASIS_WORKBOOK,hyphen,131,is three-thirty. 2. kēkā-mitātaht tipahikan mīna āpih
+HK0146,kêkâmitâtahtomitanaw,kêkâ|mitâtahtomitanaw,OKIMASIS_TEXT,hyphen,193,anaw eighty kēkāc-kēkā-mitātahtomitanaw eighty-nine kēkā-m
+HK0147,kêkâmitâtahtosâp,kêkâ|mitâtahtosâp,OKIMASIS_TEXT;OKIMASIS_WORKBOOK,hyphen,191,"que as it is said “kēkā-mitātahtosāp.” However, this for"
+HK0148,kêkâmitâtahtwâpisk,kêkâ|mitâtahtwâpisk,OKIMASIS_TEXT,hyphen,194,pisk eight dollars kēkā-mitātahtwāpisk nine dollars mitāt
+HK0149,kêtwêt,k|êtwêt,HARRIGAN2017,hyphen,31,s often realized as k-êtwêt in the corpus.
+HK0150,kîmisimispon,kî|misi|mispon,OKIMASIS_TEXT,hyphen,119,ntences below: 1. kī-misi-mispon anima ēkospīhk. It
+HK0151,kîmiyokîsikâw,kî|miyo|kîsikâw,OKIMASIS_TEXT,hyphen,118,pon. It snowed. c. kī-miyo-kīsikāw. It was a fine day.
+HK0152,kînitawikiyokêwak,kî|nitawi|kiyokêwak,OKIMASIS_TEXT,hyphen,47,k! Come and eat! 4. kī-nitawi-kiyokēwak cī? Did they go and
+HK0153,kînitawipakâsimowak,kî|nitawi|pakâsimowak,OKIMASIS_TEXT,hyphen,116,stēyik ōki awāsisak kī-nitawi-pakāsimowak otākosīhk. As it w
+HK0154,kîsisamâsotwâwi,kîsisamâso|twâwi,OKIMASIS_TEXT,header-stem,253,“kîsisamâso –
+HK0155,kîsisamâsoyici,kîsisamâso|yici,OKIMASIS_TEXT,header-stem,253,“kîsisamâso –
+HK0156,kîsisamâsoyâhki,kîsisamâso|yâhki,OKIMASIS_TEXT,header-stem,253,“kîsisamâso –
+HK0157,kîsisamâsoyêko,kîsisamâso|yêko,OKIMASIS_TEXT,header-stem,253,“kîsisamâso –
+HK0158,kîsisohk,kîsis|ohk,OKIMASIS_TEXT,template,176,______ohk
+HK0159,kîsisohkok,kîsis|ohkok,OKIMASIS_TEXT,template,176,_____ohkok
+HK0160,kîsisok,kîsis|ok,OKIMASIS_TEXT,template,176,_____ok
+HK0161,kîsiswâhkahk,kîsisw|âhkahk,OKIMASIS_TEXT,template,176,______âhkahk
+HK0162,kîsiswâhkahkok,kîsisw|âhkahkok,OKIMASIS_TEXT,template,177,_____âhkahkok
+HK0163,kîsiswâhkan,kîsisw|âhkan,OKIMASIS_TEXT,template,176,______âhkan
+HK0164,kîsiswâhkanik,kîsisw|âhkanik,OKIMASIS_TEXT,template,177,_____âhkanik
+HK0165,kîsiswâhkêk,kîsisw|âhkêk,OKIMASIS_TEXT,template,176,______âhkêk
+HK0166,kîsiswâhkêkok,kîsisw|âhkêkok,OKIMASIS_TEXT,template,177,_____âhkêkok
+HK0167,kîsiswâtân,kîsisw|âtân,OKIMASIS_TEXT,template,176,______âtân
+HK0168,kîsiswâtânik,kîsisw|âtânik,OKIMASIS_TEXT,template,176,_____âtânik
+HK0169,kîsiswêw,kîsisw|êw,OKIMASIS_TEXT,template,177,_______êw
+HK0170,kîsiswêwak,kîsisw|êwak,OKIMASIS_TEXT,template,177,_______êwak
+HK0171,kîsiswêyiwa,kîsisw|êyiwa,OKIMASIS_TEXT,template,177,_______êyiwa
+HK0172,maskasiyak,maskasiy|ak,OKIMASIS_TEXT,affix,36,-ak
+HK0173,maskwak,maskwa|k,OKIMASIS_TEXT,affix,35,-k
+HK0174,mihtâtêw,mihtât|êw,OKIMASIS_TEXT,template,185,_______êw
+HK0175,mihtâtêwak,mihtât|êwak,OKIMASIS_TEXT,template,185,_______êwak
+HK0176,mihtâtêyiwa,mihtât|êyiwa,OKIMASIS_TEXT,template,185,_______êyiwa
+HK0177,minisa,minis|a,MEETCREE1981,image,39,p.39: minis|a
+HK0178,minôsis,minôs|is,OKIMASIS_TEXT,affix,38,-is
+HK0179,misiatim,misi|atim,OKIMASIS_TEXT,hyphen,40,terisks. a dog atim misi-atim a big dog mis-āt
+HK0180,misimaskêk,misi|maskêk,OKIMASIS_TEXT,hyphen,40,g hat muskeg maskēk misi-maskēk a large muskeg a b
+HK0181,misimôhkomân,misi|môhkomân,OKIMASIS_TEXT,hyphen,40,es a knife mōhkomān misi-mōhkomān a big knife *mis
+HK0182,misimôswa,misi|môswa,OKIMASIS_TEXT,hyphen,40,rican a moose mōswa misi-mōswa a large moose mi
+HK0183,misiniska,misi|niska,OKIMASIS_TEXT,hyphen,40,l man a goose niska misi-niska a big goose a pipe
+HK0184,misisikâk,misi|sikâk,OKIMASIS_TEXT,hyphen,40,pipe a skunk sikāk misi-sikāk a big skunk a belly
+HK0185,misita,misit|a,OKIMASIS_TEXT,affix,36,-a
+HK0186,misiyôtin,misi|yôtin,OKIMASIS_TEXT,hyphen,109,Jean L. Okimasis— misi-yōtin. It is very windy.
+HK0187,miskîsik,mi|skîsik,MEETCREE1981,image,47,p.47: mi|skîsik
+HK0188,mistimôhkomân,misti|môhkomân,OKIMASIS_TEXT,hyphen,40,mān a big knife *misti-mōhkomān a big knife mist
+HK0189,mistimôswa,misti|môswa,OKIMASIS_TEXT,hyphen,40,wa a large moose misti-mōswa a large moose a rab
+HK0190,miyoakohpêw,miyo|akohpêw,SCHMIRLER2020,hyphen,6,form miyo-akohpêw ‘s/he owns good bla
+HK0191,miyoatoskêw,miyo|atoskêw,SCHMIRLER2020,hyphen,8,"ns two analyses for miyo-atoskêw ‘she works well’, a"
+HK0192,miyokîsikâw,miyo|kîsikâw,OKIMASIS_TEXT;SCHMIRLER2020,hyphen,118,. It snowed. c. kī-miyo-kīsikāw. It was a fine day.
+HK0193,mowêw,mow|êw,OKIMASIS_TEXT,template,161,_______êw
+HK0194,mowêw,mow|ê|w,HARRIGAN2017,hyphen,5,inanimate)’ (4) VTA mow-ê-w eat.VTA-THM-3SG.SBJ
+HK0195,mowêwak,mow|êwak,OKIMASIS_TEXT,template,161,_______êwak
+HK0196,mowêyiwa,mow|êyiwa,OKIMASIS_TEXT,template,161,_______êyiwa
+HK0197,mowêyiwa,mow|ê|yiwa,HARRIGAN2017,hyphen,9,skw-a carrot.NA-3′′ mow-ê-yiwa eat.VTA-THM.DIR-3′.
+HK0198,mâtow,mâto|w,OKIMASIS_TEXT,chart-template,82,__________w.
+HK0199,mâtowak,mâto|wak,OKIMASIS_TEXT,chart-template,82,__________wak.
+HK0200,mâtoyiwa,mâto|yiwa,OKIMASIS_TEXT,chart-template,82,__________yiwa.
+HK0201,mîcihkahk,mîci|hkahk,OKIMASIS_TEXT,chart-template,150,_____hkahk
+HK0202,mîcihkan,mîci|hkan,OKIMASIS_TEXT,chart-template,150,_____hkan
+HK0203,mîcihkêk,mîci|hkêk,OKIMASIS_TEXT,chart-template,150,_____hkēk
+HK0204,mîcik,mîci|k,OKIMASIS_TEXT,template,153,______k
+HK0205,mîcisok,mîciso|k,OKIMASIS_TEXT,affix,80,-k
+HK0206,mîcisotân,mîciso|tân,OKIMASIS_TEXT,chart-template,79,_____________tān
+HK0207,mîcisow,mîciso|w,HARRIGAN2017,hyphen,4,t is white’ (2) VAI mîciso-w eat.VA I-3SG ‘s/he
+HK0208,mîcitân,mîci|tân,OKIMASIS_TEXT,template,153,______tân
+HK0209,mîciw,mîci|w,OKIMASIS_TEXT;HARRIGAN2017,template,154,______w
+HK0210,mîciwak,mîci|wak,OKIMASIS_TEXT,template,154,______wak
+HK0211,mîciyiwa,mîci|yiwa,OKIMASIS_TEXT,template,154,______yiwa
+HK0212,mîkisak,mîkis|ak,OKIMASIS_TEXT,affix,36,-ak
+HK0213,nakasik,nakas|ik,OKIMASIS_TEXT,template,183,______ik
+HK0214,nakatihk,nakat|ihk,OKIMASIS_TEXT,template,183,_____ihk
+HK0215,nakatihkok,nakat|ihkok,OKIMASIS_TEXT,template,183,______ihkok
+HK0216,nakatâtân,nakat|âtân,OKIMASIS_TEXT,template,183,_____âtân
+HK0217,nakatâtânik,nakat|âtânik,OKIMASIS_TEXT,template,183,______âtânik
+HK0218,nakiskawêw,nakiskaw|êw,OKIMASIS_TEXT,template,170,_______êw
+HK0219,nakiskawêwak,nakiskaw|êwak,OKIMASIS_TEXT,template,170,_______êwak
+HK0220,nakiskawêyiwa,nakiskaw|êyiwa,OKIMASIS_TEXT,template,170,_______êyiwa
+HK0221,natay,n|atay,MEETCREE1981,image,46,p.46: n|atay
+HK0222,nikaatikîwânân,nika|ati|kîwânân,OKIMASIS_TEXT,hyphen,74,(us). 2. sēmāk ēkwa nika-ati-kīwānān. We will be on our
+HK0223,nikakakwêmiyonêhiyawân,nika|kakwê|miyo|nêhiyawân,OKIMASIS_TEXT,hyphen,47,speak Cree well. 5. nika-kakwē-miyo-nēhiyawān. I will try to spea
+HK0224,nikakwêmiyonêhiyawân,nikakwê|miyo|nêhiyawân,OKIMASIS_TEXT,hyphen,47,n speaking Cree. 4. nikakwē-miyo-nēhiyawān. I try to speak Cre
+HK0225,nikanitawikiyokawânânak,nika|nitawi|kiyokawânânak,OKIMASIS_WORKBOOK,hyphen,128,he chickens yet? 3. nika-nitawi-kiyokawānānak nitōtēminānak. We
+HK0226,nikanitawipakâsimonân,nika|nitawi|pakâsimonân,OKIMASIS_TEXT,hyphen,112,1. kisāstēki anohc nika-nitawi-pakāsimonān. If it is hot toda
+HK0227,nikanitawisêsâwipahtân,nika|nitawi|sêsâwipahtân,OKIMASIS_TEXT,hyphen,113,set: 1. kīsapwēyāki nika-nitawi-sēsāwipahtān. If it is warm I w
+HK0228,nikiskêyihtên,ni|kiskêyiht|ên,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0229,nikiskêyimâw,ni|kiskêyim|âw,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0230,nikocîhtân,ni|kocîhtâ|n,OKIMASIS_TEXT,template,151,______n
+HK0231,nikocîhtânân,ni|kocîhtâ|nân,OKIMASIS_TEXT,template,151,______nân
+HK0232,nikînipan,nikî|nipan,HARRIGAN2017,hyphen,18,ject for the string nikî-nipan ‘I slept’). Our mot
+HK0233,nikîsiswânân,ni|kîsisw|ânân,OKIMASIS_TEXT,template,177,_______ânân
+HK0234,nikîsiswâw,ni|kîsisw|âw,OKIMASIS_TEXT,template,177,_______âw
+HK0235,nimaskisin,ni|maskisin,MEETCREE1981,image,44,p.44: ni|maskisin; p.51: ni|maskisin
+HK0236,nimaskisina,ni|maskisin|a,MEETCREE1981,image,47,p.47: ni|maskisin|a; p.51: ni|maskisin|a
+HK0237,nimaskisinihk,ni|maskisin|ihk,MEETCREE1981,image,48,p.48: ni|maskisin|ihk
+HK0238,nimaskisininân,ni|maskisin|inân,MEETCREE1981,image,44,p.44: ni|maskisin|inân; p.51: ni|maskisin|inân
+HK0239,nimaskisininâna,ni|maskisin|inân|a,MEETCREE1981,image,47,p.47: ni|maskisin|inân|a; p.51: ni|maskisin|inân|a
+HK0240,nimaskisininânihk,ni|maskisin|inân|ihk,MEETCREE1981,image,48,p.48: ni|maskisin|inân|ihk
+HK0241,nimihtâtânân,ni|mihtât|ânân,OKIMASIS_TEXT,chart-template,184,ni_______ānān.
+HK0242,nimihtâtânânak,ni|mihtât|ânânak,OKIMASIS_TEXT,template,185,_______ânânak
+HK0243,nimihtâtâw,ni|mihtât|âw,OKIMASIS_TEXT,chart-template,184,ni_______āw.
+HK0244,nimihtâtâwak,ni|mihtât|âwak,OKIMASIS_TEXT,template,185,_______âwak
+HK0245,nimosôm,ni|mosôm,MEETCREE1981,image,46,p.46: ni|mosôm
+HK0246,nimowânân,ni|mow|ânân,OKIMASIS_TEXT,chart-template,160,ni_______ānān.
+HK0247,nimowânânak,ni|mowâ|nânak,OKIMASIS_TEXT,chart-template,161,ni_______nānak.
+HK0248,nimowâw,ni|mow|âw,OKIMASIS_TEXT,chart-template,160,ni_______āw.
+HK0249,nimowâwak,ni|mow|âwak,OKIMASIS_TEXT,chart-template,161,ni_______āwak.
+HK0250,nimâton,ni|mâto|n,OKIMASIS_TEXT,chart-template,82,ni__________ n.
+HK0251,nimâtonân,ni|mâto|nân,OKIMASIS_TEXT,chart-template,82,ni__________nān.
+HK0252,nimîcin,ni|mîci|n,OKIMASIS_TEXT,template,154,______n
+HK0253,nimîcinân,ni|mîci|nân,OKIMASIS_TEXT,template,154,______nân
+HK0254,ninakiskawânân,ni|nakiskaw|ânân,OKIMASIS_TEXT,template,170,_______ânân
+HK0255,ninakiskawânânak,ni|nakiskaw|ânânak,OKIMASIS_TEXT,chart-template,170,ni_______ānānak.
+HK0256,ninakiskawâw,ni|nakiskaw|âw,OKIMASIS_TEXT,template,170,_______âw
+HK0257,ninakiskawâwak,ni|nakiskaw|âwak,OKIMASIS_TEXT,chart-template,170,ni_______āwak.
+HK0258,nisitohtahki,nisitoht|ahki,OKIMASIS_TEXT,template,149,_____ahki
+HK0259,nisitohtahkwâwi,nisitoht|ahkwâwi,OKIMASIS_TEXT,template,149,_____ahkwâwi
+HK0260,nisitohtamahko,nisitoht|amahko,OKIMASIS_TEXT,template,149,_____amahko
+HK0261,nisitohtamani,nisitoht|amani,OKIMASIS_TEXT,template,149,_____amani
+HK0262,nisitohtamiyici,nisitoht|amiyici,OKIMASIS_TEXT,template,149,_____amiyici
+HK0263,nisitohtamâhki,nisitoht|amâhki,OKIMASIS_TEXT,template,149,_____amâhki
+HK0264,nisitohtamâni,nisitoht|amâni,OKIMASIS_TEXT,template,149,_____amâni
+HK0265,nisitohtamêko,nisitoht|amêko,OKIMASIS_TEXT,template,149,_____amêko
+HK0266,niskak,niska|k,OKIMASIS_TEXT,affix,35,-k
+HK0267,niskak,nisk|ak,MEETCREE1981,image,38,p.38: nisk|ak; p.39: nisk|ak
+HK0268,niskîsik,n|iskîsik,MEETCREE1981,image,46,p.46: n|iskîsik
+HK0269,nitastotin,nit|astotin,MEETCREE1981,image,44,p.44: nit|astotin
+HK0270,nitawimêtawê,nitawi|mêtawê,OKIMASIS_WORKBOOK,hyphen,60,wē! Play! (sg.) 5. nitawi-mētawē! Go and play! (sg.)
+HK0271,nitawimêtawêtân,nitawi|mêtawêtân,OKIMASIS_WORKBOOK,hyphen,100,"ē-wāsēskwahk ōma, nitawi-mētawētān wayawītimihk. It’s"
+HK0272,nitawimîcisok,nitawi|mîcisok,OKIMASIS_TEXT,hyphen,47,1. mīcisok! Eat! 2. nitawi-mīcisok! Go and eat! 3. pē-
+HK0273,nitawimîcisotân,nitawi|mîcisotân,OKIMASIS_WORKBOOK,hyphen,58,āk. Darren: ahāw. nitawi-mīcisotān! Mother: kāsīcihcēk
+HK0274,nitawinahapitân,nitawi|nahapitân,OKIMASIS_TEXT,hyphen,241,"ean L. Okimasis— 4. nitawi-nahapitān, āsay ōma ēkwa wī-m"
+HK0275,nitawisôhkiatoskêtân,nitawi|sôhki|atoskêtân,OKIMASIS_WORKBOOK,hyphen,60,y working hard. 11. nitawi-sōhki-atoskētān. Let’s go and work
+HK0276,nitohtamohkahk,nitoht|amohkahk,OKIMASIS_TEXT,template,145,_____amohkahk
+HK0277,nitohtamohkan,nitoht|amohkan,OKIMASIS_TEXT,template,145,_____amohkan
+HK0278,nitohtamohkêk,nitoht|amohkêk,OKIMASIS_TEXT,template,145,_____amohkêk
+HK0279,nitêm,ni|têm,MEETCREE1981,image,46,p.46: ni|têm; p.51: ni|têm
+HK0280,nitêmak,ni|têm|ak,MEETCREE1981,image,51,p.51: ni|têm|ak
+HK0281,nitêminân,ni|têm|inân,MEETCREE1981,image,51,p.51: ni|têm|inân
+HK0282,nitêminânak,ni|têm|inân|ak,MEETCREE1981;OXFORD2019,image,51,p.51: ni|têm|inân|ak
+HK0283,niwâpahtên,ni|wâpaht|ên,OKIMASIS_TEXT,chart-template,147,ni______ēn.
+HK0284,niwâpahtên,ni|wâpaht|ê|n,HARRIGAN2017,hyphen,6,am able to) see’ b. ni-wâpaht-ê-n 1SG.SBJ.INDP-see.VT
+HK0285,niwâpahtênân,ni|wâpaht|ênân,OKIMASIS_TEXT,chart-template,147,ni______ēnān.
+HK0286,niwâpamik,ni|wâpam|ik,HARRIGAN2017,hyphen,8,see him/her 1s → 3s ni-wâpam-ik S/he sees me 2s → 3
+HK0287,niwâpamikonân,ni|wâpam|iko|nân,HARRIGAN2017,hyphen,8,im/her 1p EXCL → 3s ni-wâpam-iko-nân S/he sees us 1p INC
+HK0288,niwâpamânân,ni|wâpam|â|nân,HARRIGAN2017,hyphen,8,es you 1p EXCL → 3s ni-wâpam-â-nân We see him/her 1p E
+HK0289,niwâpamânânak,ni|wâpam|â|nân|ak,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0290,niwâpamâw,ni|wâpam|â|w,HARRIGAN2017,hyphen,6,it (inanimate)’ c. ni-wâpam-â-w 1SG.SBJ.INDP-see.VT
+HK0291,niwâpin,ni|wâpi|n,HARRIGAN2017,hyphen,6,ndependent Order a. ni-wâpi-n 1SG.SBJ.INDP-see.VA
+HK0292,niwîatikîwânân,niwî|ati|kîwânân,OKIMASIS_TEXT,hyphen,74,sēmāk ēkwa niyanān niwī-ati-kīwānān. We are going home
+HK0293,niwînitawimâcînân,niwî|nitawi|mâcînân,OKIMASIS_TEXT,hyphen,123,skāk ōma ēkwa ēkosi niwī-nitawi-mācīnān. It is late fall n
+HK0294,nâhnanôcihikocik,nâh|na|nôcihikocik,HARRIGAN2017,hyphen,17,uplication as in *ê-nâh-na-nôcihikocik or with heavy redup
+HK0295,nâpêsis,nâpê|sis,OKIMASIS_TEXT,affix,39,-sis
+HK0296,nâpêwak,nâpêw|ak,OKIMASIS_TEXT,affix,36,-ak
+HK0297,nâtaci,nât|aci,OKIMASIS_TEXT,chart-template,187,____aci
+HK0298,nâtaki,nât|aki,OKIMASIS_TEXT,chart-template,187,____aki
+HK0299,nâtakwâwi,nât|akwâwi,OKIMASIS_TEXT,template,188,______akwâwi
+HK0300,nâtatwâwi,nât|atwâwi,OKIMASIS_TEXT,template,188,______atwâwi
+HK0301,nâtâci,nât|âci,OKIMASIS_TEXT,template,188,______âci
+HK0302,nâtâtwâwi,nât|âtwâwi,OKIMASIS_TEXT,template,188,______âtwâwi
+HK0303,nâtâyahko,nât|âyahko,OKIMASIS_TEXT,chart-template,187,____āyahko
+HK0304,nâtâyahkwâwi,nât|âyahkwâwi,OKIMASIS_TEXT,template,188,______âyahkwâwi
+HK0305,nâtâyici,nât|âyici,OKIMASIS_TEXT,template,188,______âyici
+HK0306,nâtâyâhki,nât|âyâhki,OKIMASIS_TEXT,chart-template,187,____āyāhki
+HK0307,nâtâyâhkwâwi,nât|âyâhkwâwi,OKIMASIS_TEXT,template,188,______âyâhkwâwi
+HK0308,nâtâyêko,nât|âyêko,OKIMASIS_TEXT,chart-template,187,____āyēko
+HK0309,nâtâyêkwâwi,nât|âyêkwâwi,OKIMASIS_TEXT,template,188,______âyêkwâwi
+HK0310,nêhiyawmawimoscikêwin,nêhiyaw|mawimoscikêwin,OKIMASIS_TEXT,hyphen,332,w (NA): Cree person nēhiyaw-mawimoscikēwin (NI): Cree ceremon
+HK0311,nêhiyawpwât,nêhiyaw|pwât,OKIMASIS_TEXT,hyphen,64,āhk” to some nouns. nēhiyaw-pwāt a person from Piap
+HK0312,nêhiyawpwâtinâhk,nêhiyaw|pwâtinâhk,OKIMASIS_TEXT,hyphen,64,from Piapot reserve nēhiyaw-pwātināhk at/to/in Piapot res
+HK0313,nêhiyawêk,nêhiyawê|k,OKIMASIS_TEXT,affix,80,-k
+HK0314,nêhiyawêtân,nêhiyawê|tân,OKIMASIS_TEXT,chart-template,79,_____________tān
+HK0315,nîki,n|îki,MEETCREE1981,image,46,p.46: n|îki
+HK0316,nôhkom,n|ôhkom,MEETCREE1981,image,46,p.46: n|ôhkom
+HK0317,nôhtêsipwêhtêt,nôhtê|sipwêhtê|t,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0318,omaskisin,o|maskisin,MEETCREE1981,image,44,p.44: o|maskisin; p.51: o|maskisin
+HK0319,omaskisina,o|maskisin|a,MEETCREE1981,image,51,p.51: o|maskisin|a
+HK0320,omaskisiniwawa,o|maskisin|iwaw|a,SNOEK2014,none,0,
+HK0321,omaskisiniwâw,o|maskisin|iwâw,MEETCREE1981,image,44,p.44: o|maskisin|iwâw; p.51: o|maskisin|iwâw
+HK0322,omaskisiniwâwa,o|maskisin|iwâw|a,MEETCREE1981,image,51,p.51: o|maskisin|iwâw|a
+HK0323,omaskisiniyiw,o|maskisin|iyiw,MEETCREE1981,image,51,p.51: o|maskisin|iyiw
+HK0324,omaskisiniyiwa,o|maskisin|iyiw|a,MEETCREE1981,image,51,p.51: o|maskisin|iyiw|a
+HK0325,oskâtâskwa,oskâtâskw|a,HARRIGAN2017,hyphen,9,-a 3.POSS-dog.NA-3′ oskâtâskw-a carrot.NA-3′′ mow-ê
+HK0326,ospwâkanak,ospwâkan|ak,OKIMASIS_TEXT,affix,36,-ak
+HK0327,otastotin,ot|astotin,MEETCREE1981,image,44,p.44: ot|astotin
+HK0328,otêma,o|têm|a,HARRIGAN2017;MEETCREE1981,hyphen,9,).’ b. cân John.3SG o-têm-a 3.POSS-dog.NA-3′ os
+HK0329,otêmiwâw,o|têm|iwâw,MEETCREE1981,none,0,
+HK0330,otêmiwâwak,o|têm|iwâw|ak,MEETCREE1981,none,0,
+HK0331,otêmiyiwa,o|têm|iyiw|a,MEETCREE1981,image,51,p.51: o|têm|iyiw|a
+HK0332,oyâkana,oyâkan|a,OKIMASIS_TEXT,affix,36,-a
+HK0333,oyâkanis,oyâkan|is,OKIMASIS_TEXT,affix,38,-is
+HK0334,pahkwêsikana,pahkwêsikan|a,HARRIGAN2017,hyphen,9,VTA a. cân John.3SG pahkwêsikan-a bread.NA-3′ mow-ê-w
+HK0335,pakamahwaci,pakamahw|aci,OKIMASIS_TEXT,template,180,______aci
+HK0336,pakamahwaki,pakamahw|aki,OKIMASIS_TEXT,template,180,______aki
+HK0337,pakamahwakwâwi,pakamahw|akwâwi,OKIMASIS_TEXT,chart-template,180,______akwāwi
+HK0338,pakamahwatwâwi,pakamahw|atwâwi,OKIMASIS_TEXT,chart-template,180,______atwāwi
+HK0339,pakamahwâci,pakamahw|âci,OKIMASIS_TEXT,template,180,______âci
+HK0340,pakamahwâtwâwi,pakamahw|âtwâwi,OKIMASIS_TEXT,chart-template,180,______ātwāwi
+HK0341,pakamahwâyahko,pakamahw|âyahko,OKIMASIS_TEXT,template,180,______âyahko
+HK0342,pakamahwâyahkwâwi,pakamahw|âyahkwâwi,OKIMASIS_TEXT,chart-template,180,______āyahkwāwi
+HK0343,pakamahwâyici,pakamahw|âyici,OKIMASIS_TEXT,template,180,______âyici
+HK0344,pakamahwâyâhki,pakamahw|âyâhki,OKIMASIS_TEXT,template,180,______âyâhki
+HK0345,pakamahwâyâhkwâwi,pakamahw|âyâhkwâwi,OKIMASIS_TEXT,chart-template,180,______āyāhkwāwi
+HK0346,pakamahwâyêko,pakamahw|âyêko,OKIMASIS_TEXT,template,180,______âyêko
+HK0347,pakamahwâyêkwâwi,pakamahw|âyêkwâwi,OKIMASIS_TEXT,chart-template,180,______āyēkwāwi
+HK0348,paskwâwipîkiskwêwin,paskwâwi|pîkiskwêwin,HARRIGAN2017,hyphen,33,"ains = nêhiyawêwin, paskwâwi-pîkiskwêwin. University of Regi"
+HK0349,pihêsis,pihê|sis,OKIMASIS_TEXT,affix,39,-sis
+HK0350,piminawatâhkahk,piminawat|âhkahk,OKIMASIS_TEXT,chart-template,183,______āhkahk
+HK0351,piminawatâhkahkok,piminawat|âhkahkok,OKIMASIS_TEXT,template,184,______âhkahkok
+HK0352,piminawatâhkan,piminawat|âhkan,OKIMASIS_TEXT,chart-template,183,______āhkan
+HK0353,piminawatâhkanik,piminawat|âhkanik,OKIMASIS_TEXT,template,184,______âhkanik
+HK0354,piminawatâhkêk,piminawat|âhkêk,OKIMASIS_TEXT,chart-template,183,______āhkēk
+HK0355,piminawatâhkêkok,piminawat|âhkêkok,OKIMASIS_TEXT,template,184,______âhkêkok
+HK0356,pêitohtêw,pê|itohtêw,SCHMIRLER2020,hyphen,14,ey are combined in pê-itohtêw ‘s/he comes walking
+HK0357,pênôhtênipayân,pê|nôhtê|nipayân,HARRIGAN2017,hyphen,16,"h as ê-nôhtê-nôhtê- pê-nôhtê-nipayân, ‘I want to want to"
+HK0358,pêtamawihk,pêtamaw|ihk,OKIMASIS_TEXT,template,168,______ihk
+HK0359,pêtamawihkok,pêtamaw|ihkok,OKIMASIS_TEXT,template,169,_______ihkok
+HK0360,pêtamawik,pêtamaw|ik,OKIMASIS_TEXT,template,169,_______ik
+HK0361,pêtamawâhkahk,pêtamaw|âhkahk,OKIMASIS_TEXT,template,169,______âhkahk
+HK0362,pêtamawâhkahkok,pêtamaw|âhkahkok,OKIMASIS_TEXT,template,169,_______âhkahkok
+HK0363,pêtamawâhkan,pêtamaw|âhkan,OKIMASIS_TEXT,template,169,______âhkan
+HK0364,pêtamawâhkanik,pêtamaw|âhkanik,OKIMASIS_TEXT,template,169,_______âhkanik
+HK0365,pêtamawâhkêk,pêtamaw|âhkêk,OKIMASIS_TEXT,template,169,______âhkêk
+HK0366,pêtamawâhkêkok,pêtamaw|âhkêkok,OKIMASIS_TEXT,template,169,_______âhkêkok
+HK0367,pêtamawâtân,pêtamaw|âtân,OKIMASIS_TEXT,template,168,______âtân
+HK0368,pêtamawâtânik,pêtamaw|âtânik,OKIMASIS_TEXT,template,169,_______âtânik
+HK0369,sikâkos,sikâk|os,OKIMASIS_TEXT,affix,39,-os
+HK0370,sikâkwak,sikâk|wak,OKIMASIS_TEXT,affix,35,-wak
+HK0371,sîkahosotwâwi,sîkahoso|twâwi,OKIMASIS_TEXT,header-stem,255,“sîkahoso –
+HK0372,sîkahosoyici,sîkahoso|yici,OKIMASIS_TEXT,header-stem,255,“sîkahoso –
+HK0373,sîkahosoyâhki,sîkahoso|yâhki,OKIMASIS_TEXT,header-stem,255,“sîkahoso –
+HK0374,sîkahosoyêko,sîkahoso|yêko,OKIMASIS_TEXT,header-stem,255,“sîkahoso –
+HK0375,sîsîpa,sîsîp|a,MEETCREE1981,image,39,p.39: sîsîp|a
+HK0376,sîsîpak,sîsîp|ak,OKIMASIS_TEXT;MEETCREE1981,affix,36,-ak
+HK0377,sîsîpisis,sîsîp|isis,OKIMASIS_TEXT,affix,38,-isis
+HK0378,taapiw,ta|apiw,OKIMASIS_WORKBOOK,hyphen,99,home right now? 6. ta-apiw cī mēriy tipiskāyik
+HK0379,taatoskêt,ta|atoskêt,OKIMASIS_TEXT,hyphen,107,cī ana ē-kaskihtāt ta-atoskēt? Is s/he not able
+HK0380,taitohtêyâhk,ta|itohtêyâhk,OKIMASIS_WORKBOOK,hyphen,127,atāwēwikamikohk ta-itohtēyāhk. I’m going to invi
+HK0381,takimiwan,ta|kimiwan,OKIMASIS_TEXT,hyphen,118,ndicator: a. māskōc ta-kimiwan. Perhaps it will ra
+HK0382,takohtêci,takohtê|ci,OKIMASIS_TEXT,chart-template,84,_____ci
+HK0383,takohtêtwâwi,takohtê|twâwi,OKIMASIS_TEXT,chart-template,84,_____twāwi
+HK0384,takohtêyahko,takohtê|yahko,OKIMASIS_TEXT,chart-template,84,_____yahko
+HK0385,takohtêyani,takohtê|yani,OKIMASIS_TEXT,chart-template,84,_____yani
+HK0386,takohtêyici,takohtê|yici,OKIMASIS_TEXT,chart-template,84,_____yici
+HK0387,takohtêyâhki,takohtê|yâhki,OKIMASIS_TEXT,chart-template,84,_____yāhki
+HK0388,takohtêyâni,takohtê|yâni,OKIMASIS_TEXT,chart-template,84,_____yāni
+HK0389,takohtêyêko,takohtê|yêko,OKIMASIS_TEXT,chart-template,84,_____yēko
+HK0390,takîkakwêwîcihât,ta|kî|kakwê|wîcihât,OKIMASIS_TEXT,hyphen,57,kiyaw awiyak kākikē ta-kī-kakwē-wīcihāt wīc-āyisiyinīma. E
+HK0391,takîtakosihk,ta|kî|takosihk,OKIMASIS_TEXT;OKIMASIS_WORKBOOK,hyphen,129,"ik ōma anohc, wīpac ta-kī-takosihk. As it is Friday t"
+HK0392,takîwêw,ta|kîwêw,OKIMASIS_TEXT,hyphen,90,kika-kīwānāwāw 3s ta-kīwēw 3p ta-kīwēwak 3’s t
+HK0393,takîwêwak,ta|kîwêwak,OKIMASIS_TEXT,hyphen,90,wāw 3s ta-kīwēw 3p ta-kīwēwak 3’s ta-kīwēyiwa 3’p
+HK0394,takîwêyiwa,ta|kîwêyiwa,OKIMASIS_TEXT,hyphen,90,w 3p ta-kīwēwak 3’s ta-kīwēyiwa 3’p ta-kīwēyiwa Exa
+HK0395,takîâpacihtâw,ta|kî|âpacihtâw,OKIMASIS_TEXT,hyphen,102,ī kimasinahikan? d. ta-kī-āpacihtāw cī kimasinahikan? O
+HK0396,tamispon,ta|mispon,OKIMASIS_TEXT,hyphen,118,ill rain. b. māskōc ta-mispon. Perhaps it will s
+HK0397,tamiyoskamin,ta|miyoskamin,OKIMASIS_TEXT,hyphen,123,now. 2. ēkota ohci ta-miyoskamin. From there it wil
+HK0398,tamêtawêw,ta|mêtawêw,OKIMASIS_TEXT,hyphen,118,i-kīsikāyiki namōya ta-mētawēw awa wayawītimihk.
+HK0399,tamîcisowak,ta|mîcisowak,OKIMASIS_TEXT,hyphen,90,will speak Cree. 3. ta-mīcisowak āpihtā-kīsikāyiki.
+HK0400,tanipâwak,ta|nipâwak,OKIMASIS_WORKBOOK,hyphen,41,spimihk ici wiyawāw ta-nipāwak. They will sleep
+HK0401,tanitawipakâsimowak,ta|nitawi|pakâsimowak,OKIMASIS_TEXT,hyphen,118,snows. 4. awāsisak ta-nitawi-pakāsimowak wāpahki kisāstēyiki
+HK0402,tapimohtatâwak,ta|pimohtatâwak,OKIMASIS_WORKBOOK,hyphen,150,nika-pimohtatān 2. ta-pimohtatāwak 3. kikī-kīsihtān 4
+HK0403,tapêkiyokêwak,ta|pê|kiyokêwak,OKIMASIS_TEXT,hyphen,136,iywāsiniyiki māskōc ta-pē-kiyokēwak. Perhaps when it i
+HK0404,tapêtakosinwak,ta|pê|takosinwak,OKIMASIS_TEXT,hyphen,118,o-kīsikāyiki māskōc ta-pē-takosinwak. Perhaps they will
+HK0405,tapêwîcihiyan,ta|pê|wîcihiyan,OKIMASIS_TEXT,hyphen,103,. kika-kaskihtān cī ta-pē-wīcihiyan wāpahki? Will you
+HK0406,tatakohtêwak,ta|takohtêwak,OKIMASIS_WORKBOOK,hyphen,132,īpac ēkwa kisīmisak ta-takohtēwak. Your younger br
+HK0407,tatipiskam,ta|tipiskam,OKIMASIS_WORKBOOK,hyphen,75,i ayīki-pīsim cōniy ta-tipiskam. When the Frog M
+HK0408,taâpacihtâw,ta|âpacihtâw,OKIMASIS_TEXT,hyphen,102,e use your book? a. ta-āpacihtāw cī kimasinahikan? b
+HK0409,taâpacihtâyân,ta|âpacihtâyân,OKIMASIS_TEXT,hyphen,103,tawē nika-kaskihtān ta-āpacihtāyān kimōhkomān. I will
+HK0410,wâpahta,wâpaht|a,HARRIGAN2017,none,0,
+HK0411,wâpahtam,wâpaht|am,OKIMASIS_TEXT,chart-template,147,______am.
+HK0412,wâpahtamiyiwa,wâpaht|amiyiwa,OKIMASIS_TEXT,chart-template,147,______amiyiwa.
+HK0413,wâpahtamwak,wâpaht|amwak,OKIMASIS_TEXT,chart-template,147,______amwak.
+HK0414,wâpahtamâni,wâpaht|am|âni,HARRIGAN2017,hyphen,6,am able to) see’ b. wâpaht-am-âni see.VTI-THM-1SG.SBJ
+HK0415,wâpamaci,wâpam|aci,OKIMASIS_TEXT,template,166,______aci
+HK0416,wâpamaki,wâpam|aki,OKIMASIS_TEXT;HARRIGAN2017,template,166,______aki
+HK0417,wâpamihk,wâpam|ihk,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0418,wâpamik,wâpam|ik,HARRIGAN2017,hyphen,8,him/her 1s → 3s ni-wâpam-ik S/he sees me 2s → 3
+HK0419,wâpamikoyiwa,wâpam|iko|yiwa,HARRIGAN2017,hyphen,8,m/her (3′′)3′ → 3′′ wâpam-iko-yiwa S/he (3′′) sees him
+HK0420,wâpamikwak,wâpam|ik|wak,HARRIGAN2017,hyphen,8,him/her (3′)3p→ 3′ wâpam-ik-wak S/he (3′) sees them
+HK0421,wâpamâci,wâpam|âci,OKIMASIS_TEXT,template,166,______âci
+HK0422,wâpamâhkahkok,wâpam|âhkahkok,OKIMASIS_TEXT,template,159,_______âhkahkok
+HK0423,wâpamâhkanik,wâpam|âhkanik,OKIMASIS_TEXT,template,159,_______âhkanik
+HK0424,wâpamâhkêkok,wâpam|âhkêkok,OKIMASIS_TEXT,template,159,_______âhkêkok
+HK0425,wâpamâtwâwi,wâpam|âtwâwi,OKIMASIS_TEXT,template,166,______âtwâwi
+HK0426,wâpamâtân,wâpam|â|tân,HARRIGAN2017,hyphen,7,it (inanimate)!’ c. wâpam-â-tân see.VTI-THM-1PL.INC
+HK0427,wâpamâyahko,wâpam|âyahko,OKIMASIS_TEXT,template,166,______âyahko
+HK0428,wâpamâyici,wâpam|âyici,OKIMASIS_TEXT,template,166,______âyici
+HK0429,wâpamâyâhki,wâpam|âyâhki,OKIMASIS_TEXT,template,166,______âyâhki
+HK0430,wâpamâyêk,wâpam|â|yêk,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0431,wâpamâyêko,wâpam|âyêko,OKIMASIS_TEXT,template,166,______âyêko
+HK0432,wâpamêw,wâpam|êw,OKIMASIS_TEXT,chart-template,160,_______ēw.
+HK0433,wâpamêw,wâpam|ê|w,HARRIGAN2017,hyphen,8,e sees y’all 3s → 3 wâpam-ê-w S/he (3SG) sees him
+HK0434,wâpamêwak,wâpam|êwak,OKIMASIS_TEXT,chart-template,160,_______ēwak.
+HK0435,wâpamêwak,wâpam|ê|wak,HARRIGAN2017,hyphen,8,m/her (3SG) 3p → 3′ wâpam-ê-wak They see him/her (3
+HK0436,wâpamêyiwa,wâpam|ê|yiwa,HARRIGAN2017,hyphen,8,sees them 3′ → 3′′ wâpam-ê-yiwa S/he (3′) sees him/
+HK0437,wâpiskâw,wâpiskâ|w,HARRIGAN2017,hyphen,4,’ b. astotin hat.NI wâpiskâ-w be.white.VII-3SG ‘t
+HK0438,wâpitân,wâpi|tân,HARRIGAN2017,hyphen,6,Imperative Order a. wâpi-tân see.VA I-1PL.INCL.S
+HK0439,wâpiyâni,wâpi|yâni,HARRIGAN2017,hyphen,6,onditional Order a. wâpi-yâni see.VA I-1SG.SBJ ‘i
+HK0440,wâskahikaniwiyiniwâcimowina,wâskahikaniwiyiniw|âcimowina,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,hyphen,19,oe Douquette. 1987. wâskahikaniwiyiniw-âcimowina / Stories of the H
+HK0441,wâwi,wâw|i,HARRIGAN2017,hyphen,3,-a ‘bear (an.)’ and wâw-i ‘egg (inan.)’. Plai
+HK0442,wîmiyokîsikâw,wî|miyo|kîsikâw,OKIMASIS_TEXT,hyphen,121,cī? Was it sunny? wī-miyo-kīsikāw cī? Is it going to
+HK0443,wînitawipwâtisimowak,wî|nitawi|pwâtisimowak,OKIMASIS_WORKBOOK,hyphen,132,k Bobbi ēkwa Joseph wī-nitawi-pwātisimowak otākosiki. Y
+HK0444,âcinêhiyawêwin,âci|nêhiyawêwin,HARRIGAN2017,none,0,
+HK0445,âhâyîtaw,âh|âyîtaw,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,hyphen,17,"nakew, Alice. 2000. âh-âyîtaw isi ê-kî-kiskêyihta"
+HK0446,âmosis,âmo|sis,OKIMASIS_TEXT,affix,39,-sis
+HK0447,êkîkiskêyihtahkik,ê|kî|kiskêyihtahkik,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,hyphen,17,2000. âh-âyîtaw isi ê-kî-kiskêyihtahkik maskihkiy / They Kn
+HK0448,êkînôhtêwawâhwâpamitân,ê|kî|nôhtê|wa|wâh|wâpam|it|ân,HARRIGAN2017,hyphen,27,me?’ d. nâmoya NEG ê-kî-nôhtê-wa-wâh-wâpam-it-ân CNJ-PST-want-RDPLL-
+HK0449,êkînôhtêwawâhwâpamiyan,ê|kî|nôhtê|wa|wâh|wâpam|iyan,HARRIGAN2017,hyphen,27,ng with him/her’ c. ê-kî-nôhtê-wa-wâh-wâpam-iyan CNJ-PST-want-RDPLL-
+HK0450,êkîpêisikakîmôcihitân,ê|kî|pê|isi|ka|kîmôcihitân,HARRIGAN2017,hyphen,28,"ng sufﬁxes, namely: ê-kî-pê-isi-ka-kîmôcihitân ‘I had been coming"
+HK0451,êkîpêkiskinowâpahtihicik,ê|kî|pê|kiskinowâpahtihicik,HARRIGAN2017,hyphen,33,E. (1997). kwayask ê-kî-pê-kiskinowâpahtihicik/Their example showe
+HK0452,êkîpêkiskinowâpatihicik,ê|kî|pê|kiskinowâpatihicik,SCHMIRLER2020;ARPPE2019,hyphen,19,Emma. 1997. kwayask ê-kî-pê-kiskinowâpatihicik / Their Example Sho
+HK0453,êkîwîkakwêmiyôsîhtâcik,ê|kî|wî|kakwê|miy|ôsîhtâcik,HARRIGAN2017,hyphen,28,"verse + Person, and ê-kî-wî-kakwê-miy-ôsîhtâcik ‘they had intended"
+HK0454,êkîwîmîcisoyân,ê|kî|wî|mîcisoyân,HARRIGAN2017,hyphen,12,nstructions such as ê-kî-wî-mîcisoyân meaning ‘I was (in
+HK0455,êmâcît,ê|mâcît,HARRIGAN2017;ARPPE2019,hyphen,33,"âk, mâka mâcîw âhpô ê-mâcît? Paper presented at"
+HK0456,êmâhmisinâhnôcihikocik,ê|mâh|misi|nâh|nôcihikocik,HARRIGAN2017,hyphen,17,"e verbal stem as in ê-mâh-misi-nâh-nôcihikocik, ‘they repeatedly/h"
+HK0457,ênakacihtât,ê|nakacihtât,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,hyphen,18,. 2010. piko kîkway ê-nakacihtât: kêkêk otâcimowina
+HK0458,ênanâhnâkatohkêyân,ê|na|nâh|nâkatohkêyân,HARRIGAN2017,hyphen,29,"es. For example, in ê-na-nâh-nâkatohkêyân ‘I habitually/reall"
+HK0459,ênanâhnôcihikocik,ê|na|nâh|nôcihikocik,HARRIGAN2017,hyphen,17,"vy reduplication in ê-na-nâh-nôcihikocik, ‘they habitually o"
+HK0460,ênanôcihikocik,ê|na|nôcihikocik,HARRIGAN2017,hyphen,17,"ht reduplication in ê-na-nôcihikocik, ‘they are hunting"
+HK0461,ênâhnanôcihikocik,ê|nâh|na|nôcihikocik,HARRIGAN2017,hyphen,17,eduplication as in *ê-nâh-na-nôcihikocik or with heavy redup
+HK0462,ênâhnôcihikocik,ê|nâh|nôcihikocik,HARRIGAN2017,hyphen,17,"redupli- cation in ê-nâh-nôcihikocik, ‘they hunt habitua"
+HK0463,ênêhiyawastêki,ê|nêhiyawastêki,HARRIGAN2017,hyphen,33,: kêkêk otâcimowina ê-nêhiyawastêki. In H. C. Wolfart F
+HK0464,êtipiskâk,ê|tipiskâk,HARRIGAN2017;ARPPE2019,hyphen,33,"(2015). oswêw êkwa ê-tipiskâk, mâka mâcîw âhpô ê-"
+HK0465,êwâpahtamân,ê|wâpaht|am|ân,HARRIGAN2017,hyphen,6,am able to) see’ b. ê-wâpaht-am-ân CNJ-see.VTI-THM-1SG
+HK0466,êwâpamak,ê|wâpam|ak,HARRIGAN2017,hyphen,6,it (inanimate)’ c. ê-wâpam-ak CNJ-see.VTA-1SG.SBJ
+HK0467,êwâpamât,ê|wâpamât,HARRIGAN2017,hyphen,22,"are standard, e.g. ê-wâpamât vs. êwâpamât), and"
+HK0468,êwâpiyân,ê|wâpi|yân,HARRIGAN2017,hyphen,6,) Conjunct Order a. ê-wâpi-yân CNJ-see.VA I-1SG.SB
+HK0469,êwînitawinîmihitoyân,ê|wî|nitawi|nîmihitoyân,ARPPE2019,hyphen,4,unct suffix. (1) ê-wî-nitawi-nîmihitoyân PV/e+PV/nitawi+nîm
+HK0470,kêkwâniniw,kêkwân|iniw,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0471,tawâpahtam,ta|wâpaht|am,OXFORD2019,tsv,0,printed hyphen in Oxford chapter
+HK0472,akwanahikan,akwanah|ikan,DACANAY2024,hyphen,85,hikan d. kihtimikan akwanah-ikan kihtim-ikan [cover(
+HK0473,amiskwak,amiskw|ak,DACANAY2024,hyphen,144,s) beaver(ɴᴀ)-ᴅɪᴍ - amiskw-ak > amiskwak (not *am
+HK0474,amiskwis,amiskw|is,DACANAY2024,hyphen,144,a-initial suffix - amiskw-is > amiskos (not *ami
+HK0475,apipan,api|pan,DACANAY2024,hyphen,72,n têtâwitak môčitak api-pan têtâwitak môčitak s
+HK0476,asinîskâwinîhithawîwin,asinîskâwi|nîhithawîwin,DACANAY2024,hyphen,178,"’ and ‘Rocky Cree’ (asinîskâwi-nîhithawîwin) are two further, p"
+HK0477,athapiyis,athapiy|is,DACANAY2024,hyphen,144,es reducing to Vː - athapiy-is > athapîs (not *ath
+HK0478,atihkwak,atihkw|ak,DACANAY2024,hyphen,121,n atihkwak mâcî-tan atihkw-ak hunt(ᴠᴀɪ)-12ᴘʟ.ɪᴍᴘ.
+HK0479,atiitohtîw,ati|itohtîw,DACANAY2024,hyphen,113,a. nohtî-mîcisow b. ati-itohtîw nohtî-mîciso-w ati-
+HK0480,atimwak,atimw|ak,DACANAY2024,hyphen,64,mwak miskitiwak ôko atimw-ak miskiti-wak ᴅᴇᴍ.ᴘʀᴏ
+HK0481,atitâhtihtipîpathiw,ati|tâh|tihtipîpathiw,DACANAY2024,hyphen,76,"cihcipiscikwân awa, ati-tâh-tihtipîpathiw î-kâh-kakwîcimât âp"
+HK0482,atiâyitwahîw,ati|ây|itwah|îw,DACANAY2024,hyphen,65,.sɢ âpakosîs-∅ ikwa ati-ây-itwah-îw mouse(ɴᴀ)-ᴘʀᴏx and
+HK0483,atiâyitwahîw,ati|ây|itwahîw,DACANAY2024,hyphen,65,awa âpakosîs. ikwa ati-ây-itwahîw otôtîma âpakosîs-∅
+HK0484,awênaipan,awêna|ipan,DACANAY2024,hyphen,72,nipan otohôsima čân awêna-ipan ot-ohôs-im-a čân wh
+HK0485,ayamihâniwin,ayamihâ|niwin,DACANAY2024,hyphen,119,ihâniwin ayamihâ-w [ayamihâ-niwin]-∅ pray(ᴠᴀɪ)-3sɢ.ɪɴ
+HK0486,ayitik,ay|itik,DACANAY2024,hyphen,70,ayitik iskwîw-itik ay-itik woman(ɴᴀ)-ᴠᴏᴄ.ᴘʟ li
+HK0487,ayâpihtaw,ay|âpihtaw,DACANAY2024,hyphen,97,en’ c. âpihtaw > d. ay-âpihtaw niska ‘half’ ‘hybri
+HK0488,ayâsay,ay|âsay,DACANAY2024,hyphen,97,: 149) a. âsay > b. ay-âsay ‘already’ ‘all of t
+HK0489,ayîskohtîtokînak,ayîskohtî|tokînak,DACANAY2024,hyphen,193,ik ayîskohtîtokînak ayîskohtî-tokînak tire.from.walking(ᴠ
+HK0490,câhcikâstîpitamoihkan,câh|cikâstîpitamo|ihkan,DACANAY2024,hyphen,108,ok(ᴠᴀɪ)-2sɢ.ɪᴍᴘ.ᴅᴇʟ câh-cikâstîpitamo-ihkan ʀᴅᴘʟs-take.photogra
+HK0491,câhcikâstîpitamôhkan,câh|cikâstîpitamôhkan,DACANAY2024,hyphen,108,itawi-wâpahtamohkan câh-cikâstîpitamôhkan. costân kîtahtawîth
+HK0492,cânipan,cân|ipan,DACANAY2024,hyphen,71,an’ (PK) d. cânipan cân-ipan John-ᴀʙsᴛ ‘the late
+HK0493,cîkahikan,cîkah|ikan,DACANAY2024,hyphen,85,ikan b. âpacihcikan cîkah-ikan âpaciht-ikan [chop(
+HK0494,cîmaninân,cîman|inân,DACANAY2024,hyphen,138,"orm nicîmaninân (ni-cîman-inân), however, the form"
+HK0495,deemphasis,de|emphasis,DACANAY2024,hyphen,132,"wever, owing to its de-emphasis of the subject, Uns"
+HK0496,eemeetchisot,ee|meetchisot,DACANAY2024,hyphen,163,"| î ] (->) {ee}, - ee-meetchisot > î-mîcisot c (->)"
+HK0497,eemeetsisot,ee|meetsisot,DACANAY2024,hyphen,163,"sot c (->) {ts},, - ee-meetsisot > î-mîcisot Althoug"
+HK0498,iskonikanihk,iskonikan|ihk,DACANAY2024,hyphen,133,î-sipwîhtahikawiyân iskonikan-ihk ohci ᴄɴᴊ-ᴘsᴛ-take.a
+HK0499,iskwîwisis,iskwîw|is|is,DACANAY2024,hyphen,83,b. iskwîsis iskwîw-is-is woman(ɴᴀ)-ᴅɪᴍ-ᴅɪᴍ ‘
+HK0500,iskwîwitik,iskwîw|itik,DACANAY2024,hyphen,70,íck iskwîtik ayitik iskwîw-itik ay-itik woman(ɴᴀ)-ᴠ
+HK0501,ithinitocîmâna,ithinito|cîmâna,DACANAY2024,hyphen,93,a. ayahâwa isa ôho ithinito-cîmâna ayahâwa isa ôho ith
+HK0502,ithiniwak,ithiniw|ak,DACANAY2024,none,0,
+HK0503,ithiniwihk,ithiniw|ihk,DACANAY2024,hyphen,67,thinîhk ni-wîpin-în ithiniw-ihk 1sɢ.ɪɴᴅ-throw(ᴠᴛɪ)-
+HK0504,ithiniwinâhk,ithiniw|inâhk,DACANAY2024,hyphen,68,(PK) c. ithinînâhk ithiniw-inâhk person(ɴᴀ)-ᴅsᴛʀ ‘a
+HK0505,itohtîihkahk,itohtî|ihkahk,DACANAY2024,hyphen,107,tîhkahk itohtî-itân itohtî-ihkahk flee(ᴠᴀɪ)-12ᴘʟ.ɪᴍᴘ.
+HK0506,itohtîihkan,itohtî|ihkan,DACANAY2024,hyphen,106,itohtîhkan itohtî-∅ itohtî-ihkan flee(ᴠᴀɪ)-2sɢ.ɪᴍᴘ.ɪ
+HK0507,itohtîihkîk,itohtî|ihkîk,DACANAY2024,hyphen,106,itohtîhkîk itohtî-k itohtî-ihkîk flee(ᴠᴀɪ)-2ᴘʟ.ɪᴍᴘ.ɪ
+HK0508,itohtîitân,itohtî|itân,DACANAY2024,hyphen,107,tîtân > itohtîhkahk itohtî-itân itohtî-ihkahk flee(
+HK0509,itîthimiwânî,itîthim|iwânî,DACANAY2024,hyphen,190,itîthimiwânî tân(a) itîthim-iwânî ᴘʀᴏɴ.ɪɴᴛᴇʀʀ.ᴀɴɪᴍ.sɢ
+HK0510,kaatoskît,ka|atoskît,DACANAY2024,hyphen,152,toskîw+V+AI+Cnj+3Sg:ka-atoskît ta- Infinitive PV/t
+HK0511,kaatoskîw,ka|atoskîw,DACANAY2024,hyphen,151,toskîw+V+AI+Ind+3Sg:ka-atoskîw 70 As mentioned in
+HK0512,kakaskihtân,ka|kaskihtân,DACANAY2024,hyphen,109,ies: 183) matwân cî ka-kaskihtân matwân cî (ki)-ka-k
+HK0513,kakwîcimik,kakwîcim|ik,DACANAY2024,hyphen,193,ik kita-itohtîwâkwî kakwîcim-ik kita-itohtî-wâkwî a
+HK0514,kakîitohtân,ka|kî|itohtân,DACANAY2024,hyphen,58,kika-kî-itohtân b. ka-kî-itohtân [ˌkɪkəˈgiːtohˌtaːn]
+HK0515,kakîmasinaham,ka|kî|masinaham,DACANAY2024,hyphen,2,n ikwa mîna kwayask ka-kî-masinaham nîhithaw-itwîwina.
+HK0516,kakîpapamihitinâwâw,ka|kî|pa|pamihitinâwâw,DACANAY2024,hyphen,110,’ (SM) b. mwâc kapî ka-kî-pa-pamihitinâwâw mwâc kapî (ki)-ka_k
+HK0517,kapîsiwin,kapîsi|win,DACANAY2024,hyphen,85,apîsiwin d. mikîwin kapîsi-win mikî-win [reside(ᴠᴀ
+HK0518,kaskihtâwin,kaskihtâ|win,DACANAY2024,hyphen,85,htâwin pimâtisi-win kaskihtâ-win [live(ᴠᴀɪ)-ɴᴏᴍ](ɴɪ)
+HK0519,kaskitîwikiyâskos,kaskitîwi|kiyâskos,DACANAY2024,hyphen,116,thikwaskwanithik c. kaskitîwi-kiyâskos î-ati-kaskitîwi-thi
+HK0520,kaskitîwikiyâskwis,kaskitîwi|kiyâskw|is,DACANAY2024,hyphen,116,i-thikwaskwa-nithik kaskitîwi-kiyâskw-is ᴄɴᴊ-start-black-be.
+HK0521,kawanâhtâwiht,ka|wanâhtâwiht,DACANAY2024,hyphen,191,241) a. mâka kîspin ka-wanâhtâwiht otihtâwiniwâw nawac
+HK0522,kawanâhtâwiht,ka|wanâhtâ|wiht,DACANAY2024,hyphen,191,ihi mâka kîspin (ki)ka-wanâhtâ-wiht o-t-ihtâwin-iwâw bu
+HK0523,kawâhwanisininaw,ka|wâh|wanisininaw,DACANAY2024,hyphen,190,"39) wâh-itohtîyâni, ka-wâh-wanisininaw wâh-itohtî-yâni kik"
+HK0524,kawîhthahk,ka|wîhthahk,DACANAY2024,hyphen,40,+Err/Orth @PRED-TA [ka-wîhthahk] nânitaw nânitaw _+
+HK0525,kicihciy,ki|cihciy,DACANAY2024,hyphen,79,oskotâkay ni-kâwiy ki-cihciy o-skotâkay 1sɢ.ᴘᴏss
+HK0526,kihcimithomîcisowin,kihci|mitho|mîcisowin,DACANAY2024,hyphen,87,122) a. kihci-mitho-mîcisowin b. kihci-thôski-tîh
+HK0527,kihcimitâtahtomitanaw,kihci|mitâtahtomitanaw,DACANAY2024,hyphen,188,234) a. piyakwâw kihci-mitâtahtomitanaw piyak-wâw kihci-mit
+HK0528,kihcimitâtahtomitanaw,kihci|mitâtahto|mitanaw,DACANAY2024,hyphen,188,tomitanaw piyak-wâw kihci-mitâtahto-mitanaw one-ᴏʀᴅ great-ten-t
+HK0529,kihcithôskitîhtapiwinihk,kihci|thôski|tîhtapiwinihk,DACANAY2024,hyphen,87,-mitho-mîcisowin b. kihci-thôski-tîhtapiwinihk kihci-mitho-mîcisow
+HK0530,kihcithôskitîhtapiwinihk,kihci|thôski|tîhtapiwin|ihk,DACANAY2024,hyphen,87,hci-mitho-mîcisowin kihci-thôski-tîhtapiwin-ihk great(ᴘɴ)-good(ᴘɴ)-
+HK0531,kihtimikan,kihtim|ikan,DACANAY2024,hyphen,85,imikan akwanah-ikan kihtim-ikan [cover(ᴠᴛɪ)-ɴᴏᴍ](ɴɪ
+HK0532,kika,ki|ka,DACANAY2024,hyphen,105,ispî takosin-iyahki ki-ka-kotaw-ân when arriv
+HK0533,kikaitohtân,kika|itohtân,DACANAY2024,hyphen,180,"ampy Cree, as would kika-itohtân be grammatical in P"
+HK0534,kikakotawân,kika|kotawân,DACANAY2024,hyphen,105,ispî takosiniyahki kika-kotawân. ispî takosin-iyahk
+HK0535,kikakotawân,ki|ka|kotaw|ân,DACANAY2024,hyphen,105,ispî takosin-iyahki ki-ka-kotaw-ân when arrive(ᴠᴀɪ)-12
+HK0536,kikakîitohtân,kika|kî|itohtân,DACANAY2024,hyphen,58,een the two: 41) a. kika-kî-itohtân b. ka-kî-itohtân [ˌ
+HK0537,kikakîmiskîn,kika|kî|miskîn,DACANAY2024,hyphen,2,nîhithaw-itwîwina. kika-kî-miskîn ôma nîhithawi-mamah
+HK0538,kikakîsâkihisohtay,kika|kî|sâkihisohtay,DACANAY2024,hyphen,192,or example: 242) a. kika-kî-sâkihisohtay kâ-isi-sâkihitân ki
+HK0539,kikawâhwanisininaw,kika|wâh|wanisin|inaw,DACANAY2024,hyphen,190,naw wâh-itohtî-yâni kika-wâh-wanisin-inaw ᴅᴜʙ-go(ᴠᴀɪ)-1sɢ.sᴜʙ
+HK0540,kimaskisina,ki|maskisina,DACANAY2024,hyphen,181,sina S: sôp nêsta oški-maskisina ‘Soap and new shoes
+HK0541,kimosôminâhk,ki|mosôm|inâhk,DACANAY2024,hyphen,68,8 b. kimosôminâ(hk) ki-mosôm-inâhk 2sɢ.ᴘᴏss-grandfathe
+HK0542,kimosômipaninawak,ki|mosôm|ipan|inaw|ak,DACANAY2024,hyphen,89,r kimosômipaninawak ki-mosôm-ipan-inaw-ak 12ᴘʟ.ᴘᴏss-grandfath
+HK0543,kimosômpwâtinâhk,kimosôm|pwâtinâhk,DACANAY2024,hyphen,68,in toponyms: 83) a. kimosôm-pwâtinâhk ki-mosôm-pwât-inâhk
+HK0544,kimosômpwâtinâhk,ki|mosôm|pwât|inâhk,DACANAY2024,hyphen,68,. kimosôm-pwâtinâhk ki-mosôm-pwât-inâhk 2sɢ.ᴘᴏss-grandfathe
+HK0545,kinakatitin,ki|nakat|itin,DACANAY2024,hyphen,151,Oxford 2023b) but - ki-nakat-itin > kinakatitin (not
+HK0546,kiskîthihtam,kiskîthiht|am,DACANAY2024,hyphen,28,sa iyako wiya sîmâk kiskîthiht-am î-nipahtâkî-yit ᴘʀᴏ
+HK0547,kisîaya,kisî|aya,DACANAY2024,hyphen,87,itionality: 125) a. kisî-aya b. mistiko-nâpîw ki
+HK0548,kisîmanitow,kisî|manitow,DACANAY2024,hyphen,15,and is italicised: kisî-manitow ohtawîmîw anihi kâ-
+HK0549,kitaaspihikwak,kita|aspih|ikwak,DACANAY2024,hyphen,191,3ᴘʟ.ᴘᴏss nawac ikwa kita-aspih-ikwak anihi more and Fᴜᴛ-
+HK0550,kitaitohtîwâkwê,kita|itohtîwâkwê,DACANAY2024,hyphen,193,mpy Cree kakwêcimik kita-itohtîwâkwê 175
+HK0551,kitaitohtîwâkwî,kita|itohtîwâkwî,DACANAY2024,hyphen,193,taywákwè kakwîcimik kita-itohtîwâkwî kakwîcim-ik kita-it
+HK0552,kitaitohtîwâkwî,kita|itohtî|wâkwî,DACANAY2024,hyphen,193,tîwâkwî kakwîcim-ik kita-itohtî-wâkwî ask(ᴠᴛᴀ)-2sɢ>3ᴘʟ.ɪᴍ
+HK0553,kitakitimâkan,kita|kitimâkan,DACANAY2024,hyphen,110,For instance: 185) kita-kitimâkan askiy kita-kitimâka
+HK0554,kitakôkîthiwa,kita|kôkîthiwa,DACANAY2024,hyphen,48,si-kinîpikwa athisk kita-kôkîthiwa CMO: numwach wehtum
+HK0555,kitamithopathihikoyîk,kita|mithopathihikoyîk,DACANAY2024,hyphen,69,"tik, nipakosîthimon kita-mithopathihikoyîk kahkithaw ni-wâhkôm"
+HK0556,kitamithopathihikoyîk,kita|mithopathih|iko|yîk,DACANAY2024,hyphen,69,ᴅ-hope(ᴠᴀɪ)-1sɢ.ɪɴᴅ kita-mithopathih-iko-yîk Fᴜᴛ-cause.to.fare.w
+HK0557,kiwâpamitin,ki|wâpam|itin,DACANAY2024,hyphen,124,held b. kiwâpamitin ki-wâpam-itin 1sɢ>2sɢ.ɪɴᴅ-see(ᴠᴛᴀ
+HK0558,kiyâskwak,kiyâskw|ak,DACANAY2024,hyphen,103,n ita î-mihcîti-cik kiyâskw-ak 1sɢ.ɪɴᴅ-know(ᴠᴛɪ)-1
+HK0559,kiônîkânîwimiwâwak,ki|ônîkânîw|im|iwâw|ak,DACANAY2024,hyphen,78,b. kônîkânîmiwâwak ki-ônîkânîw-im-iwâw-ak 2ᴘʟ.ᴘᴏss-leader(ɴᴀ)
+HK0560,kostam,kost|am,DACANAY2024,hyphen,117,tam nisiwanâcihtâ-w kost-am spoil(ᴠᴛɪ)-3sɢ.ɪɴᴅ
+HK0561,kostîw,kost|îw,DACANAY2024,hyphen,117,stîw nisiwanâcih-îw kost-îw destroy(ᴠᴛᴀ)-3sɢ>3`
+HK0562,kotawânihk,kotawân|ihk,DACANAY2024,hyphen,76,(ᴠᴀɪ)-3sɢ.ᴄɴᴊ ikota kotawân-ihk. there fireplace(ɴᴀ
+HK0563,kotawânâpiskwihk,kotawânâpiskw|ihk,DACANAY2024,hyphen,145,âpisk(w) (‘oven’) - kotawânâpiskw-ihk > kotawânâpiskohk (
+HK0564,kâanahâwâkwê,kâ|anahâwâkwê,DACANAY2024,hyphen,194,a nikiskênihtên ita kâ-anahâwâkwê 249) Keespin sákehé
+HK0565,kâathahâwâkwî,kâ|athahâwâkwî,DACANAY2024,hyphen,194,nikiskîthihtîn ita kâ-athahâwâkwî nama nikiskîthihtîn
+HK0566,kâatoskîyin,kâ|atoskîyin,DACANAY2024,hyphen,61,g vowel: 58) tânitî kâ-atoskîyin? [ˈtaːntiː kaːˈtosk
+HK0567,kâcîhkathât,kâ|cîhkath|ât,DACANAY2024,hyphen,115,nîso asinîs-a îtokî kâ-cîhkath-ât two stone(ɴᴀ)-ᴏʙᴠ ᴅ
+HK0568,kâhkiswâk,kâh|kiswâk,DACANAY2024,hyphen,114,al Discontinuity a. kâh-kiswâk îsa î-câh-cîstahikî
+HK0569,kâhkisîtisahikîwak,kâh|kisîtisahikîwak,DACANAY2024,hyphen,115,) Distributivity a. kâh-kisîtisahikîwak pâham kâh-kisîtisah
+HK0570,kâhkisîtisahikîwak,kâh|kisîtisahikî|wak,DACANAY2024,hyphen,115,sîtisahikîwak pâham kâh-kisîtisahikî-wak pâham ʀᴅᴘʟs-travel.
+HK0571,kâhkâkiwak,kâhkâkiw|ak,DACANAY2024,hyphen,103,hcîticik pithîsîsak kâhkâkiw-ak aniki kâ-mâwaci-mih
+HK0572,kâisisâkihitân,kâ|isi|sâkihitân,DACANAY2024,hyphen,192,ika-kî-sâkihisohtay kâ-isi-sâkihitân ki-ka_kî-sâkihiso-h
+HK0573,kâisisâkihitân,kâ|isi|sâkih|itân,DACANAY2024,hyphen,192,ka_kî-sâkihiso-htay kâ-isi-sâkih-itân 2sɢ.ɪɴᴅ-can-love.se
+HK0574,kâkakwâtakikwîtawîthimat,kâ|kakwâtaki|kwîtawîthimat,DACANAY2024,hyphen,107,’ (SM) b. ispî mâna kâ-kakwâtaki-kwîtawîthimat awiyak sâkihiso naw
+HK0575,kâkakwâtakikwîtawîthimat,kâ|kakwâtaki|kwîtawîthim|at,DACANAY2024,hyphen,107,wac sôhki ispî mâna kâ-kakwâtaki-kwîtawîthim-at awiyak when usually
+HK0576,kâkanawîthihtamwat,kâ|kanawîthiht|amwat,DACANAY2024,hyphen,189,-ᴘʟ ᴅᴇᴍ-ᴍᴇᴅ-ᴀɴɪᴍ-ᴘʟ kâ-kanawîthiht-amwat anihi ayhâwak ᴄɴᴊ-l
+HK0577,kâkîisiwanâhikoyân,kâ|kî|isi|wanâhikoyân,DACANAY2024,hyphen,131,3`objects. 226) a. kâ-kî-isi-wanâhikoyân nikiskinwahamâkowin
+HK0578,kâkîisiwanâhikoyân,kâ|kî|isi|wanâh|ikoyân,DACANAY2024,hyphen,131,nikiskinwahamâkowin kâ-kî-isi-wanâh-ikoyân ni-kiskinwahamâkowi
+HK0579,kâkîpîisinîhithawipimâtisiyân,kâ|kî|pî|isi|nîhithawi|pimâtisiyân,DACANAY2024,hyphen,195,>Stem>Person/Number kâ-kî-pî-isi-nîhithawi-pimâtisiyân kâ-kî-pî-isi-nîhith
+HK0580,kâkîpîisinîhithawipimâtisiyân,kâ|kî|pî|isi|nîhithawi|pimâtisi|yân,DACANAY2024,hyphen,195,hithawi-pimâtisiyân kâ-kî-pî-isi-nîhithawi-pimâtisi-yân ᴄɴᴊ-ᴘsᴛ-come-thus-C
+HK0581,kâkîsipwîhtahikawiyân,kâ|kî|sipwîhtahikawiyân,DACANAY2024,hyphen,133,227) a. kâ-kî-sipwîhtahikawiyân iskonikanihk ohci k
+HK0582,kâkîwâskânapicik,kâ|kî|wâskânapicik,DACANAY2024,hyphen,94,b. kâ-kî-wâskânapicik mâna ayahâwak ithin
+HK0583,kâkîwâskânapicik,kâ|kî|wâskânapi|cik,DACANAY2024,hyphen,94,iwak kâ-wîkihitocik kâ-kî-wâskânapi-cik mâna ayahâwak ᴄɴᴊ-ᴘ
+HK0584,kâmâmiskôcikâtîki,kâ|mâmiskôcikâtîki,DACANAY2024,hyphen,2,ect of Plains Cree. kâ-mâmiskôcikâtîki ôma masinahikanihk
+HK0585,kâmâwacimihcîticik,kâ|mâwaci|mihcîticik,DACANAY2024,hyphen,103,se kâhkâkiwak aniki kâ-mâwaci-mihcîticik pithîsîsak kâhkâkiw
+HK0586,kâmâwacimihcîticik,kâ|mâwaci|mihcîti|cik,DACANAY2024,hyphen,103,k kâhkâkiw-ak aniki kâ-mâwaci-mihcîti-cik pithîsîs-ak raven(ɴ
+HK0587,kânisitohtahk,kâ|nisitohtahk,DACANAY2024,hyphen,2,aw-âpacihcikanihkân kâ-nisitohtahk nîhithawîwin ikwa m
+HK0588,kânitawîthihtaman,kâ|nitawîthihtaman,DACANAY2024,hyphen,29,"kîtha mâka, kîkwây kâ-nitawîthihtaman? namwâc apisîs poko"
+HK0589,kânitawîthihtaman,kâ|nitawîthiht|aman,DACANAY2024,hyphen,29,(ɴᴀ) 2sɢ but kîkwây kâ-nitawîthiht-aman what ᴄɴᴊ-want(ᴠᴛɪ)-
+HK0590,kânîhithawinâkosit,kâ|nîhithawinâkosit,DACANAY2024,hyphen,105,e: 172) pîthisk ana kâ-nîhithawinâkosit ayamihikimâw kâ-tîp
+HK0591,kâosihtâthân,kâ|osihtâthân,DACANAY2024,hyphen,81,ahâw pikwîta kîkway kâ-osihtâthân o-t-ahcahkw-im-a ni
+HK0592,kâosihtâthân,kâ|osihtâ|thân,DACANAY2024,hyphen,82,pikwîta kîkway kâ-osihtâ-thân36 everywhere ᴘʀᴏɴ.ɪ
+HK0593,kâosihtâyân,kâ|osihtâyân,DACANAY2024,hyphen,82,form here would be kâ-osihtâyân 64
+HK0594,kâotiniht,kâ|otiniht,DACANAY2024,hyphen,77,(PK) b. sôniyâw isa kâ-otiniht sôniyâw isa kâ-otin
+HK0595,kâotiniht,kâ|otin|iht,DACANAY2024,hyphen,77,otiniht sôniyâw isa kâ-otin-iht money(ɴᴀ) reportedl
+HK0596,kâpâhpahkikawanithik,kâ|pâh|pahkikawanithik,DACANAY2024,hyphen,114,moccasins.’ (SM) b. kâ-pâh-pahkikawanithik pimiy kâ-pâh-pahkik
+HK0597,kâpâhpahkikawanithik,kâ|pâh|pahkikawan|ithik,DACANAY2024,hyphen,114,hkikawanithik pimiy kâ-pâh-pahkikawan-ithik pimiy ᴄɴᴊ-ʀᴅᴘʟs-dri
+HK0598,kâpîisikiskisiyân,kâ|pî|isi|kiskisiyân,DACANAY2024,hyphen,113,ikî-ati-mâci-ayânân kâ-pî-isi-kiskisiyân ni-kî-ati-mâci-ayâ-
+HK0599,kâpîisikiskisiyân,kâ|pî|isi|kiskisi|yân,DACANAY2024,hyphen,113,kî-ati-mâci-ayâ-nân kâ-pî-isi-kiskisi-yân 1ᴘʟ.ɪɴᴅ-ᴘsᴛ-start–s
+HK0600,kâpôsiyân,kâ|pôsiyân,DACANAY2024,hyphen,67,ital’ (SM) 79) kâwi kâ-pôsiyân nitotâpânâskohk kâw
+HK0601,kâpôsiyân,kâ|pôsi|yân,DACANAY2024,hyphen,67,itotâpânâskohk kâwi kâ-pôsi-yân ni-otâpânâskw-ihk b
+HK0602,kâsakîcipathit,kâ|sakîcipathit,DACANAY2024,hyphen,70,â aspin kîtahtawîth kâ-sakîcipathit tâpwî n-ôhtâ aspin
+HK0603,kâsâkihikot,kâ|sâkihikot,DACANAY2024,hyphen,15,tow ohtawîmîw anihi kâ-sâkihikot After this comes a
+HK0604,kâsâkihikot,kâ|sâkih|ikot,DACANAY2024,hyphen,15,ɴᴅ ᴅᴇᴍ.ᴍᴇᴅ.ᴀɴɪᴍ.ᴏʙᴠ kâ-sâkih-ikot ᴄɴᴊ-love(ᴠᴛᴀ)- 3`>3
+HK0605,kâtîpwâtiht,kâ|tîpwâtiht,DACANAY2024,hyphen,105,âkosit ayamihikimâw kâ-tîpwâtiht ta-sâh-sihkimâwasot
+HK0606,kâtîpwâtiht,kâ|tîpwât|iht,DACANAY2024,hyphen,105,ᴠᴀɪ)-3sɢ.ᴄɴᴊ priest kâ-tîpwât-iht ta-sâh-sihkimâwaso-
+HK0607,kâwâhkomâyâhkwâ,kâ|wâhkom|âyâhkwâ,DACANAY2024,hyphen,129,5) kâ-wâhkomâyâhkwâ kâ-wâhkom-âyâhkwâ(w) ᴄɴᴊ-relate(ᴠᴛᴀ)-
+HK0608,kâwâhkomâyâhkwâ,kâ|wâhkomâyâhkwâ,DACANAY2024,hyphen,129,occasionally): 225) kâ-wâhkomâyâhkwâ kâ-wâhkom-âyâhkwâ(w
+HK0609,kâwâpahtamân,kâ|wâpahtamân,DACANAY2024,hyphen,58,can go’ (PK) 42) a. kâ-wâpahtamân b. â-wâpahtamân [ˌk
+HK0610,kâwîispathik,kâ|wî|ispathik,DACANAY2024,hyphen,112,onnect’ (PK) b. ôma kâ-wî-ispathik ôma kâ-wî-ispathi-k
+HK0611,kâwîkihitocik,kâ|wîkihitocik,DACANAY2024,hyphen,94,ayahâwak ithiniwak kâ-wîkihitocik kâ-kî-wâskânapi-cik
+HK0612,kâwîkihitocik,kâ|wîkihito|cik,DACANAY2024,hyphen,94,.ᴀɴɪᴍ.ᴘʟ ithiniw-ak kâ-wîkihito-cik person(ɴᴀ)-ᴘʟ ᴄɴᴊ-b
+HK0613,kâwîmîciyâ,kâ|wî|mîciyâ,DACANAY2024,hyphen,111,na eat me.’ (SM) b. kâ-wî-mîciyâ kîkwan kâ-wî-mîci-y
+HK0614,kâwîmîciyâ,kâ|wî|mîci|yâ,DACANAY2024,hyphen,111,kâ-wî-mîciyâ kîkwan kâ-wî-mîci-yâ(hk) kîkwan ᴄɴᴊ-ᴘʀsᴘ
+HK0615,kâwîâcimowân,kâ|wî|âcimowân,DACANAY2024,hyphen,94,136) a. akwa ayihîw kâ-wî-âcimowân tânisîsa... akwa ay
+HK0616,kâwîâcimowân,kâ|wî|âcimo|wân,DACANAY2024,hyphen,94,sîsa... akwa ayihîw kâ-wî-âcimo-wân tânisi isa and what
+HK0617,kââcimat,kâ|âcimat,DACANAY2024,hyphen,92,) a. kîko misîl awa kâ-âcimat? kîko misîl awa kâ-
+HK0618,kââcimat,kâ|âcim|at,DACANAY2024,hyphen,92,mat? kîko misîl awa kâ-âcim-at ɪɴᴛᴇʀʀ Michel ᴅᴇᴍ.ᴘ
+HK0619,kââcimostawikowâ,kâ|âcimostaw|ikowâ,DACANAY2024,hyphen,104,t ôma akwâni misiwî kâ-âcimostaw-ikowâ(hk) mâna five thous
+HK0620,kââcimostâkowâ,kâ|âcimostâkowâ,DACANAY2024,hyphen,104,of reference. 171) kâ-âcimostâkowâ mâna five thousand
+HK0621,kâôhmâtowin,kâ|ôh|mâtowin,DACANAY2024,hyphen,70,"nimosôm, kîkwân ôma kâ-ôh-mâtowin ni-mosôm kîkwân ôma"
+HK0622,kâôhmâtowin,kâ|ôh|mâto|win,DACANAY2024,hyphen,70,ni-mosôm kîkwân ôma kâ-ôh-mâto-win 1sɢ.ᴘᴏss-grandfathe
+HK0623,kêkâmitâtaht,kêkâ|mitâtaht,DACANAY2024,hyphen,186,"ns Cree (which uses kêkâ-mitâtaht), but not by Swampy"
+HK0624,kîatoskîw,kî|atoskîw,DACANAY2024,hyphen,151,toskîw+V+AI+Ind+3Sg:kî-atoskîw Independent Future
+HK0625,kîayâwak,kî|ayâwak,DACANAY2024,hyphen,103,"do not: 169) îkotî kî-ayâwak, îkotî îtokî î-itoh"
+HK0626,kîayâwak,kî|ayâ|wak,DACANAY2024,hyphen,103,k î-kiyokîcik îkotî kî-ayâ-wak îkotî îtokî î-itoht
+HK0627,kîhtiayak,kîhti|ayak,DACANAY2024,hyphen,2,ânisi osk-âyak ikwa kîhti-ayak pâh-pîtos pîkiskwîw
+HK0628,kîhtîayak,kîhtî|ayak,DACANAY2024,hyphen,60,to distinguish: 57) kîhtî-ayak [kiːhˈtiːhɪˌjʌk] ‘e
+HK0629,kîihtakwan,kî|ihtakwan,DACANAY2024,hyphen,108,ality: 180) a. âsay kî-ihtakwan îkospî lard âsay kî
+HK0630,kîkisinâw,kî|kisinâw,DACANAY2024,hyphen,180,"ee. P: môya cêskwa, kî-kisinâw. wîpac niwî-sipwêht"
+HK0631,kîkâmitâtaht,kîkâ|mitâtaht,DACANAY2024,hyphen,186,ânîw ayinânîwâ(w) 9 kîkâ-mitâtaht kîkâc mitâtaht kîkâ
+HK0632,kîkâmitâtahtomitanaw,kîkâ|mitâtahtomitanaw,DACANAY2024,hyphen,187,ânîwomitanawâ(w) 90 kîkâ-mitâtahtomitanaw kîkâc mitâtahtomita
+HK0633,kîkâmitâtahtomitanawâ,kîkâ|mitâtahtomitanawâ,DACANAY2024,hyphen,187,âc mitâtahtomitanaw kîkâ-mitâtahtomitanawâ(w) kîkâc mitâtahtom
+HK0634,kîkâmitâtahtwâ,kîkâ|mitâtahtwâ,DACANAY2024,hyphen,186,taht kîkâc mitâtaht kîkâ-mitâtahtwâ(w) kîkâc mitâtahtwâ
+HK0635,kîmanâskwîhtay,kî|manâskwî|htay,DACANAY2024,hyphen,192,ha? akwâni kîsta ta_kî-manâskwî-htay nâ âta witha then 2
+HK0636,kîmowât,kî|mow|ât,DACANAY2024,hyphen,91,tîsitâpît athisk ta_kî-mow-ât anihi (k)â-kapatîsi
+HK0637,kîmâhmisikiticik,kî|mâh|misikiticik,DACANAY2024,hyphen,76,e’ (SM) b. [mi]toni kî-mâh-misikiticik mistikwak mitoni kî
+HK0638,kîmîthwîthihtam,kî|mîthwîthihtam,DACANAY2024,hyphen,122,5) kahkithaw awinak kî-mîthwîthihtam. kahkithaw awinak k
+HK0639,kîmîthwîthihtam,kî|mîthwîthiht|am,DACANAY2024,hyphen,122,m. kahkithaw awinak kî-mîthwîthiht-am all ᴘʀᴏɴ.ᴀɴɪᴍ.sɢ ᴘs
+HK0640,kînipahikohtay,kî|nipah|iko|htay,DACANAY2024,hyphen,191,skitipathiwin ni-ka_kî-nipah-iko-htay askitipathiwin 1sɢ-
+HK0641,kînipahiyani,kî|nipahiyani,DACANAY2024,hyphen,106,in the corpus: 175) kî-nipahiyani pîyakwan îkosi ta-t
+HK0642,kînipahiyani,kî|nipah|iyani,DACANAY2024,hyphen,106,an îkosi ta-tôtawin kî-nipah-iyani pîyakwan îkosi ta-t
+HK0643,kîohciihtakwa,kî|ohci|ihtakwa,DACANAY2024,hyphen,108,y sâsîskîkwân îkamâ kî-ohci-ihtakwa pîwâpisk mwâc itha
+HK0644,kîohciihtakwahk,kî|ohci|ihtakwahk,DACANAY2024,hyphen,108,y sâsîskîkwân îkamâ kî-ohci-ihtakwahk ɴᴇɢ Fᴏᴄ ᴘʀᴏɴ.ɪɴᴀɴ.s
+HK0645,kîohcimâhmanâ,kî|ohci|mâh|manâ,DACANAY2024,hyphen,194,>Stem>Person/Number kî-ohci-mâh-manâ(y)-itwîw kî-ohci-mâ
+HK0646,kîpapamihitinâwâw,kî|pa|pamih|itinâwâw,DACANAY2024,hyphen,110,w mwâc kapî (ki)-ka_kî-pa-pamih-itinâwâw ɴᴇɢ always (1sɢ>2ᴘʟ
+HK0647,kîpapâmôtêhowak,kî|papâmôtêhowak,DACANAY2024,hyphen,53,m: 25) mistahi mâna kî-papâmôtêhowak ithiniwak [ˈmɪstaˌh
+HK0648,kîskiswin,kîskisw|in,DACANAY2024,hyphen,151,i/ rounded to /o/ - kîskisw-in > kîskison (not *kî
+HK0649,kîsâkihisohtay,kî|sâkihiso|htay,DACANAY2024,hyphen,192,isi-sâkihitân ki-ka_kî-sâkihiso-htay kâ-isi-sâkih-itân 2
+HK0650,kîtahkâyâw,kî|tahkâyâw,DACANAY2024,hyphen,180,"? W: namwâc cîskwa, kî-tahkâyâw. wîpac niwî-sipwîht"
+HK0651,kîwâpahtam,kî|wâpahtam,DACANAY2024,hyphen,90,’ (PK) b. pît wîsta kî-wâpahtam pît wîsta kî-wâpaht
+HK0652,kîwâpahtam,kî|wâpaht|am,DACANAY2024,hyphen,90,-wâpahtam pît wîsta kî-wâpaht-am Pete 3sɢ.ᴀᴅᴅ.Fᴏᴄ ᴘs
+HK0653,kîâmaciwîyan,kî|âmaciwî|yan,DACANAY2024,hyphen,110,yan anihi waciya ta_kî-âmaciwî-yan anihi waciy-a shoul
+HK0654,kîâpacihtâw,kî|âpacihtâw,DACANAY2024,hyphen,66,72) a. kî-âpacihtâw pasastihikan akwa t
+HK0655,macikîsikâtokwê,maci|kîsikâtokwê,DACANAY2024,hyphen,191,es 1984). 240) âsay maci-kîsikâtokwê walawîtimihk ê-papi
+HK0656,macikîsikâtokwê,maci|kîsikâ|tokwê,DACANAY2024,hyphen,191,ê-papihtikwêk âsay maci-kîsikâ-tokwê walawîtimihk ê-papi
+HK0657,macipisiskiw,maci|pisiskiw,DACANAY2024,hyphen,86,1) a. misi-sikâk b. maci-pisiskiw misi-sikâk maci-pis
+HK0658,mamahtawâpacihcikanihkân,mamahtaw|âpacihcikanihkân,DACANAY2024,hyphen,2,îkwaya ta-osihtâyân mamahtaw-âpacihcikanihkân kâ-nisitohtahk nîhi
+HK0659,manisam,manis|am,DACANAY2024,hyphen,91,îthiw wiyâs otin-am manis-am animîthiw wiyâs tak
+HK0660,masinahikanithiw,masinahikan|ithiw,DACANAY2024,hyphen,66,ikanithiw mîth arnî masinahikan-ithiw give(ᴠᴛᴀ)2sɢ>3sɢ.ɪᴍ
+HK0661,masinâpiskahikâso,masin|âpisk|ah|ikâso,DACANAY2024,hyphen,99,masinâpiskahikâso- masin-âpisk-ah-ikâso [mark(ɪɴɪᴛ)-stone(ᴍ
+HK0662,maskihkiyis,maskihkiy|is,DACANAY2024,hyphen,145,hkiy (‘medicine’) - maskihkiy-is > maskihkîs (not *m
+HK0663,matâwisihk,matâwis|ihk,DACANAY2024,hyphen,66,awa kisîtiniw ikota matâwis-ihk pîho-w awa kisîtini
+HK0664,micihciy,mi|cihciy,DACANAY2024,hyphen,79,y b. miskîsikohkâna mi-cihciy mi-skîsikohkân-a X.
+HK0665,midsentence,mid|sentence,DACANAY2024,hyphen,76,"ion, it transitions mid-sentence to being an animate"
+HK0666,mihcîtiwak,mihcîti|wak,DACANAY2024,hyphen,103,ak ikotî sâkwîsiwak mihcîti-wak ikotî sâkwîsiw-ak b
+HK0667,mihkiwâhpihk,mihkiwâhp|ihk,DACANAY2024,hyphen,76,t otawâsimisa. ikwa mihkiwâhp-ihk anima mi-stikwân ci
+HK0668,mihkoasiniy,mihko|asiniy,DACANAY2024,hyphen,86,w d. mitho-mîskanaw mihko-asiniy iskwîw mitho-mîskan
+HK0669,mikâwiy,mi|kâwiy,DACANAY2024,hyphen,79,. Me-gáuwee mikâwiy mi-kâwiy X.ᴘᴏss-mother(ɴᴅᴀ)
+HK0670,mikîwin,mikî|win,DACANAY2024,hyphen,85,mikîwin kapîsi-win mikî-win [reside(ᴠᴀɪ)-ɴᴏᴍ](ɴ
+HK0671,misikinîpik,misi|kinîpik,DACANAY2024,hyphen,116,î-kî-misi-mâtot e. misi-kinîpik î-kî-misi-mâto-t mi
+HK0672,misikinîpikw,misi|kinîpikw,DACANAY2024,hyphen,116,ik î-kî-misi-mâto-t misi-kinîpikw ᴄɴᴊ-ᴘsᴛ-big-cry(ᴠᴀɪ
+HK0673,misikinîpikwa,misi|kinîpikwa,DACANAY2024,hyphen,48,: namwâc wîhtamawîw misi-kinîpikwa athisk kita-kôkîthi
+HK0674,misimîkiwâhp,misi|mîkiwâhp,DACANAY2024,hyphen,172,", A. (forthcoming). misi-mîkiwâhp pêsêkinosa ohci: A"
+HK0675,misimôhkahosiw,misi|môhkahosiw,DACANAY2024,hyphen,31,en seen in the term misi-môhkahosiw (lit. ‘large crane’
+HK0676,misisikâk,misi|sikâk,DACANAY2024,hyphen,86,in English: 121) a. misi-sikâk b. maci-pisiskiw mi
+HK0677,miskitiwak,miskiti|wak,DACANAY2024,hyphen,64,itiwak ôko atimw-ak miskiti-wak ᴅᴇᴍ.ᴘʀᴏx.ᴀɴɪᴍ.ᴘʟ do
+HK0678,miskotâkayihk,mi|skotâkay|ihk,DACANAY2024,hyphen,145,otâkay (‘jacket’) - mi-skotâkay-ihk > miskotâkâhk (not
+HK0679,miskîsikwis,mi|skîsikw|is,DACANAY2024,hyphen,145,skîsik(w) (‘eye’) - mi-skîsikw-is > miskîsikos (not *
+HK0680,mistahisâkahikanihk,mistahi|sâkahikanihk,DACANAY2024,hyphen,30,"ns of La Ronge (LR, mistahi-sâkahikanihk, pop. 26885), and S"
+HK0681,mistahisâkahikanihk,mistahi|sâkahikan|ihk,DACANAY2024,hyphen,68,istahi-sâkahikanihk mistahi-sâkahikan-ihk big-lake(ɴɪ)-ʟᴏᴄ ‘L
+HK0682,mistasiniysâkahikan,mistasiniy|sâkahikan,DACANAY2024,hyphen,180,"at Big Stone Lake (mistasiniy-sâkahikan), Saskatchewan76 Ap"
+HK0683,mistikocîmân,mistiko|cîmân,DACANAY2024,hyphen,87,pare semantics with mistiko-cîmân (‘wooden canoe’) 69
+HK0684,mistikonâpîw,mistiko|nâpîw,DACANAY2024,hyphen,87,125) a. kisî-aya b. mistiko-nâpîw kisî-aya mistiko-nâ
+HK0685,mistikwak,mistikw|ak,DACANAY2024,hyphen,76,kî-mâh-misikiticik mistikw-ak very ᴘsᴛ-ʀᴅᴘʟs-be.b
+HK0686,mistikwihk,mistikw|ihk,DACANAY2024,hyphen,67,ân misawâc ispimihk mistikw-ihk ni-tihtakosî-n in.a
+HK0687,mistikwân,mi|stikwân,DACANAY2024,hyphen,75,)-3sɢ o-miyaw anima mi-stikwân 3sɢ.ᴘᴏss-body(ɴɪ) ᴅ
+HK0688,mistîs,mi|stîs,DACANAY2024,hyphen,80,. mistîs c. mitânis mi-stîs mi-tânis X.ᴘᴏss-mot
+HK0689,misâwa,misâ|wa,DACANAY2024,hyphen,64,a ôho masinahikan-a misâ-wa ᴅᴇᴍ.ᴘʀᴏx.ɪɴᴀɴ.ᴘʟ bo
+HK0690,mithin,mith|in,DACANAY2024,hyphen,70,naskîwin kisîmanitô mith-in wanaskîwin God(ɴᴀ)
+HK0691,mithomîskanaw,mitho|mîskanaw,DACANAY2024,hyphen,86,hkwasiniy iskwîw d. mitho-mîskanaw mihko-asiniy iskwîw
+HK0692,mitâhtomitanaw,mitâhto|mitanaw,DACANAY2024,hyphen,188,mitâhtomitanaw niyo mitâhto-mitanaw four ten-tens ‘four
+HK0693,mitânis,mi|tânis,DACANAY2024,hyphen,80,c. mitânis mi-stîs mi-tânis X.ᴘᴏss-mother(ɴᴅᴀ)
+HK0694,mâcinêhiyawêwin,mâci|nêhiyawêwin,DACANAY2024,hyphen,28,"ains Cree) textbook mâci-nêhiyawêwin: “In Saskatchewan,"
+HK0695,mâcîtan,mâcî|tan,DACANAY2024,hyphen,121,a. mâcîtan atihkwak mâcî-tan atihkw-ak hunt(ᴠᴀɪ)
+HK0696,mâhmahkâhan,mâh|mahkâhan,DACANAY2024,hyphen,114,er’ (SM) b. kwayask mâh-mahkâhan kwayask mâh-mahkâha
+HK0697,mâhmisikitithiwa,mâh|misikitithiwa,DACANAY2024,hyphen,115,îtokî â-cîhkathât. mâh-misikitithiwa nîso asinîs-a îtokî
+HK0698,mâhmisikitithiwa,mâh|misikiti|thiwa,DACANAY2024,hyphen,115,ire(ᴠᴛᴀ)-3sɢ>3`.ᴄɴᴊ mâh-misikiti-thiwa ʀᴅᴘʟs-be.big(ᴠᴀɪ)-3
+HK0699,mîkwânitawipîskiskwîstamâkîci,mîkwâ|nitawi|pîskiskwîstamâkîci,DACANAY2024,hyphen,194,>Stem>Person/Number mîkwâ-nitawi-pîskiskwîstamâkîci mîkwâ-nitawi-pîskis
+HK0700,mîkwânitawipîskiskwîstamâkîci,mîkwâ|nitawi|pîskiskwîstamâkî|ci,DACANAY2024,hyphen,194,-pîskiskwîstamâkîci mîkwâ-nitawi-pîskiskwîstamâkî-ci simultaneously-go-t
+HK0701,mîsahamithiw,mîsah|amithiw,DACANAY2024,hyphen,114,îskwâ î-ma-mîciso-t mîsah-amithiw presently ᴄɴᴊ-ʀᴅᴘʟᴡ
+HK0702,mîskanawis,mîskanaw|is,DACANAY2024,hyphen,60,ˌnaːs] [wʌsˈkwaːhk] mîskanaw-is waskway-ihk road(ɴɪ
+HK0703,mîthoitithîhcikîwin,mîtho|itithîhcikîwin,DACANAY2024,hyphen,88,c. mîtho-itithîhcikîwin d. môsosiniy mîtho-
+HK0704,mîthonîhithawîwâpacihcikana,mîtho|nîhithawîw|âpacihcikana,DACANAY2024,hyphen,2,m mwâc î-tîpipathik mîtho-nîhithawîw-âpacihcikana ihtakwahki anohc. n
+HK0705,mîthîw,mîth|îw,DACANAY2024,hyphen,82,s okâwîthiwa ikwâni mîth-îw ana iskwîw then giv
+HK0706,môhkotâkan,môhkot|âkan,DACANAY2024,hyphen,86,hkotâkan wîcîw-âkan môhkot-âkan [accompany(ᴠᴛᴀ)-ɴᴏᴍ
+HK0707,môniyâskwîwipan,môniyâskwîw|ipan,DACANAY2024,hyphen,71,a môniyâskwîpan ana môniyâskwîw-ipan ᴅᴇᴍ.ᴍᴇᴅ.ᴀɴɪᴍ.sɢ Whi
+HK0708,môsoasiniy,môso|asiniy,DACANAY2024,hyphen,88,îtho-itithîhcikîwin môso-asiniy good(ᴘɴ)-thought(ɴɪ
+HK0709,naitôhikân,na|itôhik|ân,DACANAY2024,hyphen,110,môtha itha kîhtwâm na-itôhik-ân ɴᴇɢ Fᴏᴄ again 1sɢ.F
+HK0710,naitôhikân,na|itôhikân,DACANAY2024,hyphen,110,môtha itha kîhtwâm na-itôhikân. môtha itha kîhtwâm
+HK0711,nanipâw,na|nipâw,DACANAY2024,hyphen,159,; - d1ay2-<nipâw > na-nipâw - d1âh-<nipâw > nâh
+HK0712,nanitonawâw,na|nitonaw|âw,DACANAY2024,hyphen,107,: 177) na-nitonawâw na-nitonaw-âw 1sɢ.Fᴜᴛ-seek(ᴠᴛᴀ)-1
+HK0713,nanitonawâw,na|nitonawâw,DACANAY2024,hyphen,107,tense markers: 177) na-nitonawâw na-nitonaw-âw 1sɢ.F
+HK0714,nanâhnipâw,na|nâh|nipâw,DACANAY2024,hyphen,159,d2ay3-d1âh-<nipâw > na-nâh-nipâw 141
+HK0715,napakatihkwîwak,napakatihkwî|wak,DACANAY2024,hyphen,98,"îwak, pôy! (mi)toni napakatihkwî-wak pôy very be.flat.fa"
+HK0716,nicânis,ni|cânis,DACANAY2024,hyphen,69,ânis b. nicânisitik ni-cânis ni-cânis-itik 1sɢ.ᴘ
+HK0717,nicânisitik,ni|cânis|itik,DACANAY2024,hyphen,69,icânisitik ni-cânis ni-cânis-itik 1sɢ.ᴘᴏss-daughter(ɴ
+HK0718,nicîman,ni|cîman,DACANAY2024,hyphen,138,"essed form nicîman (ni-cîman) is allowed, as is"
+HK0719,nicîmaninân,ni|cîman|inân,DACANAY2024,hyphen,138,"d form nicîmaninân (ni-cîman-inân), however, the form"
+HK0720,nicîmânipan,ni|cîmân|ipan,DACANAY2024,hyphen,71,ns: 91) nicîmânipan ni-cîmân-ipan 1sɢ.ᴘᴏss-canoe(ɴɪ)-
+HK0721,nika,ni|ka,DACANAY2024,hyphen,81,in wanikiskisi-yâni ni-ka-wanih-âw if forget(
+HK0722,nikaatimithopimohtân,nika|ati|mitho|pimohtân,DACANAY2024,hyphen,195,-Stem-Person/Number nika-ati-mitho-pimohtân ni-ka-ati-mitho-pim
+HK0723,nikakînipahikohtay,nika|kî|nipahikohtay,DACANAY2024,hyphen,191,advantage’ (UL) b. nika-kî-nipahikohtay askitipathiwin ni-k
+HK0724,nikanipân,nika|nipân,DACANAY2024,hyphen,112,or example: 191) a. nika-nipân êkwa ni-ka-nipâ-n ê
+HK0725,nikawanihâw,nika|wanihâw,DACANAY2024,hyphen,81,pin wanikiskisiyâni nika-wanihâw nitahcahk kîspin wa
+HK0726,nikawanihâw,ni|ka|wanih|âw,DACANAY2024,hyphen,81,in wanikiskisi-yâni ni-ka-wanih-âw if forget(ᴠᴀɪ)-1sɢ.
+HK0727,nikiskinwahamâkowin,ni|kiskinwahamâkowin,DACANAY2024,hyphen,131,kî-isi-wanâh-ikoyân ni-kiskinwahamâkowin ᴄɴᴊ-ᴘsᴛ-thus-hinder
+HK0728,nikiskîthihtamwân,ni|kiskîthiht|amwân,DACANAY2024,hyphen,188,ame(ɴɪ)-3ᴘʟ.ᴘᴏss-ᴘʟ ni-kiskîthiht-amwân 1sɢ.ɪɴᴅ-know(ᴠᴛɪ)-1
+HK0729,nikiskîthihtîn,ni|kiskîthiht|în,DACANAY2024,hyphen,103,ihcîticik kiyâskwak ni-kiskîthiht-în ita î-mihcîti-cik k
+HK0730,nikosis,ni|kosis,DACANAY2024,hyphen,69,. nikosis b. nikosî ni-kosis ni-kosî 1sɢ.ᴘᴏss-so
+HK0731,nikosî,ni|kosî,DACANAY2024,hyphen,69,b. nikosî ni-kosis ni-kosî 1sɢ.ᴘᴏss-son(ɴᴅᴀ) 1
+HK0732,nikâwiy,ni|kâwiy,DACANAY2024,hyphen,79,cihciy c. oskotâkay ni-kâwiy ki-cihciy o-skotâka
+HK0733,nikâwiyipan,ni|kâwiy|ipan,DACANAY2024,hyphen,67,ikamikohk î-kî-ayât ni-kâwiy-ipan âhkosîwikamikw-ihk
+HK0734,nikîatimamîthoayânân,nikî|ati|ma|mîtho|ayânân,DACANAY2024,hyphen,115,ectual use: 201) a. nikî-ati-ma-mîtho-ayânân ni-kî-ati-ma-mîtho-
+HK0735,nikîatimamîthoayânân,ni|kî|ati|ma|mîtho|ayâ|nân,DACANAY2024,hyphen,115,ati-ma-mîtho-ayânân ni-kî-ati-ma-mîtho-ayâ-nân 1ᴘʟ.ɪɴᴅ-ᴘsᴛ-start-ʀ
+HK0736,nikîatimâciayânân,nikî|ati|mâci|ayânân,DACANAY2024,hyphen,113,/Direction Preverbs nikî-ati-mâci-ayânân kâ-pî-isi-kiskisiyâ
+HK0737,nikîatimâciayânân,ni|kî|ati|mâci|ayâ|nân,DACANAY2024,hyphen,113,â-pî-isi-kiskisiyân ni-kî-ati-mâci-ayâ-nân kâ-pî-isi-kiskisi-y
+HK0738,nikîatinisitohtîn,nikî|ati|nisitohtîn,DACANAY2024,hyphen,47,on of the wordform ⟨nikî-ati-nisitohtîn⟩ (‘I began understa
+HK0739,nikîatinisitohtîn,ni|kî|ati|nisitoht|în,DACANAY2024,hyphen,47,nikî-ati-nisitohtîn ni-kî-ati-nisitoht-în 1sɢ.ɪɴᴅ-ᴘsᴛ-begin-u
+HK0740,nikîkakwîasotamawâw,nikî|kakwî|asotamawâw,DACANAY2024,hyphen,189,gmatically. 237) a. nikî-kakwî-asotamawâw ta-atoskâtamwak ota
+HK0741,nikîkakwîasotamawâw,ni|kî|kakwî|asotamaw|âw,DACANAY2024,hyphen,189,âtamwak otatoskîwin ni-kî-kakwî-asotamaw-âw ta-atoskâtam-wak 1s
+HK0742,nikîmasinahîn,nikî|masinahîn,DACANAY2024,hyphen,2,ôma masinahikanihk nikî-masinahîn ôma masinahikan ta-
+HK0743,nikîmithwâpisinin,nikî|mithwâpisinin,DACANAY2024,hyphen,98,) a. wahwâ! kwayask nikî-mithwâpisinin wahwâ kwayask ni-kî
+HK0744,nikîmithwâpisinin,ni|kî|mithwâpisin|in,DACANAY2024,hyphen,98,sinin wahwâ kwayask ni-kî-mithwâpisin-in ɪɴᴛᴇʀᴊ properly 1sɢ
+HK0745,nikînitawikimotinân,nikî|nitawi|kimotinân,DACANAY2024,hyphen,122,b. nikî-nitawi-kimotinân iyakoni wîsakipicik
+HK0746,nikînitawikimotinân,ni|kî|nitawi|kimoti|nân,DACANAY2024,hyphen,122,oni wîsakipicikwâsa ni-kî-nitawi-kimoti-nân iyakoni wîsakipicik
+HK0747,nikîohciayân,nikî|ohci|ayân,DACANAY2024,hyphen,77,ôtha kîkwan sôniyâw nikî-ohci-ayân môtha kîkwan sôniyâ
+HK0748,nikîâhationikânân,nikî|âh|ati|onikânân,DACANAY2024,hyphen,116,rb: 203) onikahpisa nikî-âh-ati-onikânân onikahp-is-a ni-kî-
+HK0749,nikîâhationikânân,ni|kî|âh|ati|onikâ|nân,DACANAY2024,hyphen,116,ikânân onikahp-is-a ni-kî-âh-ati-onikâ-nân portage(ɴɪ)-ᴅɪᴍ-ᴘʟ
+HK0750,nikîâpacihtân,nikî|âpacihtân,DACANAY2024,hyphen,2,kwa otînâsihk ohci. nikî-âpacihtân ôho nîhithawasinahi
+HK0751,nimosô,ni|mosô,DACANAY2024,hyphen,70,"nimosô, î-takosinân ni-mosô î-takosin-ân 1sɢ.ᴘᴏ"
+HK0752,nimosôm,ni|mosôm,DACANAY2024,hyphen,70,n ôma kâ-ôh-mâtowin ni-mosôm kîkwân ôma kâ-ôh-mâ
+HK0753,nimosômipan,ni|mosôm|ipan,DACANAY2024,hyphen,72,93) a. nimosômipan ni-mosôm-ipan 1sɢ.ᴘᴏss-grandfathe
+HK0754,nimôhkomânipan,ni|môhkomân|ipan,DACANAY2024,hyphen,73,iban nimôhkomânipan ni-môhkomân-ipan 1sɢ.ᴘᴏss-knife(ɴɪ)-
+HK0755,ninohtîpakaskinihithawân,ninohtî|pakaski|nihithawân,DACANAY2024,hyphen,195,>Stem>Person/Number ninohtî-pakaski-nihithawân ni-nohtî-pakaski-ni
+HK0756,niokimâwiminân,ni|okimâw|im|inân,DACANAY2024,hyphen,78,102) a. nôkimâminân ni-okimâw-im-inân 1ᴘʟ.ᴘᴏss-chief(ɴᴀ)-
+HK0757,niotâpânâskwihk,ni|otâpânâskw|ihk,DACANAY2024,hyphen,67,hk kâwi kâ-pôsi-yân ni-otâpânâskw-ihk back ᴄɴᴊ-board(ᴠᴀɪ)
+HK0758,nipapâhpimohtân,nipa|pâh|pimohtân,DACANAY2024,hyphen,115,n Plains Cree: 202) nipa-pâh-pimohtân ni-pa-pâh-pimoht-ân
+HK0759,nipapâhpimohtân,ni|pa|pâh|pimoht|ân,DACANAY2024,hyphen,115,) nipa-pâh-pimohtân ni-pa-pâh-pimoht-ân 1sɢ.ɪɴᴅ-ʀᴅᴘʟᴡ-ʀᴅᴘʟs
+HK0760,nipici,nipi|ci,DACANAY2024,hyphen,106,t > nipici î-nipi-t nipi-ci ᴄɴᴊ-die(ᴠᴀɪ)-3sɢ.ᴄɴ
+HK0761,nipimahothikawinân,ni|pimahoth|ikawinân,DACANAY2024,hyphen,133,nipimahothikawinân ni-pimahoth-ikawinân X>1ᴘʟ.ɪɴᴅ-haul(ᴠᴛᴀ)
+HK0762,nipiyâni,nipi|yâni,DACANAY2024,hyphen,106,nipiyâni î-nipi-yân nipi-yâni ᴄɴᴊ-die(ᴠᴀɪ)-1sɢ.ᴄɴ
+HK0763,nipâtokînak,nipâ|tokînak,DACANAY2024,hyphen,193,ookènik nipâtokînak nipâ-tokînak sleep(ᴠᴀɪ)-3ᴘʟ.ɪɴᴅ.
+HK0764,nipâtokînik,nipâ|tokînik,DACANAY2024,hyphen,190,okè-nik nipâtokînik nipâ-tokînik sleep(ᴠᴀɪ)-3ᴘʟ.ᴅᴜʙ
+HK0765,nipôsinân,ni|pôsi|nân,DACANAY2024,hyphen,77,hci pimithâkan-is-a ni-pôsi-nân and there from airp
+HK0766,nisiwanâcihîw,nisiwanâcih|îw,DACANAY2024,hyphen,117,wanâcihîw b. kostîw nisiwanâcih-îw kost-îw destroy(ᴠᴛᴀ
+HK0767,nistomitanaw,nisto|mitanaw,DACANAY2024,hyphen,187,-mitanaw nisto-osâp nisto-mitanaw niyânan-osâp two-te
+HK0768,nistoosâp,nisto|osâp,DACANAY2024,hyphen,187,ânosâp nîso-mitanaw nisto-osâp nisto-mitanaw niyân
+HK0769,nistîsipan,ni|stîs|ipan,DACANAY2024,hyphen,71,ipan n-ohtâwiy-ipan ni-stîs-ipan 1sɢ.ᴘᴏss-father(ɴᴅᴀ
+HK0770,nisîsîpakohpiminâhk,nisîsîp|akohpiminâhk,DACANAY2024,hyphen,89,ive Suffix>Locative nisîsîp-akohpiminâhk ni-sîsîpi-akohp-im-
+HK0771,nisîsîpiakohpiminânihk,ni|sîsîpi|akohp|im|inân|ihk,DACANAY2024,hyphen,89,isîsîp-akohpiminâhk ni-sîsîpi-akohp-im-inân-ihk 1ᴘʟ.ᴘᴏss-duck(ᴘɴ)-b
+HK0772,nitastotin,nit|astotin,DACANAY2024,none,0,
+HK0773,nitawiwâpahtamohkan,nitawi|wâpahtamohkan,DACANAY2024,hyphen,108,costân kîtahtawîth nitawi-wâpahtamohkan câh-cikâstîpitamôhk
+HK0774,nitawiwâpahtamoihkan,nitawi|wâpahtamo|ihkan,DACANAY2024,hyphen,108,costân kîtahtawîth nitawi-wâpahtamo-ihkan just.in then go-tak
+HK0775,nitawîthihtamani,nitawîthiht|amani,DACANAY2024,hyphen,105,ani kiskîthîtamowin nitawîthiht-amani information(ɴɪ) nee
+HK0776,nitawîthimiwîkwî,nitawîthim|iwîkwî,DACANAY2024,hyphen,194,wîthimiwîkwî kîspin nitawîthim-iwîkwî if seek(ᴠᴛᴀ)-2ᴘʟ>1s
+HK0777,nitayâwâw,nit|ayâw|âw,DACANAY2024,hyphen,29,n? môya apisîs piko nit-ayâw-âw sôniyâw kiya mâka ɴ
+HK0778,nitihtihkosiyihk,ni|tihtihkosiy|ihk,DACANAY2024,hyphen,144,hkosiy (‘kidney’) - ni-tihtihkosiy-ihk > nitihtihkosîhk (n
+HK0779,nitonawikow,nitonaw|ikow,DACANAY2024,hyphen,150,the /awi/ to /aː/ - nitonaw-ikow > nitonâkow (not *n
+HK0780,nitonawin,nitonaw|in,DACANAY2024,hyphen,150,Oxford 2023b) but - nitonaw-in > nitonawin (not *n
+HK0781,nitôtîm,ni|tôtîm,DACANAY2024,hyphen,66,otôtîma c. *otôtîm ni-tôtîm o-tôtîm-a o-tôtîm 1
+HK0782,niwâhkômâkanitik,ni|wâhkômâkan|itik,DACANAY2024,hyphen,69,"hihikoyîk kahkithaw ni-wâhkômâkan-itik, ni-pakosîthimo-n a"
+HK0783,niwâpahtîn,ni|wâpaht|în,DACANAY2024,hyphen,101,î-apiyin ki-t-api-n ni-wâpaht-în î-api-yin 2sɢ.ɪɴᴅ-ʟ
+HK0784,niwînipân,niwî|nipân,DACANAY2024,hyphen,112,engrey 2006:406) b. niwî-nipân êkwa ni-wî-nipâ-n ê
+HK0785,niwîpinîn,ni|wîpin|în,DACANAY2024,hyphen,67,*niwîpinîn ithinîhk ni-wîpin-în ithiniw-ihk 1sɢ.ɪɴᴅ
+HK0786,niwîsipwêhtân,niwî|sipwêhtân,DACANAY2024,hyphen,180,", kî-kisinâw. wîpac niwî-sipwêhtân. kîkway cî kinitawê"
+HK0787,niwîsipwîhtân,niwî|sipwîhtân,DACANAY2024,hyphen,180,kî-tahkâyâw. wîpac niwî-sipwîhtân. kinitawîthihtîn nâ
+HK0788,niyânanosâp,niyânan|osâp,DACANAY2024,hyphen,187,-osâp nisto-mitanaw niyânan-osâp two-tens three-past
+HK0789,niôhnisitohtawâwak,ni|ôh|nisitohtaw|âwak,DACANAY2024,hyphen,109,wak poko mîna môtha ni-ôh-nisitohtaw-âwak only also ɴᴇɢ 1sɢ>3
+HK0790,nohtîmîcisow,nohtî|mîcisow,DACANAY2024,hyphen,113,itionality: 197) a. nohtî-mîcisow b. ati-itohtîw noht
+HK0791,nondependent,non|dependent,DACANAY2024,hyphen,81,"hen possessed, some non-Dependent Woods Cree nouns ta"
+HK0792,nonkinship,non|kinship,DACANAY2024,hyphen,69,tune” (SM) The only non-kinship terms attested in t
+HK0793,nonphonemic,non|phonemic,DACANAY2024,hyphen,56,ing to a variety of non-phonemic clusters. When in a
+HK0794,nonsentient,non|sentient,DACANAY2024,hyphen,73,d into sentient and non-sentient: Example Vocative A
+HK0795,nonspeech,non|speech,DACANAY2024,hyphen,43,", pauses, and other non-speech events. The content"
+HK0796,nonsystematic,non|systematic,DACANAY2024,hyphen,73,"ginal, or otherwise non-systematic. 55"
+HK0797,nâhnipâw,nâh|nipâw,DACANAY2024,hyphen,159,pâw - d1âh-<nipâw > nâh-nipâw - d2ay3-d1âh-<nipâw
+HK0798,nîhithawimamahtawâpacihcikanihkân,nîhithawi|mamahtaw|âpacihcikanihkân,DACANAY2024,hyphen,2,kika-kî-miskîn ôma nîhithawi-mamahtaw-âpacihcikanihkân ôta (https://itwiwi
+HK0799,nîhithawipîkiskwîwin,nîhithawi|pîkiskwîwin,DACANAY2024,hyphen,2,"anihk nikiskinwahîn nîhithawi-pîkiskwîwin, tânisi îtihtâkwahk"
+HK0800,nîhithawitwîwasinahikanihk,nîhithaw|itwîwasinahikanihk,DACANAY2024,hyphen,2,"a.altlab.dev/), ôma nîhithaw-itwîwasinahikanihk. ii"
+HK0801,nîhithawitwîwina,nîhithaw|itwîwina,DACANAY2024,hyphen,2,ask ka-kî-masinaham nîhithaw-itwîwina. kika-kî-miskîn ôma
+HK0802,nîhithawâcathôhkâniwin,nîhithaw|âcathôhkâniwin,DACANAY2024,hyphen,180,e given at the 2018 nîhithaw-âcathôhkâniwin kapîsiwin (Cree Sto
+HK0803,nîpisîhkopâwihk,nîpisîhkopâw|ihk,DACANAY2024,hyphen,61,oˌpaːh] î-takosi-hk nîpisîhkopâw-ihk ᴄɴᴊ-arrive(ᴠᴀɪ)-3sɢ
+HK0804,nîsomitanaw,nîso|mitanaw,DACANAY2024,hyphen,187,nistanaw niyânosâp nîso-mitanaw nisto-osâp nisto-mi
+HK0805,nôtinitonâniwan,nôtinito|nâniwan,DACANAY2024,hyphen,119,niwan nôtinito-wak [nôtinito-nâniwan]-∅ fight.one.anothe
+HK0806,nôtinitowak,nôtinito|wak,DACANAY2024,hyphen,119,k > nôtinitonâniwan nôtinito-wak [nôtinito-nâniwan]-
+HK0807,ocâpânâskwis,ocâpânâskw|is,DACANAY2024,hyphen,57,kos] otâpânâskw-ihk ocâpânâskw-is car(ɴᴀ)-ʟᴏᴄ car(ɴᴀ)
+HK0808,ohtawîmîw,ohtawîm|îw,DACANAY2024,hyphen,15,level: kisî-manitow ohtawîm-îw anihi God be.father
+HK0809,onepast,one|past,DACANAY2024,hyphen,187,osâp piyak-osâp ten one-past one-past ‘eleven’ (
+HK0810,oskimaskisina,oski|maskisina,DACANAY2024,hyphen,181,kisîpêkinikan êkwa oski-maskisina W: sîpîkinikan ikwa
+HK0811,oskiwîwa,oski|wîwa,DACANAY2024,hyphen,88,essive prefix: 126) oski-wîwa oski-w-îw-a new(ᴘɴ)
+HK0812,oskâyak,osk|âyak,DACANAY2024,hyphen,2,"kanihk, ikwa tânisi osk-âyak ikwa kîhti-ayak pâh"
+HK0813,otinam,otin|am,DACANAY2024,hyphen,67,âyâpiy omaskimotihk otin-am cîstatâyâpiy o-mask
+HK0814,otinikêyan,otinikê|yan,DACANAY2024,hyphen,29,but wîna kêkwân wâ otinikê-yan Fᴏᴄ what ᴅᴜʙ get(ᴠᴀ
+HK0815,otâpânâskwak,otâpânâskw|ak,DACANAY2024,hyphen,57,ːsˌkwʌk] otâpânâskw otâpânâskw-ak car(ɴᴀ) car(ɴᴀ)-ᴘʟ
+HK0816,otâpânâskwihk,otâpânâskw|ihk,DACANAY2024,hyphen,57,t͡ ʃaːˈpaːnaːsˌkos] otâpânâskw-ihk ocâpânâskw-is car(ɴ
+HK0817,otâskwah,ot|âskw|ah,DACANAY2024,hyphen,99,l + Final otâskwah- ot-âskw-ah [pull(ɪɴɪᴛ)-wood(ᴍᴇ
+HK0818,papiyâhtik,pa|piyâhtik,DACANAY2024,hyphen,97,"M) e. piyâhtik > f. pa-piyâhtik ‘carefully, slowly’"
+HK0819,pasttense,past|tense,DACANAY2024,hyphen,103,"dent, must have the past-tense marker kî-, whereas"
+HK0820,pimâtisiwin,pimâtisi|win,DACANAY2024,hyphen,85,iwin b. kaskihtâwin pimâtisi-win kaskihtâ-win [live(
+HK0821,piskitis,piskit|is,DACANAY2024,hyphen,84,skitis pôtâcikan-is piskit-is whistle(ɴɪ)-ᴅɪᴍ bis
+HK0822,pithîsîsak,pithîsîs|ak,DACANAY2024,hyphen,103,-mâwaci-mihcîti-cik pithîsîs-ak raven(ɴᴀ)-ᴘʟ ᴅᴇᴍ.ᴘʀ
+HK0823,piyakosâp,piyak|osâp,DACANAY2024,hyphen,187,piyakosâp mitâtaht piyak-osâp piyak-osâp ten one-
+HK0824,piyakwâw,piyak|wâw,DACANAY2024,hyphen,188,ci-mitâtahtomitanaw piyak-wâw kihci-mitâtahto-mit
+HK0825,posthoc,post|hoc,DACANAY2024,hyphen,146,"nt Symbolism in the post-hoc rewrite rules, afte"
+HK0826,pâhpitos,pâh|pitos,DACANAY2024,hyphen,179,heard this word! … pâh-pitos mâna nipîkiskwânân
+HK0827,pâhpîtos,pâh|pîtos,DACANAY2024,hyphen,2,tânisi nîhithawîwin pâh-pîtos îtihtâkwahk tahto i
+HK0828,pâhpîyak,pâh|pîyak,DACANAY2024,hyphen,97,(SM) i. pîyak > j. pâh-pîyak ‘one’ ‘for each one
+HK0829,pîkwîthihtam,pîkwîthiht|am,DACANAY2024,hyphen,65,ôtîma î-ati-nakatât pîkwîthiht-am awa âpakosîs-∅ athi
+HK0830,pîsâkamaciwîw,pî|sâkamaciwîw,DACANAY2024,hyphen,91,) a. awa kisîthiniw pî-sâkamaciwîw awa kisîthiniw pî-s
+HK0831,pîwâpan,pî|wâpan,DACANAY2024,hyphen,104,e paradigm: 170) a. pî-wâpan nitisithihkâson pî-
+HK0832,pîwâpiskocîmân,pîwâpisko|cîmân,DACANAY2024,hyphen,87,sîsîpi-sâkahikan b. pîwâpisko-cîmân sîsîp-i-sâkahikan p
+HK0833,pôtâcikanis,pôtâcikan|is,DACANAY2024,hyphen,84,cikanis b. piskitis pôtâcikan-is piskit-is whistle(ɴ
+HK0834,sakâwithiniwak,sakâw|ithiniwak,DACANAY2024,hyphen,178,"ted Woods Cree term sakâw-ithiniwak, which may be vario"
+HK0835,sakâwiyiniwak,sakâw|iyiniwak,DACANAY2024,hyphen,178,ns Cree equivalent (sakâw-iyiniwak) is used to refer b
+HK0836,semiindependent,semi|independent,DACANAY2024,hyphen,73,"to operate as two, semi-independent systems, at least a"
+HK0837,sitewide,site|wide,DACANAY2024,hyphen,37,ods Cree lexemes as site-wide search queries on t
+HK0838,sâkihakipan,sâkih|akipan,DACANAY2024,hyphen,72,uké pun sâkihakipan sâkih-akipan love(ᴠᴛᴀ)-1sɢ>3sɢ.ᴄ
+HK0839,sâkihikotokînak,sâkih|ikotokînak,DACANAY2024,hyphen,193,nik sâkihikotokînak sâkih-ikotokînak love(ᴠᴛᴀ)-3`>3ᴘʟ.ɪɴ
+HK0840,sâkihiwânî,sâkih|iwânî,DACANAY2024,hyphen,194,n sâkihiwânî kîspin sâkih-iwânî if love(ᴠᴛᴀ)-2sɢ>1s
+HK0841,sâkihîtokînak,sâkih|îtokînak,DACANAY2024,hyphen,193,kènik sâkihîtokînak sâkih-îtokînak love(ᴠᴛᴀ)-3ᴘʟ>3`.ɪɴ
+HK0842,sâkwîsiwak,sâkwîsiw|ak,DACANAY2024,hyphen,103,k mihcîti-wak ikotî sâkwîsiw-ak be.many(ᴠᴀɪ)-3ᴘʟ.ɪɴ
+HK0843,sîpiyisis,sîpiy|is|is,DACANAY2024,hyphen,82,es. 112) a. sîpîsis sîpiy-is-is river(ɴɪ)-ᴅɪᴍ-ᴅɪᴍ ‘
+HK0844,sîsîpaskihk,sîsîp|askihk,DACANAY2024,hyphen,87,a. sîsîpi-pîway b. sîsîp-askihk sîsîp-i-pîway sîsîp
+HK0845,sîsîpipîway,sîsîpi|pîway,DACANAY2024,hyphen,87,modifying: 124) a. sîsîpi-pîway b. sîsîp-askihk sîs
+HK0846,sîsîpisâkahikan,sîsîpi|sâkahikan,DACANAY2024,hyphen,87,on stress: 123) a. sîsîpi-sâkahikan b. pîwâpisko-cîmân
+HK0847,taatoskâtamwak,ta|atoskâtamwak,DACANAY2024,hyphen,189,kî-kakwî-asotamawâw ta-atoskâtamwak otatoskîwin ni-kî-k
+HK0848,taatoskâtamwak,ta|atoskâtam|wak,DACANAY2024,hyphen,189,î-kakwî-asotamaw-âw ta-atoskâtam-wak 1sɢ.ɪɴᴅ-ᴘsᴛ-try-pro
+HK0849,taatoskît,ta|atoskît,DACANAY2024,hyphen,111,îka ta-kosta awinak ta-atoskît îka ta-kost-a(hk) a
+HK0850,takakwîkîsitipahamâ,ta|kakwî|kîsi|tipahamâ,DACANAY2024,hyphen,113,tual prefixes (e.g. ta-kakwî-kîsi-tipahamâ(hk) - we are trying
+HK0851,takaotihtikonaw,ta|ka|otihtikonaw,DACANAY2024,hyphen,109,: 182) môtha awinak ta-ka-otihtikonaw môtha awinak ta-ka-
+HK0852,takaotihtikonaw,ta|ka|otiht|ikonaw,DACANAY2024,hyphen,109,ikonaw môtha awinak ta-ka-otiht-ikonaw ɴᴇɢ ᴘʀᴏɴ.ᴀɴɪᴍ.sɢ Fᴜ
+HK0853,takosiniyahki,takosin|iyahki,DACANAY2024,hyphen,105,kika-kotawân. ispî takosin-iyahki ki-ka-kotaw-ân when
+HK0854,takosta,ta|kosta,DACANAY2024,hyphen,111,function: 187) îka ta-kosta awinak ta-atoskît î
+HK0855,takîmanâskwîhtay,ta|kî|manâskwîhtay,DACANAY2024,hyphen,192,SM) b. akwâni kîsta ta-kî-manâskwîhtay nâ âta witha? akwân
+HK0856,takîmowât,ta|kî|mowât,DACANAY2024,hyphen,91,ill’ (PK) b. athisk ta-kî-mowât anihi â-kapatîsitâp
+HK0857,takînipâhtay,ta|kî|nipâhtay,DACANAY2024,hyphen,50,leeps’ (PK) But 12) ta-kî-nipâhtay [taˈgiːnpaːhˌtej] ‘
+HK0858,takîâmaciwîyan,ta|kî|âmaciwîyan,DACANAY2024,hyphen,110,preference: 186) a. ta-kî-âmaciwîyan anihi waciya ta_kî-
+HK0859,tamanisikoyan,ta|manisikoyan,DACANAY2024,hyphen,131,kisiwina î-kâsisiki ta-manisikoyan kitoskanihk kikiski
+HK0860,tamanisikoyan,ta|manis|ikoyan,DACANAY2024,hyphen,131,siwin-a î-kâsisi-ki ta-manis-ikoyan memory(ɴɪ)-ᴘʟ ᴄɴᴊ-s
+HK0861,tanawacît,ta|nawacît,DACANAY2024,hyphen,76,scikosa î-âpacihtât ta-nawacît ikota kotawânihk. m
+HK0862,taosihtâyân,ta|osihtâyân,DACANAY2024,hyphen,2,hkithaw ôho kîkwaya ta-osihtâyân mamahtaw-âpacihcika
+HK0863,tapîkiskîthihtamân,ta|pî|kiskîthihtamân,DACANAY2024,hyphen,2,asinahikanisa nawac ta-pî-kiskîthihtamân tânisi ôma nîhithaw
+HK0864,tasâhsihkimâwasot,ta|sâh|sihkimâwasot,DACANAY2024,hyphen,105,ikimâw kâ-tîpwâtiht ta-sâh-sihkimâwasot. pîthisk ana kâ-nîh
+HK0865,tatôtamân,ta|tôtamân,DACANAY2024,hyphen,2,"hîn ôma masinahikan ta-tôtamân nisto kîkwaya, osâm"
+HK0866,tatôtawin,ta|tôtawin,DACANAY2024,hyphen,106,yani pîyakwan îkosi ta-tôtawin kî-nipah-iyani pîya
+HK0867,tatôtawin,ta|tôtaw|in,DACANAY2024,hyphen,106,yani pîyakwan îkosi ta-tôtaw-in ᴘsᴛ-(ᴠᴛᴀ)-2sɢ>1sɢ.s
+HK0868,tawîmîtawâkâtat,ta|wî|mîtawâkâtat,DACANAY2024,hyphen,111,nd ka-kî-) 189) îkâ ta-wî-mîtawâkâtat îkâ ta-wî-mîtawâkât
+HK0869,tawîmîtawâkâtat,ta|wî|mîtawâkât|at,DACANAY2024,hyphen,111,-wî-mîtawâkâtat îkâ ta-wî-mîtawâkât-at ɴᴇɢ Fᴜᴛ-ᴘʀsᴘ-make.f
+HK0870,tensetense,tense|tense,DACANAY2024,hyphen,111,e non-compositional tense-tense modals ta-kî- and k
+HK0871,tentens,ten|tens,DACANAY2024,hyphen,188,tanaw one-ᴏʀᴅ great-ten-tens ‘one thousand’ (SM)
+HK0872,twotens,two|tens,DACANAY2024,hyphen,187,itanaw niyânan-osâp two-tens three-past three-te
+HK0873,twoweek,two|week,DACANAY2024,hyphen,142,"ately, this roughly two-week process resulted in"
+HK0874,tânitahto,tân|itahto,DACANAY2024,hyphen,95,itahto tân-ithikohk tân-itahto [ɪɴᴛᴇʀʀ-to.such.an.
+HK0875,tânithikohk,tân|ithikohk,DACANAY2024,hyphen,95,hikohk b. tânitahto tân-ithikohk tân-itahto [ɪɴᴛᴇʀʀ-
+HK0876,tîhtapiwin,tîhtapi|win,DACANAY2024,hyphen,85,(LR) e. tîhtapiwin tîhtapi-win [sit(ᴠᴀɪ)-ɴᴏᴍ](ɴɪ)
+HK0877,tîhtipiwinithiw,tîhtipiwin|ithiw,DACANAY2024,hyphen,66,w pasastihikan akwa tîhtipiwin-ithiw ᴘsᴛ-use(ᴠᴛɪ)-3sɢ.ɪɴ
+HK0878,tîpwâtam,tîpwât|am,DACANAY2024,hyphen,75,ihti-hk mohcihk isi tîpwât-am when ᴄɴᴊ-start-fall
+HK0879,wanikiskisiyâni,wanikiskisi|yâni,DACANAY2024,hyphen,81,âw nitahcahk kîspin wanikiskisi-yâni ni-ka-wanih-âw if f
+HK0880,waskwayihk,waskway|ihk,DACANAY2024,hyphen,60,kwaːhk] mîskanaw-is waskway-ihk road(ɴɪ)-ᴅɪᴍ birch(
+HK0881,westtoeast,west|to|east,DACANAY2024,hyphen,173,"ard, I. (1994). The west-to-east cline in Algonquian"
+HK0882,wâhitohtîyâni,wâh|itohtîyâni,DACANAY2024,hyphen,190,"n Appendix C). 239) wâh-itohtîyâni, ka-wâh-wanisininaw"
+HK0883,wâhitohtîyâni,wâh|itohtî|yâni,DACANAY2024,hyphen,190,ka-wâh-wanisininaw wâh-itohtî-yâni kika-wâh-wanisin-in
+HK0884,wâpahtamwak,wâpahtam|wak,DACANAY2024,hyphen,81,âpahtamwak micihciy wâpahtam-wak mi-cihciy see(ᴠᴛɪ)-
+HK0885,wâpam,wâp|am,DACANAY2024,hyphen,99,a. wâpam- b. nipi- wâp-am nip-i [clear(ɪɴɪᴛ)-
+HK0886,wâpamihitowak,wâpamihito|wak,DACANAY2024,hyphen,124,towak ni-wâpamiso-n wâpamihito-wak 1sɢ.ɪɴᴅ-see.self(ᴠᴀ
+HK0887,wâpamikow,wâpam|ikow,DACANAY2024,hyphen,124,upheld b. wâpamikow wâpam-ikow see(ᴠᴛᴀ)-3`>3sɢ.ɪɴᴅ
+HK0888,wâpamîw,wâpam|îw,DACANAY2024,hyphen,66,pamîw nâpîwa iskwîw wâpam-îw nâpîw-a woman(ɴᴀ) s
+HK0889,wâpinâkwisi,wâp|inâkw|isi,DACANAY2024,hyphen,99,+ Final wâpinâkosi- wâp-inâkw-isi [white(ɪɴɪᴛ)-appear
+HK0890,wâskahikanihkî,wâskahikan|ihkî,DACANAY2024,hyphen,100,1) wâskahikanihkîw [wâskahikan-ihkî]-w [house(ɪɴɪᴛ)-cre
+HK0891,wîatoskîw,wî|atoskîw,DACANAY2024,hyphen,151,toskîw+V+AI+Ind+3Sg:wî-atoskîw Independent Future
+HK0892,wîcikapîsiim,wîci|kapîsi|im,DACANAY2024,hyphen,134,a. wîci-kapîsîmin [wîci-kapîsi-im]-in [ᴄᴏᴍ-make.camp(
+HK0893,wîcikapîsîmin,wîci|kapîsîmin,DACANAY2024,hyphen,134,rent stems) 230) a. wîci-kapîsîmin [wîci-kapîsi-im]-in
+HK0894,wîciwacistoniim,wîci|wacistoni|im,DACANAY2024,hyphen,134,cahcahkiwa âskaw î-[wîci-wacistoni-im]-âcik cahcahkiw-a s
+HK0895,wîcîwâkan,wîcîw|âkan,DACANAY2024,hyphen,86,wâkan b. môhkotâkan wîcîw-âkan môhkot-âkan [accomp
+HK0896,âcinêhiyawêwin,âci|nêhiyawêwin,DACANAY2024,none,0,
+HK0897,âhacithaw,âh|acithaw,DACANAY2024,hyphen,97,wly’ g. acithaw > h âh-acithaw ‘temporarily’ ‘in s
+HK0898,âhkosîwikamikwihk,âhkosîwikamikw|ihk,DACANAY2024,hyphen,67,-ayât ni-kâwiy-ipan âhkosîwikamikw-ihk î-kî-ayâ-t 1sɢ.ᴘᴏss
+HK0899,âhkosîwikamikwihkîaw,âhkosîwikamikw|ihkî|aw,DACANAY2024,hyphen,100,âhkosîwikamikohkaw- âhkosîwikamikw-ihkî-aw [hospital(ɪɴɪᴛ)-cre
+HK0900,âpacihtikan,âpaciht|ikan,DACANAY2024,hyphen,85,cihcikan cîkah-ikan âpaciht-ikan [chop(ᴠᴛɪ)-ɴᴏᴍ](ɴɪ)
+HK0901,âyâhkwâw,âyâhk|wâw,DACANAY2024,hyphen,125,âpam-âyâhk î-wâpam-[âyâhk-wâw] ᴄɴᴊ-see(ᴠᴛᴀ)-1ᴘʟ>3
+HK0902,âyîkwik,âyîkw|ik,DACANAY2024,hyphen,125,âyîkw-wâw] î-wâpam-[âyîkw-ik] ᴄɴᴊ-see(ᴠᴛᴀ)-[2ᴘʟ>
+HK0903,âyîkwwâw,âyîkw|wâw,DACANAY2024,hyphen,125,âpamâyîkok î-wâpam-[âyîkw-wâw] î-wâpam-[âyîkw-ik]

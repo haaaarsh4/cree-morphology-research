@@ -1,0 +1,19 @@
+{
+ "arm": "e29_r5",
+ "seed": 0,
+ "stream": "grid",
+ "steps": 20,
+ "sentences": 64361,
+ "lam": 0.03,
+ "params": 1921557,
+ "delta_params_pct": -0.127,
+ "train": {
+  "seconds": 1.8,
+  "first_loss": 4.2263,
+  "last_loss": 4.2263,
+  "sentences": 64361,
+  "steps": 20
+ },
+ "device": "cuda:1",
+ "torch": "2.6.0+cu124"
+}

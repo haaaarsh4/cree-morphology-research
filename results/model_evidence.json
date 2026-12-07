@@ -1,0 +1,193 @@
+{
+  "arms": {
+    "standard": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "heldout_bpc_all": [
+        3.4573,
+        3.5028,
+        3.4851
+      ],
+      "heldout_bpc_all_mean": 3.4817,
+      "heldout_bpc_all_sd": 0.0229,
+      "heldout_bpc_unseen": [
+        3.9656,
+        4.0157,
+        4.0054
+      ],
+      "heldout_bpc_unseen_mean": 3.9956,
+      "heldout_bpc_unseen_sd": 0.0265,
+      "next_token_acc_all_mean": 0.2098,
+      "benchmark_bpc_target": [
+        4.423,
+        4.3755,
+        4.4106
+      ],
+      "benchmark_bpc_target_mean": 4.403,
+      "benchmark_bpc_target_sd": 0.0246,
+      "benchmark_bpc_control_mean": 3.5252,
+      "benchmark_unseen_penalty_mean": 0.8778
+    },
+    "barrier": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "heldout_bpc_all": [
+        3.5455,
+        3.4727,
+        3.5554
+      ],
+      "heldout_bpc_all_mean": 3.5245,
+      "heldout_bpc_all_sd": 0.0452,
+      "heldout_bpc_unseen": [
+        4.0568,
+        4.012,
+        4.0792
+      ],
+      "heldout_bpc_unseen_mean": 4.0493,
+      "heldout_bpc_unseen_sd": 0.0342,
+      "next_token_acc_all_mean": 0.2164,
+      "benchmark_bpc_target": [
+        4.3951,
+        4.4364,
+        4.4698
+      ],
+      "benchmark_bpc_target_mean": 4.4338,
+      "benchmark_bpc_target_sd": 0.0374,
+      "benchmark_bpc_control_mean": 3.7018,
+      "benchmark_unseen_penalty_mean": 0.732
+    },
+    "fstbarrier": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "heldout_bpc_all": [
+        3.5424,
+        3.6083,
+        3.5414
+      ],
+      "heldout_bpc_all_mean": 3.564,
+      "heldout_bpc_all_sd": 0.0383,
+      "heldout_bpc_unseen": [
+        4.0585,
+        4.1683,
+        4.0754
+      ],
+      "heldout_bpc_unseen_mean": 4.1007,
+      "heldout_bpc_unseen_sd": 0.0591,
+      "next_token_acc_all_mean": 0.2132,
+      "benchmark_bpc_target": [
+        4.4448,
+        4.5261,
+        4.3621
+      ],
+      "benchmark_bpc_target_mean": 4.4443,
+      "benchmark_bpc_target_sd": 0.082,
+      "benchmark_bpc_control_mean": 3.7258,
+      "benchmark_unseen_penalty_mean": 0.7186
+    },
+    "morphvocab": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "heldout_bpc_all": [
+        3.8019,
+        3.8958,
+        3.8595
+      ],
+      "heldout_bpc_all_mean": 3.8524,
+      "heldout_bpc_all_sd": 0.0474,
+      "heldout_bpc_unseen": [
+        4.2618,
+        4.3781,
+        4.3637
+      ],
+      "heldout_bpc_unseen_mean": 4.3345,
+      "heldout_bpc_unseen_sd": 0.0634,
+      "next_token_acc_all_mean": 0.1697,
+      "benchmark_bpc_target": [
+        4.4281,
+        4.5403,
+        4.4532
+      ],
+      "benchmark_bpc_target_mean": 4.4739,
+      "benchmark_bpc_target_sd": 0.0589,
+      "benchmark_bpc_control_mean": 4.0319,
+      "benchmark_unseen_penalty_mean": 0.442
+    }
+  },
+  "paired_vs_standard": {
+    "barrier": {
+      "heldout_bpc_unseen_diff": [
+        0.0912,
+        -0.0037,
+        0.0738
+      ],
+      "heldout_bpc_unseen_mean": 0.0538,
+      "heldout_bpc_unseen_sd": 0.0505,
+      "heldout_bpc_unseen_t": 1.84,
+      "benchmark_bpc_target_diff": [
+        -0.0279,
+        0.0609,
+        0.0592
+      ],
+      "benchmark_bpc_target_mean": 0.0307,
+      "benchmark_bpc_target_sd": 0.0508,
+      "benchmark_bpc_target_t": 1.05
+    },
+    "fstbarrier": {
+      "heldout_bpc_unseen_diff": [
+        0.0929,
+        0.1526,
+        0.07
+      ],
+      "heldout_bpc_unseen_mean": 0.1052,
+      "heldout_bpc_unseen_sd": 0.0426,
+      "heldout_bpc_unseen_t": 4.27,
+      "benchmark_bpc_target_diff": [
+        0.0218,
+        0.1506,
+        -0.0485
+      ],
+      "benchmark_bpc_target_mean": 0.0413,
+      "benchmark_bpc_target_sd": 0.101,
+      "benchmark_bpc_target_t": 0.71
+    },
+    "morphvocab": {
+      "heldout_bpc_unseen_diff": [
+        0.2962,
+        0.3624,
+        0.3583
+      ],
+      "heldout_bpc_unseen_mean": 0.339,
+      "heldout_bpc_unseen_sd": 0.0371,
+      "heldout_bpc_unseen_t": 15.83,
+      "benchmark_bpc_target_diff": [
+        0.0051,
+        0.1648,
+        0.0426
+      ],
+      "benchmark_bpc_target_mean": 0.0708,
+      "benchmark_bpc_target_sd": 0.0835,
+      "benchmark_bpc_target_t": 1.47
+    }
+  },
+  "notes": {
+    "heldout_text": "bits per character over all held-out tokens and over tokens inside word forms unseen in training (E9 metric)",
+    "benchmark": "bits per character of a verified unseen form substituted into a POS-matched held-out sentence (B3 metric)",
+    "inference": "three seeds per arm; the seed is the unit of replication"
+  },
+  "verdict_rules": {
+    "advantage": "an arm must beat standard on benchmark_bpc_target with a seed-level |t| above roughly 4 (three seeds) and must not lose on heldout_bpc_all",
+    "observed": "no arm meets this; differences are within seed-to-seed spread"
+  }
+}

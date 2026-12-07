@@ -1,0 +1,205 @@
+{
+  "design": "synthetic concatenative morphology; prompt names person and feature; held-out stem-suffix pairs; same GRU under each tokenization",
+  "steps": 700,
+  "seeds": 5,
+  "held_out_pairs": [
+    "astotin+ak",
+    "kisk+is",
+    "maskw+ak",
+    "maskw+in",
+    "mîcis+ak",
+    "mîcis+in",
+    "nîpy+êw",
+    "pim+ât",
+    "wâpam+is",
+    "wâpam+êw"
+  ],
+  "runs": [
+    {
+      "tokenizer": "char",
+      "seed": 0,
+      "vocab": 29,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.175,
+      "tokens_per_word": 8.4
+    },
+    {
+      "tokenizer": "char",
+      "seed": 1,
+      "vocab": 29,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.1,
+      "tokens_per_word": 8.4
+    },
+    {
+      "tokenizer": "char",
+      "seed": 2,
+      "vocab": 29,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.45,
+      "tokens_per_word": 8.4
+    },
+    {
+      "tokenizer": "char",
+      "seed": 3,
+      "vocab": 29,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.525,
+      "tokens_per_word": 8.4
+    },
+    {
+      "tokenizer": "char",
+      "seed": 4,
+      "vocab": 29,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.575,
+      "tokens_per_word": 8.4
+    },
+    {
+      "tokenizer": "bpe",
+      "seed": 0,
+      "vocab": 42,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.55,
+      "tokens_per_word": 3.4
+    },
+    {
+      "tokenizer": "bpe",
+      "seed": 1,
+      "vocab": 42,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.2,
+      "tokens_per_word": 3.4
+    },
+    {
+      "tokenizer": "bpe",
+      "seed": 2,
+      "vocab": 42,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.15,
+      "tokens_per_word": 3.4
+    },
+    {
+      "tokenizer": "bpe",
+      "seed": 3,
+      "vocab": 42,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.325,
+      "tokens_per_word": 3.4
+    },
+    {
+      "tokenizer": "bpe",
+      "seed": 4,
+      "vocab": 42,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.625,
+      "tokens_per_word": 3.4
+    },
+    {
+      "tokenizer": "bpe_barrier",
+      "seed": 0,
+      "vocab": 38,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.725,
+      "tokens_per_word": 3.38
+    },
+    {
+      "tokenizer": "bpe_barrier",
+      "seed": 1,
+      "vocab": 38,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.575,
+      "tokens_per_word": 3.38
+    },
+    {
+      "tokenizer": "bpe_barrier",
+      "seed": 2,
+      "vocab": 38,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.3,
+      "tokens_per_word": 3.38
+    },
+    {
+      "tokenizer": "bpe_barrier",
+      "seed": 3,
+      "vocab": 38,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.55,
+      "tokens_per_word": 3.38
+    },
+    {
+      "tokenizer": "bpe_barrier",
+      "seed": 4,
+      "vocab": 38,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.45,
+      "tokens_per_word": 3.38
+    },
+    {
+      "tokenizer": "mor",
+      "seed": 0,
+      "vocab": 31,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.6,
+      "tokens_per_word": 3.0
+    },
+    {
+      "tokenizer": "mor",
+      "seed": 1,
+      "vocab": 31,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.7,
+      "tokens_per_word": 3.0
+    },
+    {
+      "tokenizer": "mor",
+      "seed": 2,
+      "vocab": 31,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.95,
+      "tokens_per_word": 3.0
+    },
+    {
+      "tokenizer": "mor",
+      "seed": 3,
+      "vocab": 31,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.85,
+      "tokens_per_word": 3.0
+    },
+    {
+      "tokenizer": "mor",
+      "seed": 4,
+      "vocab": 31,
+      "final_train_loss": 0.0,
+      "word_exact_match": 0.8,
+      "tokens_per_word": 3.0
+    }
+  ],
+  "summary": {
+    "char": {
+      "mean": 0.365,
+      "min": 0.1,
+      "max": 0.575,
+      "n": 5
+    },
+    "bpe": {
+      "mean": 0.37,
+      "min": 0.15,
+      "max": 0.625,
+      "n": 5
+    },
+    "bpe_barrier": {
+      "mean": 0.52,
+      "min": 0.3,
+      "max": 0.725,
+      "n": 5
+    },
+    "mor": {
+      "mean": 0.78,
+      "min": 0.6,
+      "max": 0.95,
+      "n": 5
+    }
+  }
+}

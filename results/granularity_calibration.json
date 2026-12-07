@@ -1,0 +1,155 @@
+{
+  "target_fst_morphvocab_fertility": 7.042,
+  "rank_cut_curve": [
+    {
+      "rank_cut": 64,
+      "vocab_tokens": 1066,
+      "active_pieces": 102,
+      "bench_fertility": 10.003,
+      "heldout_fertility": 5.243
+    },
+    {
+      "rank_cut": 128,
+      "vocab_tokens": 1066,
+      "active_pieces": 166,
+      "bench_fertility": 8.707,
+      "heldout_fertility": 4.746
+    },
+    {
+      "rank_cut": 192,
+      "vocab_tokens": 1066,
+      "active_pieces": 230,
+      "bench_fertility": 8.023,
+      "heldout_fertility": 4.396
+    },
+    {
+      "rank_cut": 256,
+      "vocab_tokens": 1066,
+      "active_pieces": 294,
+      "bench_fertility": 7.725,
+      "heldout_fertility": 4.2
+    },
+    {
+      "rank_cut": 320,
+      "vocab_tokens": 1066,
+      "active_pieces": 358,
+      "bench_fertility": 7.494,
+      "heldout_fertility": 4.01
+    },
+    {
+      "rank_cut": 384,
+      "vocab_tokens": 1066,
+      "active_pieces": 422,
+      "bench_fertility": 7.319,
+      "heldout_fertility": 3.874
+    },
+    {
+      "rank_cut": 448,
+      "vocab_tokens": 1066,
+      "active_pieces": 486,
+      "bench_fertility": 7.157,
+      "heldout_fertility": 3.748
+    },
+    {
+      "rank_cut": 512,
+      "vocab_tokens": 1066,
+      "active_pieces": 550,
+      "bench_fertility": 7.03,
+      "heldout_fertility": 3.648
+    },
+    {
+      "rank_cut": 576,
+      "vocab_tokens": 1066,
+      "active_pieces": 614,
+      "bench_fertility": 6.899,
+      "heldout_fertility": 3.568
+    },
+    {
+      "rank_cut": 640,
+      "vocab_tokens": 1066,
+      "active_pieces": 678,
+      "bench_fertility": 6.813,
+      "heldout_fertility": 3.493
+    },
+    {
+      "rank_cut": 768,
+      "vocab_tokens": 1066,
+      "active_pieces": 806,
+      "bench_fertility": 6.676,
+      "heldout_fertility": 3.391
+    },
+    {
+      "rank_cut": 896,
+      "vocab_tokens": 1066,
+      "active_pieces": 934,
+      "bench_fertility": 6.347,
+      "heldout_fertility": 3.286
+    },
+    {
+      "rank_cut": 1024,
+      "vocab_tokens": 1066,
+      "active_pieces": 1062,
+      "bench_fertility": 6.255,
+      "heldout_fertility": 3.215
+    }
+  ],
+  "chosen_rank_cut": {
+    "rank_cut": 512,
+    "vocab_tokens": 1066,
+    "active_pieces": 550,
+    "bench_fertility": 7.03,
+    "heldout_fertility": 3.648
+  },
+  "dropout_curve": [
+    {
+      "dropout": 0.05,
+      "bench_fertility": 6.708,
+      "heldout_fertility": 3.526,
+      "pieces_emitted_on_top30k_types": 1045,
+      "vocab_tokens": 1066
+    },
+    {
+      "dropout": 0.1,
+      "bench_fertility": 7.082,
+      "heldout_fertility": 3.827,
+      "pieces_emitted_on_top30k_types": 1025,
+      "vocab_tokens": 1066
+    },
+    {
+      "dropout": 0.15,
+      "bench_fertility": 7.466,
+      "heldout_fertility": 4.127,
+      "pieces_emitted_on_top30k_types": 1011,
+      "vocab_tokens": 1066
+    },
+    {
+      "dropout": 0.2,
+      "bench_fertility": 7.835,
+      "heldout_fertility": 4.377,
+      "pieces_emitted_on_top30k_types": 998,
+      "vocab_tokens": 1066
+    },
+    {
+      "dropout": 0.25,
+      "bench_fertility": 8.219,
+      "heldout_fertility": 4.672,
+      "pieces_emitted_on_top30k_types": 983,
+      "vocab_tokens": 1066
+    },
+    {
+      "dropout": 0.3,
+      "bench_fertility": 8.575,
+      "heldout_fertility": 4.947,
+      "pieces_emitted_on_top30k_types": 965,
+      "vocab_tokens": 1066
+    }
+  ],
+  "chosen_dropout": {
+    "dropout": 0.1,
+    "bench_fertility": 7.082,
+    "heldout_fertility": 3.827,
+    "pieces_emitted_on_top30k_types": 1025,
+    "vocab_tokens": 1066
+  },
+  "note": "fertility = greedy longest-match pieces per word; the benchmark column is the number the FST arm's 7.042 is measured on, the held-out column is a sanity check that the cut is not benchmark-specific."
+}

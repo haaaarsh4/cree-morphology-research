@@ -1,0 +1,460 @@
+{
+  "scope": "core",
+  "arms": {
+    "barrier": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "bpc_target": [
+        4.3951,
+        4.4364,
+        4.4698
+      ],
+      "bpc_target_mean": 4.4338,
+      "bpc_control": [
+        3.739,
+        3.652,
+        3.7144
+      ],
+      "bpc_control_mean": 3.7018,
+      "unseen_penalty_mean": 0.732,
+      "bpc_bare": [
+        4.4015,
+        4.4793,
+        4.4899
+      ],
+      "items": 1578,
+      "mean_pieces_per_word": 7.034
+    },
+    "fstbarrier": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "bpc_target": [
+        4.4448,
+        4.5261,
+        4.3621
+      ],
+      "bpc_target_mean": 4.4443,
+      "bpc_control": [
+        3.722,
+        3.7395,
+        3.7158
+      ],
+      "bpc_control_mean": 3.7258,
+      "unseen_penalty_mean": 0.7186,
+      "bpc_bare": [
+        4.4662,
+        4.5866,
+        4.3926
+      ],
+      "items": 1578,
+      "mean_pieces_per_word": 6.534
+    },
+    "morphvocab": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "bpc_target": [
+        4.4281,
+        4.5403,
+        4.4532
+      ],
+      "bpc_target_mean": 4.4739,
+      "bpc_control": [
+        4.019,
+        4.032,
+        4.0448
+      ],
+      "bpc_control_mean": 4.0319,
+      "unseen_penalty_mean": 0.442,
+      "bpc_bare": [
+        4.4095,
+        4.5396,
+        4.4582
+      ],
+      "items": 1578,
+      "mean_pieces_per_word": 7.813
+    },
+    "standard": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "bpc_target": [
+        4.423,
+        4.3755,
+        4.4106
+      ],
+      "bpc_target_mean": 4.403,
+      "bpc_control": [
+        3.4738,
+        3.5718,
+        3.5301
+      ],
+      "bpc_control_mean": 3.5252,
+      "unseen_penalty_mean": 0.8778,
+      "bpc_bare": [
+        4.4606,
+        4.3978,
+        4.5024
+      ],
+      "items": 1578,
+      "mean_pieces_per_word": 6.866
+    }
+  },
+  "paired_vs_standard": {
+    "barrier": [
+      {
+        "seed": 0,
+        "target_minus_standard": {
+          "mean": -0.0423,
+          "ci95": [
+            -0.0646,
+            -0.0204
+          ],
+          "share_positive": 0.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.3018,
+          "ci95": [
+            -0.3439,
+            -0.2538
+          ],
+          "share_positive": 0.0
+        }
+      },
+      {
+        "seed": 1,
+        "target_minus_standard": {
+          "mean": 0.0515,
+          "ci95": [
+            0.0301,
+            0.0733
+          ],
+          "share_positive": 1.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.0294,
+          "ci95": [
+            -0.07,
+            0.0107
+          ],
+          "share_positive": 0.072
+        }
+      },
+      {
+        "seed": 2,
+        "target_minus_standard": {
+          "mean": 0.0507,
+          "ci95": [
+            0.0276,
+            0.0724
+          ],
+          "share_positive": 1.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.1279,
+          "ci95": [
+            -0.1705,
+            -0.0844
+          ],
+          "share_positive": 0.0
+        }
+      }
+    ],
+    "fstbarrier": [
+      {
+        "seed": 0,
+        "target_minus_standard": {
+          "mean": -0.0029,
+          "ci95": [
+            -0.0257,
+            0.0194
+          ],
+          "share_positive": 0.402
+        },
+        "penalty_minus_standard": {
+          "mean": -0.2401,
+          "ci95": [
+            -0.2874,
+            -0.1911
+          ],
+          "share_positive": 0.0
+        }
+      },
+      {
+        "seed": 1,
+        "target_minus_standard": {
+          "mean": 0.1411,
+          "ci95": [
+            0.1154,
+            0.1655
+          ],
+          "share_positive": 1.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.0261,
+          "ci95": [
+            -0.0695,
+            0.0213
+          ],
+          "share_positive": 0.141
+        }
+      },
+      {
+        "seed": 2,
+        "target_minus_standard": {
+          "mean": -0.063,
+          "ci95": [
+            -0.0866,
+            -0.0404
+          ],
+          "share_positive": 0.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.2529,
+          "ci95": [
+            -0.2973,
+            -0.2061
+          ],
+          "share_positive": 0.0
+        }
+      }
+    ],
+    "morphvocab": [
+      {
+        "seed": 0,
+        "target_minus_standard": {
+          "mean": 0.0257,
+          "ci95": [
+            -0.0047,
+            0.0568
+          ],
+          "share_positive": 0.945
+        },
+        "penalty_minus_standard": {
+          "mean": -0.4869,
+          "ci95": [
+            -0.5632,
+            -0.4126
+          ],
+          "share_positive": 0.0
+        }
+      },
+      {
+        "seed": 1,
+        "target_minus_standard": {
+          "mean": 0.1895,
+          "ci95": [
+            0.155,
+            0.2222
+          ],
+          "share_positive": 1.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.2291,
+          "ci95": [
+            -0.3042,
+            -0.1558
+          ],
+          "share_positive": 0.0
+        }
+      },
+      {
+        "seed": 2,
+        "target_minus_standard": {
+          "mean": 0.058,
+          "ci95": [
+            0.0271,
+            0.0883
+          ],
+          "share_positive": 1.0
+        },
+        "penalty_minus_standard": {
+          "mean": -0.4134,
+          "ci95": [
+            -0.4868,
+            -0.3427
+          ],
+          "share_positive": 0.0
+        }
+      }
+    ]
+  },
+  "by_boundaries": {
+    "barrier": {
+      "0": {
+        "n": 1185,
+        "bpc": 4.6561
+      },
+      "1": {
+        "n": 1086,
+        "bpc": 4.6502
+      },
+      "2": {
+        "n": 882,
+        "bpc": 4.351
+      },
+      "3": {
+        "n": 804,
+        "bpc": 4.5709
+      },
+      "4": {
+        "n": 489,
+        "bpc": 4.5466
+      },
+      "5": {
+        "n": 270,
+        "bpc": 4.3436
+      },
+      "6": {
+        "n": 18,
+        "bpc": 4.4673
+      }
+    },
+    "fstbarrier": {
+      "0": {
+        "n": 1185,
+        "bpc": 4.6285
+      },
+      "1": {
+        "n": 1086,
+        "bpc": 4.5731
+      },
+      "2": {
+        "n": 882,
+        "bpc": 4.3667
+      },
+      "3": {
+        "n": 804,
+        "bpc": 4.6509
+      },
+      "4": {
+        "n": 489,
+        "bpc": 4.6393
+      },
+      "5": {
+        "n": 270,
+        "bpc": 4.3998
+      },
+      "6": {
+        "n": 18,
+        "bpc": 4.5765
+      }
+    },
+    "morphvocab": {
+      "0": {
+        "n": 1185,
+        "bpc": 4.867
+      },
+      "1": {
+        "n": 1086,
+        "bpc": 4.8044
+      },
+      "2": {
+        "n": 882,
+        "bpc": 4.4304
+      },
+      "3": {
+        "n": 804,
+        "bpc": 4.4847
+      },
+      "4": {
+        "n": 489,
+        "bpc": 4.3934
+      },
+      "5": {
+        "n": 270,
+        "bpc": 4.3178
+      },
+      "6": {
+        "n": 18,
+        "bpc": 4.4955
+      }
+    },
+    "standard": {
+      "0": {
+        "n": 1185,
+        "bpc": 4.6271
+      },
+      "1": {
+        "n": 1086,
+        "bpc": 4.6397
+      },
+      "2": {
+        "n": 882,
+        "bpc": 4.337
+      },
+      "3": {
+        "n": 804,
+        "bpc": 4.5691
+      },
+      "4": {
+        "n": 489,
+        "bpc": 4.5134
+      },
+      "5": {
+        "n": 270,
+        "bpc": 4.277
+      },
+      "6": {
+        "n": 18,
+        "bpc": 4.435
+      }
+    }
+  },
+  "config": {
+    "benchmark": "results/unseen_form_benchmark.jsonl",
+    "contexts": "results/context_pool.json.gz",
+    "metric": "bits per character of the substituted word, in-context",
+    "primary": "bpc_target (lower is better)",
+    "control": "the original seen training word in the same slot, same prefix"
+  },
+  "across_seed": {
+    "differences": {
+      "barrier": {
+        "per_seed_bpc_target_minus_standard": [
+          -0.0279,
+          0.0609,
+          0.0592
+        ],
+        "mean": 0.0307,
+        "sd": 0.0508,
+        "n": 3,
+        "t": 1.05
+      },
+      "fstbarrier": {
+        "per_seed_bpc_target_minus_standard": [
+          0.0218,
+          0.1506,
+          -0.0485
+        ],
+        "mean": 0.0413,
+        "sd": 0.101,
+        "n": 3,
+        "t": 0.71
+      },
+      "morphvocab": {
+        "per_seed_bpc_target_minus_standard": [
+          0.0051,
+          0.1648,
+          0.0426
+        ],
+        "mean": 0.0708,
+        "sd": 0.0835,
+        "n": 3,
+        "t": 1.47
+      }
+    },
+    "standard_seed_sd": 0.0246,
+    "note": "paired by seed against standard on bpc_target. With three seeds, only differences of roughly 0.15 bits/char or more are distinguishable at conventional levels; item-level bootstrap intervals are not tests of the tokenizer effect because every item in a seed shares one model."
+  }
+}

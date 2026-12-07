@@ -1,0 +1,845 @@
+{
+  "experiment": "E28 A1/A2 — unanalysed key words and the six-analysis cap",
+  "key": "data/human_key/cree_splits_v1.csv",
+  "plains_words": 463,
+  "dev_words": 100,
+  "test_words": 363,
+  "independent_words": 52,
+  "test_independent_words": 45,
+  "a1": {
+    "classes": {
+      "clean_no_roundtrip": 19,
+      "no_output": 46,
+      "beyond_cap": 18,
+      "accepted": 297,
+      "only_err": 83
+    },
+    "per_class": {
+      "clean_no_roundtrip": {
+        "count": 19,
+        "pos": {
+          "not-in-training-types": 19
+        },
+        "fst_pos": {
+          "V": 14,
+          "N": 4,
+          "Ipc": 1
+        },
+        "key_morphs": {
+          "2": 13,
+          "3": 5,
+          "4": 1
+        },
+        "examples": [
+          {
+            "word": "amiyici",
+            "key_split": "ami|yici",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@âmîw+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+4Sg/Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@âmîw+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.FutCon@@U.wici.NULL@âmîw+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "kikocîhtân",
+            "key_split": "ki|kocîhtâ|n",
+            "n_raw": 20,
+            "raw_head": [
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@RdplW+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@U.wici.NULL@kocihêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+1Sg+2SgO@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@RdplW+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@U.wici.NULL@kocîhêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+1Sg+2SgO@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@RdplW+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@U.wici.NULL@kocîw+V+AI@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kikocîhtânaw",
+            "key_split": "ki|kocîhtâ|naw",
+            "n_raw": 9,
+            "raw_head": [
+              "@U.order.indep@@U.person.KI@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@itêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+12Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.KI@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@ihtâw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+12Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.KI@PV/koci+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@itêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+12Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "kikocîhtânâwâw",
+            "key_split": "ki|kocîhtâ|nâwâw",
+            "n_raw": 5,
+            "raw_head": [
+              "@U.order.indep@@U.person.KI@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@ihtâw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+2Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.KI@PV/koci+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@ihtâw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+2Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.indep@@U.person.KI@@P.joiner.hyphen@PV/ka+PV/ohci+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@ihtâw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+2Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "kocîhtâw",
+            "key_split": "kocîhtâ|w",
+            "n_raw": 12,
+            "raw_head": [
+              "@P.frag.FRAG@kocihtâw+V+TI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.indep@@U.person.KI@@P.joiner.NULL@PV/ohci+@U.wici.NULL@itêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+2Sg+3SgO@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.KI@@P.joiner.hyphen@PV/ohci+@U.wici.NULL@itêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+2Sg+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "kocîhtâwak",
+            "key_split": "kocîhtâ|wak",
+            "n_raw": 18,
+            "raw_head": [
+              "@P.frag.FRAG@kocihtâw+V+TI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.cnj@@P.frag.FRAG@@R.frag.FRAG@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@tawâw+V+II@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.cnj@@P.frag.FRAG@@R.frag.FRAG@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@tawâw+V+II@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "kocîhtâyiwa",
+            "key_split": "kocîhtâ|yiwa",
+            "n_raw": 10,
+            "raw_head": [
+              "@P.frag.FRAG@kocihtâw+V+TI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+4Sg/Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.indep@@U.person.NULL@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@itêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+X+4Sg/PlO@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.NULL@PV/koci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@ihtâw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kêkâmitatahtomitanaw",
+            "key_split": "kêkâ|mitatahtomitanaw",
+            "n_raw": 2,
+            "raw_head": [
+              "kêkâ-mitâtahtomitanaw+Ipc+Err/Orth",
+              "kêkâmitâtahtomitanaw+Num+Ipc"
+            ]
+          },
+          {
+            "word": "minisa",
+            "key_split": "minis|a",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.person.NULL@mênis@P.is.IS@+N+I@R.person.NULL@@U.person.NULL@@D.number.SG@+Pl@D.dim@",
+              "@P.person.NULL@mînis@P.is.IS@+N+I@R.person.NULL@@U.person.NULL@@D.number.SG@+Pl@D.dim@",
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/mani+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@P.frag.FRAG@RdplW+@R.frag.FRAG@_@R.order.cnj@+Cnj@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "misisikâk",
+            "key_split": "misi|sikâk",
+            "n_raw": 6,
+            "raw_head": [
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/misi+@U.joiner.hyphen@@R.cnj.CC@@C.cnj@@U.wici.NULL@isîhkam+V+TI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.cnj@@P.frag.FRAG@@R.frag.FRAG@PV/misi+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@isîhkam+V+TI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/misi+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@itêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+2Pl+1PlO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          }
+        ]
+      },
+      "no_output": {
+        "count": 46,
+        "pos": {
+          "not-in-training-types": 46
+        },
+        "fst_pos": {
+          "none": 46
+        },
+        "key_morphs": {
+          "2": 33,
+          "3": 8,
+          "4": 2,
+          "5": 1,
+          "6": 2
+        },
+        "examples": [
+          {
+            "word": "amâtwâwi",
+            "key_split": "amâ|twâwi",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kamêscihikawinaw",
+            "key_split": "ka|mêscihikawinaw",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kanitawiatoskêyiwa",
+            "key_split": "ka|nitawi|atoskêyiwa",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kanêhiyawânânaw",
+            "key_split": "ka|nêhiyawânânaw",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kihcikiskinwahamâtowikamik",
+            "key_split": "kihci|kiskinwahamâtowikamik",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kihcimitâtahtomitanaw",
+            "key_split": "kihci|mitâtahtomitanaw",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kihcimêskanaw",
+            "key_split": "kihci|mêskanaw",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kihcimôhkomân",
+            "key_split": "kihci|môhkomân",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kihcimôhkomâninâhk",
+            "key_split": "kihci|môhkomâninâhk",
+            "n_raw": 0,
+            "raw_head": []
+          },
+          {
+            "word": "kihcioyâkan",
+            "key_split": "kihci|oyâkan",
+            "n_raw": 0,
+            "raw_head": []
+          }
+        ]
+      },
+      "beyond_cap": {
+        "count": 18,
+        "pos": {
+          "not-in-training-types": 18
+        },
+        "fst_pos": {
+          "V": 18
+        },
+        "key_morphs": {
+          "2": 18
+        },
+        "examples": [
+          {
+            "word": "asamihk",
+            "key_split": "asam|ihk",
+            "n_raw": 29,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+1SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Sg+3PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "asamik",
+            "key_split": "asam|ik",
+            "n_raw": 20,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+1SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Sg+3PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "asamâhkahk",
+            "key_split": "asam|âhkahk",
+            "n_raw": 11,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+12Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/ase+@U.joiner.hyphen@@D.cnj.CC@PV/ami+@U.joiner.hyphen@@D.cnj.CC@PV/ako+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@ahêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+1SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.imp@PV/ase+@U.joiner.hyphen@@D.cnj.CC@PV/ami+@U.joiner.hyphen@@D.cnj.CC@PV/ako+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@ahêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "atoskâta",
+            "key_split": "atoskât|a",
+            "n_raw": 21,
+            "raw_head": [
+              "@P.frag.FRAG@atoskâtam+V+TI@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Sg@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/ata+@U.joiner.hyphen@@D.cnj.CC@PV/oski+@U.joiner.hyphen@@D.cnj.CC@PV/ata+@D.cnj.CC@@P.frag.FRAG@@R.frag.FRAG@_@U.order.FutCon@+Fut+Cond@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/ati+@U.joiner.hyphen@@D.cnj.CC@PV/oski+@U.joiner.hyphen@@D.cnj.CC@PV/ata+@D.cnj.CC@@P.frag.FRAG@@R.frag.FRAG@_@U.order.FutCon@+Fut+Cond@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "kanâcihtâhkahk",
+            "key_split": "kanâcihtâ|hkahk",
+            "n_raw": 55,
+            "raw_head": [
+              "@P.frag.FRAG@kanâcihtâw+V+TI@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+12Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/kanaci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@tahkâw+V+II@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.FutCon@PV/kanaci+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@tahkâw+V+II@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "kanâcihtâk",
+            "key_split": "kanâcihtâ|k",
+            "n_raw": 22,
+            "raw_head": [
+              "@P.frag.FRAG@kanâcihtâw+V+TI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+X@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@kanâcihtâw+V+TI@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@kanâcihêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+1Pl+2PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "kîsisohk",
+            "key_split": "kîsis|ohk",
+            "n_raw": 50,
+            "raw_head": [
+              "@P.frag.FRAG@kisisohêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+1SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@kisisohêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@kisisohêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Sg+3PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "kîsisok",
+            "key_split": "kîsis|ok",
+            "n_raw": 29,
+            "raw_head": [
+              "@P.frag.FRAG@kisisow+V+AI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+X@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@kisisow+V+AI@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@kisiswêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+1SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "mîcik",
+            "key_split": "mîci|k",
+            "n_raw": 8,
+            "raw_head": [
+              "@P.frag.FRAG@miýêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Pl+1SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@miýêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+X+3PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@mîciw+V+TI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+X@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "nakatihk",
+            "key_split": "nakat|ihk",
+            "n_raw": 13,
+            "raw_head": [
+              "@P.frag.FRAG@nakatêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@nakatêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+3Sg+2SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@nakatêw+V+TA@U.wici.NULL@@U.order.indep@+Ind@U.person.NI@+3Sg+1SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          }
+        ]
+      },
+      "accepted": {
+        "count": 297,
+        "pos": {
+          "not-in-training-types": 197,
+          "V": 60,
+          "N": 39,
+          "Num": 1
+        },
+        "fst_pos": {
+          "V": 240,
+          "N": 54,
+          "Ipc": 3
+        },
+        "key_morphs": {
+          "2": 195,
+          "3": 79,
+          "4": 20,
+          "5": 2,
+          "6": 1
+        },
+        "examples": [
+          {
+            "word": "asamihkok",
+            "key_split": "asam|ihkok",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3PlO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.imp@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+2Pl+3PlO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamisotwâwi",
+            "key_split": "asamiso|twâwi",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+3Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+3Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.FutCon@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+3Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamisoyici",
+            "key_split": "asamiso|yici",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+4Sg/Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.FutCon@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamisoyâhki",
+            "key_split": "asamiso|yâhki",
+            "n_raw": 8,
+            "raw_head": [
+              "@P.frag.FRAG@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+12Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+1Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+12Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamisoyêko",
+            "key_split": "asamiso|yêko",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+2Pl@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.FutCon@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+2Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.FutCon@@U.wici.NULL@asamisow+V+AI@U.wici.NULL@@U.order.FutCon@+Fut+Cond@U.person.NULL@+2Pl@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamâhkan",
+            "key_split": "asam|âhkan",
+            "n_raw": 4,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+2Sg+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.person.NULL@asamâkan@P.is.IS@+N+A@R.person.NULL@@U.person.NULL@@D.number.PL@@R.person.NULL@@D.sg@+Sg@D.dim@",
+              "@U.order.imp@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+2Sg+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamâhkêk",
+            "key_split": "asam|âhkêk",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+2Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+2Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.imp@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Del+2Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamâtân",
+            "key_split": "asam|âtân",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl+3SgO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.imp@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl+3SgO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asamâtânik",
+            "key_split": "asam|âtânik",
+            "n_raw": 3,
+            "raw_head": [
+              "@P.frag.FRAG@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl+3PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/o+@U.joiner.hyphen@@D.cnj.CC@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl+3PlO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@",
+              "@U.order.imp@@U.wici.NULL@asamêw+V+TA@U.wici.NULL@@U.order.imp@+Imp@U.person.NULL@+Imm+12Pl+3PlO@D.frag.FRAG@@D.cnj.CC@@D.joiner.NULL@"
+            ]
+          },
+          {
+            "word": "asiniyak",
+            "key_split": "asiniy|ak",
+            "n_raw": 19,
+            "raw_head": [
+              "@P.frag.FRAG@asinêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+2Pl+1PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asinêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+2Sg+1PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag",
+              "@P.frag.FRAG@asênêw+V+TA@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+2Pl+1PlO@R.frag.FRAG@@D.cnj.CC@+Err/Frag"
+            ]
+          }
+        ]
+      },
+      "only_err": {
+        "count": 83,
+        "pos": {
+          "not-in-training-types": 83
+        },
+        "fst_pos": {
+          "V": 80,
+          "Ipc": 2,
+          "?": 1
+        },
+        "key_morphs": {
+          "2": 30,
+          "3": 37,
+          "4": 12,
+          "5": 1,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        },
+        "examples": [
+          {
+            "word": "atikîwê",
+            "key_split": "ati|kîwê",
+            "n_raw": 5,
+            "raw_head": [
+              "@U.order.FutCon@PV/ati+@U.joiner.NULL@@D.cnj.CC@PV/kiwe+@D.cnj.CC@@P.frag.FRAG@@R.frag.FRAG@_@U.order.FutCon@+Fut+Cond@D.cnj.CC@+Err/Frag",
+              "@U.order.cnj@@P.frag.FRAG@@R.frag.FRAG@PV/ati+@U.joiner.NULL@@D.cnj.CC@PV/kiwe+@D.cnj.CC@@P.frag.FRAG@@R.frag.FRAG@_@R.order.cnj@+Cnj@D.cnj.CC@+Err/Frag",
+              "@U.order.imp@PV/ati+@U.joiner.NULL@@D.cnj.CC@PV/kiwe+@D.cnj.CC@@P.frag.FRAG@@R.frag.FRAG@_@U.order.imp@+Imp@D.cnj.CC@+Err/Frag"
+            ]
+          },
+          {
+            "word": "atikîwêwak",
+            "key_split": "ati|kîwêwak",
+            "n_raw": 1,
+            "raw_head": [
+              "@U.order.indep@@U.person.NULL@PV/ati+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@kîwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "atinihtâmasinahikêw",
+            "key_split": "ati|nihtâ|masinahikêw",
+            "n_raw": 1,
+            "raw_head": [
+              "@U.order.indep@@U.person.NULL@PV/ati+@U.joiner.NULL@@D.cnj.CC@PV/nihta+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@masinahikêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kanitawimâcîyiwa",
+            "key_split": "ka|nitawi|mâcîyiwa",
+            "n_raw": 1,
+            "raw_head": [
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/ka+PV/nitawi+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@mâcîw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kapêkîwêw",
+            "key_split": "ka|pê|kîwêw",
+            "n_raw": 3,
+            "raw_head": [
+              "@U.order.indep@@U.person.NULL@PV/kape+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@kîwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/ka+PV/pe+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@kîwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/kah+PV/pe+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@kîwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kapêpîhtokwêw",
+            "key_split": "ka|pê|pîhtokwêw",
+            "n_raw": 3,
+            "raw_head": [
+              "@U.order.indep@@U.person.NULL@PV/kape+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@pîhtokwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/ka+PV/pe+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@pîhtokwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/kah+PV/pe+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@pîhtokwêw+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kapônimâtoyiwa",
+            "key_split": "ka|pôni|mâtoyiwa",
+            "n_raw": 2,
+            "raw_head": [
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/ka+PV/poni+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@mâtow+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.indep@@U.person.NULL@@P.joiner.NULL@PV/kah+PV/poni+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@mâtow+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.NULL@+4Sg/Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kihcikîsik",
+            "key_split": "kihci|kîsik",
+            "n_raw": 10,
+            "raw_head": [
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/kihci+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@U.wici.NULL@kisin+V+II@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/kihci+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@U.wici.NULL@kisîw+V+AI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+X@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/kihci+@U.joiner.NULL@@R.cnj.CC@@C.cnj@@U.wici.NULL@kiyisin+V+AI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kihciôtênâhk",
+            "key_split": "kihci|ôtênâhk",
+            "n_raw": 2,
+            "raw_head": [
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/kihci+@U.joiner.NULL@@R.cnj.CC@@C.cnj@PV/o+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@tênam+V+TI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth",
+              "@U.order.cnj@@P.cnj.CC@IC+@R.cnj.CC@PV/kihci+@U.joiner.NULL@@R.cnj.CC@@C.cnj@PV/oh+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@tênam+V+TI@U.wici.NULL@@U.order.cnj@+Cnj@U.person.NULL@+3Sg@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          },
+          {
+            "word": "kikanitawipakâsimonaw",
+            "key_split": "kika|nitawi|pakâsimonaw",
+            "n_raw": 1,
+            "raw_head": [
+              "@U.order.indep@@U.person.KI@@P.joiner.NULL@PV/ka+PV/nitawi+@U.joiner.NULL@@D.cnj.CC@@U.wici.NULL@pakâsimow+V+AI@U.wici.NULL@@U.order.indep@+Ind@U.person.KI@+12Pl@D.frag.FRAG@@D.cnj.CC@@R.joiner.NULL@+Err/Orth"
+            ]
+          }
+        ]
+      }
+    },
+    "arms": {
+      "test": {
+        "strict_cap6": {
+          "words": 363,
+          "analysed": 238,
+          "coverage": 0.6556,
+          "precision": 0.9265,
+          "recall": 0.8333,
+          "f1": 0.8775,
+          "recall_penalising_no_analysis": 0.5197,
+          "f1_penalising_no_analysis": 0.6659,
+          "tp": 290,
+          "fp": 23,
+          "fn": 58,
+          "rule": "strict, first six analyses (the pipeline rule)"
+        },
+        "strict_all": {
+          "words": 363,
+          "analysed": 251,
+          "coverage": 0.6915,
+          "precision": 0.9231,
+          "recall": 0.831,
+          "f1": 0.8746,
+          "recall_penalising_no_analysis": 0.5376,
+          "f1_penalising_no_analysis": 0.6795,
+          "tp": 300,
+          "fp": 25,
+          "fn": 61,
+          "rule": "strict, no cap"
+        },
+        "orth_all": {
+          "words": 363,
+          "analysed": 308,
+          "coverage": 0.8485,
+          "precision": 0.8278,
+          "recall": 0.8489,
+          "f1": 0.8382,
+          "recall_penalising_no_analysis": 0.7151,
+          "f1_penalising_no_analysis": 0.7673,
+          "tp": 399,
+          "fp": 83,
+          "fn": 71,
+          "rule": "strict + Err/Orth, no cap"
+        },
+        "any_err_all": {
+          "words": 363,
+          "analysed": 310,
+          "coverage": 0.854,
+          "precision": 0.8233,
+          "recall": 0.8354,
+          "f1": 0.8293,
+          "recall_penalising_no_analysis": 0.7097,
+          "f1_penalising_no_analysis": 0.7623,
+          "tp": 396,
+          "fp": 85,
+          "fn": 78,
+          "rule": "every +Err/ pathway, no cap"
+        }
+      },
+      "test_independent": {
+        "strict_cap6": {
+          "words": 45,
+          "analysed": 38,
+          "coverage": 0.8444,
+          "precision": 0.9444,
+          "recall": 0.9189,
+          "f1": 0.9315,
+          "recall_penalising_no_analysis": 0.7727,
+          "f1_penalising_no_analysis": 0.85,
+          "tp": 68,
+          "fp": 4,
+          "fn": 6,
+          "rule": "strict, first six analyses (the pipeline rule)"
+        },
+        "strict_all": {
+          "words": 45,
+          "analysed": 39,
+          "coverage": 0.8667,
+          "precision": 0.9452,
+          "recall": 0.92,
+          "f1": 0.9324,
+          "recall_penalising_no_analysis": 0.7841,
+          "f1_penalising_no_analysis": 0.8571,
+          "tp": 69,
+          "fp": 4,
+          "fn": 6,
+          "rule": "strict, no cap"
+        },
+        "orth_all": {
+          "words": 45,
+          "analysed": 39,
+          "coverage": 0.8667,
+          "precision": 0.9452,
+          "recall": 0.92,
+          "f1": 0.9324,
+          "recall_penalising_no_analysis": 0.7841,
+          "f1_penalising_no_analysis": 0.8571,
+          "tp": 69,
+          "fp": 4,
+          "fn": 6,
+          "rule": "strict + Err/Orth, no cap"
+        },
+        "any_err_all": {
+          "words": 45,
+          "analysed": 41,
+          "coverage": 0.9111,
+          "precision": 0.9167,
+          "recall": 0.8354,
+          "f1": 0.8742,
+          "recall_penalising_no_analysis": 0.75,
+          "f1_penalising_no_analysis": 0.825,
+          "tp": 66,
+          "fp": 6,
+          "fn": 13,
+          "rule": "every +Err/ pathway, no cap"
+        }
+      },
+      "rejected": {
+        "strict_cap6": {
+          "words": 102,
+          "analysed": 0,
+          "coverage": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "recall_penalising_no_analysis": 0.0,
+          "f1_penalising_no_analysis": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "rule": "strict, first six analyses (the pipeline rule)"
+        },
+        "strict_all": {
+          "words": 102,
+          "analysed": 0,
+          "coverage": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "recall_penalising_no_analysis": 0.0,
+          "f1_penalising_no_analysis": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "rule": "strict, no cap"
+        },
+        "orth_all": {
+          "words": 102,
+          "analysed": 72,
+          "coverage": 0.7059,
+          "precision": 0.6425,
+          "recall": 0.8986,
+          "f1": 0.7492,
+          "recall_penalising_no_analysis": 0.6596,
+          "f1_penalising_no_analysis": 0.6509,
+          "tp": 124,
+          "fp": 69,
+          "fn": 14,
+          "rule": "strict + Err/Orth, no cap"
+        },
+        "any_err_all": {
+          "words": 102,
+          "analysed": 75,
+          "coverage": 0.7353,
+          "precision": 0.6465,
+          "recall": 0.8889,
+          "f1": 0.7485,
+          "recall_penalising_no_analysis": 0.6809,
+          "f1_penalising_no_analysis": 0.6632,
+          "tp": 128,
+          "fp": 70,
+          "fn": 16,
+          "rule": "every +Err/ pathway, no cap"
+        }
+      }
+    }
+  },
+  "a2": {
+    "train_types": {
+      "items": 23568,
+      "analysed_cap6": 23568,
+      "analysed_all": 23568,
+      "newly_analysed": 0,
+      "tokens": 282007,
+      "tokens_cap6": 282007,
+      "tokens_all": 282007,
+      "n_raw_gt6": 1350,
+      "examples": [],
+      "type_coverage_cap6": 1.0,
+      "type_coverage_all": 1.0,
+      "token_coverage_cap6": 1.0,
+      "token_coverage_all": 1.0
+    },
+    "benchmark": {
+      "items": 1578,
+      "analysed_cap6": 1578,
+      "analysed_all": 1578,
+      "newly_analysed": 0,
+      "tokens": 1578,
+      "tokens_cap6": 1578,
+      "tokens_all": 1578,
+      "n_raw_gt6": 63,
+      "examples": [],
+      "type_coverage_cap6": 1.0,
+      "type_coverage_all": 1.0
+    },
+    "heldout_types": {
+      "items": 10129,
+      "analysed_cap6": 298,
+      "analysed_all": 473,
+      "newly_analysed": 175,
+      "tokens": 10129,
+      "tokens_cap6": 298,
+      "tokens_all": 473,
+      "n_raw_gt6": 836,
+      "examples": [
+        {
+          "word": "ahik",
+          "n_raw": 14,
+          "segmented": "ah|ik",
+          "count": null
+        },
+        {
+          "word": "akihtāsowak",
+          "n_raw": 9,
+          "segmented": "akihtâso|wak",
+          "count": null
+        },
+        {
+          "word": "akwah",
+          "n_raw": 81,
+          "segmented": "akwah",
+          "count": null
+        },
+        {
+          "word": "asah",
+          "n_raw": 12,
+          "segmented": "asah",
+          "count": null
+        },
+        {
+          "word": "astēwa",
+          "n_raw": 11,
+          "segmented": "astê|wa",
+          "count": null
+        },
+        {
+          "word": "ati",
+          "n_raw": 10,
+          "segmented": "ati",
+          "count": null
+        },
+        {
+          "word": "atoskêwak",
+          "n_raw": 7,
+          "segmented": "atoskê|wak",
+          "count": null
+        },
+        {
+          "word": "atoskēwak",
+          "n_raw": 7,
+          "segmented": "atoskê|wak",
+          "count": null
+        },
+        {
+          "word": "ayahk",
+          "n_raw": 97,
+          "segmented": "ayahk",
+          "count": null
+        },
+        {
+          "word": "ayak",
+          "n_raw": 25,
+          "segmented": "ay|ak",
+          "count": null
+        }
+      ],
+      "type_coverage_cap6": 0.0294,
+      "type_coverage_all": 0.0467
+    },
+    "question_b_buckets": "unaffected: the buckets are defined from raw counts (stem seen / not seen, ending frequency), never from the analyser; the cap changes no bucket assignment"
+  }
+}

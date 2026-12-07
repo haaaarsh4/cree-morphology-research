@@ -1,0 +1,62 @@
+# Meet Cree (Wolfart & Carroll 1981), independent re-transcription from the
+# page images of archive.org item uap_9781772124125, made for the audit.
+# This file was written by reading the rendered page images (PDF page = book
+# page + 18) and does not consult data/human_key/text/meetcree_checked.tsv.
+# `affixes` lists only affixes the page prints beside the form.
+#
+# page	word	affixes	gloss	page_note
+38	niskak	-ak	geese	final -a of niska disappears and -ak is added
+39	sîsîpak	-ak	ducks	table, Type I animate prox pl
+39	sîsîpa	-a	duck or ducks	table, Type I animate obv
+39	minisa	-a	berries	table, Type I inanimate pl
+39	niskak	-ak	geese	table, Type II animate prox pl
+44	nimaskisin	ni-	my shoe	ni- 'I, my'
+44	kimaskisin	ki-	your (sg) shoe	ki- 'you (sg), your (sg)'
+44	omaskisin	o-	his shoe	o- 'his'
+44	nitastotin	nit-	my cap	personal prefixes end in connective t
+44	kitastotin	kit-	your (sg) cap	kitastotin
+44	otastotin	ot-	his cap	otastotin
+44	nimaskisininân	ni-;-inân	our (excl) shoe	plural possessor table
+44	kimaskisininaw	ki-;-inaw	our (incl) shoe	plural possessor table
+44	kimaskisiniwâw	ki-;-iwâw	your (pl) shoe	plural possessor table
+44	omaskisiniwâw	o-;-iwâw	their shoe	plural possessor table
+46	niskîsik	n-	my eye	dependent noun; prefix n-
+46	natay	n-	my belly	dependent noun; prefix n-
+46	nimosôm	ni-	my grandfather	dependent noun
+46	nôhkom	n-	my grandmother	dependent noun; prefix n-
+46	nitêm	ni-	my dog or horse	dependent noun
+46	nîki	n-	my home	dependent noun; prefix n-
+47	miskîsik	mi-	an eye	general possessor prefix mi-
+47	nimaskisina	ni-;-a	my shoes	inner and outer layer
+47	nimaskisininâna	ni-;-inân;-a	our (excl) shoes	inner and outer layer
+48	nimaskisinihk	ni-;-ihk	in or on my shoe	locative ending -ihk
+48	nimaskisininânihk	ni-;-inân;-ihk	in or on our (excl) shoe	locative ending -ihk
+51	nimaskisin	ni-	my shoe	1s prox/obv sg
+51	nimaskisina	ni-;-a	my shoes	1s prox/obv pl
+51	kimaskisin	ki-	your (sg) shoe	2s
+51	kimaskisina	ki-;-a	your (sg) shoes	2s pl
+51	omaskisin	o-	his shoe	3s
+51	omaskisina	o-;-a	his shoes	3s pl
+51	omaskisiniyiw	o-;-iyiw	his (obv) shoe	3'
+51	omaskisiniyiwa	o-;-iyiw;-a	his (obv) shoes	3' pl
+51	nimaskisininân	ni-;-inân	our (excl) shoe	1p
+51	nimaskisininâna	ni-;-inân;-a	our (excl) shoes	1p pl
+51	kimaskisininaw	ki-;-inaw	our (incl) shoe	21
+51	kimaskisininawa	ki-;-inaw;-a	our (incl) shoes	21 pl
+51	kimaskisiniwâw	ki-;-iwâw	your (pl) shoe	2p
+51	kimaskisiniwâwa	ki-;-iwâw;-a	your (pl) shoes	2p pl
+51	omaskisiniwâw	o-;-iwâw	their shoe	3p
+51	omaskisiniwâwa	o-;-iwâw;-a	their shoes	3p pl
+51	nitêm	ni-	my horse, dog	1
+51	nitêmak	ni-;-ak	my horses, dogs	1 pl
+51	kitêm	ki-	your (sg) horse, dog	2
+51	kitêmak	ki-;-ak	your (sg) horses, dogs	2 pl
+51	otêma	o-;-a	his horse, dog	3
+51	otêmiyiwa	o-;-iyiw;-a	his (obv) horse, dog	3'
+51	nitêminân	ni-;-inân	our (excl) horse, dog	1p
+51	nitêminânak	ni-;-inân;-ak	our (excl) horses, dogs	1p pl
+51	kitêminaw	ki-;-inaw	our (incl) horse, dog	21
+51	kitêminawak	ki-;-inaw;-ak	our (incl) horses, dogs	21 pl
+51	kitêmiwâw	ki-;-iwâw	your (pl) horse, dog	2p
+51	kitêmiwâwak	ki-;-iwâw;-ak	your (pl) horses, dogs	2p pl
+51	otêmiwâwa	o-;-iwâw;-a	their horse, dog	3p obv sg/pl

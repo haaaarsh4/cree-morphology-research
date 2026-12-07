@@ -1,0 +1,20 @@
+{
+  "arm": "morphhybrid1024_4k",
+  "final_step": 4000,
+  "vocab": 1066,
+  "merges": 1024,
+  "bits_per_char_all": 3.4315,
+  "bits_per_char_unseen": 3.9454,
+  "next_token_acc_all": 0.2103,
+  "next_token_acc_unseen": 0.0305,
+  "word_completion_exact": 0.0,
+  "word_completion_exact_unseen": 0.0,
+  "chars": 241927,
+  "chars_unseen": 82181,
+  "unseen_tokens": 36439,
+  "completion_items": 1740,
+  "completion_items_unseen": 713,
+  "seed": 3,
+  "d_model": 188,
+  "parameters": 1931136
+}

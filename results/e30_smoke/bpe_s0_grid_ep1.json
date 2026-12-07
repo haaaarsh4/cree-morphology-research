@@ -1,0 +1,20 @@
+{
+ "arm": "bpe",
+ "seed": 0,
+ "stream": "grid",
+ "epochs": 1,
+ "steps": 20,
+ "sentences": 64361,
+ "params": 1923992,
+ "delta_params_pct": 0.0,
+ "train": {
+  "seconds": 1.4,
+  "first_loss": 56.7728,
+  "last_loss": 56.7728,
+  "sentences": 64361,
+  "steps": 20
+ },
+ "device": "cpu",
+ "torch": "2.6.0+cu124",
+ "lam": null
+}

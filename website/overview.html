@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview &middot; Cree Morphology Without A Key</title>
+<meta name="description" content="What the project is about: whether a language model can learn reusable Plains Cree morphology from raw text alone, and whether that helps it with words it has never seen.">
+<link rel="stylesheet" href="assets/css/site.css?v=20261219h">
+</head>
+<body class="is-paper">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">PLAINS CREE</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="overview" aria-current="page">Overview</a>
+      <a href="data">Data</a>
+      <a href="experiments">Experiments</a>
+      <a href="results">Results</a>
+      <a href="demos">Demos</a>
+      <a href="future">Future</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <header class="paper-head">
+    <h1>Cree Morphology<br>Without A Key</h1>
+
+    <ul class="authors">
+      <li><a href="https://www.linkedin.com/in/sadiamond" target="_blank" rel="noopener">Sara Diamond</a></li>
+      <li><a href="http://apxo.net/" target="_blank" rel="noopener">Archer Pechawis</a></li>
+      <li><a href="https://orusmateo.com/" target="_blank" rel="noopener">Orus Mateo Casta&ntilde;o Su&aacute;rez</a></li>
+      <li><a href="http://www.harshupadhyayy.com/" target="_blank" rel="noopener">Harsh Upadhyay</a></li>
+    </ul>
+
+    <ul class="paper-links">
+      <li><a href="data">Data</a></li>
+      <li><a href="results">Results</a></li>
+      <li><a href="demos">Demos</a></li>
+    </ul>
+  </header>
+
+  <article class="paper-body">
+
+    <p class="paper-abstract">This project asks whether a language model can learn reusable morphological structure from limited Plains Cree text without requiring manually annotated morphology, and whether learning that structure improves its ability to generalise to word forms it has never seen. It is a study of what a small model can find in raw text by itself, in a language where a clause can arrive as a single word, and it was built so that a null result would be visible rather than argued away.</p>
+
+    <section id="question">
+      <h2>The question</h2>
+      <p>Plains Cree is polysynthetic. One word can carry a stem, several preverbs and a chain of inflectional suffixes, so a single surface form often does the work of an English clause. Where one unit ends and the next begins is not marked on the surface, and anything that reads the language has to commit to an answer.</p>
+      <p>The question is: <strong>can a language model learn reusable morphological structure from limited Cree text without requiring manually annotated morphological data, and does learning this structure improve its ability to generalise to previously unseen word forms?</strong> Where the boundaries fall inside a word is one component of that question, and the lever this study varies, but the subject is the model and the structure it can learn.</p>
+      <p>That framing matters because the default answer is plausible in both directions. Morphological boundaries encode real generalisations about Cree. They also fragment frequent strings, and at small scale a frequency tokenizer is a strong baseline. The study was built so that either outcome would be visible.</p>
+    </section>
+
+    <section id="key">
+      <h2>What "without a key" means</h2>
+      <p>The key is a human-written split sheet: 469 Plains Cree rows covering 463 distinct words, printed with boundaries by lexicographers and teachers. It is the closest thing in the project to a gold standard, and it is used only at scoring.</p>
+      <p>No method may read the finite-state analyser, a dictionary, an annotated segmentation or a morpheme list while it learns. Everything the project reports about discovery therefore comes from raw text alone. Where a method needed linguistic knowledge, that method is labelled as an upper bound and kept out of the dictionary-free comparisons.</p>
+
+      <div class="paper-note">
+        <p><strong>The analyser and the key are measuring instruments, not inputs.</strong> A method that has already seen the answer cannot be used to show that the answer is discoverable. The key is the primary instrument because it is human-printed; the analyser is secondary, and it cannot read every word.</p>
+      </div>
+
+      <p>That rule is what makes the question worth asking. A model that is handed the analysis has demonstrated nothing about the language; a model that finds structure on its own has learned something about it.</p>
+    </section>
+
+    <section id="asks">
+      <h2>What the study asks</h2>
+      <p>Three things, each primary and independent, each fixed before anything was run.</p>
+      <div class="ask-table-card">
+        <table class="ask-table">
+          <thead>
+            <tr>
+              <th scope="col">Question</th>
+              <th scope="col">What it means in practice</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Discovery.</strong> Does a recurring piece of a word, such as the same ending across different words, end up with a similar and reusable representation when it is learned from raw text alone?</td>
+              <td><span class="ask-mean-label">What it means in practice</span>How alike the representations of a shared ending are across the words that carry it, and whether the right ending can be found for a stem.</td>
+            </tr>
+            <tr>
+              <td><strong>Reuse.</strong> Given familiar pieces in a combination never seen before, can the model predict that combination instead of learning each word on its own?</td>
+              <td><span class="ask-mean-label">What it means in practice</span>How well the model predicts a recombination it was never trained on, and whether it completes it exactly.</td>
+            </tr>
+            <tr>
+              <td><strong>Modelling.</strong> Does learning this structure measurably improve the model, both overall and on forms it has never seen?</td>
+              <td><span class="ask-mean-label">What it means in practice</span>Prediction cost over the whole text, and over stems that were held out of training.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A result on one of the three is reported even if the other two are null, and a null on one does not qualify a success on another.</p>
+    </section>
+
+    <section id="why">
+      <h2>Why Plains Cree</h2>
+      <p class="why-lede">Plains Cree is the language this project exists for, and it was chosen. The robot, the corpus and the questions in this study all begin there, because Cree is the subject of the work rather than its test bed.</p>
+
+      <div class="why-rows">
+
+        <div class="why-row">
+          <h3>The project it belongs to</h3>
+          <div class="why-cell">
+            <p>This morphology work is one component of the <a href="https://github.com/haaaarsh4/Archer-Robot-Vocal-Collaboration-System" target="_blank" rel="noopener">Archer Robot Vocal Collaboration System</a>, made with <a href="http://apxo.net/" target="_blank" rel="noopener">Archer Pechawis</a>: a robot that listens to a singer and answers with harmonised vocables that echo Cree phonetics. The system belongs to <a href="https://abundant-intelligences.net/about/" target="_blank" rel="noopener">Abundant Intelligences</a>, an Indigenous-led research program that designs AI from Indigenous knowledge systems.</p>
+            <p>Its Cree tokenizer, its morphological analyser and its translation model all rest on the question this study asks: what counts as a unit of a Cree word, and who decides.</p>
+            <p class="why-aside">The work sits in a lineage of Indigenous new media practice that includes <a href="https://www.isea-symposium-archives.org/presentation/nehiyawewin-and-virtual-reality-presented-by-maskegon-iskwew/" target="_blank" rel="noopener">&Acirc;hasiw Mask&ecirc;gon-Iskw&ecirc;w</a>, who presented "Nehiyawewin and Virtual Reality" at ISEA in 1995 and built networked Cree-language art in the 1990s.</p>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <h3>Legibility, not convenience</h3>
+          <div class="why-cell">
+            <p>Tokenizers, programming languages and file formats were built for English. A model trained on a language it was not designed for inherits those assumptions, and the language is bent to fit the instrument.</p>
+            <p>Jon Corbett's <a href="https://www.digitalhumanities.org/dhq/vol/17/2/000699/000699.html" target="_blank" rel="noopener">Cree# and Ancestral Code</a> point the other way: keywords, concepts and metaphors in nehiyawewin. Changing the unit of a language inside a machine does not stop at the tokenizer.</p>
+            <blockquote class="why-pull">Cree legibility, not English legibility.</blockquote>
+            <p>James C. Scott's <a href="https://yalebooks.yale.edu/book/9780300078152/seeing-like-a-state" target="_blank" rel="noopener"><cite>Seeing Like a State</cite></a> is the warning beneath that. Legibility is a form of control: a system that cannot read a practice simplifies it until it can, and the simplification is not neutral.</p>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <h3>What is at stake</h3>
+          <div class="why-cell">
+            <p>Plains Cree is the most widely spoken of the Cree languages and among the healthiest Indigenous languages in Canada, which is not the same as safe. The <a href="https://unesdoc.unesco.org/ark:/48223/pf0000187026" target="_blank" rel="noopener">UNESCO Atlas</a> classes it as vulnerable, and most of its speakers are over thirty. The text that remains is being drawn into training corpora on terms its speakers did not set.</p>
+            <p>Indigenous data sovereignty is the counter-claim: the right of a nation to decide whether, how and by whom data about it is collected, used and kept. Maya Chacaby's <a href="https://www.yorku.ca/news/2024/06/04/indigenous-metaverse-project-awarded-1m-funding/" target="_blank" rel="noopener"><cite>Biskaabiiyaang</cite></a> is built on First Nations control of the data it holds.</p>
+            <div class="why-principles">
+              <div class="why-principle">
+                <a class="why-principle-name" href="https://fnigc.ca/OCAP-training" target="_blank" rel="noopener">OCAP</a>
+                <span>Ownership, control, access and possession. The First Nations principles for data about First Nations in Canada.</span>
+              </div>
+              <div class="why-principle">
+                <a class="why-principle-name" href="https://gida-global.org/care" target="_blank" rel="noopener">CARE</a>
+                <span>Collective benefit, authority to control, responsibility, ethics. Co-led by Maui Hudson at the <a href="https://gida-global.org/" target="_blank" rel="noopener">Global Indigenous Data Alliance</a>.</span>
+              </div>
+            </div>
+            <p>The data at stake is wider than text. <a href="https://arxiv.org/abs/2601.06634" target="_blank" rel="noopener">WariNkwi Flores</a> and <a href="https://www.nejm.org/doi/full/10.1056/NEJMp1915987" target="_blank" rel="noopener">Keolu Fox</a> have argued that genomic and other culturally sensitive data about Indigenous people is collected and reused on extractive terms.</p>
+          </div>
+        </div>
+
+        <div class="why-row">
+          <h3>What makes the question answerable here</h3>
+          <div class="why-cell why-cell-wide">
+            <p>The language itself is what makes the question answerable, which is why this project could be run at all.</p>
+
+            <div class="why-figures">
+              <div class="why-figure">
+                <b>186,815</b>
+                <span>Distinct word types. 69.3 percent occur exactly once.</span>
+              </div>
+              <div class="why-figure">
+                <b>25.6%</b>
+                <span>Words in test that never appear in training.</span>
+              </div>
+              <div class="why-figure">
+                <b>12.6%</b>
+                <span>Of training types the analyser can read, strictly.</span>
+              </div>
+            </div>
+
+            <div class="why-conditions">
+              <div class="why-condition">
+                <b>Composition is visible in the data.</b>
+                <p>Endings repeat across stems, and the corpus contains enough repeated material to measure whether a model has learned it.</p>
+              </div>
+              <div class="why-condition">
+                <b>A machine-readable analyser exists.</b>
+                <p>The GiellaLT <span class="mono-inline">lang-crk</span> transducer can score a boundary without the project inventing its own gold standard.</p>
+              </div>
+              <div class="why-condition">
+                <b>A human key exists.</b>
+                <p>A split sheet over 469 Plains Cree rows gives a second, human-printed reference, though 417 of those rows come from the analyser's own team.</p>
+              </div>
+              <div class="why-condition">
+                <b>The text is published prose, not elicited sentences.</b>
+                <p>Mixed orthographies, and messy in the way real low-resource corpora are messy.</p>
+              </div>
+              <div class="why-condition">
+                <b>The scope is explicit.</b>
+                <p>One dialect, one orthography, one country's text. No claim is made about Woods Cree, Swampy Cree or any other language.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="reading">
+      <h2>Reading</h2>
+      <ol class="refs">
+        <li>Jon Corbett, <a href="https://www.digitalhumanities.org/dhq/vol/17/2/000699/000699.html" target="_blank" rel="noopener">"Programming with Cree# and Ancestral Code: Nehiyawewin Spirit Markings in an Artificial Brain,"</a> <cite>Digital Humanities Quarterly</cite> 17.2 (2023).</li>
+        <li>Jon Corbett, <a href="https://www.culturalsurvival.org/publications/cultural-survival-quarterly/cree-coding-cree" target="_blank" rel="noopener">"CREE#: Coding in Cree,"</a> <cite>Cultural Survival Quarterly</cite> (2024).</li>
+        <li>James C. Scott, <cite>Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed</cite> (Yale University Press, 1998).</li>
+        <li>Maya Chacaby, <a href="https://www.yorku.ca/news/2024/06/04/indigenous-metaverse-project-awarded-1m-funding/" target="_blank" rel="noopener">Biskaabiiyaang: The Indigenous Metaverse</a>, York University (2024).</li>
+        <li><a href="https://fnigc.ca/OCAP-training" target="_blank" rel="noopener">The First Nations Principles of OCAP</a>, First Nations Information Governance Centre.</li>
+        <li><a href="https://gida-global.org/care" target="_blank" rel="noopener">CARE Principles for Indigenous Data Governance</a>, Global Indigenous Data Alliance (2019).</li>
+        <li>WariNkwi Flores et al., <a href="https://arxiv.org/abs/2601.06634" target="_blank" rel="noopener">"Kara-Kichwa Data Sovereignty Framework: Reference Point for Indigenous Data Authority Renaissances in LAC,"</a> arXiv (2026).</li>
+        <li>Keolu Fox, <a href="https://www.nejm.org/doi/full/10.1056/NEJMp1915987" target="_blank" rel="noopener">"The Illusion of Inclusion: The 'All of Us' Research Program and Indigenous Peoples' DNA,"</a> <cite>New England Journal of Medicine</cite> 383 (2020).</li>
+        <li>&Acirc;hasiw Mask&ecirc;gon-Iskw&ecirc;w, <a href="https://www.isea-symposium-archives.org/presentation/nehiyawewin-and-virtual-reality-presented-by-maskegon-iskwew/" target="_blank" rel="noopener">"Nehiyawewin and Virtual Reality,"</a> ISEA95 (1995).</li>
+      </ol>
+    </section>
+
+  </article>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,883 @@
+word,split,gloss,word_class,source_id,page_or_table,split_type,dialect,confidence,orig_form,lineage,row_id,audit_status,audit_note,evidence_kind,evidence_page,cited_page_original
+asamihk,asam|ihk,Feed him/her/it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.158",human_paradigm,Plains Cree,high,asamihk,fst_team,HK0003,verified_exact,,template,158,158
+asamihkok,asam|ihkok,Feed them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,asamihkok,fst_team,HK0004,verified_exact,,template,159,159
+asamik,asam|ik,Feed them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,asamik,fst_team,HK0005,verified_exact,,template,159,159
+asamisotwâwi,asamiso|twâwi,if/when they feed themselves,VAI,OKIMASIS_TEXT,"vai chart, p.253",human_paradigm,Plains Cree,high,asamisotwāwi,fst_team,HK0006,verified_exact,,header-stem,251,253
+asamisoyici,asamiso|yici,if/when their ____ feed themselves,VAI,OKIMASIS_TEXT,"vai chart, p.253",human_paradigm,Plains Cree,high,asamisoyici,fst_team,HK0007,verified_exact,,header-stem,251,253
+asamisoyâhki,asamiso|yâhki,if/when we feed ourselves (excl.),VAI,OKIMASIS_TEXT,"vai chart, p.253",human_paradigm,Plains Cree,high,asamisoyāhki,fst_team,HK0008,verified_exact,,header-stem,251,253
+asamisoyêko,asamiso|yêko,if/when you feed yourselves,VAI,OKIMASIS_TEXT,"vai chart, p.253",human_paradigm,Plains Cree,high,asamisoyēko,fst_team,HK0009,verified_exact,,header-stem,251,253
+asamâhkahk,asam|âhkahk,Let’s feed him/her/it later.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,asamāhkahk,fst_team,HK0010,verified_exact,,template,159,159
+asamâhkan,asam|âhkan,Feed him/her/it later.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,asamāhkan,fst_team,HK0011,verified_exact,,template,159,159
+asamâhkêk,asam|âhkêk,Feed him/her/it later.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,asamāhkēk,fst_team,HK0012,verified_exact,,template,159,159
+asamâtân,asam|âtân,Let’s feed him/her/it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.158",human_paradigm,Plains Cree,high,asamātān,fst_team,HK0013,verified_exact,,template,158,158
+asamâtânik,asam|âtânik,Let’s feed them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,asamātānik,fst_team,HK0014,verified_exact,,template,159,159
+asiniyak,asiniy|ak,stones,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,asiniyak,fst_team,HK0015,verified_exact,,affix,36,36
+astisak,astis|ak,mittens,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,astisak,fst_team,HK0016,verified_exact,,affix,36,36
+astotina,astotin|a,hats,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,astotina,fst_team,HK0017,verified_exact,,affix,36,36
+atikîwê,ati|kîwê,,,OKIMASIS_WORKBOOK,"running text, p.60",human_explicit,Plains Cree,high,atikīwē,fst_team,HK0018,verified_exact,,hyphen,60,60
+atikîwêwak,ati|kîwêwak,,,OKIMASIS_WORKBOOK,"running text, p.79",human_explicit,Plains Cree,high,atikīwēwak,fst_team,HK0019,verified_exact,,hyphen,79,79
+atimwak,atim|wak,dogs,,OKIMASIS_TEXT,"paradigm table, p.35",human_paradigm,Plains Cree,high,atimwak,fst_team,HK0020,verified_exact,,affix,35,35
+atinihtâmasinahikêw,ati|nihtâ|masinahikêw,,,OKIMASIS_WORKBOOK,"running text, p.61",human_explicit,Plains Cree,high,atinihtāmasinahikēw,fst_team,HK0021,verified_exact,,hyphen,61,61
+atoskâta,atoskât|a,Work on it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.144",human_paradigm,Plains Cree,high,atoskāta,fst_team,HK0022,verified_exact,,template,144,144
+atoskâtamok,atoskât|amok,Work on it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.144",human_paradigm,Plains Cree,high,atoskātamok,fst_team,HK0023,verified_exact,,template,144,144
+atoskâtêtân,atoskât|êtân,Let’s work on it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.144",human_paradigm,Plains Cree,high,atoskātētān,fst_team,HK0024,verified_exact,,template,144,144
+cîmâna,cîmân|a,canoes,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,cīmāna,fst_team,HK0025,verified_exact,,affix,36,36
+kakwêcimakwâwi,kakwêcim|akwâwi,if/when I ask them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimakwāwi,fst_team,HK0026,verified_exact,,chart-template,166,167
+kakwêcimatwâwi,kakwêcim|atwâwi,if/when you (sg.) ask them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimatwāwi,fst_team,HK0027,verified_exact,,chart-template,166,167
+kakwêcimâci,kakwêcim|âci,if/when s/he asks them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimāci,fst_team,HK0028,verified_exact,,chart-template,166,167
+kakwêcimâtwâwi,kakwêcim|âtwâwi,if/when they ask them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimātwāwi,fst_team,HK0029,verified_exact,,chart-template,166,167
+kakwêcimâyahkwâwi,kakwêcim|âyahkwâwi,if/when we (incl.) ask them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimāyahkwāwi,fst_team,HK0030,verified_exact,,chart-template,166,167
+kakwêcimâyici,kakwêcim|âyici,if/when his/her ____ asks them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimāyici,fst_team,HK0031,verified_exact,,chart-template,166,167
+kakwêcimâyâhkwâwi,kakwêcim|âyâhkwâwi,if/when we (excl.) ask them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimāyāhkwāwi,fst_team,HK0032,verified_exact,,chart-template,166,167
+kakwêcimâyêkwâwi,kakwêcim|âyêkwâwi,if/when you (pl.) ask them,VTA,OKIMASIS_TEXT,"vta-1 chart, p.167",human_paradigm,Plains Cree,high,kakwēcimāyēkwāwi,fst_team,HK0033,verified_exact,,chart-template,166,167
+kamêscihikawinaw,ka|mêscihikawinaw,,,OKIMASIS_TEXT,"running text, p.241",human_explicit,Plains Cree,high,kamēscihikawinaw,fst_team,HK0034,verified_exact,,hyphen,241,241
+kanitawiatoskêyiwa,ka|nitawi|atoskêyiwa,,,OKIMASIS_TEXT,"running text, p.124",human_explicit,Plains Cree,high,kanitawiatoskēyiwa,fst_team,HK0038,verified_exact,,hyphen,124,124
+kanitawimâcîyiwa,ka|nitawi|mâcîyiwa,,,OKIMASIS_TEXT,"running text, p.124",human_explicit,Plains Cree,high,kanitawimācīyiwa,fst_team,HK0039,verified_exact,,hyphen,124,124
+kanâcihtâhkahk,kanâcihtâ|hkahk,Let’s clean it. (later),VTI,OKIMASIS_TEXT,"vti-2 chart, p.150",human_paradigm,Plains Cree,high,kanācihtāhkahk,fst_team,HK0040,verified_exact,,template,150,150
+kanâcihtâhkan,kanâcihtâ|hkan,Clean it. (later),VTI,OKIMASIS_TEXT,"vti-2 chart, p.150",human_paradigm,Plains Cree,high,kanācihtāhkan,fst_team,HK0041,verified_exact,,template,150,150
+kanâcihtâhkêk,kanâcihtâ|hkêk,Clean it. (later),VTI,OKIMASIS_TEXT,"vti-2 chart, p.150",human_paradigm,Plains Cree,high,kanācihtāhkēk,fst_team,HK0042,verified_exact,,template,150,150
+kanâcihtâk,kanâcihtâ|k,Clean it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.150",human_paradigm,Plains Cree,high,kanācihtāk,fst_team,HK0043,verified_exact,,template,150,150
+kanâcihtâtân,kanâcihtâ|tân,Let’s clean it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.150",human_paradigm,Plains Cree,high,kanācihtātān,fst_team,HK0044,verified_exact,,template,150,150
+kanêhiyawânânaw,ka|nêhiyawânânaw,,,OKIMASIS_WORKBOOK,"running text, p.43",human_explicit,Plains Cree,high,kanēhiyawānānaw,fst_team,HK0045,verified_exact,,hyphen,43,43
+kapêkîwêw,ka|pê|kîwêw,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,kapēkīwēw,fst_team,HK0046,verified_exact,,hyphen,118,118
+kapêpîhtokwêw,ka|pê|pîhtokwêw,,,OKIMASIS_TEXT,"running text, p.136",human_explicit,Plains Cree,high,kapēpīhtokwēw,fst_team,HK0047,verified_exact,,hyphen,136,136
+kapônimâtoyiwa,ka|pôni|mâtoyiwa,,,OKIMASIS_TEXT,"running text, p.85",human_explicit,Plains Cree,high,kapōnimātoyiwa,fst_team,HK0048,verified_exact,,hyphen,85,85
+kaskikwâtamawaci,kaskikwâtamaw|aci,if/when you sew it for him/her,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173",human_paradigm,Plains Cree,high,kaskikwātamawaci,fst_team,HK0049,verified_exact,,template,173,173
+kaskikwâtamawaki,kaskikwâtamaw|aki,if/when I sew it for him/her,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173",human_paradigm,Plains Cree,high,kaskikwātamawaki,fst_team,HK0050,verified_exact,,template,173,173
+kaskikwâtamawakwâwi,kaskikwâtamaw|akwâwi,if/when I sew it for them,VTA,OKIMASIS_TEXT,"vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawakwāwi,fst_team,HK0051,verified_exact,,template,174,174
+kaskikwâtamawatwâwi,kaskikwâtamaw|atwâwi,if/when you (sg.) sew it for,VTA,OKIMASIS_TEXT,"vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawatwāwi,fst_team,HK0052,verified_exact,,template,174,174
+kaskikwâtamawâci,kaskikwâtamaw|âci,if/when s/he sews it for him/her,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173;vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawāci,fst_team,HK0053,verified_exact,,template,173,173
+kaskikwâtamawâtwâwi,kaskikwâtamaw|âtwâwi,if/when they sew it for him/her,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173;vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawātwāwi,fst_team,HK0054,verified_exact,,template,173,173
+kaskikwâtamawâyahko,kaskikwâtamaw|âyahko,if/when we (incl.) sew it for,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173",human_paradigm,Plains Cree,high,kaskikwātamawāyahko,fst_team,HK0055,verified_exact,,template,173,173
+kaskikwâtamawâyahkwâwi,kaskikwâtamaw|âyahkwâwi,if/when we(incl.) sew it,VTA,OKIMASIS_TEXT,"vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawāyahkwāwi,fst_team,HK0056,verified_exact,,template,174,174
+kaskikwâtamawâyici,kaskikwâtamaw|âyici,if/when his/her __ sews it for,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173;vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawāyici,fst_team,HK0057,verified_exact,,template,173,173
+kaskikwâtamawâyâhki,kaskikwâtamaw|âyâhki,if/when we (excl.) sew it for,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173",human_paradigm,Plains Cree,high,kaskikwātamawāyāhki,fst_team,HK0058,verified_exact,,template,173,173
+kaskikwâtamawâyâhkwâwi,kaskikwâtamaw|âyâhkwâwi,if/when we (excl.) sew it,VTA,OKIMASIS_TEXT,"vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawāyāhkwāwi,fst_team,HK0059,verified_exact,,template,174,174
+kaskikwâtamawâyêko,kaskikwâtamaw|âyêko,if/when you (pl.) sew it for him/her,VTA,OKIMASIS_TEXT,"vta-2 chart, p.173",human_paradigm,Plains Cree,high,kaskikwātamawāyēko,fst_team,HK0060,verified_exact,,template,173,173
+kaskikwâtamawâyêkwâwi,kaskikwâtamaw|âyêkwâwi,if/when you (pl.) sew it,VTA,OKIMASIS_TEXT,"vta-2 chart, p.174",human_paradigm,Plains Cree,high,kaskikwātamawāyēkwāwi,fst_team,HK0061,verified_exact,,template,174,174
+kihcikiskinwahamâtowikamik,kihci|kiskinwahamâtowikamik,,,OKIMASIS_TEXT,"running text, p.327",human_explicit,Plains Cree,high,kihcikiskinwahamātowikamik,fst_team,HK0062,verified_exact,,hyphen,327,327
+kihcikîsik,kihci|kîsik,,,OKIMASIS_TEXT,"running text, p.327",human_explicit,Plains Cree,high,kihcikīsik,fst_team,HK0063,verified_exact,,hyphen,327,327
+kihcimitâtahtomitanaw,kihci|mitâtahtomitanaw,,,OKIMASIS_TEXT,"running text, p.327",human_explicit,Plains Cree,high,kihcimitātahtomitanaw,fst_team,HK0064,verified_exact,,hyphen,327,327
+kihcimêskanaw,kihci|mêskanaw,,,OKIMASIS_TEXT,"running text, p.327",human_explicit,Plains Cree,high,kihcimēskanaw,fst_team,HK0065,verified_exact,,hyphen,327,327
+kihcimôhkomân,kihci|môhkomân,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,kihcimōhkomān,fst_team,HK0066,verified_exact,,hyphen,40,40
+kihcimôhkomâninâhk,kihci|môhkomâninâhk,,,OKIMASIS_TEXT,"running text, p.327",human_explicit,Plains Cree,high,kihcimōhkomānināhk,fst_team,HK0067,verified_exact,,hyphen,327,327
+kihcioyâkan,kihci|oyâkan,,,OKIMASIS_TEXT,"running text, p.47",human_explicit,Plains Cree,high,kihcioyākan,fst_team,HK0068,verified_exact,,hyphen,47,47
+kihciôtênâhk,kihci|ôtênâhk,,,OKIMASIS_WORKBOOK,"running text, p.122",human_explicit,Plains Cree,high,kihciōtēnāhk,fst_team,HK0069,verified_exact,,hyphen,122,122
+kikaatikîwânaw,kika|ati|kîwânaw,,,OKIMASIS_TEXT,"running text, p.74",human_explicit,Plains Cree,high,kikaatikīwānaw,fst_team,HK0070,verified_exact,,hyphen,74,74
+kikaatimîcisonaw,kika|ati|mîcisonaw,,,OKIMASIS_WORKBOOK,"running text, p.132",human_explicit,Plains Cree,high,kikaatimīcisonaw,fst_team,HK0071,verified_exact,,hyphen,132,132
+kikaatisipwêhtânaw,kika|ati|sipwêhtânaw,,,OKIMASIS_TEXT,"running text, p.85",human_explicit,Plains Cree,high,kikaatisipwēhtānaw,fst_team,HK0072,verified_exact,,hyphen,85,85
+kikanitawipakâsimonaw,kika|nitawi|pakâsimonaw,,,OKIMASIS_TEXT,"running text, p.107",human_explicit,Plains Cree,high,kikanitawipakāsimonaw,fst_team,HK0073,verified_exact,,hyphen,107,107
+kikanitawisêsâwipahtânaw,kika|nitawi|sêsâwipahtânaw,,,OKIMASIS_WORKBOOK,"running text, p.73",human_explicit,Plains Cree,high,kikanitawisēsāwipahtānaw,fst_team,HK0074,verified_exact,,hyphen,73,73
+kikanitawiwâpamânaw,kika|nitawi|wâpamânaw,,,OKIMASIS_TEXT,"running text, p.85",human_explicit,Plains Cree,high,kikanitawiwāpamānaw,fst_team,HK0075,verified_exact,,hyphen,85,85
+kikanitawiwâpamânawak,kika|nitawi|wâpamânawak,,,OKIMASIS_TEXT,"running text, p.123",human_explicit,Plains Cree,high,kikanitawiwāpamānawak,fst_team,HK0076,verified_exact,,hyphen,123,123
+kikocîhtân,ki|kocîhtâ|n,You try it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,kikocīhtān,fst_team,HK0077,verified_exact,,template,151,151
+kikocîhtânaw,ki|kocîhtâ|naw,We try it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,kikocīhtānaw,fst_team,HK0078,verified_exact,,template,151,151
+kikocîhtânâwâw,ki|kocîhtâ|nâwâw,You try it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,kikocīhtānāwāw,fst_team,HK0079,verified_exact,,template,151,151
+kikîsiswânaw,ki|kîsisw|ânaw,We cook it. (incl.),VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,kikīsiswānaw,fst_team,HK0080,verified_exact,,template,177,177
+kikîsiswâw,ki|kîsisw|âw,You cook it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,kikīsiswāw,fst_team,HK0081,verified_exact,,template,177,177
+kikîsiswâwâw,ki|kîsiswâ|wâw,You cook it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,kikīsiswāwāw,fst_team,HK0082,verified_exact,,template,177,177
+kimaskisin,ki|maskisin,your (sg) shoe,,MEETCREE1981,"p.44 (ki- 'you (sg), your (sg)' ... kimaskisin 'your (sg) shoe');p.51 (kimaskisin (2s))",human_paradigm,Plains Cree,high,kimaskisin,independent,HK0083,verified_exact,,image,44,44
+kimaskisina,ki|maskisin|a,your (sg) shoes,,MEETCREE1981,p.51 (kimaskisina (2s)),human_paradigm,Plains Cree,high,kimaskisina,independent,HK0084,verified_exact,,image,51,51
+kimaskisininaw,ki|maskisin|inaw,our (incl) shoe,,MEETCREE1981,p.51 (kimaskisininaw (21)),human_paradigm,Plains Cree,high,kimaskisininaw,independent,HK0085,verified_exact,,image,44,51
+kimaskisininawa,ki|maskisin|inaw|a,our (incl) shoes,,MEETCREE1981,p.51 (kimaskisininawa (21)),human_paradigm,Plains Cree,high,kimaskisininawa,independent,HK0086,verified_exact,,image,51,51
+kimaskisiniwâw,ki|maskisin|iwâw,your (pl) shoe,,MEETCREE1981,p.51 (kimaskisiniwâw (2p)),human_paradigm,Plains Cree,high,kimaskisiniwâw,independent,HK0087,verified_exact,,image,44,51
+kimaskisiniwâwa,ki|maskisin|iwâw|a,your (pl) shoes,,MEETCREE1981,p.51 (kimaskisiniwâwa (2p)),human_paradigm,Plains Cree,high,kimaskisiniwâwa,independent,HK0088,verified_exact,,image,51,51
+kimihtâtânaw,ki|mihtât|ânaw,We long for him/her/it. (incl.),VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,kimihtātānaw,fst_team,HK0089,verified_exact,,chart-template,184,185
+kimihtâtânawak,ki|mihtât|ânawak,We long for them. (incl.),VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,kimihtātānawak,fst_team,HK0090,verified_exact,,template,185,185
+kimihtâtâw,ki|mihtât|âw,You long for him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,kimihtātāw,fst_team,HK0091,verified_exact,,chart-template,184,185
+kimihtâtâwak,ki|mihtât|âwak,You long for them.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,kimihtātāwak,fst_team,HK0092,verified_exact,,template,185,185
+kimihtâtâwâw,ki|mihtât|âwâw,You long for him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,kimihtātāwāw,fst_team,HK0093,verified_exact,,chart-template,184,185
+kimihtâtâwâwak,ki|mihtât|âwâwak,You long for them.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,kimihtātāwāwak,fst_team,HK0094,verified_exact,,template,185,185
+kimowânaw,ki|mow|ânaw,We (incl.) eat it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161",human_paradigm,Plains Cree,high,kimowānaw,fst_team,HK0095,verified_exact,,chart-template,160,161
+kimowânawak,ki|mow|ânawak,We (incl.) eat them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.162",human_paradigm,Plains Cree,high,kimowānawak,fst_team,HK0096,verified_exact,,chart-template,161,162
+kimowâw,ki|mow|âw,You eat it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161",human_paradigm,Plains Cree,high,kimowāw,fst_team,HK0097,verified_exact,,chart-template,160,161
+kimowâwak,ki|mow|âwak,You eat them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.162",human_paradigm,Plains Cree,high,kimowāwak,fst_team,HK0098,verified_exact,,chart-template,161,162
+kimowâwâw,ki|mow|âwâw,You (pl.) eat it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161",human_paradigm,Plains Cree,high,kimowāwāw,fst_team,HK0099,verified_exact,,chart-template,160,161
+kimowâwâwak,ki|mow|âwâwak,You (pl.) eat them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.162",human_paradigm,Plains Cree,high,kimowāwāwak,fst_team,HK0100,verified_exact,,chart-template,161,162
+kimâton,ki|mâto|n,You (sg.) cry.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,kimāton,fst_team,HK0101,verified_exact,,chart-template,82,83
+kimâtonaw,ki|mâto|naw,We (incl.) cry.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,kimātonaw,fst_team,HK0102,verified_exact,,chart-template,82,83
+kimâtonâwâw,ki|mâto|nâwâw,You (pl.) cry.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,kimātonāwāw,fst_team,HK0103,verified_exact,,chart-template,82,83
+kimîcin,ki|mîci|n,You eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,kimīcin,fst_team,HK0104,verified_exact,,template,154,154
+kimîcinaw,ki|mîci|naw,We eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,kimīcinaw,fst_team,HK0105,verified_exact,,template,154,154
+kimîcinâwâw,ki|mîci|nâwâw,You eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,kimīcināwāw,fst_team,HK0106,verified_exact,,template,154,154
+kinakiskawânaw,ki|nakiskaw|ânaw,We (incl.) meet him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170",human_paradigm,Plains Cree,high,kinakiskawānaw,fst_team,HK0107,verified_exact,,template,170,170
+kinakiskawânawak,ki|nakiskaw|ânawak,We (incl.) meet them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.171",human_paradigm,Plains Cree,high,kinakiskawānawak,fst_team,HK0108,verified_exact,,chart-template,170,171
+kinakiskawâw,ki|nakiskaw|âw,You meet him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170",human_paradigm,Plains Cree,high,kinakiskawāw,fst_team,HK0109,verified_exact,,template,170,170
+kinakiskawâwak,ki|nakiskaw|âwak,You meet them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.171",human_paradigm,Plains Cree,high,kinakiskawāwak,fst_team,HK0110,verified_exact,,chart-template,170,171
+kinakiskawâwâw,ki|nakiskaw|âwâw,You (pl.) meet him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170",human_paradigm,Plains Cree,high,kinakiskawāwāw,fst_team,HK0111,verified_exact,,template,170,170
+kinakiskawâwâwak,ki|nakiskaw|âwâwak,You (pl.) meet them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.171",human_paradigm,Plains Cree,high,kinakiskawāwāwak,fst_team,HK0112,verified_exact,,chart-template,170,171
+kinêpikos,kinêpik|os,a little snake,,OKIMASIS_TEXT,"paradigm table, p.39",human_paradigm,Plains Cree,high,kinēpikos,fst_team,HK0113,verified_exact,,affix,39,39
+kisiskâciwanisîpiy,kisiskâciwani|sîpiy,,,HARRIGAN2017,"Table 1, example (20), p.10",human_explicit,Plains Cree,high,kisiskâciwanisîpiy,fst_team,HK0114,verified_exact,,hyphen,10,10
+kitastotin,kit|astotin,your (sg) cap,,MEETCREE1981,p.44 (kitastotin 'your (sg) cap'),human_paradigm,Plains Cree,high,kitastotin,independent,HK0115,verified_exact,,image,44,44
+kitêm,ki|têm,"your (sg) horse, dog",,MEETCREE1981,p.51 (kitêm (2s)),human_paradigm,Plains Cree,high,kitêm,independent,HK0116,verified_exact,,image,51,51
+kitêmak,ki|têm|ak,"your (sg) horses, dogs",,MEETCREE1981,p.51 (kitêmak (2s pl)),human_paradigm,Plains Cree,high,kitêmak,independent,HK0117,verified_exact,,image,51,51
+kitêminaw,ki|têm|inaw,"our (incl) horse, dog",,MEETCREE1981,p.51 (kitêminaw (21)),human_paradigm,Plains Cree,high,kitêminaw,independent,HK0118,verified_exact,,image,51,51
+kitêminawak,ki|têm|inaw|ak,"our (incl) horses, dogs",,MEETCREE1981,p.51 (kitêminawak (21 pl)),human_paradigm,Plains Cree,high,kitêminawak,independent,HK0119,verified_exact,,image,51,51
+kitêmiwâw,ki|têm|iwâw,"your (pl) horse, dog",,MEETCREE1981,p.51 (kitêmiwâw (2p)),human_paradigm,Plains Cree,high,kitêmiwâw,independent,HK0120,verified_exact,,image,51,51
+kitêmiwâwak,ki|têm|iwâw|ak,"your (pl) horses, dogs",,MEETCREE1981,p.51 (kitêmiwâwak (2p pl)),human_paradigm,Plains Cree,high,kitêmiwâwak,independent,HK0121,verified_exact,,image,51,51
+kiwâpahtên,ki|wâpaht|ên,You (sg.) see it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,kiwāpahtēn,fst_team,HK0122,verified_exact,,chart-template,147,148
+kiwâpahtênaw,ki|wâpaht|ênaw,"We, and you, see it. (incl.)",VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,kiwāpahtēnaw,fst_team,HK0123,verified_exact,,chart-template,147,148
+kiwâpahtênâwâw,ki|wâpaht|ênâwâw,You (pl.) see it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,kiwāpahtēnāwāw,fst_team,HK0124,verified_exact,,chart-template,147,148
+kiwâpamik,ki|wâpam|ik,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamik,fst_team,HK0125,verified_exact,,hyphen,8,8
+kiwâpamikonaw,ki|wâpam|iko|naw,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamikonaw,fst_team,HK0126,verified_exact,,hyphen,8,8
+kiwâpamikowâw,ki|wâpam|iko|wâw,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamikowâw,fst_team,HK0127,verified_exact,,hyphen,8,8
+kiwâpamin,ki|wâpam|i|n,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamin,fst_team,HK0128,verified_exact,,hyphen,8,8
+kiwâpamitin,ki|wâpam|iti|n,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamitin,fst_team,HK0129,verified_exact,,hyphen,8,8
+kiwâpamânaw,ki|wâpam|â|naw,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamânaw,fst_team,HK0130,verified_exact,,hyphen,8,8
+kiwâpamâw,ki|wâpam|â|w,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,kiwâpamâw,fst_team,HK0131,verified_exact,,hyphen,8,8
+kiwâpamâwâw,ki|wâpam|â|wâw,2-see-DIR-2PL,,HARRIGAN2017;OXFORD2019,"Table 1, example (20), p.8;p.17 ((16) a. INDEPENDENT ki-wâpam-â-wâw)",human_explicit,Plains Cree,high,kiwâpamâwâw,independent,HK0132,verified_exact,,hyphen,8,8
+kocîhtâw,kocîhtâ|w,S/he tries it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,kocīhtāw,fst_team,HK0133,verified_exact,,template,151,151
+kocîhtâwak,kocîhtâ|wak,They try it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,kocīhtāwak,fst_team,HK0134,verified_exact,,template,151,151
+kocîhtâyiwa,kocîhtâ|yiwa,His/her/its ____ tries it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,kocīhtāyiwa,fst_team,HK0135,verified_exact,,template,151,151
+kâitwêt,kâ|itwêt,,,HARRIGAN2017,"Table 1, example (20), p.31",human_explicit,Plains Cree,high,kâitwêt,fst_team,HK0136,verified_exact,,hyphen,31,31
+kâkîisiitôtaman,kâ|kî|isi|itôtaman,,,OKIMASIS_TEXT,"running text, p.54",human_explicit,Plains Cree,high,kākīisiitōtaman,fst_team,HK0137,verified_exact,,hyphen,54,54
+kâkîisimiyowaskawîstamâsot,kâ|kî|isi|miyo|waskawîstamâsot,,,SCHMIRLER2020,"examples (1), (2), p.9",human_explicit,Plains Cree,high,kâkîisimiyowaskawîstamâsot,fst_team,HK0138,verified_exact,,hyphen,9,9
+kâkîpêisikanâcipimâtisit,kâ|kî|pê|isi|kanâci|pimâtisit,,,SCHMIRLER2020,"examples (1), (2), p.15",human_explicit,Plains Cree,high,kâkîpêisikanâcipimâtisit,fst_team,HK0139,verified_exact,,hyphen,15,15
+kâmoscikakitâpamicik,kâ|mosci|ka|kitâpamicik,,,HARRIGAN2017,"Table 1, example (20), p.28",human_explicit,Plains Cree,high,kâmoscikakitâpamicik,fst_team,HK0140,verified_exact,,hyphen,28,28
+kânitawipîhtokwêyân,kâ|nitawi|pîhtokwêyân,,,OKIMASIS_TEXT,"running text, p.240",human_explicit,Plains Cree,high,kānitawipīhtokwēyān,fst_team,HK0141,verified_exact,,hyphen,240,240
+kâpimwêwêhahk,kâ|pimwêwêhahk,,,SCHMIRLER2020;ARPPE2019,"examples (1), (2), p.18;example (1), p.18",human_explicit,Plains Cree,high,kâpimwêwêhahk,fst_team,HK0142,verified_exact,,hyphen,18,18
+kêkâckêkâmitâtahtomitanaw,kêkâc|kêkâ|mitâtahtomitanaw,,,OKIMASIS_TEXT,"running text, p.193",human_explicit,Plains Cree,high,kēkāckēkāmitātahtomitanaw,fst_team,HK0143,verified_exact,,hyphen,193,193
+kêkâmitatahtomitanaw,kêkâ|mitatahtomitanaw,,,OKIMASIS_TEXT,"running text, p.193",human_explicit,Plains Cree,high,kēkāmitatahtomitanaw,fst_team,HK0144,verified_exact,,hyphen,193,193
+kêkâmitâtaht,kêkâ|mitâtaht,,,OKIMASIS_TEXT;OKIMASIS_WORKBOOK,"running text, p.131;running text, p.21",human_explicit,Plains Cree,high,kēkāmitātaht,fst_team,HK0145,verified_exact,,hyphen,131,131
+kêkâmitâtahtomitanaw,kêkâ|mitâtahtomitanaw,,,OKIMASIS_TEXT,"running text, p.193",human_explicit,Plains Cree,high,kēkāmitātahtomitanaw,fst_team,HK0146,verified_exact,,hyphen,193,193
+kêkâmitâtahtosâp,kêkâ|mitâtahtosâp,,,OKIMASIS_TEXT;OKIMASIS_WORKBOOK,"running text, p.191;running text, p.30",human_explicit,Plains Cree,high,kēkāmitātahtosāp,fst_team,HK0147,verified_exact,,hyphen,191,191
+kêkâmitâtahtwâpisk,kêkâ|mitâtahtwâpisk,,,OKIMASIS_TEXT,"running text, p.194",human_explicit,Plains Cree,high,kēkāmitātahtwāpisk,fst_team,HK0148,verified_exact,,hyphen,194,194
+kêtwêt,k|êtwêt,,,HARRIGAN2017,"Table 1, example (20), p.31",human_explicit,Plains Cree,high,kêtwêt,fst_team,HK0149,verified_exact,,hyphen,31,31
+kîmisimispon,kî|misi|mispon,,,OKIMASIS_TEXT,"running text, p.119",human_explicit,Plains Cree,high,kīmisimispon,fst_team,HK0150,verified_exact,,hyphen,119,119
+kîmiyokîsikâw,kî|miyo|kîsikâw,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,kīmiyokīsikāw,fst_team,HK0151,verified_exact,,hyphen,118,118
+kînitawikiyokêwak,kî|nitawi|kiyokêwak,,,OKIMASIS_TEXT,"running text, p.47",human_explicit,Plains Cree,high,kīnitawikiyokēwak,fst_team,HK0152,verified_exact,,hyphen,47,47
+kînitawipakâsimowak,kî|nitawi|pakâsimowak,,,OKIMASIS_TEXT,"running text, p.116",human_explicit,Plains Cree,high,kīnitawipakāsimowak,fst_team,HK0153,verified_exact,,hyphen,116,116
+kîsisamâsotwâwi,kîsisamâso|twâwi,if/when they cook it for themselves,VAI,OKIMASIS_TEXT,"vai chart, p.255",human_paradigm,Plains Cree,high,kīsisamāsotwāwi,fst_team,HK0154,verified_exact,,header-stem,253,255
+kîsisamâsoyici,kîsisamâso|yici,if/when their ____ cook it for,VAI,OKIMASIS_TEXT,"vai chart, p.255",human_paradigm,Plains Cree,high,kīsisamāsoyici,fst_team,HK0155,verified_exact,,header-stem,253,255
+kîsisamâsoyâhki,kîsisamâso|yâhki,if/when we cook it for ourselves (excl.),VAI,OKIMASIS_TEXT,"vai chart, p.255",human_paradigm,Plains Cree,high,kīsisamāsoyāhki,fst_team,HK0156,verified_exact,,header-stem,253,255
+kîsisamâsoyêko,kîsisamâso|yêko,if/when you cook it for yourself,VAI,OKIMASIS_TEXT,"vai chart, p.255",human_paradigm,Plains Cree,high,kīsisamāsoyēko,fst_team,HK0157,verified_exact,,header-stem,253,255
+kîsisohk,kîsis|ohk,Cook it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsisohk,fst_team,HK0158,verified_exact,,template,176,176
+kîsisohkok,kîsis|ohkok,Cook them.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsisohkok,fst_team,HK0159,verified_exact,,template,176,176
+kîsisok,kîsis|ok,Cook them.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsisok,fst_team,HK0160,verified_exact,,template,176,176
+kîsiswâhkahk,kîsisw|âhkahk,Let’s cook it later.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsiswāhkahk,fst_team,HK0161,verified_exact,,template,176,176
+kîsiswâhkahkok,kîsisw|âhkahkok,Let’s cook them later.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,kīsiswāhkahkok,fst_team,HK0162,verified_exact,,template,177,177
+kîsiswâhkan,kîsisw|âhkan,Cook it later.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsiswāhkan,fst_team,HK0163,verified_exact,,template,176,176
+kîsiswâhkanik,kîsisw|âhkanik,Cook them later.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,kīsiswāhkanik,fst_team,HK0164,verified_exact,,template,177,177
+kîsiswâhkêk,kîsisw|âhkêk,Cook it later.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsiswāhkēk,fst_team,HK0165,verified_exact,,template,176,176
+kîsiswâhkêkok,kîsisw|âhkêkok,Cook them later.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,kīsiswāhkēkok,fst_team,HK0166,verified_exact,,template,177,177
+kîsiswâtân,kîsisw|âtân,Let’s cook it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsiswātān,fst_team,HK0167,verified_exact,,template,176,176
+kîsiswâtânik,kîsisw|âtânik,Let’s cook them.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.176",human_paradigm,Plains Cree,high,kīsiswātānik,fst_team,HK0168,verified_exact,,template,176,176
+kîsiswêw,kîsisw|êw,He/she cooks it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177;vta-3 chart, p.178",human_paradigm,Plains Cree,high,kīsiswēw,fst_team,HK0169,verified_exact,,template,177,177
+kîsiswêwak,kîsisw|êwak,They cook it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177;vta-3 chart, p.178",human_paradigm,Plains Cree,high,kīsiswēwak,fst_team,HK0170,verified_exact,,template,177,177
+kîsiswêyiwa,kîsisw|êyiwa,His/her ____ cooks it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177;vta-3 chart, p.178",human_paradigm,Plains Cree,high,kīsiswēyiwa,fst_team,HK0171,verified_exact,,template,177,177
+maskasiyak,maskasiy|ak,nails,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,maskasiyak,fst_team,HK0172,verified_exact,,affix,36,36
+maskwak,maskwa|k,bears,,OKIMASIS_TEXT,"paradigm table, p.35",human_paradigm,Plains Cree,high,maskwak,fst_team,HK0173,verified_exact,,affix,35,35
+mihtâtêw,mihtât|êw,He/she longs for him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,mihtātēw,fst_team,HK0174,verified_exact,,template,185,185
+mihtâtêwak,mihtât|êwak,They long for him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,mihtātēwak,fst_team,HK0175,verified_exact,,template,185,185
+mihtâtêyiwa,mihtât|êyiwa,His/her ____ longs for him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,mihtātēyiwa,fst_team,HK0176,verified_exact,,template,185,185
+minisa,minis|a,berries,,MEETCREE1981,"p.39 (minisa 'berries' (Type I inanimate, pl))",human_paradigm,Plains Cree,high,minisa,independent,HK0177,verified_exact,,image,39,39
+minôsis,minôs|is,a little cat/kitten,,OKIMASIS_TEXT,"paradigm table, p.38",human_paradigm,Plains Cree,high,minōsis,fst_team,HK0178,verified_exact,,affix,38,38
+misiatim,misi|atim,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,misiatim,fst_team,HK0179,verified_exact,,hyphen,40,40
+misimaskêk,misi|maskêk,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,misimaskēk,fst_team,HK0180,verified_exact,,hyphen,40,40
+misimôhkomân,misi|môhkomân,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,misimōhkomān,fst_team,HK0181,verified_exact,,hyphen,40,40
+misimôswa,misi|môswa,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,misimōswa,fst_team,HK0182,verified_exact,,hyphen,40,40
+misiniska,misi|niska,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,misiniska,fst_team,HK0183,verified_exact,,hyphen,40,40
+misisikâk,misi|sikâk,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,misisikāk,fst_team,HK0184,verified_exact,,hyphen,40,40
+misita,misit|a,feet,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,misita,fst_team,HK0185,verified_exact,,affix,36,36
+misiyôtin,misi|yôtin,,,OKIMASIS_TEXT,"running text, p.109",human_explicit,Plains Cree,high,misiyōtin,fst_team,HK0186,verified_exact,,hyphen,109,109
+miskîsik,mi|skîsik,an eye,,MEETCREE1981,p.47 (mi- 'general possessor' ... miskîsik 'an eye'),human_paradigm,Plains Cree,high,miskîsik,independent,HK0187,verified_exact,,image,47,47
+mistimôhkomân,misti|môhkomân,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,mistimōhkomān,fst_team,HK0188,verified_exact,,hyphen,40,40
+mistimôswa,misti|môswa,,,OKIMASIS_TEXT,"running text, p.40",human_explicit,Plains Cree,high,mistimōswa,fst_team,HK0189,verified_exact,,hyphen,40,40
+miyoakohpêw,miyo|akohpêw,,,SCHMIRLER2020,"examples (1), (2), p.6",human_explicit,Plains Cree,high,miyoakohpêw,fst_team,HK0190,verified_exact,,hyphen,6,6
+miyoatoskêw,miyo|atoskêw,,,SCHMIRLER2020,"examples (1), (2), p.8",human_explicit,Plains Cree,high,miyoatoskêw,fst_team,HK0191,verified_exact,,hyphen,8,8
+miyokîsikâw,miyo|kîsikâw,,,OKIMASIS_TEXT;SCHMIRLER2020,"running text, p.118;examples (1), (2), p.5",human_explicit,Plains Cree,high,miyokīsikāw,fst_team,HK0192,verified_exact,,hyphen,118,118
+mowêw,mow|êw,He/she/it eats it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161;vta-1 chart, p.162",human_paradigm,Plains Cree,conflict,mowēw,fst_team,HK0193,verified_exact,,template,161,161
+mowêw,mow|ê|w,,,HARRIGAN2017,"Table 1, example (20), p.5",human_explicit,Plains Cree,conflict,mowêw,fst_team,HK0194,verified_exact,,hyphen,5,5
+mowêwak,mow|êwak,They eat it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161;vta-1 chart, p.162",human_paradigm,Plains Cree,high,mowēwak,fst_team,HK0195,verified_exact,,template,161,161
+mowêyiwa,mow|êyiwa,His/her/its _____ eats it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161;vta-1 chart, p.162",human_paradigm,Plains Cree,conflict,mowēyiwa,fst_team,HK0196,verified_exact,,template,161,161
+mowêyiwa,mow|ê|yiwa,,,HARRIGAN2017,"Table 1, example (20), p.9",human_explicit,Plains Cree,conflict,mowêyiwa,fst_team,HK0197,verified_exact,,hyphen,9,9
+mâtow,mâto|w,S/he cries.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,mātow,fst_team,HK0198,verified_exact,,chart-template,82,83
+mâtowak,mâto|wak,They cry.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,mātowak,fst_team,HK0199,verified_exact,,chart-template,82,83
+mâtoyiwa,mâto|yiwa,His/her ____ cries.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,mātoyiwa,fst_team,HK0200,verified_exact,,chart-template,82,83
+mîcihkahk,mîci|hkahk,Let’s eat it. (later),VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,mīcihkahk,fst_team,HK0201,verified_exact,,chart-template,150,154
+mîcihkan,mîci|hkan,Eat it. (later),VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,mīcihkan,fst_team,HK0202,verified_exact,,chart-template,150,154
+mîcihkêk,mîci|hkêk,Eat it. (later),VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,mīcihkēk,fst_team,HK0203,verified_exact,,chart-template,150,154
+mîcik,mîci|k,Eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.153",human_paradigm,Plains Cree,high,mīcik,fst_team,HK0204,verified_exact,,template,153,153
+mîcisok,mîciso|k,Eat. (said to more than one person),VAI,OKIMASIS_TEXT,"vai chart, p.80",human_paradigm,Plains Cree,high,mīcisok,fst_team,HK0205,verified_exact,,affix,80,80
+mîcisotân,mîciso|tân,Let’s eat. (said to one or more and includes,VAI,OKIMASIS_TEXT,"vai chart, p.80",human_paradigm,Plains Cree,high,mīcisotān,fst_team,HK0206,verified_exact,,chart-template,79,80
+mîcisow,mîciso|w,,,HARRIGAN2017,"Table 1, example (20), p.4",human_explicit,Plains Cree,high,mîcisow,fst_team,HK0207,verified_exact,,hyphen,4,4
+mîcitân,mîci|tân,Let’s eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.153",human_paradigm,Plains Cree,high,mīcitān,fst_team,HK0208,verified_exact,,template,153,153
+mîciw,mîci|w,S/he eats it.,VTI,OKIMASIS_TEXT;HARRIGAN2017,"vti-3 chart, p.154;Table 1, example (20), p.5",human_explicit,Plains Cree,high,mīciw,fst_team,HK0209,verified_exact,,template,154,154
+mîciwak,mîci|wak,They eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,mīciwak,fst_team,HK0210,verified_exact,,template,154,154
+mîciyiwa,mîci|yiwa,His/her/its ____ eats it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,mīciyiwa,fst_team,HK0211,verified_exact,,template,154,154
+mîkisak,mîkis|ak,beads,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,mīkisak,fst_team,HK0212,verified_exact,,affix,36,36
+nakasik,nakas|ik,Leave them.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.183",human_paradigm,Plains Cree,high,nakasik,fst_team,HK0213,verified_exact,,template,183,183
+nakatihk,nakat|ihk,Leave him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.183",human_paradigm,Plains Cree,high,nakatihk,fst_team,HK0214,verified_exact,,template,183,183
+nakatihkok,nakat|ihkok,Leave them.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.183",human_paradigm,Plains Cree,high,nakatihkok,fst_team,HK0215,verified_exact,,template,183,183
+nakatâtân,nakat|âtân,Let’s leave him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.183",human_paradigm,Plains Cree,high,nakatātān,fst_team,HK0216,verified_exact,,template,183,183
+nakatâtânik,nakat|âtânik,Let’s leave them.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.183",human_paradigm,Plains Cree,high,nakatātānik,fst_team,HK0217,verified_exact,,template,183,183
+nakiskawêw,nakiskaw|êw,He/she/it meets him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170;vta-2 chart, p.171",human_paradigm,Plains Cree,high,nakiskawēw,fst_team,HK0218,verified_exact,,template,170,170
+nakiskawêwak,nakiskaw|êwak,They meet him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170;vta-2 chart, p.171",human_paradigm,Plains Cree,high,nakiskawēwak,fst_team,HK0219,verified_exact,,template,170,170
+nakiskawêyiwa,nakiskaw|êyiwa,His/her/its ____ meets him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170;vta-2 chart, p.171",human_paradigm,Plains Cree,high,nakiskawēyiwa,fst_team,HK0220,verified_exact,,template,170,170
+natay,n|atay,my belly,,MEETCREE1981,p.46 (natay 'my belly' (dependent stem)),human_paradigm,Plains Cree,high,natay,independent,HK0221,verified_exact,,image,46,46
+nikaatikîwânân,nika|ati|kîwânân,,,OKIMASIS_TEXT,"running text, p.74",human_explicit,Plains Cree,high,nikaatikīwānān,fst_team,HK0222,verified_exact,,hyphen,74,74
+nikakakwêmiyonêhiyawân,nika|kakwê|miyo|nêhiyawân,,,OKIMASIS_TEXT,"running text, p.47",human_explicit,Plains Cree,high,nikakakwēmiyonēhiyawān,fst_team,HK0223,verified_exact,,hyphen,47,47
+nikakwêmiyonêhiyawân,nikakwê|miyo|nêhiyawân,,,OKIMASIS_TEXT,"running text, p.47",human_explicit,Plains Cree,high,nikakwēmiyonēhiyawān,fst_team,HK0224,verified_exact,,hyphen,47,47
+nikanitawikiyokawânânak,nika|nitawi|kiyokawânânak,,,OKIMASIS_WORKBOOK,"running text, p.128",human_explicit,Plains Cree,high,nikanitawikiyokawānānak,fst_team,HK0225,verified_exact,,hyphen,128,128
+nikanitawipakâsimonân,nika|nitawi|pakâsimonân,,,OKIMASIS_TEXT,"running text, p.112",human_explicit,Plains Cree,high,nikanitawipakāsimonān,fst_team,HK0226,verified_exact,,hyphen,112,112
+nikanitawisêsâwipahtân,nika|nitawi|sêsâwipahtân,,,OKIMASIS_TEXT,"running text, p.113",human_explicit,Plains Cree,high,nikanitawisēsāwipahtān,fst_team,HK0227,verified_exact,,hyphen,113,113
+nikiskêyihtên,ni|kiskêyiht|ên,1-know.TI-1SG>INAN,,OXFORD2019,p.18 ((18) a. Ni-kiskêyiht-ên ê=nôhtê-sipwêhtê-t.),human_explicit,Plains Cree,high,nikiskêyihtên,independent,HK0228,verified_exact,,tsv,0,18
+nikiskêyimâw,ni|kiskêyim|âw,1-know.TA-1SG>3.AN.SG,,OXFORD2019,p.18 ((18) b. Ni-kiskêyim-âw ê=nôhtê-sipwêhtê-t.),human_explicit,Plains Cree,high,nikiskêyimâw,independent,HK0229,verified_exact,,tsv,0,18
+nikocîhtân,ni|kocîhtâ|n,I try it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,nikocīhtān,fst_team,HK0230,verified_exact,,template,151,151
+nikocîhtânân,ni|kocîhtâ|nân,We try it.,VTI,OKIMASIS_TEXT,"vti-2 chart, p.151",human_paradigm,Plains Cree,high,nikocīhtānān,fst_team,HK0231,verified_exact,,template,151,151
+nikînipan,nikî|nipan,,,HARRIGAN2017,"Table 1, example (20), p.18",human_explicit,Plains Cree,high,nikînipan,fst_team,HK0232,verified_exact,,hyphen,18,18
+nikîsiswânân,ni|kîsisw|ânân,We cook it. (excl.),VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,nikīsiswānān,fst_team,HK0233,verified_exact,,template,177,177
+nikîsiswâw,ni|kîsisw|âw,I cook it.,VTA,OKIMASIS_TEXT,"vta-3 chart, p.177",human_paradigm,Plains Cree,high,nikīsiswāw,fst_team,HK0234,verified_exact,,template,177,177
+nimaskisin,ni|maskisin,my shoe,,MEETCREE1981,"p.44 (ni- 'I, my' ... nimaskisin 'my shoe');p.51 (nimaskisin 'my shoe' (maskisin- paradigm, 1s))",human_paradigm,Plains Cree,high,nimaskisin,independent,HK0235,verified_exact,,image,44,44
+nimaskisina,ni|maskisin|a,my shoes,,MEETCREE1981,p.51 (nimaskisina 'my shoes' (1s)),human_paradigm,Plains Cree,high,nimaskisina,independent,HK0236,verified_exact,,image,47,51
+nimaskisinihk,ni|maskisin|ihk,in my shoe,,MEETCREE1981,p.48 (nimaskisinihk 'in my shoes' (locative ending -ihk)),human_paradigm,Plains Cree,high,nimaskisinihk,independent,HK0237,citation_corrected,,image,48,47
+nimaskisininân,ni|maskisin|inân,our (excl) shoe,,MEETCREE1981,p.51 (nimaskisininân (1p)),human_paradigm,Plains Cree,high,nimaskisininân,independent,HK0238,verified_exact,,image,44,51
+nimaskisininâna,ni|maskisin|inân|a,our (excl) shoes,,MEETCREE1981,p.51 (nimaskisininâna (1p)),human_paradigm,Plains Cree,high,nimaskisininâna,independent,HK0239,verified_exact,,image,47,51
+nimaskisininânihk,ni|maskisin|inân|ihk,in our (excl) shoe,,MEETCREE1981,p.48 (nimaskisininânihk 'in our (excl) shoes'),human_paradigm,Plains Cree,high,nimaskisininânihk,independent,HK0240,citation_corrected,,image,48,47
+nimihtâtânân,ni|mihtât|ânân,We long for him/her/it. (excl.),VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,nimihtātānān,fst_team,HK0241,verified_exact,,chart-template,184,185
+nimihtâtânânak,ni|mihtât|ânânak,We long for them. (excl.),VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,nimihtātānānak,fst_team,HK0242,verified_exact,,template,185,185
+nimihtâtâw,ni|mihtât|âw,I long for him/her/it.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,nimihtātāw,fst_team,HK0243,verified_exact,,chart-template,184,185
+nimihtâtâwak,ni|mihtât|âwak,I long for them.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.185",human_paradigm,Plains Cree,high,nimihtātāwak,fst_team,HK0244,verified_exact,,template,185,185
+nimosôm,ni|mosôm,my grandfather,,MEETCREE1981,p.46 (nimosôm 'my grandfather'),human_paradigm,Plains Cree,high,nimosôm,independent,HK0245,verified_exact,,image,46,46
+nimowânân,ni|mow|ânân,We (excl.) eat it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161",human_paradigm,Plains Cree,high,nimowānān,fst_team,HK0246,verified_exact,,chart-template,160,161
+nimowânânak,ni|mowâ|nânak,We (excl.) eat them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.162",human_paradigm,Plains Cree,high,nimowānānak,fst_team,HK0247,verified_exact,,chart-template,161,162
+nimowâw,ni|mow|âw,I eat it.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.161",human_paradigm,Plains Cree,high,nimowāw,fst_team,HK0248,verified_exact,,chart-template,160,161
+nimowâwak,ni|mow|âwak,I eat them.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.162",human_paradigm,Plains Cree,high,nimowāwak,fst_team,HK0249,verified_exact,,chart-template,161,162
+nimâton,ni|mâto|n,I cry.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,nimāton,fst_team,HK0250,verified_exact,,chart-template,82,83
+nimâtonân,ni|mâto|nân,We (excl.) cry.,VAI,OKIMASIS_TEXT,"vai chart, p.83",human_paradigm,Plains Cree,high,nimātonān,fst_team,HK0251,verified_exact,,chart-template,82,83
+nimîcin,ni|mîci|n,I eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,nimīcin,fst_team,HK0252,verified_exact,,template,154,154
+nimîcinân,ni|mîci|nân,We eat it.,VTI,OKIMASIS_TEXT,"vti-3 chart, p.154",human_paradigm,Plains Cree,high,nimīcinān,fst_team,HK0253,verified_exact,,template,154,154
+ninakiskawânân,ni|nakiskaw|ânân,We (excl.) meet him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170",human_paradigm,Plains Cree,high,ninakiskawānān,fst_team,HK0254,verified_exact,,template,170,170
+ninakiskawânânak,ni|nakiskaw|ânânak,We (excl.) meet them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.171",human_paradigm,Plains Cree,high,ninakiskawānānak,fst_team,HK0255,verified_exact,,chart-template,170,171
+ninakiskawâw,ni|nakiskaw|âw,I meet him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.170",human_paradigm,Plains Cree,high,ninakiskawāw,fst_team,HK0256,verified_exact,,template,170,170
+ninakiskawâwak,ni|nakiskaw|âwak,I meet them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.171",human_paradigm,Plains Cree,high,ninakiskawāwak,fst_team,HK0257,verified_exact,,chart-template,170,171
+nisitohtahki,nisitoht|ahki,if/when s/he understands it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtahki,fst_team,HK0258,verified_exact,,template,149,149
+nisitohtahkwâwi,nisitoht|ahkwâwi,if/when they understand it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtahkwāwi,fst_team,HK0259,verified_exact,,template,149,149
+nisitohtamahko,nisitoht|amahko,if/when we (incl.) understand it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtamahko,fst_team,HK0260,verified_exact,,template,149,149
+nisitohtamani,nisitoht|amani,if/when you understand it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtamani,fst_team,HK0261,verified_exact,,template,149,149
+nisitohtamiyici,nisitoht|amiyici,if/when his/her ____ understands it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtamiyici,fst_team,HK0262,verified_exact,,template,149,149
+nisitohtamâhki,nisitoht|amâhki,if/when we (excl.) understand it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtamāhki,fst_team,HK0263,verified_exact,,template,149,149
+nisitohtamâni,nisitoht|amâni,if/when I understand it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtamāni,fst_team,HK0264,verified_exact,,template,149,149
+nisitohtamêko,nisitoht|amêko,if/when you (pl.) understand it,VTI,OKIMASIS_TEXT,"vti-1 chart, p.149",human_paradigm,Plains Cree,high,nisitohtamēko,fst_team,HK0265,verified_exact,,template,149,149
+niskak,niska|k,geese,,OKIMASIS_TEXT,"paradigm table, p.35",human_paradigm,Plains Cree,conflict,niskak,fst_team,HK0266,verified_exact,,affix,35,35
+niskak,nisk|ak,geese,,MEETCREE1981,p.39 (niskak 'geese' (Type II animate: the final a of niska disappears and -ak is added)),human_paradigm,Plains Cree,conflict,niskak,independent,HK0267,verified_exact,,image,38,39
+niskîsik,n|iskîsik,my eye,,MEETCREE1981,p.46 (niskîsik 'my eye' (dependent stem)),human_paradigm,Plains Cree,high,niskîsik,independent,HK0268,verified_exact,,image,46,46
+nitastotin,nit|astotin,my cap,,MEETCREE1981,"p.44 (If the stem begins in a vowel, as astotin- 'cap', the personal prefixes end in a connective t: nitastotin)",human_paradigm,Plains Cree,high,nitastotin,independent,HK0269,verified_exact,,image,44,44
+nitawimêtawê,nitawi|mêtawê,,,OKIMASIS_WORKBOOK,"running text, p.60",human_explicit,Plains Cree,high,nitawimētawē,fst_team,HK0270,verified_exact,,hyphen,60,60
+nitawimêtawêtân,nitawi|mêtawêtân,,,OKIMASIS_WORKBOOK,"running text, p.100",human_explicit,Plains Cree,high,nitawimētawētān,fst_team,HK0271,verified_exact,,hyphen,100,100
+nitawimîcisok,nitawi|mîcisok,,,OKIMASIS_TEXT,"running text, p.47",human_explicit,Plains Cree,high,nitawimīcisok,fst_team,HK0272,verified_exact,,hyphen,47,47
+nitawimîcisotân,nitawi|mîcisotân,,,OKIMASIS_WORKBOOK,"running text, p.58",human_explicit,Plains Cree,high,nitawimīcisotān,fst_team,HK0273,verified_exact,,hyphen,58,58
+nitawinahapitân,nitawi|nahapitân,,,OKIMASIS_TEXT,"running text, p.241",human_explicit,Plains Cree,high,nitawinahapitān,fst_team,HK0274,verified_exact,,hyphen,241,241
+nitawisôhkiatoskêtân,nitawi|sôhki|atoskêtân,,,OKIMASIS_WORKBOOK,"running text, p.60",human_explicit,Plains Cree,high,nitawisōhkiatoskētān,fst_team,HK0275,verified_exact,,hyphen,60,60
+nitohtamohkahk,nitoht|amohkahk,Let’s listen to it later.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.145",human_paradigm,Plains Cree,high,nitohtamohkahk,fst_team,HK0276,verified_exact,,template,145,145
+nitohtamohkan,nitoht|amohkan,Listen to it later.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.145",human_paradigm,Plains Cree,high,nitohtamohkan,fst_team,HK0277,verified_exact,,template,145,145
+nitohtamohkêk,nitoht|amohkêk,Listen to it later.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.145",human_paradigm,Plains Cree,high,nitohtamohkēk,fst_team,HK0278,verified_exact,,template,145,145
+nitêm,ni|têm,"my horse, dog",,MEETCREE1981,"p.51 (nitêm 'my horse, dog' (dependent stem -têm-))",human_paradigm,Plains Cree,high,nitêm,independent,HK0279,verified_exact,,image,46,51
+nitêmak,ni|têm|ak,"my horses, dogs",,MEETCREE1981,p.51 (nitêmak (1s pl)),human_paradigm,Plains Cree,high,nitêmak,independent,HK0280,verified_exact,,image,51,51
+nitêminân,ni|têm|inân,"our (excl) horse, dog",,MEETCREE1981,p.51 (nitêminân (1p)),human_paradigm,Plains Cree,high,nitêminân,independent,HK0281,verified_exact,,image,51,51
+nitêminânak,ni|têm|inân|ak,"our (excl) horses, dogs",,MEETCREE1981;OXFORD2019,p.51 (nitêminânak (1p pl));p.19 ((20) b. ni-têm-inân-ak),human_explicit,Plains Cree,high,nitêminânak,independent,HK0282,verified_exact,,image,51,51
+niwâpahtên,ni|wâpaht|ên,I see it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,conflict,niwāpahtēn,fst_team,HK0283,verified_exact,,chart-template,147,148
+niwâpahtên,ni|wâpaht|ê|n,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,conflict,niwâpahtên,fst_team,HK0284,verified_exact,,hyphen,6,6
+niwâpahtênân,ni|wâpaht|ênân,"We, not you, see it. (excl.)",VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,niwāpahtēnān,fst_team,HK0285,verified_exact,,chart-template,147,148
+niwâpamik,ni|wâpam|ik,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,niwâpamik,fst_team,HK0286,verified_exact,,hyphen,8,8
+niwâpamikonân,ni|wâpam|iko|nân,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,niwâpamikonân,fst_team,HK0287,verified_exact,,hyphen,8,8
+niwâpamânân,ni|wâpam|â|nân,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,niwâpamânân,fst_team,HK0288,verified_exact,,hyphen,8,8
+niwâpamânânak,ni|wâpam|â|nân|ak,1-see-DIR-1PL-3.AN.PL,,OXFORD2019,p.19 ((20) a. ni-wâpam-â-nân-ak),human_explicit,Plains Cree,high,niwâpamânânak,independent,HK0289,verified_exact,,tsv,0,19
+niwâpamâw,ni|wâpam|â|w,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,niwâpamâw,fst_team,HK0290,verified_exact,,hyphen,6,6
+niwâpin,ni|wâpi|n,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,niwâpin,fst_team,HK0291,verified_exact,,hyphen,6,6
+niwîatikîwânân,niwî|ati|kîwânân,,,OKIMASIS_TEXT,"running text, p.74",human_explicit,Plains Cree,high,niwīatikīwānān,fst_team,HK0292,verified_exact,,hyphen,74,74
+niwînitawimâcînân,niwî|nitawi|mâcînân,,,OKIMASIS_TEXT,"running text, p.123",human_explicit,Plains Cree,high,niwīnitawimācīnān,fst_team,HK0293,verified_exact,,hyphen,123,123
+nâhnanôcihikocik,nâh|na|nôcihikocik,,,HARRIGAN2017,"Table 1, example (20), p.17",human_explicit,Plains Cree,high,nâhnanôcihikocik,fst_team,HK0294,verified_exact,,hyphen,17,17
+nâpêsis,nâpê|sis,a boy,,OKIMASIS_TEXT,"paradigm table, p.39",human_paradigm,Plains Cree,medium,nāpēsis,fst_team,HK0295,verified_exact,,affix,39,39
+nâpêwak,nâpêw|ak,men,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,nāpēwak,fst_team,HK0296,verified_exact,,affix,36,36
+nâtaci,nât|aci,if/when you (sg.) fetch him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātaci,fst_team,HK0297,verified_exact,,chart-template,187,188
+nâtaki,nât|aki,if/when I fetch him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātaki,fst_team,HK0298,verified_exact,,chart-template,187,188
+nâtakwâwi,nât|akwâwi,if/when I fetch them,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātakwāwi,fst_team,HK0299,verified_exact,,template,188,188
+nâtatwâwi,nât|atwâwi,if/when you (sg.) fetch them,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātatwāwi,fst_team,HK0300,verified_exact,,template,188,188
+nâtâci,nât|âci,if/when s/he fetches him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāci,fst_team,HK0301,verified_exact,,template,188,188
+nâtâtwâwi,nât|âtwâwi,if/when they fetch him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātātwāwi,fst_team,HK0302,verified_exact,,template,188,188
+nâtâyahko,nât|âyahko,if/when we (incl.) fetch him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyahko,fst_team,HK0303,verified_exact,,chart-template,187,188
+nâtâyahkwâwi,nât|âyahkwâwi,if/when we (incl.) fetch them,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyahkwāwi,fst_team,HK0304,verified_exact,,template,188,188
+nâtâyici,nât|âyici,if/when his/her ____ fetches him/,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyici,fst_team,HK0305,verified_exact,,template,188,188
+nâtâyâhki,nât|âyâhki,if/when we (excl.) fetch him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyāhki,fst_team,HK0306,verified_exact,,chart-template,187,188
+nâtâyâhkwâwi,nât|âyâhkwâwi,if/when we (excl.) fetch them,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyāhkwāwi,fst_team,HK0307,verified_exact,,template,188,188
+nâtâyêko,nât|âyêko,if/when you (pl.) fetch him/her/it,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyēko,fst_team,HK0308,verified_exact,,chart-template,187,188
+nâtâyêkwâwi,nât|âyêkwâwi,if/when you (pl.) fetch them,VTA,OKIMASIS_TEXT,"vta-4 chart, p.188",human_paradigm,Plains Cree,high,nātāyēkwāwi,fst_team,HK0309,verified_exact,,template,188,188
+nêhiyawmawimoscikêwin,nêhiyaw|mawimoscikêwin,,,OKIMASIS_TEXT,"running text, p.332",human_explicit,Plains Cree,high,nēhiyawmawimoscikēwin,fst_team,HK0310,verified_exact,,hyphen,332,332
+nêhiyawpwât,nêhiyaw|pwât,,,OKIMASIS_TEXT,"running text, p.64",human_explicit,Plains Cree,high,nēhiyawpwāt,fst_team,HK0311,verified_exact,,hyphen,64,64
+nêhiyawpwâtinâhk,nêhiyaw|pwâtinâhk,,,OKIMASIS_TEXT,"running text, p.64",human_explicit,Plains Cree,high,nēhiyawpwātināhk,fst_team,HK0312,verified_exact,,hyphen,64,64
+nêhiyawêk,nêhiyawê|k,Speak Cree. (“you” plural is understood*),VAI,OKIMASIS_TEXT,"vai chart, p.80",human_paradigm,Plains Cree,high,nēhiyawēk,fst_team,HK0313,verified_exact,,affix,80,80
+nêhiyawêtân,nêhiyawê|tân,Let’s speak Cree. (“you” singular/plural and “me”),VAI,OKIMASIS_TEXT,"vai chart, p.80",human_paradigm,Plains Cree,high,nēhiyawētān,fst_team,HK0314,verified_exact,,chart-template,79,80
+nîki,n|îki,my home,,MEETCREE1981,p.46 (nîki 'my home'),human_paradigm,Plains Cree,high,nîki,independent,HK0315,verified_exact,,image,46,46
+nôhkom,n|ôhkom,my grandmother,,MEETCREE1981,p.46 (nôhkom 'my grandmother'),human_paradigm,Plains Cree,high,nôhkom,independent,HK0316,verified_exact,,image,46,46
+nôhtêsipwêhtêt,nôhtê|sipwêhtê|t,want-leave-3SG,,OXFORD2019,p.18 ((18) a. Ni-kiskêyiht-ên ê=nôhtê-sipwêhtê-t.),human_explicit,Plains Cree,high,nôhtêsipwêhtêt,independent,HK0317,verified_exact,,tsv,0,18
+omaskisin,o|maskisin,his shoe,,MEETCREE1981,p.44 (o- 'his' ... omaskisin 'his shoe');p.51 (omaskisin (3s)),human_paradigm,Plains Cree,high,omaskisin,independent,HK0318,verified_exact,,image,44,44
+omaskisina,o|maskisin|a,his shoes,,MEETCREE1981,p.51 (omaskisina (3s)),human_paradigm,Plains Cree,high,omaskisina,independent,HK0319,verified_exact,,image,51,51
+omaskisiniwâwa,o|maskisin|iwâw|a,,,SNOEK2014,"example (1), p.2 (o-maskisin-iwˆaw-a)",human_explicit,Plains Cree,high,omaskisiniwawa,fst_team,HK0320,corrected,source prints omaskisiniwˆawa and analyses o-maskisin-iwˆaw-a; the circumflex on w is the length mark of the following â,none,0,0
+omaskisiniwâw,o|maskisin|iwâw,their shoe,,MEETCREE1981,p.51 (omaskisiniwâw (3p)),human_paradigm,Plains Cree,high,omaskisiniwâw,independent,HK0321,verified_exact,,image,44,51
+omaskisiniwâwa,o|maskisin|iwâw|a,their shoes,,MEETCREE1981,p.51 (omaskisiniwâwa (3p)),human_paradigm,Plains Cree,high,omaskisiniwâwa,independent,HK0322,verified_exact,,image,51,51
+omaskisiniyiw,o|maskisin|iyiw,his (obv) shoe,,MEETCREE1981,p.51 (omaskisiniyiw (3' possessor)),human_paradigm,Plains Cree,high,omaskisiniyiw,independent,HK0323,verified_exact,,image,51,51
+omaskisiniyiwa,o|maskisin|iyiw|a,his (obv) shoes,,MEETCREE1981,p.51 (omaskisiniyiwa (3')),human_paradigm,Plains Cree,high,omaskisiniyiwa,independent,HK0324,verified_exact,,image,51,51
+oskâtâskwa,oskâtâskw|a,,,HARRIGAN2017,"Table 1, example (20), p.9",human_explicit,Plains Cree,high,oskâtâskwa,fst_team,HK0325,verified_exact,,hyphen,9,9
+ospwâkanak,ospwâkan|ak,pipes,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,ospwākanak,fst_team,HK0326,verified_exact,,affix,36,36
+otastotin,ot|astotin,his cap,,MEETCREE1981,p.44 (otastotin 'his cap'),human_paradigm,Plains Cree,high,otastotin,independent,HK0327,verified_exact,,image,44,44
+otêma,o|têm|a,"his horse, dog",,HARRIGAN2017;MEETCREE1981,"Table 1, example (20), p.9;p.51 (otêma 'his horse, dog')",human_explicit,Plains Cree,high,otêma,independent,HK0328,verified_exact,,hyphen,9,9
+otêmiyiwa,o|têm|iyiw|a,"his (obv) horse, dog",,MEETCREE1981,p.51 (otêmiyiwa (3')),human_paradigm,Plains Cree,high,otêmiyiwa,independent,HK0331,verified_exact,,image,51,51
+oyâkana,oyâkan|a,dishes,,OKIMASIS_TEXT,"paradigm table, p.36",human_paradigm,Plains Cree,high,oyākana,fst_team,HK0332,verified_exact,,affix,36,36
+oyâkanis,oyâkan|is,a small dish,,OKIMASIS_TEXT,"paradigm table, p.38",human_paradigm,Plains Cree,high,oyākanis,fst_team,HK0333,verified_exact,,affix,38,38
+pahkwêsikana,pahkwêsikan|a,,,HARRIGAN2017,"Table 1, example (20), p.9",human_explicit,Plains Cree,high,pahkwêsikana,fst_team,HK0334,verified_exact,,hyphen,9,9
+pakamahwaci,pakamahw|aci,if/when you (sg.) hit him/her/it,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180",human_paradigm,Plains Cree,high,pakamahwaci,fst_team,HK0335,verified_exact,,template,180,180
+pakamahwaki,pakamahw|aki,if/when I hit him/her/it,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180",human_paradigm,Plains Cree,high,pakamahwaki,fst_team,HK0336,verified_exact,,template,180,180
+pakamahwakwâwi,pakamahw|akwâwi,if/when I hit them,VTA,OKIMASIS_TEXT,"vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwakwāwi,fst_team,HK0337,verified_exact,,chart-template,180,181
+pakamahwatwâwi,pakamahw|atwâwi,if/when you (sg.) hit them,VTA,OKIMASIS_TEXT,"vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwatwāwi,fst_team,HK0338,verified_exact,,chart-template,180,181
+pakamahwâci,pakamahw|âci,if/when he/she hit him/her,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180;vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwāci,fst_team,HK0339,verified_exact,,template,180,180
+pakamahwâtwâwi,pakamahw|âtwâwi,if/when they hit them,VTA,OKIMASIS_TEXT,"vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwātwāwi,fst_team,HK0340,verified_exact,,chart-template,180,181
+pakamahwâyahko,pakamahw|âyahko,if/when we (incl.) hit him/her/it,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180",human_paradigm,Plains Cree,high,pakamahwāyahko,fst_team,HK0341,verified_exact,,template,180,180
+pakamahwâyahkwâwi,pakamahw|âyahkwâwi,if/when we (incl.) hit them,VTA,OKIMASIS_TEXT,"vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwāyahkwāwi,fst_team,HK0342,verified_exact,,chart-template,180,181
+pakamahwâyici,pakamahw|âyici,if/when his/her ___ hit him/her/it,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180;vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwāyici,fst_team,HK0343,verified_exact,,template,180,180
+pakamahwâyâhki,pakamahw|âyâhki,if/when we (excl.) hit him/her/it,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180",human_paradigm,Plains Cree,high,pakamahwāyāhki,fst_team,HK0344,verified_exact,,template,180,180
+pakamahwâyâhkwâwi,pakamahw|âyâhkwâwi,if/when we (excl.) hit them,VTA,OKIMASIS_TEXT,"vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwāyāhkwāwi,fst_team,HK0345,verified_exact,,chart-template,180,181
+pakamahwâyêko,pakamahw|âyêko,if/when you (pl.) hit him/her/it,VTA,OKIMASIS_TEXT,"vta-3 chart, p.180",human_paradigm,Plains Cree,high,pakamahwāyēko,fst_team,HK0346,verified_exact,,template,180,180
+pakamahwâyêkwâwi,pakamahw|âyêkwâwi,if/when you (pl.) hit them,VTA,OKIMASIS_TEXT,"vta-3 chart, p.181",human_paradigm,Plains Cree,high,pakamahwāyēkwāwi,fst_team,HK0347,verified_exact,,chart-template,180,181
+paskwâwipîkiskwêwin,paskwâwi|pîkiskwêwin,,,HARRIGAN2017,"Table 1, example (20), p.33",human_explicit,Plains Cree,high,paskwâwipîkiskwêwin,fst_team,HK0348,verified_exact,,hyphen,33,33
+pihêsis,pihê|sis,a little grouse (prairie chicken),,OKIMASIS_TEXT,"paradigm table, p.39",human_paradigm,Plains Cree,medium,pihēsis,fst_team,HK0349,verified_exact,,affix,39,39
+piminawatâhkahk,piminawat|âhkahk,Let’s make a meal for him/her later.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.184",human_paradigm,Plains Cree,high,piminawatāhkahk,fst_team,HK0350,verified_exact,,chart-template,183,184
+piminawatâhkahkok,piminawat|âhkahkok,Let’s cook for them later.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.184",human_paradigm,Plains Cree,high,piminawatāhkahkok,fst_team,HK0351,verified_exact,,template,184,184
+piminawatâhkan,piminawat|âhkan,Cook/make a meal for him/her later.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.184",human_paradigm,Plains Cree,high,piminawatāhkan,fst_team,HK0352,verified_exact,,chart-template,183,184
+piminawatâhkanik,piminawat|âhkanik,Cook for them later.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.184",human_paradigm,Plains Cree,high,piminawatāhkanik,fst_team,HK0353,verified_exact,,template,184,184
+piminawatâhkêk,piminawat|âhkêk,Cook/make a meal for him/her later.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.184",human_paradigm,Plains Cree,high,piminawatāhkēk,fst_team,HK0354,verified_exact,,chart-template,183,184
+piminawatâhkêkok,piminawat|âhkêkok,Cook for them later.,VTA,OKIMASIS_TEXT,"vta-4 chart, p.184",human_paradigm,Plains Cree,high,piminawatāhkēkok,fst_team,HK0355,verified_exact,,template,184,184
+pêitohtêw,pê|itohtêw,,,SCHMIRLER2020,"examples (1), (2), p.14",human_explicit,Plains Cree,high,pêitohtêw,fst_team,HK0356,verified_exact,,hyphen,14,14
+pênôhtênipayân,pê|nôhtê|nipayân,,,HARRIGAN2017,"Table 1, example (20), p.16",human_explicit,Plains Cree,high,pênôhtênipayân,fst_team,HK0357,verified_exact,,hyphen,16,16
+pêtamawihk,pêtamaw|ihk,Bring it for him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.168",human_paradigm,Plains Cree,high,pētamawihk,fst_team,HK0358,verified_exact,,template,168,168
+pêtamawihkok,pêtamaw|ihkok,Bring it for them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawihkok,fst_team,HK0359,verified_exact,,template,169,169
+pêtamawik,pêtamaw|ik,Bring it for them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawik,fst_team,HK0360,verified_exact,,template,169,169
+pêtamawâhkahk,pêtamaw|âhkahk,Let’s bring it for him/her/it later.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawāhkahk,fst_team,HK0361,verified_exact,,template,169,169
+pêtamawâhkahkok,pêtamaw|âhkahkok,Let’s bring it for them. (later),VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawāhkahkok,fst_team,HK0362,verified_exact,,template,169,169
+pêtamawâhkan,pêtamaw|âhkan,Bring it for him/her/it later.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawāhkan,fst_team,HK0363,verified_exact,,template,169,169
+pêtamawâhkanik,pêtamaw|âhkanik,Bring it for them. (later),VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawāhkanik,fst_team,HK0364,verified_exact,,template,169,169
+pêtamawâhkêk,pêtamaw|âhkêk,Bring it for him/her/it later.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawāhkēk,fst_team,HK0365,verified_exact,,template,169,169
+pêtamawâhkêkok,pêtamaw|âhkêkok,Bring it for them. (later),VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawāhkēkok,fst_team,HK0366,verified_exact,,template,169,169
+pêtamawâtân,pêtamaw|âtân,Let’s bring it for him/her/it.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.168",human_paradigm,Plains Cree,high,pētamawātān,fst_team,HK0367,verified_exact,,template,168,168
+pêtamawâtânik,pêtamaw|âtânik,Let’s bring it for them.,VTA,OKIMASIS_TEXT,"vta-2 chart, p.169",human_paradigm,Plains Cree,high,pētamawātānik,fst_team,HK0368,verified_exact,,template,169,169
+sikâkos,sikâk|os,a little skunk,,OKIMASIS_TEXT,"paradigm table, p.39",human_paradigm,Plains Cree,high,sikākos,fst_team,HK0369,verified_exact,,affix,39,39
+sikâkwak,sikâk|wak,skunks,,OKIMASIS_TEXT,"paradigm table, p.35",human_paradigm,Plains Cree,high,sikākwak,fst_team,HK0370,verified_exact,,affix,35,35
+sîkahosotwâwi,sîkahoso|twâwi,if/when they comb their hair for,VAI,OKIMASIS_TEXT,"vai chart, p.257",human_paradigm,Plains Cree,high,sīkahosotwāwi,fst_team,HK0371,verified_exact,,header-stem,255,257
+sîkahosoyici,sîkahoso|yici,if/when their ____ comb their hair for,VAI,OKIMASIS_TEXT,"vai chart, p.257",human_paradigm,Plains Cree,high,sīkahosoyici,fst_team,HK0372,verified_exact,,header-stem,255,257
+sîkahosoyâhki,sîkahoso|yâhki,if/when we comb our hair for ourselves (excl.),VAI,OKIMASIS_TEXT,"vai chart, p.257",human_paradigm,Plains Cree,high,sīkahosoyāhki,fst_team,HK0373,verified_exact,,header-stem,255,257
+sîkahosoyêko,sîkahoso|yêko,if/when you comb your hair for yourselves,VAI,OKIMASIS_TEXT,"vai chart, p.257",human_paradigm,Plains Cree,high,sīkahosoyēko,fst_team,HK0374,verified_exact,,header-stem,255,257
+sîsîpa,sîsîp|a,duck or ducks,,MEETCREE1981,"p.39 (sîsîpa 'duck' or 'ducks' (Type I animate, obv))",human_paradigm,Plains Cree,high,sîsîpa,independent,HK0375,verified_exact,,image,39,39
+sîsîpak,sîsîp|ak,ducks,,OKIMASIS_TEXT;MEETCREE1981,"paradigm table, p.36;p.39 (sîsîpak 'ducks' (Type I animate, prox pl))",human_paradigm,Plains Cree,high,sīsīpak,independent,HK0376,verified_exact,,affix,36,36
+sîsîpisis,sîsîp|isis,a little duck/duckling,,OKIMASIS_TEXT,"paradigm table, p.38",human_paradigm,Plains Cree,high,sīsīpisis,fst_team,HK0377,verified_exact,,affix,38,38
+taapiw,ta|apiw,,,OKIMASIS_WORKBOOK,"running text, p.99",human_explicit,Plains Cree,high,taapiw,fst_team,HK0378,verified_exact,,hyphen,99,99
+taatoskêt,ta|atoskêt,,,OKIMASIS_TEXT,"running text, p.107",human_explicit,Plains Cree,high,taatoskēt,fst_team,HK0379,verified_exact,,hyphen,107,107
+taitohtêyâhk,ta|itohtêyâhk,,,OKIMASIS_WORKBOOK,"running text, p.127",human_explicit,Plains Cree,high,taitohtēyāhk,fst_team,HK0380,verified_exact,,hyphen,127,127
+takimiwan,ta|kimiwan,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,takimiwan,fst_team,HK0381,verified_exact,,hyphen,118,118
+takohtêci,takohtê|ci,if/when s/he arrives ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēci,fst_team,HK0382,verified_exact,,chart-template,84,85
+takohtêtwâwi,takohtê|twâwi,if /when they arrive ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtētwāwi,fst_team,HK0383,verified_exact,,chart-template,84,85
+takohtêyahko,takohtê|yahko,if/when we (incl.) arrive ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēyahko,fst_team,HK0384,verified_exact,,chart-template,84,85
+takohtêyani,takohtê|yani,if/when you arrive ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēyani,fst_team,HK0385,verified_exact,,chart-template,84,85
+takohtêyici,takohtê|yici,if/when his/her ____ arrives ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēyici,fst_team,HK0386,verified_exact,,chart-template,84,85
+takohtêyâhki,takohtê|yâhki,if/when we (excl.) arrive ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēyāhki,fst_team,HK0387,verified_exact,,chart-template,84,85
+takohtêyâni,takohtê|yâni,if/when I arrive ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēyāni,fst_team,HK0388,verified_exact,,chart-template,84,85
+takohtêyêko,takohtê|yêko,if/when you (pl.) arrive ____,VAI,OKIMASIS_TEXT,"vai chart, p.85",human_paradigm,Plains Cree,high,takohtēyēko,fst_team,HK0389,verified_exact,,chart-template,84,85
+takîkakwêwîcihât,ta|kî|kakwê|wîcihât,,,OKIMASIS_TEXT,"running text, p.57",human_explicit,Plains Cree,high,takīkakwēwīcihāt,fst_team,HK0390,verified_exact,,hyphen,57,57
+takîtakosihk,ta|kî|takosihk,,,OKIMASIS_TEXT;OKIMASIS_WORKBOOK,"running text, p.129;running text, p.114",human_explicit,Plains Cree,high,takītakosihk,fst_team,HK0391,verified_exact,,hyphen,129,129
+takîwêw,ta|kîwêw,,,OKIMASIS_TEXT,"running text, p.90",human_explicit,Plains Cree,high,takīwēw,fst_team,HK0392,verified_exact,,hyphen,90,90
+takîwêwak,ta|kîwêwak,,,OKIMASIS_TEXT,"running text, p.90",human_explicit,Plains Cree,high,takīwēwak,fst_team,HK0393,verified_exact,,hyphen,90,90
+takîwêyiwa,ta|kîwêyiwa,,,OKIMASIS_TEXT,"running text, p.90",human_explicit,Plains Cree,high,takīwēyiwa,fst_team,HK0394,verified_exact,,hyphen,90,90
+takîâpacihtâw,ta|kî|âpacihtâw,,,OKIMASIS_TEXT,"running text, p.102",human_explicit,Plains Cree,high,takīāpacihtāw,fst_team,HK0395,verified_exact,,hyphen,102,102
+tamispon,ta|mispon,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,tamispon,fst_team,HK0396,verified_exact,,hyphen,118,118
+tamiyoskamin,ta|miyoskamin,,,OKIMASIS_TEXT,"running text, p.123",human_explicit,Plains Cree,high,tamiyoskamin,fst_team,HK0397,verified_exact,,hyphen,123,123
+tamêtawêw,ta|mêtawêw,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,tamētawēw,fst_team,HK0398,verified_exact,,hyphen,118,118
+tamîcisowak,ta|mîcisowak,,,OKIMASIS_TEXT,"running text, p.90",human_explicit,Plains Cree,high,tamīcisowak,fst_team,HK0399,verified_exact,,hyphen,90,90
+tanipâwak,ta|nipâwak,,,OKIMASIS_WORKBOOK,"running text, p.41",human_explicit,Plains Cree,high,tanipāwak,fst_team,HK0400,verified_exact,,hyphen,41,41
+tanitawipakâsimowak,ta|nitawi|pakâsimowak,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,tanitawipakāsimowak,fst_team,HK0401,verified_exact,,hyphen,118,118
+tapimohtatâwak,ta|pimohtatâwak,,,OKIMASIS_WORKBOOK,"running text, p.150",human_explicit,Plains Cree,high,tapimohtatāwak,fst_team,HK0402,verified_exact,,hyphen,150,150
+tapêkiyokêwak,ta|pê|kiyokêwak,,,OKIMASIS_TEXT,"running text, p.136",human_explicit,Plains Cree,high,tapēkiyokēwak,fst_team,HK0403,verified_exact,,hyphen,136,136
+tapêtakosinwak,ta|pê|takosinwak,,,OKIMASIS_TEXT,"running text, p.118",human_explicit,Plains Cree,high,tapētakosinwak,fst_team,HK0404,verified_exact,,hyphen,118,118
+tapêwîcihiyan,ta|pê|wîcihiyan,,,OKIMASIS_TEXT,"running text, p.103",human_explicit,Plains Cree,high,tapēwīcihiyan,fst_team,HK0405,verified_exact,,hyphen,103,103
+tatakohtêwak,ta|takohtêwak,,,OKIMASIS_WORKBOOK,"running text, p.132",human_explicit,Plains Cree,high,tatakohtēwak,fst_team,HK0406,verified_exact,,hyphen,132,132
+tatipiskam,ta|tipiskam,,,OKIMASIS_WORKBOOK,"running text, p.75",human_explicit,Plains Cree,high,tatipiskam,fst_team,HK0407,verified_exact,,hyphen,75,75
+taâpacihtâw,ta|âpacihtâw,,,OKIMASIS_TEXT,"running text, p.102",human_explicit,Plains Cree,high,taāpacihtāw,fst_team,HK0408,verified_exact,,hyphen,102,102
+taâpacihtâyân,ta|âpacihtâyân,,,OKIMASIS_TEXT,"running text, p.103",human_explicit,Plains Cree,high,taāpacihtāyān,fst_team,HK0409,verified_exact,,hyphen,103,103
+wâpahta,wâpaht|a,,,HARRIGAN2017,"Table 1, example (20), p.7",human_explicit,Plains Cree,high,wâpahta,fst_team,HK0410,corrected,"wâpaht-a is printed on p.7, not p.6",none,0,6
+wâpahtam,wâpaht|am,S/he sees it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,wāpahtam,fst_team,HK0411,verified_exact,,chart-template,147,148
+wâpahtamiyiwa,wâpaht|amiyiwa,His/her ____ sees it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,wāpahtamiyiwa,fst_team,HK0412,verified_exact,,chart-template,147,148
+wâpahtamwak,wâpaht|amwak,They see it.,VTI,OKIMASIS_TEXT,"vti-1 chart, p.148",human_paradigm,Plains Cree,high,wāpahtamwak,fst_team,HK0413,verified_exact,,chart-template,147,148
+wâpahtamâni,wâpaht|am|âni,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,wâpahtamâni,fst_team,HK0414,verified_exact,,hyphen,6,6
+wâpamaci,wâpam|aci,if/when you (sg.) see him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamaci,fst_team,HK0415,verified_exact,,template,166,166
+wâpamaki,wâpam|aki,if/when I see him/her,VTA,OKIMASIS_TEXT;HARRIGAN2017,"vta-1 chart, p.166;Table 1, example (20), p.6",human_explicit,Plains Cree,high,wāpamaki,fst_team,HK0416,verified_exact,,template,166,166
+wâpamihk,wâpam|ihk,see-2PL>3,,OXFORD2019,p.17 ((16) c. IMPERATIVE wâpam-ihk),human_explicit,Plains Cree,high,wâpamihk,independent,HK0417,verified_exact,,tsv,0,17
+wâpamik,wâpam|ik,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,wâpamik,fst_team,HK0418,verified_exact,,hyphen,8,8
+wâpamikoyiwa,wâpam|iko|yiwa,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,wâpamikoyiwa,fst_team,HK0419,verified_exact,,hyphen,8,8
+wâpamikwak,wâpam|ik|wak,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,wâpamikwak,fst_team,HK0420,verified_exact,,hyphen,8,8
+wâpamâci,wâpam|âci,if/when s/he sees him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamāci,fst_team,HK0421,verified_exact,,template,166,166
+wâpamâhkahkok,wâpam|âhkahkok,Let’s see them later.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,wāpamāhkahkok,fst_team,HK0422,verified_exact,,template,159,159
+wâpamâhkanik,wâpam|âhkanik,See them later.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,wāpamāhkanik,fst_team,HK0423,verified_exact,,template,159,159
+wâpamâhkêkok,wâpam|âhkêkok,See them later.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.159",human_paradigm,Plains Cree,high,wāpamāhkēkok,fst_team,HK0424,verified_exact,,template,159,159
+wâpamâtwâwi,wâpam|âtwâwi,if/when they see him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamātwāwi,fst_team,HK0425,verified_exact,,template,166,166
+wâpamâtân,wâpam|â|tân,,,HARRIGAN2017,"Table 1, example (20), p.7",human_explicit,Plains Cree,high,wâpamâtân,fst_team,HK0426,verified_exact,,hyphen,7,7
+wâpamâyahko,wâpam|âyahko,if/when we (incl.) see him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamāyahko,fst_team,HK0427,verified_exact,,template,166,166
+wâpamâyici,wâpam|âyici,if/when his/her ____ sees him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamāyici,fst_team,HK0428,verified_exact,,template,166,166
+wâpamâyâhki,wâpam|âyâhki,if/when we (excl.) see him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamāyāhki,fst_team,HK0429,verified_exact,,template,166,166
+wâpamâyêk,wâpam|â|yêk,see-DIR-2PL,,OXFORD2019,p.17 ((16) b. CONJUNCT wâpam-â-yêk),human_explicit,Plains Cree,high,wâpamâyêk,independent,HK0430,verified_exact,,tsv,0,17
+wâpamâyêko,wâpam|âyêko,if/when you (pl.) see him/her,VTA,OKIMASIS_TEXT,"vta-1 chart, p.166",human_paradigm,Plains Cree,high,wāpamāyēko,fst_team,HK0431,verified_exact,,template,166,166
+wâpamêw,wâpam|êw,nāpēwa.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.163",human_paradigm,Plains Cree,conflict,wāpamēw,fst_team,HK0432,verified_exact,,chart-template,160,163
+wâpamêw,wâpam|ê|w,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,conflict,wâpamêw,fst_team,HK0433,verified_exact,,hyphen,8,8
+wâpamêwak,wâpam|êwak,nāpēwa.,VTA,OKIMASIS_TEXT,"vta-1 chart, p.163",human_paradigm,Plains Cree,conflict,wāpamēwak,fst_team,HK0434,verified_exact,,chart-template,160,163
+wâpamêwak,wâpam|ê|wak,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,conflict,wâpamêwak,fst_team,HK0435,verified_exact,,hyphen,8,8
+wâpamêyiwa,wâpam|ê|yiwa,,,HARRIGAN2017,"Table 1, example (20), p.8",human_explicit,Plains Cree,high,wâpamêyiwa,fst_team,HK0436,verified_exact,,hyphen,8,8
+wâpiskâw,wâpiskâ|w,,,HARRIGAN2017,"Table 1, example (20), p.4",human_explicit,Plains Cree,high,wâpiskâw,fst_team,HK0437,verified_exact,,hyphen,4,4
+wâpitân,wâpi|tân,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,wâpitân,fst_team,HK0438,verified_exact,,hyphen,6,6
+wâpiyâni,wâpi|yâni,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,wâpiyâni,fst_team,HK0439,verified_exact,,hyphen,6,6
+wâskahikaniwiyiniwâcimowina,wâskahikaniwiyiniw|âcimowina,,,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,"examples (1), (2), p.19;Table 1, example (20), p.34;example (1), p.19",human_explicit,Plains Cree,high,wâskahikaniwiyiniwâcimowina,fst_team,HK0440,verified_exact,,hyphen,19,19
+wâwi,wâw|i,,,HARRIGAN2017,"Table 1, example (20), p.3",human_explicit,Plains Cree,high,wâwi,fst_team,HK0441,verified_exact,,hyphen,3,3
+wîmiyokîsikâw,wî|miyo|kîsikâw,,,OKIMASIS_TEXT,"running text, p.121",human_explicit,Plains Cree,high,wīmiyokīsikāw,fst_team,HK0442,verified_exact,,hyphen,121,121
+wînitawipwâtisimowak,wî|nitawi|pwâtisimowak,,,OKIMASIS_WORKBOOK,"running text, p.132",human_explicit,Plains Cree,high,wīnitawipwātisimowak,fst_team,HK0443,verified_exact,,hyphen,132,132
+mâcinêhiyawêwin,mâci|nêhiyawêwin,,,HARRIGAN2017,"Table 1, example (20), p.33",human_explicit,Plains Cree,high,âcinêhiyawêwin,fst_team,HK0444,corrected,"harvester dropped the capital M of the title Mâci-nêhiyawêwin, producing a non-word; the hyphen is printed",none,0,33
+âhâyîtaw,âh|âyîtaw,,,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,"examples (1), (2), p.17;Table 1, example (20), p.31;example (1), p.16",human_explicit,Plains Cree,high,âhâyîtaw,fst_team,HK0445,verified_exact,,hyphen,17,17
+âmosis,âmo|sis,a little bee,,OKIMASIS_TEXT,"paradigm table, p.39",human_paradigm,Plains Cree,medium,āmosis,fst_team,HK0446,verified_exact,,affix,39,39
+êkîkiskêyihtahkik,ê|kî|kiskêyihtahkik,,,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,"examples (1), (2), p.17;Table 1, example (20), p.31;example (1), p.16",human_explicit,Plains Cree,high,êkîkiskêyihtahkik,fst_team,HK0447,verified_exact,,hyphen,17,17
+êkînôhtêwawâhwâpamitân,ê|kî|nôhtê|wa|wâh|wâpam|it|ân,,,HARRIGAN2017,"Table 1, example (20), p.27",human_explicit,Plains Cree,high,êkînôhtêwawâhwâpamitân,fst_team,HK0448,verified_exact,,hyphen,27,27
+êkînôhtêwawâhwâpamiyan,ê|kî|nôhtê|wa|wâh|wâpam|iyan,,,HARRIGAN2017,"Table 1, example (20), p.27",human_explicit,Plains Cree,high,êkînôhtêwawâhwâpamiyan,fst_team,HK0449,verified_exact,,hyphen,27,27
+êkîpêisikakîmôcihitân,ê|kî|pê|isi|ka|kîmôcihitân,,,HARRIGAN2017,"Table 1, example (20), p.28",human_explicit,Plains Cree,high,êkîpêisikakîmôcihitân,fst_team,HK0450,verified_exact,,hyphen,28,28
+êkîpêkiskinowâpahtihicik,ê|kî|pê|kiskinowâpahtihicik,,,HARRIGAN2017,"Table 1, example (20), p.33",human_explicit,Plains Cree,high,êkîpêkiskinowâpahtihicik,fst_team,HK0451,verified_exact,,hyphen,33,33
+êkîpêkiskinowâpatihicik,ê|kî|pê|kiskinowâpatihicik,,,SCHMIRLER2020;ARPPE2019,"examples (1), (2), p.19;example (1), p.18",human_explicit,Plains Cree,high,êkîpêkiskinowâpatihicik,fst_team,HK0452,verified_exact,,hyphen,19,19
+êkîwîkakwêmiyôsîhtâcik,ê|kî|wî|kakwê|miy|ôsîhtâcik,,,HARRIGAN2017,"Table 1, example (20), p.28",human_explicit,Plains Cree,high,êkîwîkakwêmiyôsîhtâcik,fst_team,HK0453,verified_exact,,hyphen,28,28
+êkîwîmîcisoyân,ê|kî|wî|mîcisoyân,,,HARRIGAN2017,"Table 1, example (20), p.12",human_explicit,Plains Cree,high,êkîwîmîcisoyân,fst_team,HK0454,verified_exact,,hyphen,12,12
+êmâcît,ê|mâcît,,,HARRIGAN2017;ARPPE2019,"Table 1, example (20), p.33;example (1), p.17",human_explicit,Plains Cree,high,êmâcît,fst_team,HK0455,verified_exact,,hyphen,33,33
+êmâhmisinâhnôcihikocik,ê|mâh|misi|nâh|nôcihikocik,,,HARRIGAN2017,"Table 1, example (20), p.17",human_explicit,Plains Cree,high,êmâhmisinâhnôcihikocik,fst_team,HK0456,verified_exact,,hyphen,17,17
+ênakacihtât,ê|nakacihtât,,,SCHMIRLER2020;HARRIGAN2017;ARPPE2019,"examples (1), (2), p.18;Table 1, example (20), p.33;example (1), p.18",human_explicit,Plains Cree,high,ênakacihtât,fst_team,HK0457,verified_exact,,hyphen,18,18
+ênanâhnâkatohkêyân,ê|na|nâh|nâkatohkêyân,,,HARRIGAN2017,"Table 1, example (20), p.29",human_explicit,Plains Cree,high,ênanâhnâkatohkêyân,fst_team,HK0458,verified_exact,,hyphen,29,29
+ênanâhnôcihikocik,ê|na|nâh|nôcihikocik,,,HARRIGAN2017,"Table 1, example (20), p.17",human_explicit,Plains Cree,high,ênanâhnôcihikocik,fst_team,HK0459,verified_exact,,hyphen,17,17
+ênanôcihikocik,ê|na|nôcihikocik,,,HARRIGAN2017,"Table 1, example (20), p.17",human_explicit,Plains Cree,high,ênanôcihikocik,fst_team,HK0460,verified_exact,,hyphen,17,17
+ênâhnanôcihikocik,ê|nâh|na|nôcihikocik,,,HARRIGAN2017,"Table 1, example (20), p.17",human_explicit,Plains Cree,high,ênâhnanôcihikocik,fst_team,HK0461,verified_exact,,hyphen,17,17
+ênâhnôcihikocik,ê|nâh|nôcihikocik,,,HARRIGAN2017,"Table 1, example (20), p.17",human_explicit,Plains Cree,high,ênâhnôcihikocik,fst_team,HK0462,verified_exact,,hyphen,17,17
+ênêhiyawastêki,ê|nêhiyawastêki,,,HARRIGAN2017,"Table 1, example (20), p.33",human_explicit,Plains Cree,high,ênêhiyawastêki,fst_team,HK0463,verified_exact,,hyphen,33,33
+êtipiskâk,ê|tipiskâk,,,HARRIGAN2017;ARPPE2019,"Table 1, example (20), p.33;example (1), p.17",human_explicit,Plains Cree,high,êtipiskâk,fst_team,HK0464,verified_exact,,hyphen,33,33
+êwâpahtamân,ê|wâpaht|am|ân,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,êwâpahtamân,fst_team,HK0465,verified_exact,,hyphen,6,6
+êwâpamak,ê|wâpam|ak,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,êwâpamak,fst_team,HK0466,verified_exact,,hyphen,6,6
+êwâpamât,ê|wâpamât,,,HARRIGAN2017,"Table 1, example (20), p.22",human_explicit,Plains Cree,high,êwâpamât,fst_team,HK0467,verified_exact,,hyphen,22,22
+êwâpiyân,ê|wâpi|yân,,,HARRIGAN2017,"Table 1, example (20), p.6",human_explicit,Plains Cree,high,êwâpiyân,fst_team,HK0468,verified_exact,,hyphen,6,6
+êwînitawinîmihitoyân,ê|wî|nitawi|nîmihitoyân,,,ARPPE2019,"example (1), p.4",human_explicit,Plains Cree,high,êwînitawinîmihitoyân,fst_team,HK0469,verified_exact,,hyphen,4,4
+kêkwâniniw,kêkwân|iniw,anything-OBV.INAN,,OXFORD2019,p.8 ((6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.),human_explicit,Swampy Cree,high,kêkwâniniw,independent,HK0470,verified_exact,,tsv,0,8
+tawâpahtam,ta|wâpaht|am,FUT-see-3SG>INAN,,OXFORD2019,p.8 ((6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.),human_explicit,Swampy Cree,high,tawâpahtam,independent,HK0471,verified_exact,,tsv,0,8
+akwanahikan,akwanah|ikan,goal of V,,DACANAY2024,"interlinear example, p.85",human_explicit,Woods Cree,high,akwanahikan,independent,HK0472,verified_exact,,hyphen,85,85
+amiskwak,amiskw|ak,almost ten,,DACANAY2024,"interlinear example, p.144",human_explicit,Woods Cree,high,amiskwak,independent,HK0473,citation_corrected,,hyphen,144,142
+amiskwis,amiskw|is,almost ten,,DACANAY2024,"interlinear example, p.144",human_explicit,Woods Cree,high,amiskwis,independent,HK0474,citation_corrected,,hyphen,144,142
+apipan,api|pan,past/former,,DACANAY2024,"interlinear example, p.72",human_explicit,Woods Cree,high,apipan,independent,HK0475,verified_exact,,hyphen,72,72
+asinîskâwinîhithawîwin,asinîskâwi|nîhithawîwin,almost ten,,DACANAY2024,"interlinear example, p.178;running text, p.178",human_explicit,Woods Cree,high,asinîskâwinîhithawîwin,independent,HK0476,citation_corrected,,hyphen,178,142
+athapiyis,athapiy|is,almost ten,,DACANAY2024,"interlinear example, p.144",human_explicit,Woods Cree,high,athapiyis,independent,HK0477,citation_corrected,,hyphen,144,142
+atihkwak,atihkw|ak,we went to steal some of those crabapples,,DACANAY2024,"interlinear example, p.121",human_explicit,Woods Cree,high,atihkwak,independent,HK0478,verified_exact,,hyphen,121,121
+atiitohtîw,ati|itohtîw,,,DACANAY2024,"running text, p.113",human_explicit,Woods Cree,high,atiitohtîw,independent,HK0479,verified_exact,,hyphen,113,113
+atimwak,atimw|ak,these dogs are big,,DACANAY2024,"interlinear example, p.64",human_explicit,Woods Cree,high,atimwak,independent,HK0480,verified_exact,,hyphen,64,64
+atitâhtihtipîpathiw,ati|tâh|tihtipîpathiw,,,DACANAY2024,"running text, p.76",human_explicit,Woods Cree,high,atitâhtihtipîpathiw,independent,HK0481,verified_exact,,hyphen,76,76
+atiâyitwahîw,ati|ây|itwah|îw,"“Mouse is who I am,” says Mouse and he points to his friends",,DACANAY2024,"interlinear example, p.65;running text, p.65",human_explicit,Woods Cree,conflict,atiâyitwahîw,independent,HK0482,verified_exact,,hyphen,65,65
+atiâyitwahîw,ati|ây|itwahîw,,,DACANAY2024,"running text, p.65",human_explicit,Woods Cree,conflict,atiâyitwahîw,independent,HK0483,verified_exact,,hyphen,65,65
+awênaipan,awêna|ipan,past/former,,DACANAY2024,"interlinear example, p.72;running text, p.72",human_explicit,Woods Cree,high,awênaipan,independent,HK0484,verified_exact,,hyphen,72,72
+ayamihâniwin,ayamihâ|niwin,,,DACANAY2024,"running text, p.119",human_explicit,Woods Cree,high,ayamihâniwin,independent,HK0485,verified_exact,,hyphen,119,119
+ayitik,ay|itik,Women!,,DACANAY2024,"interlinear example, p.70",human_explicit,Woods Cree,high,ayitik,independent,HK0486,verified_exact,,hyphen,70,70
+ayâpihtaw,ay|âpihtaw,particle phrases,,DACANAY2024,"interlinear example, p.97;running text, p.97",human_explicit,Woods Cree,high,ayâpihtaw,independent,HK0487,verified_exact,,hyphen,97,97
+ayâsay,ay|âsay,,,DACANAY2024,"running text, p.97",human_explicit,Woods Cree,high,ayâsay,independent,HK0488,verified_exact,,hyphen,97,97
+ayîskohtîtokînak,ayîskohtî|tokînak,"they are tired (with walking), I suppose",,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,high,ayîskohtîtokînak,independent,HK0489,verified_exact,,hyphen,193,193
+câhcikâstîpitamoihkan,câh|cikâstîpitamo|ihkan,"Just on the spur of the moment, go and take a look, take pictures of it.",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,câhcikâstîpitamoihkan,independent,HK0490,verified_exact,,hyphen,108,108
+câhcikâstîpitamôhkan,câh|cikâstîpitamôhkan,"Just on the spur of the moment, go and take a look, take pictures of it.",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,câhcikâstîpitamôhkan,independent,HK0491,verified_exact,,hyphen,108,108
+cânipan,cân|ipan,facetiously,,DACANAY2024,"interlinear example, p.71;running text, p.71",human_explicit,Woods Cree,high,cânipan,independent,HK0492,verified_exact,,hyphen,71,71
+cîkahikan,cîkah|ikan,goal of V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,cîkahikan,independent,HK0493,verified_exact,,hyphen,85,85
+cîmaninân,cîman|inân,passed,,DACANAY2024,"interlinear example, p.135;running text, p.138",human_explicit,Woods Cree,high,cîmaninân,independent,HK0494,starred_ungrammatical,"printed as *cîmaninân, an ungrammatical form used to show that the possessive prefix is required; split cîman-inân is printed",hyphen,138,135
+îmîcisot,î|mîcisot,almost ten,,DACANAY2024,"orthography rule, p.163 (- ee-meetchisot > î-mîcisot)",human_explicit,Woods Cree,high,eemeetchisot,independent,HK0496,corrected,"ee-meetchisot is CMO input to a conversion rule, not an SRO word; the rule prints the SRO output î-mîcisot",hyphen,163,142
+iskonikanihk,iskonikan|ihk,We were being hauled along,,DACANAY2024,"interlinear example, p.133",human_explicit,Woods Cree,high,iskonikanihk,independent,HK0498,verified_exact,,hyphen,133,133
+iskwîwisis,iskwîw|is|is,small (adult) woman,,DACANAY2024,"interlinear example, p.83",human_explicit,Woods Cree,high,iskwîwisis,independent,HK0499,citation_corrected,,hyphen,83,82
+iskwîwitik,iskwîw|itik,Women!,,DACANAY2024,"interlinear example, p.70;running text, p.70",human_explicit,Woods Cree,high,iskwîwitik,independent,HK0500,verified_exact,,hyphen,70,70
+ithinitocîmâna,ithinito|cîmâna,,,DACANAY2024,"running text, p.93",human_explicit,Woods Cree,high,ithinitocîmâna,independent,HK0501,verified_exact,,hyphen,93,93
+ithiniwak,ithiniw|ak,"they used to sit in a circle, those married people.",,DACANAY2024,"interlinear example, p.94;interlinear example, p.109",human_explicit,Woods Cree,high,ithiniwak,independent,HK0502,corrected,"printed analysis ithiniw-ak is on p.94, not p.93",none,0,93
+ithiniwihk,ithiniw|ihk,person,,DACANAY2024,"interlinear example, p.67",human_explicit,Woods Cree,high,ithiniwihk,independent,HK0503,verified_exact,,hyphen,67,67
+ithiniwinâhk,ithiniw|inâhk,in our stockings,,DACANAY2024,"interlinear example, p.68;running text, p.68",human_explicit,Woods Cree,high,ithiniwinâhk,independent,HK0504,verified_exact,,hyphen,68,68
+itohtîihkahk,itohtî|ihkahk,Let,,DACANAY2024,"interlinear example, p.107;running text, p.107",human_explicit,Woods Cree,high,itohtîihkahk,independent,HK0505,citation_corrected,,hyphen,107,106
+itohtîihkan,itohtî|ihkan,Let,,DACANAY2024,"interlinear example, p.106;running text, p.106",human_explicit,Woods Cree,high,itohtîihkan,independent,HK0506,verified_exact,,hyphen,106,106
+itohtîihkîk,itohtî|ihkîk,Let,,DACANAY2024,"interlinear example, p.106;running text, p.106",human_explicit,Woods Cree,high,itohtîihkîk,independent,HK0507,verified_exact,,hyphen,106,106
+itohtîitân,itohtî|itân,Let,,DACANAY2024,"interlinear example, p.107;running text, p.107",human_explicit,Woods Cree,high,itohtîitân,independent,HK0508,citation_corrected,,hyphen,107,106
+itîthimiwânî,itîthim|iwânî,probably,,DACANAY2024,"interlinear example, p.190;interlinear example, p.194;running text, p.190",human_explicit,Woods Cree,high,itîthimiwânî,independent,HK0509,verified_exact,,hyphen,190,190
+kaatoskît,ka|atoskît,,,DACANAY2024,"running text, p.152",human_explicit,Woods Cree,high,kaatoskît,independent,HK0510,verified_exact,,hyphen,152,152
+kaatoskîw,ka|atoskîw,,,DACANAY2024,"running text, p.151",human_explicit,Woods Cree,high,kaatoskîw,independent,HK0511,verified_exact,,hyphen,151,151
+kakaskihtân,ka|kaskihtân,,,DACANAY2024,"running text, p.109",human_explicit,Woods Cree,high,kakaskihtân,independent,HK0512,verified_exact,,hyphen,109,109
+kakwîcimik,kakwîcim|ik,ask (thou) them if they go or not,,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,high,kakwîcimik,independent,HK0513,verified_exact,,hyphen,193,193
+kakîitohtân,ka|kî|itohtân,,,DACANAY2024,"running text, p.58",human_explicit,Woods Cree,high,kakîitohtân,independent,HK0514,verified_exact,,hyphen,58,58
+kakîmasinaham,ka|kî|masinaham,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,kakîmasinaham,independent,HK0515,verified_exact,,hyphen,2,2
+kakîpapamihitinâwâw,ka|kî|pa|pamihitinâwâw,I will not always be able to look after you,,DACANAY2024,"interlinear example, p.110;running text, p.110",human_explicit,Woods Cree,high,kakîpapamihitinâwâw,independent,HK0516,verified_exact,,hyphen,110,110
+kapîsiwin,kapîsi|win,manufactured item exemplifying quality V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,kapîsiwin,independent,HK0517,verified_exact,,hyphen,85,85
+kaskihtâwin,kaskihtâ|win,manufactured item exemplifying quality V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,kaskihtâwin,independent,HK0518,verified_exact,,hyphen,85,85
+kaskitîwikiyâskos,kaskitîwi|kiyâskos,he cried so much,,DACANAY2024,"interlinear example, p.116;running text, p.116",human_explicit,Woods Cree,high,kaskitîwikiyâskos,independent,HK0519,verified_exact,,hyphen,116,116
+kaskitîwikiyâskwis,kaskitîwi|kiyâskw|is,he cried so much,,DACANAY2024,"interlinear example, p.116",human_explicit,Woods Cree,high,kaskitîwikiyâskwis,independent,HK0520,verified_exact,,hyphen,116,116
+kawanâhtâwiht,ka|wanâhtâwiht,,,DACANAY2024,"running text, p.191",human_explicit,Woods Cree,conflict,kawanâhtâwiht,independent,HK0521,verified_exact,,hyphen,191,191
+kawanâhtâwiht,ka|wanâhtâ|wiht,,,DACANAY2024,"running text, p.191",human_explicit,Woods Cree,conflict,kawanâhtâwiht,independent,HK0522,verified_exact,,hyphen,191,191
+kawâhwanisininaw,ka|wâh|wanisininaw,,,DACANAY2024,"running text, p.190",human_explicit,Woods Cree,high,kawâhwanisininaw,independent,HK0523,verified_exact,,hyphen,190,190
+kawîhthahk,ka|wîhthahk,,,DACANAY2024,"running text, p.40",human_explicit,Woods Cree,high,kawîhthahk,independent,HK0524,verified_exact,,hyphen,40,40
+kicihciy,ki|cihciy,my mother,,DACANAY2024,"interlinear example, p.79;running text, p.79",human_explicit,Woods Cree,high,kicihciy,independent,HK0525,verified_exact,,hyphen,79,79
+kihcimithomîcisowin,kihci|mitho|mîcisowin,particle-forming suffix,,DACANAY2024,"interlinear example, p.87;running text, p.87",human_explicit,Woods Cree,high,kihcimithomîcisowin,independent,HK0526,verified_exact,,hyphen,87,87
+kihcimitâtahtomitanaw,kihci|mitâtahtomitanaw,,,DACANAY2024,"running text, p.188",human_explicit,Woods Cree,conflict,kihcimitâtahtomitanaw,independent,HK0527,verified_exact,,hyphen,188,188
+kihcimitâtahtomitanaw,kihci|mitâtahto|mitanaw,four hundred,,DACANAY2024,"interlinear example, p.188;running text, p.188",human_explicit,Woods Cree,conflict,kihcimitâtahtomitanaw,independent,HK0528,verified_exact,,hyphen,188,188
+kihcithôskitîhtapiwinihk,kihci|thôski|tîhtapiwinihk,,,DACANAY2024,"running text, p.87",human_explicit,Woods Cree,conflict,kihcithôskitîhtapiwinihk,independent,HK0529,verified_exact,,hyphen,87,87
+kihcithôskitîhtapiwinihk,kihci|thôski|tîhtapiwin|ihk,particle-forming suffix,,DACANAY2024,"interlinear example, p.87;running text, p.87",human_explicit,Woods Cree,conflict,kihcithôskitîhtapiwinihk,independent,HK0530,verified_exact,,hyphen,87,87
+kihtimikan,kihtim|ikan,goal of V,,DACANAY2024,"interlinear example, p.85",human_explicit,Woods Cree,high,kihtimikan,independent,HK0531,verified_exact,,hyphen,85,85
+kika,ki|ka,,,DACANAY2024,"running text, p.105",human_explicit,Woods Cree,high,kika,independent,HK0532,verified_exact,,hyphen,105,105
+kikaitohtân,kika|itohtân,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,kikaitohtân,independent,HK0533,citation_corrected,,hyphen,180,142
+kikakotawân,kika|kotawân,When we arrive you will make a fire.,,DACANAY2024,"interlinear example, p.105;running text, p.105",human_explicit,Woods Cree,conflict,kikakotawân,independent,HK0534,verified_exact,,hyphen,105,105
+kikakotawân,ki|ka|kotaw|ân,,,DACANAY2024,"running text, p.105",human_explicit,Woods Cree,conflict,kikakotawân,independent,HK0535,verified_exact,,hyphen,105,105
+kikakîitohtân,kika|kî|itohtân,,,DACANAY2024,"running text, p.58",human_explicit,Woods Cree,high,kikakîitohtân,independent,HK0536,verified_exact,,hyphen,58,58
+kikakîmiskîn,kika|kî|miskîn,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,kikakîmiskîn,independent,HK0537,verified_exact,,hyphen,2,2
+kikakîsâkihisohtay,kika|kî|sâkihisohtay,,,DACANAY2024,"running text, p.192",human_explicit,Woods Cree,high,kikakîsâkihisohtay,independent,HK0538,verified_exact,,hyphen,192,192
+kikawâhwanisininaw,kika|wâh|wanisin|inaw,"If I had gone, we would be lost",,DACANAY2024,"interlinear example, p.190;running text, p.190",human_explicit,Woods Cree,high,kikawâhwanisininaw,independent,HK0539,verified_exact,,hyphen,190,190
+kimaskisina,ki|maskisina,,,DACANAY2024,"running text, p.181",human_explicit,Woods Cree,high,kimaskisina,independent,HK0540,verified_exact,,hyphen,181,181
+kimosôminâhk,ki|mosôm|inâhk,in our stockings,,DACANAY2024,"interlinear example, p.68;running text, p.68",human_explicit,Woods Cree,high,kimosôminâhk,independent,HK0541,verified_exact,,hyphen,68,68
+kimosômipaninawak,ki|mosôm|ipan|inaw|ak,I too,,DACANAY2024,"interlinear example, p.89;running text, p.89",human_explicit,Woods Cree,high,kimosômipaninawak,independent,HK0542,verified_exact,,hyphen,89,89
+kimosômpwâtinâhk,kimosôm|pwâtinâhk,,,DACANAY2024,"running text, p.68",human_explicit,Woods Cree,conflict,kimosômpwâtinâhk,independent,HK0543,verified_exact,,hyphen,68,68
+kimosômpwâtinâhk,ki|mosôm|pwât|inâhk,in our stockings,,DACANAY2024,"interlinear example, p.68;running text, p.68",human_explicit,Woods Cree,conflict,kimosômpwâtinâhk,independent,HK0544,verified_exact,,hyphen,68,68
+kinakatitin,ki|nakat|itin,almost ten,,DACANAY2024,"interlinear example, p.151;running text, p.151",human_explicit,Woods Cree,high,kinakatitin,independent,HK0545,citation_corrected,,hyphen,151,142
+kiskîthihtam,kiskîthiht|am,,,DACANAY2024,"running text, p.28",human_explicit,Woods Cree,high,kiskîthihtam,independent,HK0546,verified_exact,,hyphen,28,28
+kisîaya,kisî|aya,enjoyment,,DACANAY2024,"interlinear example, p.87;running text, p.87",human_explicit,Woods Cree,high,kisîaya,independent,HK0547,verified_exact,,hyphen,87,87
+kisîmanitow,kisî|manitow,,,DACANAY2024,"running text, p.15",human_explicit,Woods Cree,high,kisîmanitow,independent,HK0548,verified_exact,,hyphen,15,15
+kitaaspihikwak,kita|aspih|ikwak,"can, may",,DACANAY2024,"interlinear example, p.191",human_explicit,Woods Cree,high,kitaaspihikwak,independent,HK0549,verified_exact,,hyphen,191,191
+kitaitohtîwâkwê,kita|itohtîwâkwê,ask (thou) them if they go or not,,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,high,kitaitohtîwâkwê,independent,HK0550,verified_exact,,hyphen,193,193
+kitaitohtîwâkwî,kita|itohtîwâkwî,ask (thou) them if they go or not,,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,conflict,kitaitohtîwâkwî,independent,HK0551,verified_exact,,hyphen,193,193
+kitaitohtîwâkwî,kita|itohtî|wâkwî,,,DACANAY2024,"running text, p.193",human_explicit,Woods Cree,conflict,kitaitohtîwâkwî,independent,HK0552,verified_exact,,hyphen,193,193
+kitakitimâkan,kita|kitimâkan,,,DACANAY2024,"running text, p.110",human_explicit,Woods Cree,high,kitakitimâkan,independent,HK0553,verified_exact,,hyphen,110,110
+kitakôkîthiwa,kita|kôkîthiwa,that one,,DACANAY2024,"interlinear example, p.48;running text, p.48",human_explicit,Woods Cree,high,kitakôkîthiwa,independent,HK0554,citation_corrected,,hyphen,48,30
+kitamithopathihikoyîk,kita|mithopathihikoyîk,,,DACANAY2024,"running text, p.69",human_explicit,Woods Cree,conflict,kitamithopathihikoyîk,independent,HK0555,verified_exact,,hyphen,69,69
+kitamithopathihikoyîk,kita|mithopathih|iko|yîk,"Hark, my dogs!",,DACANAY2024,"interlinear example, p.69;running text, p.69",human_explicit,Woods Cree,conflict,kitamithopathihikoyîk,independent,HK0556,verified_exact,,hyphen,69,69
+kiwâpamitin,ki|wâpam|itin,I see you,,DACANAY2024,"interlinear example, p.124;running text, p.124",human_explicit,Woods Cree,high,kiwâpamitin,independent,HK0557,verified_exact,,hyphen,124,124
+kiyâskwak,kiyâskw|ak,I know of a place where the gulls are so numerous,,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,high,kiyâskwak,independent,HK0558,verified_exact,,hyphen,103,103
+kiônîkânîwimiwâwak,ki|ônîkânîw|im|iwâw|ak,your (pl.) leaders,,DACANAY2024,"interlinear example, p.78;running text, p.78",human_explicit,Woods Cree,high,kiônîkânîwimiwâwak,independent,HK0559,verified_exact,,hyphen,78,78
+kostam,kost|am,"s/he spoils it, s/he destroys it",VTI,DACANAY2024,"interlinear example, p.117",human_explicit,Woods Cree,high,kostam,independent,HK0560,verified_exact,,hyphen,117,117
+kostîw,kost|îw,it rains,VTA,DACANAY2024,"interlinear example, p.117;running text, p.117",human_explicit,Woods Cree,high,kostîw,independent,HK0561,verified_exact,,hyphen,117,117
+kotawânihk,kotawân|ihk,airplane,,DACANAY2024,"interlinear example, p.76;running text, p.76",human_explicit,Woods Cree,high,kotawânihk,independent,HK0562,verified_exact,,hyphen,76,76
+kotawânâpiskwihk,kotawânâpiskw|ihk,almost ten,,DACANAY2024,"interlinear example, p.145;running text, p.145",human_explicit,Woods Cree,high,kotawânâpiskwihk,independent,HK0563,citation_corrected,,hyphen,145,142
+kâanahâwâkwê,kâ|anahâwâkwê,I do not know (it) the place where they may have laid him,,DACANAY2024,"interlinear example, p.194;running text, p.194",human_explicit,Woods Cree,high,kâanahâwâkwê,independent,HK0564,verified_exact,,hyphen,194,194
+kâathahâwâkwî,kâ|athahâwâkwî,I do not know (it) the place where they may have laid him,,DACANAY2024,"interlinear example, p.194;running text, p.194",human_explicit,Woods Cree,high,kâathahâwâkwî,independent,HK0565,verified_exact,,hyphen,194,194
+kâatoskîyin,kâ|atoskîyin,,,DACANAY2024,"running text, p.61",human_explicit,Woods Cree,high,kâatoskîyin,independent,HK0566,verified_exact,,hyphen,61,61
+kâcîhkathât,kâ|cîhkath|ât,"He put two small rocks, I assume, into the fire. They were big rocks",,DACANAY2024,"interlinear example, p.115;running text, p.115",human_explicit,Woods Cree,high,kâcîhkathât,independent,HK0567,verified_exact,,hyphen,115,115
+kâhkiswâk,kâh|kiswâk,the waves were huge,,DACANAY2024,"interlinear example, p.114;running text, p.114",human_explicit,Woods Cree,high,kâhkiswâk,independent,HK0568,verified_exact,,hyphen,114,114
+kâhkisîtisahikîwak,kâh|kisîtisahikîwak,"He put two small rocks, I assume, into the fire. They were big rocks",,DACANAY2024,"interlinear example, p.115;running text, p.115",human_explicit,Woods Cree,conflict,kâhkisîtisahikîwak,independent,HK0569,verified_exact,,hyphen,115,115
+kâhkisîtisahikîwak,kâh|kisîtisahikî|wak,,,DACANAY2024,"running text, p.115",human_explicit,Woods Cree,conflict,kâhkisîtisahikîwak,independent,HK0570,verified_exact,,hyphen,115,115
+kâhkâkiwak,kâhkâkiw|ak,Common Ravens are some of the world,,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,high,kâhkâkiwak,independent,HK0571,verified_exact,,hyphen,103,103
+kâisisâkihitân,kâ|isi|sâkihitân,,,DACANAY2024,"running text, p.192",human_explicit,Woods Cree,conflict,kâisisâkihitân,independent,HK0572,verified_exact,,hyphen,192,192
+kâisisâkihitân,kâ|isi|sâkih|itân,"Then you would have taken up arms, too, right?",,DACANAY2024,"interlinear example, p.192;running text, p.192",human_explicit,Woods Cree,conflict,kâisisâkihitân,independent,HK0573,verified_exact,,hyphen,192,192
+kâkakwâtakikwîtawîthimat,kâ|kakwâtaki|kwîtawîthimat,immediately,,DACANAY2024,"interlinear example, p.107;running text, p.107",human_explicit,Woods Cree,conflict,kâkakwâtakikwîtawîthimat,independent,HK0574,verified_exact,,hyphen,107,107
+kâkakwâtakikwîtawîthimat,kâ|kakwâtaki|kwîtawîthim|at,,,DACANAY2024,"running text, p.107",human_explicit,Woods Cree,conflict,kâkakwâtakikwîtawîthimat,independent,HK0575,verified_exact,,hyphen,107,107
+kâkanawîthihtamwat,kâ|kanawîthiht|amwat,"Here, you know, those ones, [in the picture] you keep, those ones",,DACANAY2024,"interlinear example, p.189;running text, p.189",human_explicit,Woods Cree,high,kâkanawîthihtamwat,independent,HK0576,citation_corrected,,hyphen,189,188
+kâkîisiwanâhikoyân,kâ|kî|isi|wanâhikoyân,,,DACANAY2024,"running text, p.131",human_explicit,Woods Cree,conflict,kâkîisiwanâhikoyân,independent,HK0577,verified_exact,,hyphen,131,131
+kâkîisiwanâhikoyân,kâ|kî|isi|wanâh|ikoyân,to kill (s.o.),,DACANAY2024,"interlinear example, p.131;running text, p.131",human_explicit,Woods Cree,conflict,kâkîisiwanâhikoyân,independent,HK0578,verified_exact,,hyphen,131,131
+kâkîpîisinîhithawipimâtisiyân,kâ|kî|pî|isi|nîhithawi|pimâtisiyân,to be red,,DACANAY2024,"interlinear example, p.195;running text, p.195",human_explicit,Woods Cree,conflict,kâkîpîisinîhithawipimâtisiyân,independent,HK0579,citation_corrected,,hyphen,195,194
+kâkîpîisinîhithawipimâtisiyân,kâ|kî|pî|isi|nîhithawi|pimâtisi|yân,,,DACANAY2024,"running text, p.195",human_explicit,Woods Cree,conflict,kâkîpîisinîhithawipimâtisiyân,independent,HK0580,verified_exact,,hyphen,195,195
+kâkîsipwîhtahikawiyân,kâ|kî|sipwîhtahikawiyân,We were being hauled along,,DACANAY2024,"interlinear example, p.133;running text, p.133",human_explicit,Woods Cree,high,kâkîsipwîhtahikawiyân,independent,HK0581,verified_exact,,hyphen,133,133
+kâkîwâskânapicik,kâ|kî|wâskânapicik,"they used to sit in a circle, those married people.",,DACANAY2024,"interlinear example, p.94;running text, p.94",human_explicit,Woods Cree,conflict,kâkîwâskânapicik,independent,HK0582,citation_corrected,,hyphen,94,93
+kâkîwâskânapicik,kâ|kî|wâskânapi|cik,,,DACANAY2024,"running text, p.94",human_explicit,Woods Cree,conflict,kâkîwâskânapicik,independent,HK0583,verified_exact,,hyphen,94,94
+kâmâmiskôcikâtîki,kâ|mâmiskôcikâtîki,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,kâmâmiskôcikâtîki,independent,HK0584,verified_exact,,hyphen,2,2
+kâmâwacimihcîticik,kâ|mâwaci|mihcîticik,Common Ravens are some of the world,,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,conflict,kâmâwacimihcîticik,independent,HK0585,verified_exact,,hyphen,103,103
+kâmâwacimihcîticik,kâ|mâwaci|mihcîti|cik,,,DACANAY2024,"running text, p.103",human_explicit,Woods Cree,conflict,kâmâwacimihcîticik,independent,HK0586,verified_exact,,hyphen,103,103
+kânisitohtahk,kâ|nisitohtahk,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,kânisitohtahk,independent,HK0587,verified_exact,,hyphen,2,2
+kânitawîthihtaman,kâ|nitawîthihtaman,,,DACANAY2024,"running text, p.29",human_explicit,Woods Cree,conflict,kânitawîthihtaman,independent,HK0588,verified_exact,,hyphen,29,29
+kânitawîthihtaman,kâ|nitawîthiht|aman,,,DACANAY2024,"running text, p.29",human_explicit,Woods Cree,conflict,kânitawîthihtaman,independent,HK0589,verified_exact,,hyphen,29,29
+kânîhithawinâkosit,kâ|nîhithawinâkosit,,,DACANAY2024,"running text, p.105",human_explicit,Woods Cree,high,kânîhithawinâkosit,independent,HK0590,verified_exact,,hyphen,105,105
+kâosihtâthân,kâ|osihtâthân,her soul is woven into everything I create,,DACANAY2024,"interlinear example, p.81;running text, p.81",human_explicit,Woods Cree,conflict,kâosihtâthân,independent,HK0591,verified_exact,,hyphen,81,81
+kâosihtâthân,kâ|osihtâ|thân,,,DACANAY2024,"running text, p.82",human_explicit,Woods Cree,conflict,kâosihtâthân,independent,HK0592,verified_exact,,hyphen,82,82
+kâosihtâyân,kâ|osihtâyân,small (adult) woman,,DACANAY2024,"interlinear example, p.82;running text, p.82",human_explicit,Woods Cree,high,kâosihtâyân,independent,HK0593,verified_exact,,hyphen,82,82
+kâotiniht,kâ|otiniht,and from there we,,DACANAY2024,"interlinear example, p.77;running text, p.77",human_explicit,Woods Cree,conflict,kâotiniht,independent,HK0594,verified_exact,,hyphen,77,77
+kâotiniht,kâ|otin|iht,,,DACANAY2024,"running text, p.77",human_explicit,Woods Cree,conflict,kâotiniht,independent,HK0595,verified_exact,,hyphen,77,77
+kâpâhpahkikawanithik,kâ|pâh|pahkikawanithik,the grease was dripping,,DACANAY2024,"interlinear example, p.114;running text, p.114",human_explicit,Woods Cree,conflict,kâpâhpahkikawanithik,independent,HK0596,verified_exact,,hyphen,114,114
+kâpâhpahkikawanithik,kâ|pâh|pahkikawan|ithik,,,DACANAY2024,"running text, p.114",human_explicit,Woods Cree,conflict,kâpâhpahkikawanithik,independent,HK0597,verified_exact,,hyphen,114,114
+kâpîisikiskisiyân,kâ|pî|isi|kiskisiyân,we started to live there,,DACANAY2024,"interlinear example, p.113;interlinear example, p.142;running text, p.113",human_explicit,Woods Cree,conflict,kâpîisikiskisiyân,independent,HK0598,verified_exact,,hyphen,113,113
+kâpîisikiskisiyân,kâ|pî|isi|kiskisi|yân,,,DACANAY2024,"running text, p.113",human_explicit,Woods Cree,conflict,kâpîisikiskisiyân,independent,HK0599,verified_exact,,hyphen,113,113
+kâpôsiyân,kâ|pôsiyân,,,DACANAY2024,"running text, p.67",human_explicit,Woods Cree,conflict,kâpôsiyân,independent,HK0600,verified_exact,,hyphen,67,67
+kâpôsiyân,kâ|pôsi|yân,I got back in my car,,DACANAY2024,"interlinear example, p.67;running text, p.67",human_explicit,Woods Cree,conflict,kâpôsiyân,independent,HK0601,verified_exact,,hyphen,67,67
+kâsakîcipathit,kâ|sakîcipathit,"Then, my God, all of the sudden she went into an [epileptic] seizure",,DACANAY2024,"interlinear example, p.70;running text, p.70",human_explicit,Woods Cree,high,kâsakîcipathit,independent,HK0602,verified_exact,,hyphen,70,70
+kâsâkihikot,kâ|sâkihikot,,,DACANAY2024,"running text, p.15",human_explicit,Woods Cree,conflict,kâsâkihikot,independent,HK0603,verified_exact,,hyphen,15,15
+kâsâkihikot,kâ|sâkih|ikot,,,DACANAY2024,"running text, p.15",human_explicit,Woods Cree,conflict,kâsâkihikot,independent,HK0604,verified_exact,,hyphen,15,15
+kâtîpwâtiht,kâ|tîpwâtiht,,,DACANAY2024,"running text, p.105",human_explicit,Woods Cree,conflict,kâtîpwâtiht,independent,HK0605,verified_exact,,hyphen,105,105
+kâtîpwâtiht,kâ|tîpwât|iht,whenever we sit,,DACANAY2024,"interlinear example, p.105;running text, p.105",human_explicit,Woods Cree,conflict,kâtîpwâtiht,independent,HK0606,verified_exact,,hyphen,105,105
+kâwâhkomâyâhkwâ,kâ|wâhkom|âyâhkwâ,,,DACANAY2024,"running text, p.129",human_explicit,Woods Cree,conflict,kâwâhkomâyâhkwâ,independent,HK0607,verified_exact,,hyphen,129,129
+kâwâhkomâyâhkwâ,kâ|wâhkomâyâhkwâ,,,DACANAY2024,"running text, p.129",human_explicit,Woods Cree,conflict,kâwâhkomâyâhkwâ,independent,HK0608,verified_exact,,hyphen,129,129
+kâwâpahtamân,kâ|wâpahtamân,,,DACANAY2024,"running text, p.58",human_explicit,Woods Cree,high,kâwâpahtamân,independent,HK0609,verified_exact,,hyphen,58,58
+kâwîispathik,kâ|wî|ispathik,this week,,DACANAY2024,"interlinear example, p.112;running text, p.112",human_explicit,Woods Cree,high,kâwîispathik,independent,HK0610,verified_exact,,hyphen,112,112
+kâwîkihitocik,kâ|wîkihitocik,"they used to sit in a circle, those married people.",,DACANAY2024,"interlinear example, p.94;running text, p.94",human_explicit,Woods Cree,conflict,kâwîkihitocik,independent,HK0611,citation_corrected,,hyphen,94,93
+kâwîkihitocik,kâ|wîkihito|cik,,,DACANAY2024,"running text, p.94",human_explicit,Woods Cree,conflict,kâwîkihitocik,independent,HK0612,verified_exact,,hyphen,94,94
+kâwîmîciyâ,kâ|wî|mîciyâ,when we wanted to eat something,,DACANAY2024,"interlinear example, p.111;running text, p.111",human_explicit,Woods Cree,conflict,kâwîmîciyâ,independent,HK0613,verified_exact,,hyphen,111,111
+kâwîmîciyâ,kâ|wî|mîci|yâ,,,DACANAY2024,"running text, p.111",human_explicit,Woods Cree,conflict,kâwîmîciyâ,independent,HK0614,verified_exact,,hyphen,111,111
+kâwîâcimowân,kâ|wî|âcimowân,,,DACANAY2024,"running text, p.94",human_explicit,Woods Cree,conflict,kâwîâcimowân,independent,HK0615,verified_exact,,hyphen,94,94
+kâwîâcimowân,kâ|wî|âcimo|wân,that one,,DACANAY2024,"interlinear example, p.94;running text, p.94",human_explicit,Woods Cree,conflict,kâwîâcimowân,independent,HK0616,verified_exact,,hyphen,94,94
+kââcimat,kâ|âcimat,,,DACANAY2024,"running text, p.92",human_explicit,Woods Cree,conflict,kââcimat,independent,HK0617,verified_exact,,hyphen,92,92
+kââcimat,kâ|âcim|at,whatever,,DACANAY2024,"interlinear example, p.92;running text, p.92",human_explicit,Woods Cree,conflict,kââcimat,independent,HK0618,verified_exact,,hyphen,92,92
+kââcimostawikowâ,kâ|âcimostaw|ikowâ,,,DACANAY2024,"running text, p.104",human_explicit,Woods Cree,high,kââcimostawikowâ,independent,HK0619,verified_exact,,hyphen,104,104
+kââcimostâkowâ,kâ|âcimostâkowâ,,,DACANAY2024,"running text, p.104",human_explicit,Woods Cree,high,kââcimostâkowâ,independent,HK0620,verified_exact,,hyphen,104,104
+kâôhmâtowin,kâ|ôh|mâtowin,,,DACANAY2024,"interlinear example, p.70;running text, p.70",human_explicit,Woods Cree,conflict,kâôhmâtowin,independent,HK0621,verified_exact,,hyphen,70,70
+kâôhmâtowin,kâ|ôh|mâto|win,,,DACANAY2024,"running text, p.70",human_explicit,Woods Cree,conflict,kâôhmâtowin,independent,HK0622,verified_exact,,hyphen,70,70
+kêkâmitâtaht,kêkâ|mitâtaht,almost ten,,DACANAY2024,"interlinear example, p.186;running text, p.186",human_explicit,Woods Cree,high,kêkâmitâtaht,independent,HK0623,citation_corrected,,hyphen,186,142
+kîatoskîw,kî|atoskîw,,,DACANAY2024,"running text, p.151",human_explicit,Woods Cree,high,kîatoskîw,independent,HK0624,verified_exact,,hyphen,151,151
+kîayâwak,kî|ayâwak,,,DACANAY2024,"running text, p.103",human_explicit,Woods Cree,conflict,kîayâwak,independent,HK0625,verified_exact,,hyphen,103,103
+kîayâwak,kî|ayâ|wak,"They were there, perhaps going over there for a visit",,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,conflict,kîayâwak,independent,HK0626,verified_exact,,hyphen,103,103
+kîhtiayak,kîhti|ayak,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,kîhtiayak,independent,HK0627,verified_exact,,hyphen,2,2
+kîhtîayak,kîhtî|ayak,,,DACANAY2024,"running text, p.60",human_explicit,Woods Cree,high,kîhtîayak,independent,HK0628,verified_exact,,hyphen,60,60
+kîihtakwan,kî|ihtakwan,"There was no frying pan at all, obviously [because] iron did not exist",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,kîihtakwan,independent,HK0629,verified_exact,,hyphen,108,108
+kîkisinâw,kî|kisinâw,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,kîkisinâw,independent,HK0630,citation_corrected,,hyphen,180,142
+kîkâmitâtaht,kîkâ|mitâtaht,almost ten,,DACANAY2024,"interlinear example, p.186;running text, p.186",human_explicit,Woods Cree,high,kîkâmitâtaht,independent,HK0631,citation_corrected,,hyphen,186,142
+kîkâmitâtahtomitanaw,kîkâ|mitâtahtomitanaw,almost ten,,DACANAY2024,"interlinear example, p.187;running text, p.187",human_explicit,Woods Cree,high,kîkâmitâtahtomitanaw,independent,HK0632,citation_corrected,,hyphen,187,142
+kîkâmitâtahtomitanawâ,kîkâ|mitâtahtomitanawâ,,,DACANAY2024,"running text, p.187",human_explicit,Woods Cree,high,kîkâmitâtahtomitanawâ,independent,HK0633,verified_exact,,hyphen,187,187
+kîkâmitâtahtwâ,kîkâ|mitâtahtwâ,,,DACANAY2024,"running text, p.186",human_explicit,Woods Cree,high,kîkâmitâtahtwâ,independent,HK0634,verified_exact,,hyphen,186,186
+kîmanâskwîhtay,kî|manâskwî|htay,,,DACANAY2024,"running text, p.192",human_explicit,Woods Cree,high,kîmanâskwîhtay,independent,HK0635,verified_exact,,hyphen,192,192
+kîmowât,kî|mow|ât,,,DACANAY2024,"running text, p.91",human_explicit,Woods Cree,high,kîmowât,independent,HK0636,verified_exact,,hyphen,91,91
+kîmâhmisikiticik,kî|mâh|misikiticik,airplane,,DACANAY2024,"interlinear example, p.76;running text, p.76",human_explicit,Woods Cree,high,kîmâhmisikiticik,independent,HK0637,verified_exact,,hyphen,76,76
+kîmîthwîthihtam,kî|mîthwîthihtam,,,DACANAY2024,"running text, p.122",human_explicit,Woods Cree,conflict,kîmîthwîthihtam,independent,HK0638,verified_exact,,hyphen,122,122
+kîmîthwîthihtam,kî|mîthwîthiht|am,to hear (s.t.),,DACANAY2024,"interlinear example, p.122;running text, p.122",human_explicit,Woods Cree,conflict,kîmîthwîthihtam,independent,HK0639,verified_exact,,hyphen,122,122
+kînipahikohtay,kî|nipah|iko|htay,,,DACANAY2024,"running text, p.191",human_explicit,Woods Cree,high,kînipahikohtay,independent,HK0640,verified_exact,,hyphen,191,191
+kînipahiyani,kî|nipahiyani,,,DACANAY2024,"running text, p.106",human_explicit,Woods Cree,conflict,kînipahiyani,independent,HK0641,verified_exact,,hyphen,106,106
+kînipahiyani,kî|nipah|iyani,"After you kill me, you can do the same with me",,DACANAY2024,"interlinear example, p.106;running text, p.106",human_explicit,Woods Cree,conflict,kînipahiyani,independent,HK0642,verified_exact,,hyphen,106,106
+kîohciihtakwa,kî|ohci|ihtakwa,"There was no frying pan at all, obviously [because] iron did not exist",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,kîohciihtakwa,independent,HK0643,verified_exact,,hyphen,108,108
+kîohciihtakwahk,kî|ohci|ihtakwahk,"There was no frying pan at all, obviously [because] iron did not exist",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,kîohciihtakwahk,independent,HK0644,verified_exact,,hyphen,108,108
+kîohcimâhmanâ,kî|ohci|mâh|manâ,,,DACANAY2024,"running text, p.194",human_explicit,Woods Cree,high,kîohcimâhmanâ,independent,HK0645,verified_exact,,hyphen,194,194
+kîpapamihitinâwâw,kî|pa|pamih|itinâwâw,,,DACANAY2024,"running text, p.110",human_explicit,Woods Cree,high,kîpapamihitinâwâw,independent,HK0646,verified_exact,,hyphen,110,110
+kîpapâmôtêhowak,kî|papâmôtêhowak,,,DACANAY2024,"running text, p.53",human_explicit,Woods Cree,high,kîpapâmôtêhowak,independent,HK0647,verified_exact,,hyphen,53,53
+kîskiswin,kîskisw|in,almost ten,,DACANAY2024,"interlinear example, p.151",human_explicit,Woods Cree,high,kîskiswin,independent,HK0648,citation_corrected,,hyphen,151,142
+kîsâkihisohtay,kî|sâkihiso|htay,,,DACANAY2024,"running text, p.192",human_explicit,Woods Cree,high,kîsâkihisohtay,independent,HK0649,verified_exact,,hyphen,192,192
+kîtahkâyâw,kî|tahkâyâw,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,kîtahkâyâw,independent,HK0650,citation_corrected,,hyphen,180,142
+kîwâpahtam,kî|wâpahtam,Pete saw it too,,DACANAY2024,"interlinear example, p.90;running text, p.90",human_explicit,Woods Cree,conflict,kîwâpahtam,independent,HK0651,verified_exact,,hyphen,90,90
+kîwâpahtam,kî|wâpaht|am,,,DACANAY2024,"running text, p.90",human_explicit,Woods Cree,conflict,kîwâpahtam,independent,HK0652,verified_exact,,hyphen,90,90
+kîâmaciwîyan,kî|âmaciwî|yan,,,DACANAY2024,"running text, p.110",human_explicit,Woods Cree,high,kîâmaciwîyan,independent,HK0653,verified_exact,,hyphen,110,110
+kîâpacihtâw,kî|âpacihtâw,,,DACANAY2024,"running text, p.66",human_explicit,Woods Cree,high,kîâpacihtâw,independent,HK0654,verified_exact,,hyphen,66,66
+macikîsikâtokwê,maci|kîsikâtokwê,,,DACANAY2024,"running text, p.191",human_explicit,Woods Cree,conflict,macikîsikâtokwê,independent,HK0655,verified_exact,,hyphen,191,191
+macikîsikâtokwê,maci|kîsikâ|tokwê,It must be a bad day outside now from the sound of the thunder.,,DACANAY2024,"interlinear example, p.191;running text, p.191",human_explicit,Woods Cree,conflict,macikîsikâtokwê,independent,HK0656,verified_exact,,hyphen,191,191
+macipisiskiw,maci|pisiskiw,Red Stone Woman,,DACANAY2024,"interlinear example, p.86",human_explicit,Woods Cree,high,macipisiskiw,independent,HK0657,verified_exact,,hyphen,86,86
+mamahtawâpacihcikanihkân,mamahtaw|âpacihcikanihkân,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,mamahtawâpacihcikanihkân,independent,HK0658,verified_exact,,hyphen,2,2
+manisam,manis|am,he took the meat and cut it,,DACANAY2024,"interlinear example, p.91",human_explicit,Woods Cree,high,manisam,independent,HK0659,verified_exact,,hyphen,91,91
+masinahikanithiw,masinahikan|ithiw,Give Ernie a book!,,DACANAY2024,"interlinear example, p.66",human_explicit,Woods Cree,high,masinahikanithiw,independent,HK0660,verified_exact,,hyphen,66,66
+masinâpiskahikâso,masin|âpisk|ah|ikâso,paint [an image of] oneself on stone,,DACANAY2024,"interlinear example, p.99;running text, p.99",human_explicit,Woods Cree,high,masinâpiskahikâso,independent,HK0661,verified_exact,,hyphen,99,99
+maskihkiyis,maskihkiy|is,almost ten,,DACANAY2024,"interlinear example, p.145",human_explicit,Woods Cree,high,maskihkiyis,independent,HK0662,citation_corrected,,hyphen,145,142
+matâwisihk,matâwis|ihk,There in the clearing the old man waited.,,DACANAY2024,"interlinear example, p.66;running text, p.66",human_explicit,Woods Cree,high,matâwisihk,independent,HK0663,verified_exact,,hyphen,66,66
+micihciy,mi|cihciy,a jacket,,DACANAY2024,"interlinear example, p.79;interlinear example, p.80",human_explicit,Woods Cree,high,micihciy,independent,HK0664,verified_exact,,hyphen,79,79
+mihcîtiwak,mihcîti|wak,"Over there, there are many mink",,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,high,mihcîtiwak,independent,HK0666,verified_exact,,hyphen,103,103
+mihkiwâhpihk,mihkiwâhp|ihk,stick,,DACANAY2024,"interlinear example, p.76;running text, p.76",human_explicit,Woods Cree,high,mihkiwâhpihk,independent,HK0667,verified_exact,,hyphen,76,76
+mihkoasiniy,mihko|asiniy,Red Stone Woman,,DACANAY2024,"interlinear example, p.86",human_explicit,Woods Cree,high,mihkoasiniy,independent,HK0668,verified_exact,,hyphen,86,86
+mikâwiy,mi|kâwiy,an older brother,,DACANAY2024,"interlinear example, p.79;running text, p.79",human_explicit,Woods Cree,high,mikâwiy,independent,HK0669,verified_exact,,hyphen,79,79
+mikîwin,mikî|win,manufactured item exemplifying quality V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,mikîwin,independent,HK0670,verified_exact,,hyphen,85,85
+misikinîpik,misi|kinîpik,he cried so much,,DACANAY2024,"interlinear example, p.116;running text, p.48",human_explicit,Woods Cree,high,misikinîpik,independent,HK0671,verified_exact,,hyphen,116,116
+misikinîpikw,misi|kinîpikw,he cried so much,,DACANAY2024,"interlinear example, p.116;running text, p.48",human_explicit,Woods Cree,high,misikinîpikw,independent,HK0672,verified_exact,,hyphen,116,116
+misikinîpikwa,misi|kinîpikwa,that one,,DACANAY2024,"interlinear example, p.48;running text, p.48",human_explicit,Woods Cree,high,misikinîpikwa,independent,HK0673,citation_corrected,,hyphen,48,30
+misimîkiwâhp,misi|mîkiwâhp,almost ten,,DACANAY2024,"interlinear example, p.172;running text, p.172",human_explicit,Woods Cree,high,misimîkiwâhp,independent,HK0674,citation_corrected,,hyphen,172,142
+misimôhkahosiw,misi|môhkahosiw,that one,,DACANAY2024,"interlinear example, p.31;running text, p.31",human_explicit,Woods Cree,high,misimôhkahosiw,independent,HK0675,citation_corrected,,hyphen,31,30
+misisikâk,misi|sikâk,Red Stone Woman,,DACANAY2024,"interlinear example, p.86;running text, p.86",human_explicit,Woods Cree,high,misisikâk,independent,HK0676,verified_exact,,hyphen,86,86
+miskitiwak,miskiti|wak,these dogs are big,,DACANAY2024,"interlinear example, p.64",human_explicit,Woods Cree,high,miskitiwak,independent,HK0677,verified_exact,,hyphen,64,64
+miskotâkayihk,mi|skotâkay|ihk,almost ten,,DACANAY2024,"interlinear example, p.145;running text, p.145",human_explicit,Woods Cree,high,miskotâkayihk,independent,HK0678,citation_corrected,,hyphen,145,142
+miskîsikwis,mi|skîsikw|is,almost ten,,DACANAY2024,"interlinear example, p.145",human_explicit,Woods Cree,high,miskîsikwis,independent,HK0679,citation_corrected,,hyphen,145,142
+mistahisâkahikanihk,mistahi|sâkahikanihk,,,DACANAY2024,"running text, p.30",human_explicit,Woods Cree,conflict,mistahisâkahikanihk,independent,HK0680,verified_exact,,hyphen,30,30
+mistahisâkahikanihk,mistahi|sâkahikan|ihk,"La Ronge, SK (lit. ‘at the big lake",,DACANAY2024,"interlinear example, p.68;running text, p.68",human_explicit,Woods Cree,conflict,mistahisâkahikanihk,independent,HK0681,verified_exact,,hyphen,68,68
+mistasiniysâkahikan,mistasiniy|sâkahikan,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,mistasiniysâkahikan,independent,HK0682,citation_corrected,,hyphen,180,142
+mistikocîmân,mistiko|cîmân,enjoyment,,DACANAY2024,"interlinear example, p.87;running text, p.87",human_explicit,Woods Cree,high,mistikocîmân,independent,HK0683,verified_exact,,hyphen,87,87
+mistikonâpîw,mistiko|nâpîw,enjoyment,,DACANAY2024,"interlinear example, p.87;running text, p.87",human_explicit,Woods Cree,high,mistikonâpîw,independent,HK0684,verified_exact,,hyphen,87,87
+mistikwak,mistikw|ak,airplane,,DACANAY2024,"interlinear example, p.76",human_explicit,Woods Cree,high,mistikwak,independent,HK0685,verified_exact,,hyphen,76,76
+mistikwihk,mistikw|ihk,In any case I am up a tree,,DACANAY2024,"interlinear example, p.67",human_explicit,Woods Cree,high,mistikwihk,independent,HK0686,verified_exact,,hyphen,67,67
+mistikwân,mi|stikwân,head,,DACANAY2024,"interlinear example, p.75;interlinear example, p.76;running text, p.75",human_explicit,Woods Cree,high,mistikwân,independent,HK0687,verified_exact,,hyphen,75,75
+mistîs,mi|stîs,an older brother,,DACANAY2024,"interlinear example, p.80;running text, p.80",human_explicit,Woods Cree,high,mistîs,independent,HK0688,citation_corrected,,hyphen,80,79
+misâwa,misâ|wa,these dogs are big,,DACANAY2024,"interlinear example, p.64;running text, p.64",human_explicit,Woods Cree,high,misâwa,independent,HK0689,verified_exact,,hyphen,64,64
+mithin,mith|in,"Then, my God, all of the sudden she went into an [epileptic] seizure",,DACANAY2024,"interlinear example, p.70",human_explicit,Woods Cree,high,mithin,independent,HK0690,verified_exact,,hyphen,70,70
+mithomîskanaw,mitho|mîskanaw,Red Stone Woman,,DACANAY2024,"interlinear example, p.86;running text, p.86",human_explicit,Woods Cree,high,mithomîskanaw,independent,HK0691,verified_exact,,hyphen,86,86
+mitâhtomitanaw,mitâhto|mitanaw,four hundred,,DACANAY2024,"interlinear example, p.188;running text, p.188",human_explicit,Woods Cree,high,mitâhtomitanaw,independent,HK0692,verified_exact,,hyphen,188,188
+mitânis,mi|tânis,an older brother,,DACANAY2024,"interlinear example, p.80;running text, p.80",human_explicit,Woods Cree,high,mitânis,independent,HK0693,citation_corrected,,hyphen,80,79
+mâcinêhiyawêwin,mâci|nêhiyawêwin,,,DACANAY2024,"running text, p.28",human_explicit,Woods Cree,high,mâcinêhiyawêwin,independent,HK0694,verified_exact,,hyphen,28,28
+mâcîtan,mâcî|tan,we went to steal some of those crabapples,,DACANAY2024,"interlinear example, p.121;running text, p.121",human_explicit,Woods Cree,high,mâcîtan,independent,HK0695,verified_exact,,hyphen,121,121
+mâhmahkâhan,mâh|mahkâhan,the waves were huge,,DACANAY2024,"interlinear example, p.114;running text, p.114",human_explicit,Woods Cree,high,mâhmahkâhan,independent,HK0696,verified_exact,,hyphen,114,114
+mâhmisikitithiwa,mâh|misikitithiwa,"He put two small rocks, I assume, into the fire. They were big rocks",,DACANAY2024,"interlinear example, p.115;running text, p.115",human_explicit,Woods Cree,conflict,mâhmisikitithiwa,independent,HK0697,verified_exact,,hyphen,115,115
+mâhmisikitithiwa,mâh|misikiti|thiwa,,,DACANAY2024,"running text, p.115",human_explicit,Woods Cree,conflict,mâhmisikitithiwa,independent,HK0698,verified_exact,,hyphen,115,115
+mîkwânitawipîskiskwîstamâkîci,mîkwâ|nitawi|pîskiskwîstamâkîci,to be red,,DACANAY2024,"interlinear example, p.194;running text, p.194",human_explicit,Woods Cree,conflict,mîkwânitawipîskiskwîstamâkîci,independent,HK0699,verified_exact,,hyphen,194,194
+mîkwânitawipîskiskwîstamâkîci,mîkwâ|nitawi|pîskiskwîstamâkî|ci,,,DACANAY2024,"running text, p.194",human_explicit,Woods Cree,conflict,mîkwânitawipîskiskwîstamâkîci,independent,HK0700,verified_exact,,hyphen,194,194
+mîsahamithiw,mîsah|amithiw,the grease was dripping,,DACANAY2024,"interlinear example, p.114;running text, p.114",human_explicit,Woods Cree,high,mîsahamithiw,independent,HK0701,verified_exact,,hyphen,114,114
+mîskanawis,mîskanaw|is,little road,,DACANAY2024,"interlinear example, p.60",human_explicit,Woods Cree,high,mîskanawis,independent,HK0702,verified_exact,,hyphen,60,60
+mîthoitithîhcikîwin,mîtho|itithîhcikîwin,enjoyment,,DACANAY2024,"interlinear example, p.88;running text, p.88",human_explicit,Woods Cree,high,mîthoitithîhcikîwin,independent,HK0703,citation_corrected,,hyphen,88,87
+mîthonîhithawîwâpacihcikana,mîtho|nîhithawîw|âpacihcikana,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,mîthonîhithawîwâpacihcikana,independent,HK0704,verified_exact,,hyphen,2,2
+mîthîw,mîth|îw,The woman gives the baby to Âyâs,,DACANAY2024,"interlinear example, p.82;running text, p.82",human_explicit,Woods Cree,high,mîthîw,independent,HK0705,verified_exact,,hyphen,82,82
+môhkotâkan,môhkot|âkan,(habitual) performer of V,,DACANAY2024,"interlinear example, p.86;running text, p.86",human_explicit,Woods Cree,high,môhkotâkan,independent,HK0706,verified_exact,,hyphen,86,86
+môniyâskwîwipan,môniyâskwîw|ipan,facetiously,,DACANAY2024,"interlinear example, p.71;running text, p.71",human_explicit,Woods Cree,high,môniyâskwîwipan,independent,HK0707,verified_exact,,hyphen,71,71
+môsoasiniy,môso|asiniy,enjoyment,,DACANAY2024,"interlinear example, p.88;running text, p.88",human_explicit,Woods Cree,high,môsoasiniy,independent,HK0708,citation_corrected,,hyphen,88,87
+naitôhikân,na|itôhik|ân,I am not ever going to point again.,,DACANAY2024,"interlinear example, p.110;running text, p.110",human_explicit,Woods Cree,conflict,naitôhikân,independent,HK0709,verified_exact,,hyphen,110,110
+naitôhikân,na|itôhikân,,,DACANAY2024,"running text, p.110",human_explicit,Woods Cree,conflict,naitôhikân,independent,HK0710,verified_exact,,hyphen,110,110
+nanipâw,na|nipâw,almost ten,,DACANAY2024,"interlinear example, p.159;running text, p.159",human_explicit,Woods Cree,high,nanipâw,independent,HK0711,citation_corrected,,hyphen,159,142
+nanitonawâw,na|nitonaw|âw,Let,,DACANAY2024,"interlinear example, p.107;running text, p.107",human_explicit,Woods Cree,conflict,nanitonawâw,independent,HK0712,verified_exact,,hyphen,107,107
+nanitonawâw,na|nitonawâw,,,DACANAY2024,"running text, p.107",human_explicit,Woods Cree,conflict,nanitonawâw,independent,HK0713,verified_exact,,hyphen,107,107
+nanâhnipâw,na|nâh|nipâw,almost ten,,DACANAY2024,"interlinear example, p.159;running text, p.159",human_explicit,Woods Cree,high,nanâhnipâw,independent,HK0714,citation_corrected,,hyphen,159,142
+napakatihkwîwak,napakatihkwî|wak,verb-based,,DACANAY2024,"interlinear example, p.98;running text, p.98",human_explicit,Woods Cree,high,napakatihkwîwak,independent,HK0715,verified_exact,,hyphen,98,98
+nicânis,ni|cânis,honorific,,DACANAY2024,"interlinear example, p.69;running text, p.69",human_explicit,Woods Cree,high,nicânis,independent,HK0716,verified_exact,,hyphen,69,69
+nicânisitik,ni|cânis|itik,honorific,,DACANAY2024,"interlinear example, p.69;running text, p.69",human_explicit,Woods Cree,high,nicânisitik,independent,HK0717,verified_exact,,hyphen,69,69
+nicîman,ni|cîman,,,DACANAY2024,"running text, p.138",human_explicit,Woods Cree,high,nicîman,independent,HK0718,verified_exact,,hyphen,138,138
+nicîmaninân,ni|cîman|inân,,,DACANAY2024,"running text, p.138",human_explicit,Woods Cree,high,nicîmaninân,independent,HK0719,verified_exact,,hyphen,138,138
+nicîmânipan,ni|cîmân|ipan,my old canoe,,DACANAY2024,"interlinear example, p.71;running text, p.71",human_explicit,Woods Cree,high,nicîmânipan,independent,HK0720,verified_exact,,hyphen,71,71
+nika,ni|ka,,,DACANAY2024,"running text, p.81",human_explicit,Woods Cree,high,nika,independent,HK0721,verified_exact,,hyphen,81,81
+nikaatimithopimohtân,nika|ati|mitho|pimohtân,to be red,,DACANAY2024,"interlinear example, p.195;running text, p.195",human_explicit,Woods Cree,high,nikaatimithopimohtân,independent,HK0722,citation_corrected,,hyphen,195,194
+nikakînipahikohtay,nika|kî|nipahikohtay,"can, may",,DACANAY2024,"interlinear example, p.191;running text, p.191",human_explicit,Woods Cree,high,nikakînipahikohtay,independent,HK0723,verified_exact,,hyphen,191,191
+nikanipân,nika|nipân,,,DACANAY2024,"running text, p.112",human_explicit,Woods Cree,high,nikanipân,independent,HK0724,verified_exact,,hyphen,112,112
+nikawanihâw,nika|wanihâw,her soul is woven into everything I create,,DACANAY2024,"interlinear example, p.81;running text, p.81",human_explicit,Woods Cree,conflict,nikawanihâw,independent,HK0725,verified_exact,,hyphen,81,81
+nikawanihâw,ni|ka|wanih|âw,,,DACANAY2024,"running text, p.81",human_explicit,Woods Cree,conflict,nikawanihâw,independent,HK0726,verified_exact,,hyphen,81,81
+nikiskinwahamâkowin,ni|kiskinwahamâkowin,to kill (s.o.),,DACANAY2024,"interlinear example, p.131;running text, p.131",human_explicit,Woods Cree,high,nikiskinwahamâkowin,independent,HK0727,verified_exact,,hyphen,131,131
+nikiskîthihtamwân,ni|kiskîthiht|amwân,"Here, you know, those ones, [in the picture] you keep, those ones",,DACANAY2024,"interlinear example, p.188;running text, p.188",human_explicit,Woods Cree,high,nikiskîthihtamwân,independent,HK0728,verified_exact,,hyphen,188,188
+nikiskîthihtîn,ni|kiskîthiht|în,I know of a place where the gulls are so numerous,,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,high,nikiskîthihtîn,independent,HK0729,verified_exact,,hyphen,103,103
+nikosis,ni|kosis,my son,,DACANAY2024,"interlinear example, p.69;running text, p.69",human_explicit,Woods Cree,high,nikosis,independent,HK0730,verified_exact,,hyphen,69,69
+nikosî,ni|kosî,my son,,DACANAY2024,"interlinear example, p.69;running text, p.69",human_explicit,Woods Cree,high,nikosî,independent,HK0731,verified_exact,,hyphen,69,69
+nikâwiy,ni|kâwiy,my mother,,DACANAY2024,"interlinear example, p.79;running text, p.67",human_explicit,Woods Cree,high,nikâwiy,independent,HK0732,verified_exact,,hyphen,79,79
+nikâwiyipan,ni|kâwiy|ipan,my late mother was in the hospital,,DACANAY2024,"interlinear example, p.67;running text, p.67",human_explicit,Woods Cree,high,nikâwiyipan,independent,HK0733,verified_exact,,hyphen,67,67
+nikîatimamîthoayânân,nikî|ati|ma|mîtho|ayânân,,,DACANAY2024,"running text, p.115",human_explicit,Woods Cree,conflict,nikîatimamîthoayânân,independent,HK0734,verified_exact,,hyphen,115,115
+nikîatimamîthoayânân,ni|kî|ati|ma|mîtho|ayâ|nân,she was very fond of them,,DACANAY2024,"interlinear example, p.115;running text, p.115",human_explicit,Woods Cree,conflict,nikîatimamîthoayânân,independent,HK0735,verified_exact,,hyphen,115,115
+nikîatimâciayânân,nikî|ati|mâci|ayânân,we started to live there,,DACANAY2024,"interlinear example, p.113;running text, p.113",human_explicit,Woods Cree,conflict,nikîatimâciayânân,independent,HK0736,verified_exact,,hyphen,113,113
+nikîatimâciayânân,ni|kî|ati|mâci|ayâ|nân,,,DACANAY2024,"running text, p.113",human_explicit,Woods Cree,conflict,nikîatimâciayânân,independent,HK0737,verified_exact,,hyphen,113,113
+nikîatinisitohtîn,nikî|ati|nisitohtîn,that one,,DACANAY2024,"interlinear example, p.47;running text, p.47",human_explicit,Woods Cree,conflict,nikîatinisitohtîn,independent,HK0738,citation_corrected,,hyphen,47,30
+nikîatinisitohtîn,ni|kî|ati|nisitoht|în,,,DACANAY2024,"running text, p.47",human_explicit,Woods Cree,conflict,nikîatinisitohtîn,independent,HK0739,verified_exact,,hyphen,47,47
+nikîkakwîasotamawâw,nikî|kakwî|asotamawâw,,,DACANAY2024,"running text, p.189",human_explicit,Woods Cree,conflict,nikîkakwîasotamawâw,independent,HK0740,verified_exact,,hyphen,189,189
+nikîkakwîasotamawâw,ni|kî|kakwî|asotamaw|âw,Doubtful,,DACANAY2024,"interlinear example, p.189;running text, p.189",human_explicit,Woods Cree,conflict,nikîkakwîasotamawâw,independent,HK0741,verified_exact,,hyphen,189,189
+nikîmasinahîn,nikî|masinahîn,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,nikîmasinahîn,independent,HK0742,verified_exact,,hyphen,2,2
+nikîmithwâpisinin,nikî|mithwâpisinin,,,DACANAY2024,"running text, p.98",human_explicit,Woods Cree,conflict,nikîmithwâpisinin,independent,HK0743,verified_exact,,hyphen,98,98
+nikîmithwâpisinin,ni|kî|mithwâpisin|in,verb-based,,DACANAY2024,"interlinear example, p.98",human_explicit,Woods Cree,conflict,nikîmithwâpisinin,independent,HK0744,verified_exact,,hyphen,98,98
+nikînitawikimotinân,nikî|nitawi|kimotinân,we went to steal some of those crabapples,,DACANAY2024,"interlinear example, p.122;running text, p.122",human_explicit,Woods Cree,conflict,nikînitawikimotinân,independent,HK0745,citation_corrected,,hyphen,122,121
+nikînitawikimotinân,ni|kî|nitawi|kimoti|nân,,,DACANAY2024,"running text, p.122",human_explicit,Woods Cree,conflict,nikînitawikimotinân,independent,HK0746,verified_exact,,hyphen,122,122
+nikîohciayân,nikî|ohci|ayân,,,DACANAY2024,"running text, p.77",human_explicit,Woods Cree,high,nikîohciayân,independent,HK0747,verified_exact,,hyphen,77,77
+nikîâhationikânân,nikî|âh|ati|onikânân,,,DACANAY2024,"running text, p.116",human_explicit,Woods Cree,conflict,nikîâhationikânân,independent,HK0748,verified_exact,,hyphen,116,116
+nikîâhationikânân,ni|kî|âh|ati|onikâ|nân,particle suffix,,DACANAY2024,"interlinear example, p.116;running text, p.116",human_explicit,Woods Cree,conflict,nikîâhationikânân,independent,HK0749,verified_exact,,hyphen,116,116
+nikîâpacihtân,nikî|âpacihtân,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,nikîâpacihtân,independent,HK0750,verified_exact,,hyphen,2,2
+nimosô,ni|mosô,,,DACANAY2024,"interlinear example, p.70;running text, p.70",human_explicit,Woods Cree,high,nimosô,independent,HK0751,verified_exact,,hyphen,70,70
+nimosôm,ni|mosôm,,,DACANAY2024,"interlinear example, p.70;running text, p.70",human_explicit,Woods Cree,high,nimosôm,independent,HK0752,verified_exact,,hyphen,70,70
+nimosômipan,ni|mosôm|ipan,past/former,,DACANAY2024,"interlinear example, p.72;running text, p.72",human_explicit,Woods Cree,high,nimosômipan,independent,HK0753,verified_exact,,hyphen,72,72
+nimôhkomânipan,ni|môhkomân|ipan,lung,,DACANAY2024,"interlinear example, p.73;running text, p.73",human_explicit,Woods Cree,high,nimôhkomânipan,independent,HK0754,verified_exact,,hyphen,73,73
+ninohtîpakaskinihithawân,ninohtî|pakaski|nihithawân,to be red,,DACANAY2024,"interlinear example, p.195;running text, p.195",human_explicit,Woods Cree,high,ninohtîpakaskinihithawân,independent,HK0755,citation_corrected,,hyphen,195,194
+niokimâwiminân,ni|okimâw|im|inân,your (pl.) leaders,,DACANAY2024,"interlinear example, p.78;running text, p.78",human_explicit,Woods Cree,high,niokimâwiminân,independent,HK0756,verified_exact,,hyphen,78,78
+niotâpânâskwihk,ni|otâpânâskw|ihk,I got back in my car,,DACANAY2024,"interlinear example, p.67;running text, p.67",human_explicit,Woods Cree,high,niotâpânâskwihk,independent,HK0757,verified_exact,,hyphen,67,67
+nipapâhpimohtân,nipa|pâh|pimohtân,,,DACANAY2024,"running text, p.115",human_explicit,Woods Cree,conflict,nipapâhpimohtân,independent,HK0758,verified_exact,,hyphen,115,115
+nipapâhpimohtân,ni|pa|pâh|pimoht|ân,I keep walking (all year round),,DACANAY2024,"interlinear example, p.115;running text, p.115",human_explicit,Woods Cree,conflict,nipapâhpimohtân,independent,HK0759,verified_exact,,hyphen,115,115
+nipici,nipi|ci,s/he dies,,DACANAY2024,"interlinear example, p.106",human_explicit,Woods Cree,high,nipici,independent,HK0760,verified_exact,,hyphen,106,106
+nipimahothikawinân,ni|pimahoth|ikawinân,We were being hauled along,,DACANAY2024,"interlinear example, p.133;running text, p.133",human_explicit,Woods Cree,high,nipimahothikawinân,independent,HK0761,verified_exact,,hyphen,133,133
+nipiyâni,nipi|yâni,s/he dies,,DACANAY2024,"interlinear example, p.106;running text, p.106",human_explicit,Woods Cree,high,nipiyâni,independent,HK0762,verified_exact,,hyphen,106,106
+nipâtokînak,nipâ|tokînak,"they sleep, I suppose",,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,high,nipâtokînak,independent,HK0763,verified_exact,,hyphen,193,193
+nipâtokînik,nipâ|tokînik,probably,,DACANAY2024,"interlinear example, p.190;running text, p.190",human_explicit,Woods Cree,high,nipâtokînik,independent,HK0764,verified_exact,,hyphen,190,190
+nipôsinân,ni|pôsi|nân,and from there we,,DACANAY2024,"interlinear example, p.77;running text, p.77",human_explicit,Woods Cree,high,nipôsinân,independent,HK0765,verified_exact,,hyphen,77,77
+nisiwanâcihîw,nisiwanâcih|îw,it rains,VTA,DACANAY2024,"interlinear example, p.117;running text, p.117",human_explicit,Woods Cree,high,nisiwanâcihîw,independent,HK0766,verified_exact,,hyphen,117,117
+nistomitanaw,nisto|mitanaw,through,,DACANAY2024,"interlinear example, p.187",human_explicit,Woods Cree,high,nistomitanaw,independent,HK0767,verified_exact,,hyphen,187,187
+nistoosâp,nisto|osâp,through,,DACANAY2024,"interlinear example, p.187;running text, p.187",human_explicit,Woods Cree,high,nistoosâp,independent,HK0768,verified_exact,,hyphen,187,187
+nistîsipan,ni|stîs|ipan,facetiously,,DACANAY2024,"interlinear example, p.71;running text, p.71",human_explicit,Woods Cree,high,nistîsipan,independent,HK0769,verified_exact,,hyphen,71,71
+nisîsîpakohpiminâhk,nisîsîp|akohpiminâhk,our down-filled comforters,,DACANAY2024,"interlinear example, p.89;running text, p.89",human_explicit,Woods Cree,high,nisîsîpakohpiminâhk,independent,HK0770,verified_exact,,hyphen,89,89
+nisîsîpiakohpiminânihk,ni|sîsîpi|akohp|im|inân|ihk,our down-filled comforters,,DACANAY2024,"interlinear example, p.89;running text, p.89",human_explicit,Woods Cree,high,nisîsîpiakohpiminânihk,independent,HK0771,verified_exact,,hyphen,89,89
+nitawiwâpahtamohkan,nitawi|wâpahtamohkan,"Just on the spur of the moment, go and take a look, take pictures of it.",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,nitawiwâpahtamohkan,independent,HK0773,verified_exact,,hyphen,108,108
+nitawiwâpahtamoihkan,nitawi|wâpahtamo|ihkan,"Just on the spur of the moment, go and take a look, take pictures of it.",,DACANAY2024,"interlinear example, p.108;running text, p.108",human_explicit,Woods Cree,high,nitawiwâpahtamoihkan,independent,HK0774,verified_exact,,hyphen,108,108
+nitawîthihtamani,nitawîthiht|amani,When we arrive you will make a fire.,,DACANAY2024,"interlinear example, p.105;running text, p.105",human_explicit,Woods Cree,high,nitawîthihtamani,independent,HK0775,verified_exact,,hyphen,105,105
+nitawîthimiwîkwî,nitawîthim|iwîkwî,if ye seek me,,DACANAY2024,"interlinear example, p.194;running text, p.194",human_explicit,Woods Cree,high,nitawîthimiwîkwî,independent,HK0776,verified_exact,,hyphen,194,194
+nitayâwâw,nit|ayâw|âw,,,DACANAY2024,"running text, p.29",human_explicit,Woods Cree,high,nitayâwâw,independent,HK0777,verified_exact,,hyphen,29,29
+nitihtihkosiyihk,ni|tihtihkosiy|ihk,almost ten,,DACANAY2024,"interlinear example, p.144;running text, p.144",human_explicit,Woods Cree,high,nitihtihkosiyihk,independent,HK0778,citation_corrected,,hyphen,144,142
+nitonawikow,nitonaw|ikow,almost ten,,DACANAY2024,"interlinear example, p.150",human_explicit,Woods Cree,high,nitonawikow,independent,HK0779,citation_corrected,,hyphen,150,142
+nitonawin,nitonaw|in,almost ten,,DACANAY2024,"interlinear example, p.150",human_explicit,Woods Cree,high,nitonawin,independent,HK0780,citation_corrected,,hyphen,150,142
+nitôtîm,ni|tôtîm,chang[ing] a noun to an adverb of place,,DACANAY2024,"interlinear example, p.66;running text, p.66",human_explicit,Woods Cree,high,nitôtîm,independent,HK0781,verified_exact,,hyphen,66,66
+niwâhkômâkanitik,ni|wâhkômâkan|itik,"Hark, my dogs!",,DACANAY2024,"interlinear example, p.69;running text, p.69",human_explicit,Woods Cree,high,niwâhkômâkanitik,independent,HK0782,verified_exact,,hyphen,69,69
+niwâpahtîn,ni|wâpaht|în,Sit!,,DACANAY2024,"interlinear example, p.101;running text, p.101",human_explicit,Woods Cree,high,niwâpahtîn,independent,HK0783,verified_exact,,hyphen,101,101
+niwînipân,niwî|nipân,I will sleep now (but you guys can hang out if you want),,DACANAY2024,"interlinear example, p.112;running text, p.112",human_explicit,Woods Cree,high,niwînipân,independent,HK0784,verified_exact,,hyphen,112,112
+niwîpinîn,ni|wîpin|în,person,,DACANAY2024,"interlinear example, p.67;running text, p.67",human_explicit,Woods Cree,high,niwîpinîn,independent,HK0785,verified_exact,,hyphen,67,67
+niwîsipwêhtân,niwî|sipwêhtân,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,niwîsipwêhtân,independent,HK0786,citation_corrected,,hyphen,180,142
+niwîsipwîhtân,niwî|sipwîhtân,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,niwîsipwîhtân,independent,HK0787,citation_corrected,,hyphen,180,142
+niyânanosâp,niyânan|osâp,through,,DACANAY2024,"interlinear example, p.187;running text, p.187",human_explicit,Woods Cree,high,niyânanosâp,independent,HK0788,verified_exact,,hyphen,187,187
+niôhnisitohtawâwak,ni|ôh|nisitohtaw|âwak,And I also really didn,,DACANAY2024,"interlinear example, p.109;running text, p.109",human_explicit,Woods Cree,high,niôhnisitohtawâwak,independent,HK0789,verified_exact,,hyphen,109,109
+nohtîmîcisow,nohtî|mîcisow,,,DACANAY2024,"running text, p.113",human_explicit,Woods Cree,high,nohtîmîcisow,independent,HK0790,verified_exact,,hyphen,113,113
+nonkinship,non|kinship,"Hark, my dogs!",,DACANAY2024,"interlinear example, p.69",human_explicit,Woods Cree,high,nonkinship,independent,HK0792,verified_exact,,hyphen,69,69
+nonphonemic,non|phonemic,s/he is pregnant,,DACANAY2024,"interlinear example, p.56",human_explicit,Woods Cree,high,nonphonemic,independent,HK0793,verified_exact,,hyphen,56,56
+nonsentient,non|sentient,lung,,DACANAY2024,"interlinear example, p.73",human_explicit,Woods Cree,high,nonsentient,independent,HK0794,verified_exact,,hyphen,73,73
+nonsystematic,non|systematic,lung,,DACANAY2024,"interlinear example, p.73",human_explicit,Woods Cree,high,nonsystematic,independent,HK0796,verified_exact,,hyphen,73,73
+nâhnipâw,nâh|nipâw,almost ten,,DACANAY2024,"interlinear example, p.159;running text, p.159",human_explicit,Woods Cree,high,nâhnipâw,independent,HK0797,citation_corrected,,hyphen,159,142
+nîhithawimamahtawâpacihcikanihkân,nîhithawi|mamahtaw|âpacihcikanihkân,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,nîhithawimamahtawâpacihcikanihkân,independent,HK0798,verified_exact,,hyphen,2,2
+nîhithawipîkiskwîwin,nîhithawi|pîkiskwîwin,almost ten,,DACANAY2024,"interlinear example, p.2;running text, p.2",human_explicit,Woods Cree,high,nîhithawipîkiskwîwin,independent,HK0799,citation_corrected,,hyphen,2,142
+nîhithawitwîwasinahikanihk,nîhithaw|itwîwasinahikanihk,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,nîhithawitwîwasinahikanihk,independent,HK0800,verified_exact,,hyphen,2,2
+nîhithawitwîwina,nîhithaw|itwîwina,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,nîhithawitwîwina,independent,HK0801,verified_exact,,hyphen,2,2
+nîhithawâcathôhkâniwin,nîhithaw|âcathôhkâniwin,almost ten,,DACANAY2024,"interlinear example, p.180;running text, p.180",human_explicit,Woods Cree,high,nîhithawâcathôhkâniwin,independent,HK0802,citation_corrected,,hyphen,180,142
+nîpisîhkopâwihk,nîpisîhkopâw|ihk,s/he arrives,,DACANAY2024,"interlinear example, p.61;running text, p.61",human_explicit,Woods Cree,high,nîpisîhkopâwihk,independent,HK0803,verified_exact,,hyphen,61,61
+nîsomitanaw,nîso|mitanaw,through,,DACANAY2024,"interlinear example, p.187;running text, p.187",human_explicit,Woods Cree,high,nîsomitanaw,independent,HK0804,verified_exact,,hyphen,187,187
+nôtinitonâniwan,nôtinito|nâniwan,,,DACANAY2024,"running text, p.119",human_explicit,Woods Cree,high,nôtinitonâniwan,independent,HK0805,verified_exact,,hyphen,119,119
+nôtinitowak,nôtinito|wak,s/he prays,,DACANAY2024,"interlinear example, p.119;running text, p.119",human_explicit,Woods Cree,high,nôtinitowak,independent,HK0806,verified_exact,,hyphen,119,119
+ocâpânâskwis,ocâpânâskw|is,in/at/to the car,,DACANAY2024,"interlinear example, p.57",human_explicit,Woods Cree,high,ocâpânâskwis,independent,HK0807,verified_exact,,hyphen,57,57
+ohtawîmîw,ohtawîm|îw,,,DACANAY2024,"running text, p.15",human_explicit,Woods Cree,high,ohtawîmîw,independent,HK0808,verified_exact,,hyphen,15,15
+onepast,one|past,through,,DACANAY2024,"interlinear example, p.187",human_explicit,Woods Cree,high,onepast,independent,HK0809,verified_exact,,hyphen,187,187
+oskimaskisina,oski|maskisina,almost ten,,DACANAY2024,"interlinear example, p.181",human_explicit,Woods Cree,high,oskimaskisina,independent,HK0810,citation_corrected,,hyphen,181,142
+oskiwîwa,oski|wîwa,,,DACANAY2024,"running text, p.88",human_explicit,Woods Cree,high,oskiwîwa,independent,HK0811,verified_exact,,hyphen,88,88
+oskâyak,osk|âyak,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,oskâyak,independent,HK0812,verified_exact,,hyphen,2,2
+otinam,otin|am,he takes sinew from his bag,,DACANAY2024,"interlinear example, p.67;interlinear example, p.91",human_explicit,Woods Cree,high,otinam,independent,HK0813,verified_exact,,hyphen,67,67
+otinikêyan,otinikê|yan,,,DACANAY2024,"running text, p.29",human_explicit,Woods Cree,high,otinikêyan,independent,HK0814,verified_exact,,hyphen,29,29
+otâpânâskwak,otâpânâskw|ak,in/at/to the car,,DACANAY2024,"interlinear example, p.57;running text, p.57",human_explicit,Woods Cree,high,otâpânâskwak,independent,HK0815,verified_exact,,hyphen,57,57
+otâpânâskwihk,otâpânâskw|ihk,in/at/to the car,,DACANAY2024,"interlinear example, p.57;running text, p.57",human_explicit,Woods Cree,high,otâpânâskwihk,independent,HK0816,verified_exact,,hyphen,57,57
+otâskwah,ot|âskw|ah,to pull s.t. using a stick,,DACANAY2024,"interlinear example, p.99;running text, p.99",human_explicit,Woods Cree,high,otâskwah,independent,HK0817,verified_exact,,hyphen,99,99
+papiyâhtik,pa|piyâhtik,particle phrases,,DACANAY2024,"interlinear example, p.97;running text, p.97",human_explicit,Woods Cree,high,papiyâhtik,independent,HK0818,verified_exact,,hyphen,97,97
+pimâtisiwin,pimâtisi|win,manufactured item exemplifying quality V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,pimâtisiwin,independent,HK0820,verified_exact,,hyphen,85,85
+piskitis,piskit|is,small whistle,,DACANAY2024,"interlinear example, p.84",human_explicit,Woods Cree,high,piskitis,independent,HK0821,verified_exact,,hyphen,84,84
+pithîsîsak,pithîsîs|ak,Common Ravens are some of the world,,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,high,pithîsîsak,independent,HK0822,verified_exact,,hyphen,103,103
+piyakosâp,piyak|osâp,through,,DACANAY2024,"interlinear example, p.187;running text, p.187",human_explicit,Woods Cree,high,piyakosâp,independent,HK0823,verified_exact,,hyphen,187,187
+piyakwâw,piyak|wâw,four hundred,,DACANAY2024,"interlinear example, p.188;running text, p.188",human_explicit,Woods Cree,high,piyakwâw,independent,HK0824,verified_exact,,hyphen,188,188
+pâhpitos,pâh|pitos,almost ten,,DACANAY2024,"interlinear example, p.179;running text, p.179",human_explicit,Woods Cree,high,pâhpitos,independent,HK0826,citation_corrected,,hyphen,179,142
+pâhpîtos,pâh|pîtos,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,pâhpîtos,independent,HK0827,verified_exact,,hyphen,2,2
+pâhpîyak,pâh|pîyak,particle phrases,,DACANAY2024,"interlinear example, p.97;running text, p.97",human_explicit,Woods Cree,high,pâhpîyak,independent,HK0828,verified_exact,,hyphen,97,97
+pîkwîthihtam,pîkwîthiht|am,Mouse is sad because he has left one of his friends.,,DACANAY2024,"interlinear example, p.65;running text, p.65",human_explicit,Woods Cree,high,pîkwîthihtam,independent,HK0829,verified_exact,,hyphen,65,65
+pîsâkamaciwîw,pî|sâkamaciwîw,,,DACANAY2024,"running text, p.91",human_explicit,Woods Cree,high,pîsâkamaciwîw,independent,HK0830,verified_exact,,hyphen,91,91
+pîwâpan,pî|wâpan,to travel,,DACANAY2024,"interlinear example, p.104;running text, p.104",human_explicit,Woods Cree,high,pîwâpan,independent,HK0831,verified_exact,,hyphen,104,104
+pîwâpiskocîmân,pîwâpisko|cîmân,,,DACANAY2024,"running text, p.87",human_explicit,Woods Cree,high,pîwâpiskocîmân,independent,HK0832,verified_exact,,hyphen,87,87
+pôtâcikanis,pôtâcikan|is,small whistle,,DACANAY2024,"interlinear example, p.84",human_explicit,Woods Cree,high,pôtâcikanis,independent,HK0833,verified_exact,,hyphen,84,84
+sakâwithiniwak,sakâw|ithiniwak,almost ten,,DACANAY2024,"interlinear example, p.178;running text, p.178",human_explicit,Woods Cree,high,sakâwithiniwak,independent,HK0834,citation_corrected,,hyphen,178,142
+sakâwiyiniwak,sakâw|iyiniwak,almost ten,,DACANAY2024,"interlinear example, p.178;running text, p.178",human_explicit,Woods Cree,high,sakâwiyiniwak,independent,HK0835,citation_corrected,,hyphen,178,142
+sâkihakipan,sâkih|akipan,If I loved him,,DACANAY2024,"interlinear example, p.72;running text, p.72",human_explicit,Woods Cree,high,sâkihakipan,independent,HK0838,verified_exact,,hyphen,72,72
+sâkihikotokînak,sâkih|ikotokînak,"they are loved by them, I suppose",,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,high,sâkihikotokînak,independent,HK0839,verified_exact,,hyphen,193,193
+sâkihiwânî,sâkih|iwânî,if thou love me,,DACANAY2024,"interlinear example, p.194;running text, p.194",human_explicit,Woods Cree,high,sâkihiwânî,independent,HK0840,verified_exact,,hyphen,194,194
+sâkihîtokînak,sâkih|îtokînak,"they love them, I suppose",,DACANAY2024,"interlinear example, p.193;running text, p.193",human_explicit,Woods Cree,high,sâkihîtokînak,independent,HK0841,verified_exact,,hyphen,193,193
+sâkwîsiwak,sâkwîsiw|ak,"Over there, there are many mink",,DACANAY2024,"interlinear example, p.103;running text, p.103",human_explicit,Woods Cree,high,sâkwîsiwak,independent,HK0842,verified_exact,,hyphen,103,103
+sîpiyisis,sîpiy|is|is,small (adult) woman,,DACANAY2024,"interlinear example, p.82",human_explicit,Woods Cree,high,sîpiyisis,independent,HK0843,verified_exact,,hyphen,82,82
+sîsîpaskihk,sîsîp|askihk,,,DACANAY2024,"running text, p.87",human_explicit,Woods Cree,high,sîsîpaskihk,independent,HK0844,verified_exact,,hyphen,87,87
+sîsîpipîway,sîsîpi|pîway,,,DACANAY2024,"running text, p.87",human_explicit,Woods Cree,high,sîsîpipîway,independent,HK0845,verified_exact,,hyphen,87,87
+sîsîpisâkahikan,sîsîpi|sâkahikan,,,DACANAY2024,"running text, p.87",human_explicit,Woods Cree,high,sîsîpisâkahikan,independent,HK0846,verified_exact,,hyphen,87,87
+taatoskâtamwak,ta|atoskâtamwak,,,DACANAY2024,"running text, p.189",human_explicit,Woods Cree,conflict,taatoskâtamwak,independent,HK0847,verified_exact,,hyphen,189,189
+taatoskâtamwak,ta|atoskâtam|wak,Doubtful,,DACANAY2024,"interlinear example, p.189;running text, p.189",human_explicit,Woods Cree,conflict,taatoskâtamwak,independent,HK0848,verified_exact,,hyphen,189,189
+taatoskît,ta|atoskît,,,DACANAY2024,"running text, p.111",human_explicit,Woods Cree,high,taatoskît,independent,HK0849,verified_exact,,hyphen,111,111
+takakwîkîsitipahamâ,ta|kakwî|kîsi|tipahamâ,,,DACANAY2024,"running text, p.113",human_explicit,Woods Cree,high,takakwîkîsitipahamâ,independent,HK0850,verified_exact,,hyphen,113,113
+takaotihtikonaw,ta|ka|otihtikonaw,,,DACANAY2024,"running text, p.109",human_explicit,Woods Cree,conflict,takaotihtikonaw,independent,HK0851,verified_exact,,hyphen,109,109
+takaotihtikonaw,ta|ka|otiht|ikonaw,Nobody will get us (harm us),,DACANAY2024,"interlinear example, p.109;running text, p.109",human_explicit,Woods Cree,conflict,takaotihtikonaw,independent,HK0852,verified_exact,,hyphen,109,109
+takosiniyahki,takosin|iyahki,When we arrive you will make a fire.,,DACANAY2024,"interlinear example, p.105",human_explicit,Woods Cree,high,takosiniyahki,independent,HK0853,verified_exact,,hyphen,105,105
+takosta,ta|kosta,,,DACANAY2024,"running text, p.111",human_explicit,Woods Cree,high,takosta,independent,HK0854,verified_exact,,hyphen,111,111
+takîmanâskwîhtay,ta|kî|manâskwîhtay,"Then you would have taken up arms, too, right?",,DACANAY2024,"interlinear example, p.192;running text, p.192",human_explicit,Woods Cree,high,takîmanâskwîhtay,independent,HK0855,verified_exact,,hyphen,192,192
+takîmowât,ta|kî|mowât,what,,DACANAY2024,"interlinear example, p.91;running text, p.91",human_explicit,Woods Cree,high,takîmowât,independent,HK0856,verified_exact,,hyphen,91,91
+takînipâhtay,ta|kî|nipâhtay,,,DACANAY2024,"running text, p.50",human_explicit,Woods Cree,high,takînipâhtay,independent,HK0857,verified_exact,,hyphen,50,50
+takîâmaciwîyan,ta|kî|âmaciwîyan,,,DACANAY2024,"running text, p.110",human_explicit,Woods Cree,high,takîâmaciwîyan,independent,HK0858,verified_exact,,hyphen,110,110
+tamanisikoyan,ta|manisikoyan,to kill (s.o.),,DACANAY2024,"interlinear example, p.131;running text, p.131",human_explicit,Woods Cree,conflict,tamanisikoyan,independent,HK0859,verified_exact,,hyphen,131,131
+tamanisikoyan,ta|manis|ikoyan,,,DACANAY2024,"running text, p.131",human_explicit,Woods Cree,conflict,tamanisikoyan,independent,HK0860,verified_exact,,hyphen,131,131
+tanawacît,ta|nawacît,,,DACANAY2024,"running text, p.76",human_explicit,Woods Cree,high,tanawacît,independent,HK0861,verified_exact,,hyphen,76,76
+taosihtâyân,ta|osihtâyân,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,taosihtâyân,independent,HK0862,verified_exact,,hyphen,2,2
+tapîkiskîthihtamân,ta|pî|kiskîthihtamân,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,tapîkiskîthihtamân,independent,HK0863,verified_exact,,hyphen,2,2
+tasâhsihkimâwasot,ta|sâh|sihkimâwasot,,,DACANAY2024,"running text, p.105",human_explicit,Woods Cree,high,tasâhsihkimâwasot,independent,HK0864,verified_exact,,hyphen,105,105
+tatôtamân,ta|tôtamân,,,DACANAY2024,"running text, p.2",human_explicit,Woods Cree,high,tatôtamân,independent,HK0865,verified_exact,,hyphen,2,2
+tatôtawin,ta|tôtawin,,,DACANAY2024,"running text, p.106",human_explicit,Woods Cree,conflict,tatôtawin,independent,HK0866,verified_exact,,hyphen,106,106
+tatôtawin,ta|tôtaw|in,"After you kill me, you can do the same with me",,DACANAY2024,"interlinear example, p.106",human_explicit,Woods Cree,conflict,tatôtawin,independent,HK0867,verified_exact,,hyphen,106,106
+tawîmîtawâkâtat,ta|wî|mîtawâkâtat,,,DACANAY2024,"running text, p.111",human_explicit,Woods Cree,conflict,tawîmîtawâkâtat,independent,HK0868,verified_exact,,hyphen,111,111
+tawîmîtawâkâtat,ta|wî|mîtawâkât|at,You are not to make fun of him,,DACANAY2024,"interlinear example, p.111;running text, p.111",human_explicit,Woods Cree,conflict,tawîmîtawâkâtat,independent,HK0869,verified_exact,,hyphen,111,111
+tentens,ten|tens,four hundred,,DACANAY2024,"interlinear example, p.188",human_explicit,Woods Cree,high,tentens,independent,HK0871,verified_exact,,hyphen,188,188
+twotens,two|tens,through,,DACANAY2024,"interlinear example, p.187",human_explicit,Woods Cree,high,twotens,independent,HK0872,verified_exact,,hyphen,187,187
+tânitahto,tân|itahto,“whatever” class,,DACANAY2024,"interlinear example, p.95;running text, p.95",human_explicit,Woods Cree,high,tânitahto,independent,HK0874,verified_exact,,hyphen,95,95
+tânithikohk,tân|ithikohk,“whatever” class,,DACANAY2024,"interlinear example, p.95;running text, p.95",human_explicit,Woods Cree,high,tânithikohk,independent,HK0875,verified_exact,,hyphen,95,95
+tîhtapiwin,tîhtapi|win,manufactured item exemplifying quality V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,tîhtapiwin,independent,HK0876,verified_exact,,hyphen,85,85
+tîhtipiwinithiw,tîhtipiwin|ithiw,Give Ernie a book!,,DACANAY2024,"interlinear example, p.66;running text, p.66",human_explicit,Woods Cree,high,tîhtipiwinithiw,independent,HK0877,verified_exact,,hyphen,66,66
+tîpwâtam,tîpwât|am,head,,DACANAY2024,"interlinear example, p.75;running text, p.75",human_explicit,Woods Cree,high,tîpwâtam,independent,HK0878,verified_exact,,hyphen,75,75
+wanikiskisiyâni,wanikiskisi|yâni,her soul is woven into everything I create,,DACANAY2024,"interlinear example, p.81;running text, p.81",human_explicit,Woods Cree,high,wanikiskisiyâni,independent,HK0879,verified_exact,,hyphen,81,81
+waskwayihk,waskway|ihk,little road,,DACANAY2024,"interlinear example, p.60",human_explicit,Woods Cree,high,waskwayihk,independent,HK0880,verified_exact,,hyphen,60,60
+wâhitohtîyâni,wâh|itohtîyâni,,,DACANAY2024,"running text, p.190",human_explicit,Woods Cree,conflict,wâhitohtîyâni,independent,HK0882,verified_exact,,hyphen,190,190
+wâhitohtîyâni,wâh|itohtî|yâni,"If I had gone, we would be lost",,DACANAY2024,"interlinear example, p.190;running text, p.190",human_explicit,Woods Cree,conflict,wâhitohtîyâni,independent,HK0883,verified_exact,,hyphen,190,190
+wâpahtamwak,wâpahtam|wak,they saw someone,,DACANAY2024,"interlinear example, p.81;running text, p.81",human_explicit,Woods Cree,high,wâpahtamwak,independent,HK0884,citation_corrected,,hyphen,81,80
+wâpam,wâp|am,to see s.o.,,DACANAY2024,"interlinear example, p.99;running text, p.99",human_explicit,Woods Cree,high,wâpam,independent,HK0885,verified_exact,,hyphen,99,99
+wâpamihitowak,wâpamihito|wak,I see myself,,DACANAY2024,"interlinear example, p.124;running text, p.124",human_explicit,Woods Cree,high,wâpamihitowak,independent,HK0886,verified_exact,,hyphen,124,124
+wâpamikow,wâpam|ikow,s/he/they (Obv.) sees him/her,,DACANAY2024,"interlinear example, p.124;running text, p.124",human_explicit,Woods Cree,high,wâpamikow,independent,HK0887,verified_exact,,hyphen,124,124
+wâpamîw,wâpam|îw,the man sees a woman/women,,DACANAY2024,"interlinear example, p.66;interlinear example, p.124;running text, p.66",human_explicit,Woods Cree,high,wâpamîw,independent,HK0888,verified_exact,,hyphen,66,66
+wâpinâkwisi,wâp|inâkw|isi,to look white,,DACANAY2024,"interlinear example, p.99;running text, p.99",human_explicit,Woods Cree,high,wâpinâkwisi,independent,HK0889,verified_exact,,hyphen,99,99
+wâskahikanihkî,wâskahikan|ihkî,,,DACANAY2024,"running text, p.100",human_explicit,Woods Cree,high,wâskahikanihkî,independent,HK0890,verified_exact,,hyphen,100,100
+wîatoskîw,wî|atoskîw,,,DACANAY2024,"running text, p.151",human_explicit,Woods Cree,high,wîatoskîw,independent,HK0891,verified_exact,,hyphen,151,151
+wîcikapîsiim,wîci|kapîsi|im,,,DACANAY2024,"running text, p.134",human_explicit,Woods Cree,high,wîcikapîsiim,independent,HK0892,verified_exact,,hyphen,134,134
+wîcikapîsîmin,wîci|kapîsîmin,,,DACANAY2024,"running text, p.134",human_explicit,Woods Cree,high,wîcikapîsîmin,independent,HK0893,verified_exact,,hyphen,134,134
+wîciwacistoniim,wîci|wacistoni|im,,,DACANAY2024,"running text, p.134",human_explicit,Woods Cree,high,wîciwacistoniim,independent,HK0894,verified_exact,,hyphen,134,134
+wîcîwâkan,wîcîw|âkan,(habitual) performer of V,,DACANAY2024,"interlinear example, p.86;running text, p.86",human_explicit,Woods Cree,high,wîcîwâkan,independent,HK0895,verified_exact,,hyphen,86,86
+mâcinêhiyawêwin,mâci|nêhiyawêwin,,,DACANAY2024,"running text, p.28",human_explicit,Woods Cree,high,âcinêhiyawêwin,independent,HK0896,corrected,"same title, harvested without its initial m",none,0,28
+âhacithaw,âh|acithaw,particle phrases,,DACANAY2024,"interlinear example, p.97;running text, p.97",human_explicit,Woods Cree,high,âhacithaw,independent,HK0897,verified_exact,,hyphen,97,97
+âhkosîwikamikwihk,âhkosîwikamikw|ihk,my late mother was in the hospital,,DACANAY2024,"interlinear example, p.67;running text, p.67",human_explicit,Woods Cree,high,âhkosîwikamikwihk,independent,HK0898,verified_exact,,hyphen,67,67
+âhkosîwikamikwihkîaw,âhkosîwikamikw|ihkî|aw,to build a hospital for s.o.,,DACANAY2024,"interlinear example, p.100;running text, p.100",human_explicit,Woods Cree,high,âhkosîwikamikwihkîaw,independent,HK0899,verified_exact,,hyphen,100,100
+âpacihtikan,âpaciht|ikan,goal of V,,DACANAY2024,"interlinear example, p.85;running text, p.85",human_explicit,Woods Cree,high,âpacihtikan,independent,HK0900,verified_exact,,hyphen,85,85
+âyâhkwâw,âyâhk|wâw,,,DACANAY2024,"running text, p.125",human_explicit,Woods Cree,high,âyâhkwâw,independent,HK0901,verified_exact,,hyphen,125,125
+âyîkwik,âyîkw|ik,,,DACANAY2024,"running text, p.125",human_explicit,Woods Cree,high,âyîkwik,independent,HK0902,verified_exact,,hyphen,125,125

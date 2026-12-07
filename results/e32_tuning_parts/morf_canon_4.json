@@ -1,0 +1,10 @@
+{
+ "arm": "morf_canon",
+ "idx": 4,
+ "dropout": 0.1,
+ "width": 128,
+ "weight_decay": 0.01,
+ "dev_bpc": 3.8917932970135727,
+ "epochs_run": 2,
+ "seconds": 445.9
+}

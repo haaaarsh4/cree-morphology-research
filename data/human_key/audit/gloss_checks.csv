@@ -1,0 +1,904 @@
+row_id,gloss_check,detail
+HK0001,empty,
+HK0002,empty,
+HK0003,ok,1/1 content words on p.158
+HK0004,ok,1/1 content words on p.159
+HK0005,ok,1/1 content words on p.159
+HK0006,ok,3/3 content words on p.253
+HK0007,ok,3/3 content words on p.253
+HK0008,ok,4/4 content words on p.253
+HK0009,ok,3/3 content words on p.253
+HK0010,ok,2/2 content words on p.159
+HK0011,ok,2/2 content words on p.159
+HK0012,ok,2/2 content words on p.159
+HK0013,ok,1/1 content words on p.158
+HK0014,ok,1/1 content words on p.159
+HK0015,ok,1/1 content words on p.36
+HK0016,ok,1/1 content words on p.36
+HK0017,ok,1/1 content words on p.36
+HK0018,empty,
+HK0019,empty,
+HK0020,ok,1/1 content words on p.35
+HK0021,empty,
+HK0022,ok,1/1 content words on p.144
+HK0023,ok,1/1 content words on p.144
+HK0024,ok,1/1 content words on p.144
+HK0025,ok,1/1 content words on p.36
+HK0026,ok,1/1 content words on p.167
+HK0027,ok,1/1 content words on p.167
+HK0028,ok,2/2 content words on p.167
+HK0029,ok,1/1 content words on p.167
+HK0030,ok,2/2 content words on p.167
+HK0031,ok,2/2 content words on p.167
+HK0032,ok,2/2 content words on p.167
+HK0033,ok,1/1 content words on p.167
+HK0034,empty,
+HK0035,empty,
+HK0036,empty,
+HK0037,empty,
+HK0038,empty,
+HK0039,empty,
+HK0040,ok,2/2 content words on p.150
+HK0041,ok,2/2 content words on p.150
+HK0042,ok,2/2 content words on p.150
+HK0043,ok,1/1 content words on p.150
+HK0044,ok,1/1 content words on p.150
+HK0045,empty,
+HK0046,empty,
+HK0047,empty,
+HK0048,empty,
+HK0049,ok,1/1 content words on p.173
+HK0050,ok,1/1 content words on p.173
+HK0051,ok,1/1 content words on p.174
+HK0052,ok,1/1 content words on p.174
+HK0053,ok,2/2 content words on p.173
+HK0054,ok,1/1 content words on p.173
+HK0055,ok,2/2 content words on p.173
+HK0056,ok,2/2 content words on p.174
+HK0057,ok,2/2 content words on p.173
+HK0058,ok,2/2 content words on p.173
+HK0059,ok,2/2 content words on p.174
+HK0060,ok,1/1 content words on p.173
+HK0061,ok,1/1 content words on p.174
+HK0062,empty,
+HK0063,empty,
+HK0064,empty,
+HK0065,empty,
+HK0066,empty,
+HK0067,empty,
+HK0068,empty,
+HK0069,empty,
+HK0070,empty,
+HK0071,empty,
+HK0072,empty,
+HK0073,empty,
+HK0074,empty,
+HK0075,empty,
+HK0076,empty,
+HK0077,not_checked,no content word
+HK0078,not_checked,no content word
+HK0079,not_checked,no content word
+HK0080,ok,2/2 content words on p.177
+HK0081,ok,1/1 content words on p.177
+HK0082,ok,1/1 content words on p.177
+HK0083,not_checked,page-checked TSV or no page
+HK0084,not_checked,page-checked TSV or no page
+HK0085,not_checked,page-checked TSV or no page
+HK0086,not_checked,page-checked TSV or no page
+HK0087,not_checked,page-checked TSV or no page
+HK0088,not_checked,page-checked TSV or no page
+HK0089,ok,2/2 content words on p.185
+HK0090,ok,2/2 content words on p.185
+HK0091,ok,1/1 content words on p.185
+HK0092,ok,1/1 content words on p.185
+HK0093,ok,1/1 content words on p.185
+HK0094,ok,1/1 content words on p.185
+HK0095,ok,1/1 content words on p.161
+HK0096,ok,1/1 content words on p.162
+HK0097,not_checked,no content word
+HK0098,not_checked,no content word
+HK0099,not_checked,no content word
+HK0100,not_checked,no content word
+HK0101,not_checked,no content word
+HK0102,ok,1/1 content words on p.83
+HK0103,not_checked,no content word
+HK0104,not_checked,no content word
+HK0105,not_checked,no content word
+HK0106,not_checked,no content word
+HK0107,ok,2/2 content words on p.170
+HK0108,ok,2/2 content words on p.171
+HK0109,ok,1/1 content words on p.170
+HK0110,ok,1/1 content words on p.171
+HK0111,ok,1/1 content words on p.170
+HK0112,ok,1/1 content words on p.171
+HK0113,ok,2/2 content words on p.39
+HK0114,empty,
+HK0115,not_checked,page-checked TSV or no page
+HK0116,not_checked,page-checked TSV or no page
+HK0117,not_checked,page-checked TSV or no page
+HK0118,not_checked,page-checked TSV or no page
+HK0119,not_checked,page-checked TSV or no page
+HK0120,not_checked,page-checked TSV or no page
+HK0121,not_checked,page-checked TSV or no page
+HK0122,not_checked,no content word
+HK0123,ok,1/1 content words on p.148
+HK0124,not_checked,no content word
+HK0125,empty,
+HK0126,empty,
+HK0127,empty,
+HK0128,empty,
+HK0129,empty,
+HK0130,empty,
+HK0131,empty,
+HK0132,not_checked,no content word
+HK0133,ok,1/1 content words on p.151
+HK0134,not_checked,no content word
+HK0135,ok,1/1 content words on p.151
+HK0136,empty,
+HK0137,empty,
+HK0138,empty,
+HK0139,empty,
+HK0140,empty,
+HK0141,empty,
+HK0142,empty,
+HK0143,empty,
+HK0144,empty,
+HK0145,empty,
+HK0146,empty,
+HK0147,empty,
+HK0148,empty,
+HK0149,empty,
+HK0150,empty,
+HK0151,empty,
+HK0152,empty,
+HK0153,empty,
+HK0154,ok,3/3 content words on p.255
+HK0155,ok,2/2 content words on p.255
+HK0156,ok,4/4 content words on p.255
+HK0157,ok,3/3 content words on p.255
+HK0158,ok,1/1 content words on p.176
+HK0159,ok,1/1 content words on p.176
+HK0160,ok,1/1 content words on p.176
+HK0161,ok,2/2 content words on p.176
+HK0162,ok,2/2 content words on p.177
+HK0163,ok,2/2 content words on p.176
+HK0164,ok,2/2 content words on p.177
+HK0165,ok,2/2 content words on p.176
+HK0166,ok,2/2 content words on p.177
+HK0167,ok,1/1 content words on p.176
+HK0168,ok,1/1 content words on p.176
+HK0169,ok,1/1 content words on p.177
+HK0170,ok,1/1 content words on p.177
+HK0171,ok,1/1 content words on p.177
+HK0172,ok,1/1 content words on p.36
+HK0173,ok,1/1 content words on p.35
+HK0174,ok,1/1 content words on p.185
+HK0175,ok,1/1 content words on p.185
+HK0176,ok,1/1 content words on p.185
+HK0177,not_checked,page-checked TSV or no page
+HK0178,ok,2/2 content words on p.38
+HK0179,empty,
+HK0180,empty,
+HK0181,empty,
+HK0182,empty,
+HK0183,empty,
+HK0184,empty,
+HK0185,ok,1/1 content words on p.36
+HK0186,empty,
+HK0187,not_checked,page-checked TSV or no page
+HK0188,empty,
+HK0189,empty,
+HK0190,empty,
+HK0191,empty,
+HK0192,empty,
+HK0193,ok,1/1 content words on p.161
+HK0194,empty,
+HK0195,not_checked,no content word
+HK0196,ok,1/1 content words on p.161
+HK0197,empty,
+HK0198,ok,1/1 content words on p.83
+HK0199,not_checked,no content word
+HK0200,ok,1/1 content words on p.83
+HK0201,ok,1/1 content words on p.154
+HK0202,ok,1/1 content words on p.154
+HK0203,ok,1/1 content words on p.154
+HK0204,not_checked,no content word
+HK0205,ok,4/4 content words on p.80
+HK0206,ok,3/3 content words on p.80
+HK0207,empty,
+HK0208,not_checked,no content word
+HK0209,ok,1/1 content words on p.154
+HK0210,not_checked,no content word
+HK0211,ok,1/1 content words on p.154
+HK0212,ok,1/1 content words on p.36
+HK0213,ok,1/1 content words on p.183
+HK0214,ok,1/1 content words on p.183
+HK0215,ok,1/1 content words on p.183
+HK0216,ok,1/1 content words on p.183
+HK0217,ok,1/1 content words on p.183
+HK0218,ok,1/1 content words on p.170
+HK0219,ok,1/1 content words on p.170
+HK0220,ok,1/1 content words on p.170
+HK0221,not_checked,page-checked TSV or no page
+HK0222,empty,
+HK0223,empty,
+HK0224,empty,
+HK0225,empty,
+HK0226,empty,
+HK0227,empty,
+HK0228,not_checked,page-checked TSV or no page
+HK0229,not_checked,page-checked TSV or no page
+HK0230,not_checked,no content word
+HK0231,not_checked,no content word
+HK0232,empty,
+HK0233,ok,2/2 content words on p.177
+HK0234,ok,1/1 content words on p.177
+HK0235,not_checked,page-checked TSV or no page
+HK0236,not_checked,page-checked TSV or no page
+HK0237,not_checked,page-checked TSV or no page
+HK0238,not_checked,page-checked TSV or no page
+HK0239,not_checked,page-checked TSV or no page
+HK0240,not_checked,page-checked TSV or no page
+HK0241,ok,2/2 content words on p.185
+HK0242,ok,2/2 content words on p.185
+HK0243,ok,1/1 content words on p.185
+HK0244,ok,1/1 content words on p.185
+HK0245,not_checked,page-checked TSV or no page
+HK0246,ok,1/1 content words on p.161
+HK0247,ok,1/1 content words on p.162
+HK0248,not_checked,no content word
+HK0249,not_checked,no content word
+HK0250,not_checked,no content word
+HK0251,ok,1/1 content words on p.83
+HK0252,not_checked,no content word
+HK0253,not_checked,no content word
+HK0254,ok,2/2 content words on p.170
+HK0255,ok,2/2 content words on p.171
+HK0256,ok,1/1 content words on p.170
+HK0257,ok,1/1 content words on p.171
+HK0258,ok,2/2 content words on p.149
+HK0259,ok,2/2 content words on p.149
+HK0260,ok,3/3 content words on p.149
+HK0261,ok,2/2 content words on p.149
+HK0262,ok,2/2 content words on p.149
+HK0263,ok,3/3 content words on p.149
+HK0264,ok,2/2 content words on p.149
+HK0265,ok,2/2 content words on p.149
+HK0266,ok,1/1 content words on p.35
+HK0267,not_checked,page-checked TSV or no page
+HK0268,not_checked,page-checked TSV or no page
+HK0269,not_checked,page-checked TSV or no page
+HK0270,empty,
+HK0271,empty,
+HK0272,empty,
+HK0273,empty,
+HK0274,empty,
+HK0275,empty,
+HK0276,ok,2/2 content words on p.145
+HK0277,ok,2/2 content words on p.145
+HK0278,ok,2/2 content words on p.145
+HK0279,not_checked,page-checked TSV or no page
+HK0280,not_checked,page-checked TSV or no page
+HK0281,not_checked,page-checked TSV or no page
+HK0282,not_checked,page-checked TSV or no page
+HK0283,not_checked,no content word
+HK0284,empty,
+HK0285,ok,1/1 content words on p.148
+HK0286,empty,
+HK0287,empty,
+HK0288,empty,
+HK0289,not_checked,page-checked TSV or no page
+HK0290,empty,
+HK0291,empty,
+HK0292,empty,
+HK0293,empty,
+HK0294,empty,
+HK0295,not_checked,no content word
+HK0296,not_checked,no content word
+HK0297,ok,2/2 content words on p.188
+HK0298,ok,2/2 content words on p.188
+HK0299,ok,2/2 content words on p.188
+HK0300,ok,2/2 content words on p.188
+HK0301,ok,2/2 content words on p.188
+HK0302,ok,2/2 content words on p.188
+HK0303,ok,3/3 content words on p.188
+HK0304,ok,3/3 content words on p.188
+HK0305,ok,2/2 content words on p.188
+HK0306,ok,3/3 content words on p.188
+HK0307,ok,3/3 content words on p.188
+HK0308,ok,2/2 content words on p.188
+HK0309,ok,2/2 content words on p.188
+HK0310,empty,
+HK0311,empty,
+HK0312,empty,
+HK0313,ok,4/4 content words on p.80
+HK0314,ok,4/4 content words on p.80
+HK0315,not_checked,page-checked TSV or no page
+HK0316,not_checked,page-checked TSV or no page
+HK0317,not_checked,page-checked TSV or no page
+HK0318,not_checked,page-checked TSV or no page
+HK0319,not_checked,page-checked TSV or no page
+HK0320,empty,
+HK0321,not_checked,page-checked TSV or no page
+HK0322,not_checked,page-checked TSV or no page
+HK0323,not_checked,page-checked TSV or no page
+HK0324,not_checked,page-checked TSV or no page
+HK0325,empty,
+HK0326,ok,1/1 content words on p.36
+HK0327,not_checked,page-checked TSV or no page
+HK0328,flagged,0/1 content words on p.9
+HK0329,not_checked,page-checked TSV or no page
+HK0330,not_checked,page-checked TSV or no page
+HK0331,not_checked,page-checked TSV or no page
+HK0332,ok,1/1 content words on p.36
+HK0333,ok,2/2 content words on p.38
+HK0334,empty,
+HK0335,ok,1/1 content words on p.180
+HK0336,ok,1/1 content words on p.180
+HK0337,ok,1/1 content words on p.181
+HK0338,ok,1/1 content words on p.181
+HK0339,ok,1/1 content words on p.180
+HK0340,ok,1/1 content words on p.181
+HK0341,ok,2/2 content words on p.180
+HK0342,ok,2/2 content words on p.181
+HK0343,ok,1/1 content words on p.180
+HK0344,ok,2/2 content words on p.180
+HK0345,ok,2/2 content words on p.181
+HK0346,ok,1/1 content words on p.180
+HK0347,ok,1/1 content words on p.181
+HK0348,empty,
+HK0349,ok,4/4 content words on p.39
+HK0350,ok,3/3 content words on p.184
+HK0351,ok,2/2 content words on p.184
+HK0352,ok,4/4 content words on p.184
+HK0353,ok,2/2 content words on p.184
+HK0354,ok,4/4 content words on p.184
+HK0355,ok,2/2 content words on p.184
+HK0356,empty,
+HK0357,empty,
+HK0358,ok,1/1 content words on p.168
+HK0359,ok,1/1 content words on p.169
+HK0360,ok,1/1 content words on p.169
+HK0361,ok,2/2 content words on p.169
+HK0362,ok,2/2 content words on p.169
+HK0363,ok,2/2 content words on p.169
+HK0364,ok,2/2 content words on p.169
+HK0365,ok,2/2 content words on p.169
+HK0366,ok,2/2 content words on p.169
+HK0367,ok,1/1 content words on p.168
+HK0368,ok,1/1 content words on p.169
+HK0369,ok,2/2 content words on p.39
+HK0370,ok,1/1 content words on p.35
+HK0371,ok,3/3 content words on p.257
+HK0372,ok,3/3 content words on p.257
+HK0373,ok,5/5 content words on p.257
+HK0374,ok,4/4 content words on p.257
+HK0375,not_checked,page-checked TSV or no page
+HK0376,ok,1/1 content words on p.36
+HK0377,ok,3/3 content words on p.38
+HK0378,empty,
+HK0379,empty,
+HK0380,empty,
+HK0381,empty,
+HK0382,ok,2/2 content words on p.85
+HK0383,ok,2/2 content words on p.85
+HK0384,ok,3/3 content words on p.85
+HK0385,ok,2/2 content words on p.85
+HK0386,ok,2/2 content words on p.85
+HK0387,ok,3/3 content words on p.85
+HK0388,ok,2/2 content words on p.85
+HK0389,ok,2/2 content words on p.85
+HK0390,empty,
+HK0391,empty,
+HK0392,empty,
+HK0393,empty,
+HK0394,empty,
+HK0395,empty,
+HK0396,empty,
+HK0397,empty,
+HK0398,empty,
+HK0399,empty,
+HK0400,empty,
+HK0401,empty,
+HK0402,empty,
+HK0403,empty,
+HK0404,empty,
+HK0405,empty,
+HK0406,empty,
+HK0407,empty,
+HK0408,empty,
+HK0409,empty,
+HK0410,empty,
+HK0411,ok,1/1 content words on p.148
+HK0412,ok,1/1 content words on p.148
+HK0413,not_checked,no content word
+HK0414,empty,
+HK0415,ok,1/1 content words on p.166
+HK0416,ok,1/1 content words on p.166
+HK0417,not_checked,page-checked TSV or no page
+HK0418,empty,
+HK0419,empty,
+HK0420,empty,
+HK0421,ok,2/2 content words on p.166
+HK0422,ok,1/1 content words on p.159
+HK0423,ok,1/1 content words on p.159
+HK0424,ok,1/1 content words on p.159
+HK0425,ok,1/1 content words on p.166
+HK0426,empty,
+HK0427,ok,2/2 content words on p.166
+HK0428,ok,2/2 content words on p.166
+HK0429,ok,2/2 content words on p.166
+HK0430,not_checked,page-checked TSV or no page
+HK0431,ok,1/1 content words on p.166
+HK0432,not_checked,no content word
+HK0433,empty,
+HK0434,not_checked,no content word
+HK0435,empty,
+HK0436,empty,
+HK0437,empty,
+HK0438,empty,
+HK0439,empty,
+HK0440,empty,
+HK0441,empty,
+HK0442,empty,
+HK0443,empty,
+HK0444,empty,
+HK0445,empty,
+HK0446,ok,1/1 content words on p.39
+HK0447,empty,
+HK0448,empty,
+HK0449,empty,
+HK0450,empty,
+HK0451,empty,
+HK0452,empty,
+HK0453,empty,
+HK0454,empty,
+HK0455,empty,
+HK0456,empty,
+HK0457,empty,
+HK0458,empty,
+HK0459,empty,
+HK0460,empty,
+HK0461,empty,
+HK0462,empty,
+HK0463,empty,
+HK0464,empty,
+HK0465,empty,
+HK0466,empty,
+HK0467,empty,
+HK0468,empty,
+HK0469,empty,
+HK0470,not_checked,page-checked TSV or no page
+HK0471,not_checked,page-checked TSV or no page
+HK0472,flagged,0/1 content words on p.85
+HK0473,flagged,0/1 content words on p.144
+HK0474,flagged,0/1 content words on p.144
+HK0475,ok,2/2 content words on p.72
+HK0476,ok,1/1 content words on p.178
+HK0477,flagged,0/1 content words on p.144
+HK0478,flagged,0/5 content words on p.121
+HK0479,empty,
+HK0480,ok,2/2 content words on p.64
+HK0481,empty,
+HK0482,ok,5/5 content words on p.65
+HK0483,empty,
+HK0484,ok,2/2 content words on p.72
+HK0485,empty,
+HK0486,ok,1/1 content words on p.70
+HK0487,ok,2/2 content words on p.97
+HK0488,empty,
+HK0489,ok,3/3 content words on p.193
+HK0490,ok,7/7 content words on p.108
+HK0491,ok,7/7 content words on p.108
+HK0492,ok,1/1 content words on p.71
+HK0493,flagged,0/1 content words on p.85
+HK0494,ok,1/1 content words on p.138
+HK0495,ok,1/1 content words on p.132
+HK0496,flagged,0/1 content words on p.163
+HK0497,flagged,0/1 content words on p.163
+HK0498,ok,4/4 content words on p.133
+HK0499,ok,3/3 content words on p.83
+HK0500,ok,1/1 content words on p.70
+HK0501,empty,
+HK0502,flagged,2/5 content words on p.53
+HK0503,ok,1/1 content words on p.67
+HK0504,ok,1/1 content words on p.68
+HK0505,not_checked,no content word
+HK0506,not_checked,no content word
+HK0507,not_checked,no content word
+HK0508,not_checked,no content word
+HK0509,ok,1/1 content words on p.190
+HK0510,empty,
+HK0511,empty,
+HK0512,empty,
+HK0513,ok,1/1 content words on p.193
+HK0514,empty,
+HK0515,empty,
+HK0516,ok,5/5 content words on p.110
+HK0517,ok,4/4 content words on p.85
+HK0518,ok,4/4 content words on p.85
+HK0519,ok,2/2 content words on p.116
+HK0520,ok,2/2 content words on p.116
+HK0521,empty,
+HK0522,empty,
+HK0523,empty,
+HK0524,empty,
+HK0525,ok,1/1 content words on p.79
+HK0526,ok,3/3 content words on p.87
+HK0527,empty,
+HK0528,ok,2/2 content words on p.188
+HK0529,empty,
+HK0530,ok,3/3 content words on p.87
+HK0531,flagged,0/1 content words on p.85
+HK0532,empty,
+HK0533,flagged,0/1 content words on p.180
+HK0534,ok,5/5 content words on p.105
+HK0535,empty,
+HK0536,empty,
+HK0537,empty,
+HK0538,empty,
+HK0539,ok,3/3 content words on p.190
+HK0540,empty,
+HK0541,ok,1/1 content words on p.68
+HK0542,not_checked,no content word
+HK0543,empty,
+HK0544,ok,1/1 content words on p.68
+HK0545,flagged,0/1 content words on p.151
+HK0546,empty,
+HK0547,flagged,0/1 content words on p.87
+HK0548,empty,
+HK0549,not_checked,no content word
+HK0550,ok,1/1 content words on p.193
+HK0551,ok,1/1 content words on p.193
+HK0552,empty,
+HK0553,empty,
+HK0554,not_checked,no content word
+HK0555,empty,
+HK0556,ok,2/2 content words on p.69
+HK0557,not_checked,no content word
+HK0558,ok,5/5 content words on p.103
+HK0559,ok,1/1 content words on p.78
+HK0560,ok,2/2 content words on p.117
+HK0561,flagged,0/1 content words on p.117
+HK0562,flagged,0/1 content words on p.76
+HK0563,flagged,0/1 content words on p.145
+HK0564,ok,5/5 content words on p.194
+HK0565,ok,5/5 content words on p.194
+HK0566,empty,
+HK0567,ok,7/7 content words on p.115
+HK0568,ok,3/3 content words on p.114
+HK0569,ok,7/7 content words on p.115
+HK0570,empty,
+HK0571,ok,4/4 content words on p.103
+HK0572,empty,
+HK0573,ok,6/6 content words on p.192
+HK0574,ok,1/1 content words on p.107
+HK0575,empty,
+HK0576,ok,8/8 content words on p.189
+HK0577,empty,
+HK0578,ok,1/1 content words on p.131
+HK0579,not_checked,no content word
+HK0580,empty,
+HK0581,ok,4/4 content words on p.133
+HK0582,ok,5/5 content words on p.94
+HK0583,empty,
+HK0584,empty,
+HK0585,ok,4/4 content words on p.103
+HK0586,empty,
+HK0587,empty,
+HK0588,empty,
+HK0589,empty,
+HK0590,empty,
+HK0591,flagged,1/5 content words on p.81
+HK0592,empty,
+HK0593,flagged,1/3 content words on p.82
+HK0594,ok,1/1 content words on p.77
+HK0595,empty,
+HK0596,ok,2/2 content words on p.114
+HK0597,empty,
+HK0598,ok,3/3 content words on p.113
+HK0599,empty,
+HK0600,empty,
+HK0601,ok,1/1 content words on p.67
+HK0602,ok,6/6 content words on p.70
+HK0603,empty,
+HK0604,empty,
+HK0605,empty,
+HK0606,ok,1/1 content words on p.105
+HK0607,empty,
+HK0608,empty,
+HK0609,empty,
+HK0610,ok,1/1 content words on p.112
+HK0611,ok,5/5 content words on p.94
+HK0612,empty,
+HK0613,ok,3/3 content words on p.111
+HK0614,empty,
+HK0615,empty,
+HK0616,not_checked,no content word
+HK0617,empty,
+HK0618,flagged,0/1 content words on p.92
+HK0619,empty,
+HK0620,empty,
+HK0621,empty,
+HK0622,empty,
+HK0623,ok,1/1 content words on p.186
+HK0624,empty,
+HK0625,empty,
+HK0626,ok,7/7 content words on p.103
+HK0627,empty,
+HK0628,empty,
+HK0629,ok,6/6 content words on p.108
+HK0630,flagged,0/1 content words on p.180
+HK0631,ok,1/1 content words on p.186
+HK0632,flagged,0/1 content words on p.187
+HK0633,empty,
+HK0634,empty,
+HK0635,empty,
+HK0636,empty,
+HK0637,flagged,0/1 content words on p.76
+HK0638,empty,
+HK0639,flagged,0/1 content words on p.122
+HK0640,empty,
+HK0641,empty,
+HK0642,ok,3/3 content words on p.106
+HK0643,ok,6/6 content words on p.108
+HK0644,ok,6/6 content words on p.108
+HK0645,empty,
+HK0646,empty,
+HK0647,empty,
+HK0648,flagged,0/1 content words on p.151
+HK0649,empty,
+HK0650,flagged,0/1 content words on p.180
+HK0651,ok,1/1 content words on p.90
+HK0652,empty,
+HK0653,empty,
+HK0654,empty,
+HK0655,empty,
+HK0656,ok,4/4 content words on p.191
+HK0657,ok,2/2 content words on p.86
+HK0658,empty,
+HK0659,ok,2/2 content words on p.91
+HK0660,ok,3/3 content words on p.66
+HK0661,ok,4/4 content words on p.99
+HK0662,flagged,0/1 content words on p.145
+HK0663,ok,3/3 content words on p.66
+HK0664,ok,1/1 content words on p.79
+HK0665,ok,1/1 content words on p.76
+HK0666,ok,5/5 content words on p.103
+HK0667,ok,1/1 content words on p.76
+HK0668,ok,2/2 content words on p.86
+HK0669,flagged,0/2 content words on p.79
+HK0670,ok,4/4 content words on p.85
+HK0671,ok,2/2 content words on p.116
+HK0672,ok,2/2 content words on p.116
+HK0673,not_checked,no content word
+HK0674,flagged,0/1 content words on p.172
+HK0675,not_checked,no content word
+HK0676,ok,2/2 content words on p.86
+HK0677,ok,2/2 content words on p.64
+HK0678,flagged,0/1 content words on p.145
+HK0679,flagged,0/1 content words on p.145
+HK0680,empty,
+HK0681,ok,2/2 content words on p.68
+HK0682,flagged,0/1 content words on p.180
+HK0683,flagged,0/1 content words on p.87
+HK0684,flagged,0/1 content words on p.87
+HK0685,flagged,0/1 content words on p.76
+HK0686,ok,2/2 content words on p.67
+HK0687,ok,1/1 content words on p.75
+HK0688,ok,2/2 content words on p.80
+HK0689,ok,2/2 content words on p.64
+HK0690,ok,6/6 content words on p.70
+HK0691,ok,2/2 content words on p.86
+HK0692,ok,2/2 content words on p.188
+HK0693,ok,2/2 content words on p.80
+HK0694,empty,
+HK0695,flagged,0/5 content words on p.121
+HK0696,ok,3/3 content words on p.114
+HK0697,ok,7/7 content words on p.115
+HK0698,empty,
+HK0699,not_checked,no content word
+HK0700,empty,
+HK0701,ok,2/2 content words on p.114
+HK0702,ok,2/2 content words on p.60
+HK0703,ok,1/1 content words on p.88
+HK0704,empty,
+HK0705,ok,3/3 content words on p.82
+HK0706,ok,2/2 content words on p.86
+HK0707,ok,1/1 content words on p.71
+HK0708,ok,1/1 content words on p.88
+HK0709,ok,4/4 content words on p.110
+HK0710,empty,
+HK0711,flagged,0/1 content words on p.159
+HK0712,not_checked,no content word
+HK0713,empty,
+HK0714,flagged,0/1 content words on p.159
+HK0715,ok,2/2 content words on p.98
+HK0716,ok,1/1 content words on p.69
+HK0717,ok,1/1 content words on p.69
+HK0718,empty,
+HK0719,empty,
+HK0720,ok,1/1 content words on p.71
+HK0721,empty,
+HK0722,not_checked,no content word
+HK0723,not_checked,no content word
+HK0724,empty,
+HK0725,flagged,1/5 content words on p.81
+HK0726,empty,
+HK0727,ok,1/1 content words on p.131
+HK0728,flagged,3/8 content words on p.188
+HK0729,ok,5/5 content words on p.103
+HK0730,not_checked,no content word
+HK0731,not_checked,no content word
+HK0732,ok,1/1 content words on p.79
+HK0733,ok,3/3 content words on p.67
+HK0734,empty,
+HK0735,ok,2/2 content words on p.115
+HK0736,ok,3/3 content words on p.113
+HK0737,empty,
+HK0738,not_checked,no content word
+HK0739,empty,
+HK0740,empty,
+HK0741,flagged,0/1 content words on p.189
+HK0742,empty,
+HK0743,empty,
+HK0744,ok,2/2 content words on p.98
+HK0745,ok,5/5 content words on p.122
+HK0746,empty,
+HK0747,empty,
+HK0748,empty,
+HK0749,ok,2/2 content words on p.116
+HK0750,empty,
+HK0751,empty,
+HK0752,empty,
+HK0753,ok,2/2 content words on p.72
+HK0754,flagged,0/1 content words on p.73
+HK0755,not_checked,no content word
+HK0756,ok,1/1 content words on p.78
+HK0757,ok,1/1 content words on p.67
+HK0758,empty,
+HK0759,ok,4/4 content words on p.115
+HK0760,ok,1/1 content words on p.106
+HK0761,ok,4/4 content words on p.133
+HK0762,ok,1/1 content words on p.106
+HK0763,ok,2/2 content words on p.193
+HK0764,ok,1/1 content words on p.190
+HK0765,ok,1/1 content words on p.77
+HK0766,flagged,0/1 content words on p.117
+HK0767,ok,1/1 content words on p.187
+HK0768,ok,1/1 content words on p.187
+HK0769,ok,1/1 content words on p.71
+HK0770,ok,3/3 content words on p.89
+HK0771,ok,3/3 content words on p.89
+HK0772,flagged,0/1 content words on p.12
+HK0773,ok,7/7 content words on p.108
+HK0774,ok,7/7 content words on p.108
+HK0775,ok,5/5 content words on p.105
+HK0776,ok,1/1 content words on p.194
+HK0777,empty,
+HK0778,flagged,0/1 content words on p.144
+HK0779,ok,1/1 content words on p.150
+HK0780,ok,1/1 content words on p.150
+HK0781,ok,4/4 content words on p.66
+HK0782,ok,2/2 content words on p.69
+HK0783,not_checked,no content word
+HK0784,ok,5/5 content words on p.112
+HK0785,ok,1/1 content words on p.67
+HK0786,flagged,0/1 content words on p.180
+HK0787,flagged,0/1 content words on p.180
+HK0788,ok,1/1 content words on p.187
+HK0789,ok,3/3 content words on p.109
+HK0790,empty,
+HK0791,flagged,0/1 content words on p.81
+HK0792,ok,2/2 content words on p.69
+HK0793,ok,1/1 content words on p.56
+HK0794,flagged,0/1 content words on p.73
+HK0795,not_checked,no content word
+HK0796,flagged,0/1 content words on p.73
+HK0797,flagged,0/1 content words on p.159
+HK0798,empty,
+HK0799,flagged,0/1 content words on p.2
+HK0800,empty,
+HK0801,empty,
+HK0802,flagged,0/1 content words on p.180
+HK0803,ok,1/1 content words on p.61
+HK0804,ok,1/1 content words on p.187
+HK0805,empty,
+HK0806,ok,1/1 content words on p.119
+HK0807,not_checked,no content word
+HK0808,empty,
+HK0809,ok,1/1 content words on p.187
+HK0810,flagged,0/1 content words on p.181
+HK0811,empty,
+HK0812,empty,
+HK0813,ok,2/2 content words on p.67
+HK0814,empty,
+HK0815,not_checked,no content word
+HK0816,not_checked,no content word
+HK0817,ok,3/3 content words on p.99
+HK0818,ok,2/2 content words on p.97
+HK0819,ok,4/4 content words on p.103
+HK0820,ok,4/4 content words on p.85
+HK0821,ok,2/2 content words on p.84
+HK0822,ok,4/4 content words on p.103
+HK0823,ok,1/1 content words on p.187
+HK0824,ok,2/2 content words on p.188
+HK0825,flagged,0/1 content words on p.146
+HK0826,flagged,0/1 content words on p.179
+HK0827,empty,
+HK0828,ok,2/2 content words on p.97
+HK0829,ok,4/4 content words on p.65
+HK0830,empty,
+HK0831,ok,1/1 content words on p.104
+HK0832,empty,
+HK0833,ok,2/2 content words on p.84
+HK0834,ok,1/1 content words on p.178
+HK0835,ok,1/1 content words on p.178
+HK0836,flagged,0/1 content words on p.73
+HK0837,not_checked,no content word
+HK0838,ok,1/1 content words on p.72
+HK0839,ok,2/2 content words on p.193
+HK0840,ok,2/2 content words on p.194
+HK0841,ok,2/2 content words on p.193
+HK0842,ok,5/5 content words on p.103
+HK0843,flagged,1/3 content words on p.82
+HK0844,empty,
+HK0845,empty,
+HK0846,empty,
+HK0847,empty,
+HK0848,flagged,0/1 content words on p.189
+HK0849,empty,
+HK0850,empty,
+HK0851,empty,
+HK0852,ok,3/3 content words on p.109
+HK0853,ok,5/5 content words on p.105
+HK0854,empty,
+HK0855,ok,6/6 content words on p.192
+HK0856,flagged,0/1 content words on p.91
+HK0857,empty,
+HK0858,empty,
+HK0859,ok,1/1 content words on p.131
+HK0860,empty,
+HK0861,empty,
+HK0862,empty,
+HK0863,empty,
+HK0864,empty,
+HK0865,empty,
+HK0866,empty,
+HK0867,ok,3/3 content words on p.106
+HK0868,empty,
+HK0869,ok,1/1 content words on p.111
+HK0870,ok,3/3 content words on p.111
+HK0871,ok,2/2 content words on p.188
+HK0872,ok,1/1 content words on p.187
+HK0873,flagged,0/1 content words on p.142
+HK0874,ok,2/2 content words on p.95
+HK0875,ok,2/2 content words on p.95
+HK0876,ok,4/4 content words on p.85
+HK0877,ok,3/3 content words on p.66
+HK0878,ok,1/1 content words on p.75
+HK0879,flagged,1/5 content words on p.81
+HK0880,ok,2/2 content words on p.60
+HK0881,flagged,0/1 content words on p.173
+HK0882,empty,
+HK0883,ok,3/3 content words on p.190
+HK0884,ok,1/1 content words on p.81
+HK0885,not_checked,no content word
+HK0886,ok,1/1 content words on p.124
+HK0887,ok,1/1 content words on p.124
+HK0888,ok,3/3 content words on p.66
+HK0889,ok,2/2 content words on p.99
+HK0890,empty,
+HK0891,empty,
+HK0892,empty,
+HK0893,empty,
+HK0894,empty,
+HK0895,ok,2/2 content words on p.86
+HK0896,empty,
+HK0897,ok,2/2 content words on p.97
+HK0898,ok,3/3 content words on p.67
+HK0899,ok,2/2 content words on p.100
+HK0900,flagged,0/1 content words on p.85
+HK0901,empty,
+HK0902,empty,
+HK0903,empty,

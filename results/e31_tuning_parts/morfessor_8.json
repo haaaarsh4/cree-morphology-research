@@ -1,0 +1,11 @@
+{
+ "arm": "morfessor",
+ "idx": 8,
+ "dropout": 0.3,
+ "width": 128,
+ "weight_decay": 0.01,
+ "dev_bpc": 2.5537956479799466,
+ "epochs_run": 2.0,
+ "seconds": 227.3,
+ "windows": 67862
+}

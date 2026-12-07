@@ -1,0 +1,72 @@
+{
+  "generated_by": "code/unsupervised_structure.py --pcf",
+  "design": "the FST gold final morph defines the cell and is the answer key; the ranking model sees only corpus type/stem/suffix counts",
+  "items_with_a_boundary": 1180,
+  "items_with_gold_suffix_in_candidates": 852,
+  "items_with_no_prefix_backoff_reaching_8_siblings": 20,
+  "items_conditioned_on_the_exact_stem": 26,
+  "prefix_backoff_levels": {
+    "0": 20,
+    "3": 80,
+    "4": 184,
+    "5": 183,
+    "6": 179,
+    "7": 121,
+    "8": 50,
+    "9": 11,
+    "10": 13,
+    "11": 8,
+    "12": 1,
+    "13": 1,
+    "14": 1
+  },
+  "candidates": 300,
+  "stem_conditioned": {
+    "top1": 0.228,
+    "top5": 0.473,
+    "top10": 0.594,
+    "mrr": 0.34,
+    "mean_rank": 45.48
+  },
+  "unconditional_frequency_baseline": {
+    "top1": 0.035,
+    "top5": 0.394,
+    "top10": 0.592,
+    "mrr": 0.159,
+    "mean_rank": 31.27
+  },
+  "by_boundary_count": {
+    "2": {
+      "n": 314,
+      "top10": 0.494,
+      "mrr": 0.18
+    },
+    "3": {
+      "n": 189,
+      "top10": 0.624,
+      "mrr": 0.353
+    },
+    "4": {
+      "n": 185,
+      "top10": 0.67,
+      "mrr": 0.466
+    },
+    "5": {
+      "n": 112,
+      "top10": 0.714,
+      "mrr": 0.556
+    },
+    "6": {
+      "n": 52,
+      "top10": 0.558,
+      "mrr": 0.343
+    }
+  },
+  "bootstrap_mean_rank_improvement": {
+    "mean": -14.21,
+    "ci95": [
+      -20.28,
+      -8.33
+    ]
+  }
+}

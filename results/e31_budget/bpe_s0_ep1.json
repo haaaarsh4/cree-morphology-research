@@ -1,0 +1,25 @@
+{
+ "arm": "bpe",
+ "seed": 0,
+ "epochs": 1,
+ "dev_bpc": 2.845,
+ "seconds": 66.6,
+ "windows": 67710,
+ "config": {
+  "dropout": 0.0,
+  "width": 188,
+  "weight_decay": 0.01
+ },
+ "train": {
+  "seconds": 63.5,
+  "steps": 4231,
+  "steps_run": 4231,
+  "epochs": 1,
+  "epochs_run": 1.0,
+  "first_loss": 33.6115,
+  "last_loss": 3.5651,
+  "dev_history": [],
+  "best_dev_bpc": null,
+  "best_step": 0
+ }
+}

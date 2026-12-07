@@ -1,0 +1,72 @@
+{
+  "rows": 903,
+  "by_source": {
+    "DACANAY2024": 432,
+    "OKIMASIS_TEXT": 324,
+    "HARRIGAN2017": 67,
+    "MEETCREE1981": 45,
+    "OKIMASIS_WORKBOOK": 22,
+    "SCHMIRLER2020": 15,
+    "OXFORD2019": 10,
+    "ARPPE2019": 9,
+    "SNOEK2014": 1
+  },
+  "citation": {
+    "yes": 832,
+    "no": 71
+  },
+  "evidence": {
+    "none": 13,
+    "template": 141,
+    "header-stem": 12,
+    "affix": 25,
+    "hyphen": 590,
+    "chart-template": 73,
+    "image": 41,
+    "tsv": 8
+  },
+  "blind": {
+    "not_in_blind": 67,
+    "match": 836
+  },
+  "blind_by_source": {
+    "ARPPE2019": {
+      "match": 1
+    },
+    "DACANAY2024": {
+      "match": 431,
+      "not_in_blind": 1
+    },
+    "HARRIGAN2017": {
+      "match": 60,
+      "not_in_blind": 1
+    },
+    "MEETCREE1981": {
+      "match": 41,
+      "not_in_blind": 2
+    },
+    "OKIMASIS_TEXT": {
+      "not_in_blind": 59,
+      "match": 265
+    },
+    "OKIMASIS_WORKBOOK": {
+      "match": 19
+    },
+    "OXFORD2019": {
+      "match": 8
+    },
+    "SCHMIRLER2020": {
+      "not_in_blind": 3,
+      "match": 11
+    },
+    "SNOEK2014": {
+      "not_in_blind": 1
+    }
+  },
+  "mechanical": {
+    "no_gloss": 314,
+    "geminate": 33
+  },
+  "conflicts": 60,
+  "affix_variants": 25
+}

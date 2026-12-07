@@ -1,0 +1,23 @@
+{
+ "kind": "exploratory_dev_budget_check",
+ "note": "dev carve-out only; not an E30 endpoint; not in any Holm family",
+ "arm": "e29_r5",
+ "seed": 1,
+ "epochs": 1,
+ "steps": 4022,
+ "sentences": 64361,
+ "lam": 0.1,
+ "params": 1921557,
+ "delta_params_pct": -0.127,
+ "dev_bpc": 2.5111,
+ "train": {
+  "seconds": 450.3,
+  "first_loss": 4.2531,
+  "last_loss": 2.9601,
+  "sentences": 64361,
+  "steps": 4022
+ },
+ "device": "cuda:0",
+ "torch": "2.6.0+cu124",
+ "wall_seconds": 456.3
+}

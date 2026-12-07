@@ -1,0 +1,283 @@
+{
+  "buckets": {
+    "monomorphemic": 395,
+    "both_known": 731,
+    "suffix_only": 437,
+    "stem_only": 15
+  },
+  "arms": {
+    "standard1024": {
+      "precision": 0.283,
+      "recall": 0.812,
+      "f1": 0.42,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 8293,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.4273,
+      "bench_fertility": 6.255,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.8702
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.5937,
+          "stem_chars_in_multi_char_pieces": 0.9587,
+          "word_chars_in_multi_char_pieces": 0.8669
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.7185,
+          "stem_chars_in_multi_char_pieces": 0.9478,
+          "word_chars_in_multi_char_pieces": 0.8621
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 1.0,
+          "word_chars_in_multi_char_pieces": 0.9035
+        }
+      }
+    },
+    "morphvocab1024": {
+      "precision": 0.267,
+      "recall": 0.88,
+      "f1": 0.41,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 9535,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.6633,
+      "bench_fertility": 7.042,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.6048
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.8728,
+          "stem_chars_in_multi_char_pieces": 0.9105,
+          "word_chars_in_multi_char_pieces": 0.8202
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.9497,
+          "stem_chars_in_multi_char_pieces": 0.7342,
+          "word_chars_in_multi_char_pieces": 0.6461
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 0.9787,
+          "word_chars_in_multi_char_pieces": 0.694
+        }
+      }
+    },
+    "induced_fert": {
+      "precision": 0.236,
+      "recall": 0.779,
+      "f1": 0.363,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 9542,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.3736,
+      "bench_fertility": 7.047,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.8375
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.6498,
+          "stem_chars_in_multi_char_pieces": 0.9344,
+          "word_chars_in_multi_char_pieces": 0.8241
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.8764,
+          "stem_chars_in_multi_char_pieces": 0.9399,
+          "word_chars_in_multi_char_pieces": 0.8551
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 1.0,
+          "word_chars_in_multi_char_pieces": 0.8243
+        }
+      }
+    },
+    "morphhybrid1024": {
+      "precision": 0.31,
+      "recall": 0.832,
+      "f1": 0.451,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 7769,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.6161,
+      "bench_fertility": 5.923,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.8468
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.8482,
+          "stem_chars_in_multi_char_pieces": 0.9654,
+          "word_chars_in_multi_char_pieces": 0.8938
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.9428,
+          "stem_chars_in_multi_char_pieces": 0.9364,
+          "word_chars_in_multi_char_pieces": 0.8548
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 1.0,
+          "word_chars_in_multi_char_pieces": 0.8914
+        }
+      }
+    },
+    "morphhybrid1024_4k": {
+      "precision": 0.31,
+      "recall": 0.832,
+      "f1": 0.451,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 7769,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.6161,
+      "bench_fertility": 5.923,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.8468
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.8482,
+          "stem_chars_in_multi_char_pieces": 0.9654,
+          "word_chars_in_multi_char_pieces": 0.8938
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.9428,
+          "stem_chars_in_multi_char_pieces": 0.9364,
+          "word_chars_in_multi_char_pieces": 0.8548
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 1.0,
+          "word_chars_in_multi_char_pieces": 0.8914
+        }
+      }
+    },
+    "morphallo1024": {
+      "precision": 0.271,
+      "recall": 0.822,
+      "f1": 0.408,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 8758,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.6633,
+      "bench_fertility": 6.55,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.7022
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.8974,
+          "stem_chars_in_multi_char_pieces": 0.9502,
+          "word_chars_in_multi_char_pieces": 0.863
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.9725,
+          "stem_chars_in_multi_char_pieces": 0.8402,
+          "word_chars_in_multi_char_pieces": 0.7511
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 1.0,
+          "word_chars_in_multi_char_pieces": 0.7865
+        }
+      }
+    },
+    "morphallo1024_4k": {
+      "precision": 0.271,
+      "recall": 0.822,
+      "f1": 0.408,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 8758,
+      "vocab_pieces": 1062,
+      "parameters": 1931136,
+      "morph_coverage": 0.6633,
+      "bench_fertility": 6.55,
+      "by_bucket": {
+        "monomorphemic": {
+          "items": 395,
+          "suffix_is_piece": null,
+          "stem_chars_in_multi_char_pieces": null,
+          "word_chars_in_multi_char_pieces": 0.7022
+        },
+        "both_known": {
+          "items": 731,
+          "suffix_is_piece": 0.8974,
+          "stem_chars_in_multi_char_pieces": 0.9502,
+          "word_chars_in_multi_char_pieces": 0.863
+        },
+        "suffix_only": {
+          "items": 437,
+          "suffix_is_piece": 0.9725,
+          "stem_chars_in_multi_char_pieces": 0.8402,
+          "word_chars_in_multi_char_pieces": 0.7511
+        },
+        "stem_only": {
+          "items": 15,
+          "suffix_is_piece": 0.0,
+          "stem_chars_in_multi_char_pieces": 1.0,
+          "word_chars_in_multi_char_pieces": 0.7865
+        }
+      }
+    }
+  }
+}

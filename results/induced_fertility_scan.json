@@ -1,0 +1,94 @@
+{
+  "target_fst_morphvocab_fertility": 7.042,
+  "benchmark_items": 1578,
+  "scan": {
+    "192": {
+      "budget": 192,
+      "vocab": 204,
+      "boundary_f1": 0.343,
+      "precision": 0.215,
+      "recall": 0.839,
+      "mean_pieces_per_word": 8.138,
+      "delta_to_fst_fertility": 1.096
+    },
+    "256": {
+      "budget": 256,
+      "vocab": 267,
+      "boundary_f1": 0.351,
+      "precision": 0.224,
+      "recall": 0.812,
+      "mean_pieces_per_word": 7.643,
+      "delta_to_fst_fertility": 0.601
+    },
+    "320": {
+      "budget": 320,
+      "vocab": 332,
+      "boundary_f1": 0.356,
+      "precision": 0.229,
+      "recall": 0.799,
+      "mean_pieces_per_word": 7.392,
+      "delta_to_fst_fertility": 0.35
+    },
+    "384": {
+      "budget": 384,
+      "vocab": 396,
+      "boundary_f1": 0.359,
+      "precision": 0.232,
+      "recall": 0.789,
+      "mean_pieces_per_word": 7.238,
+      "delta_to_fst_fertility": 0.196
+    },
+    "448": {
+      "budget": 448,
+      "vocab": 459,
+      "boundary_f1": 0.363,
+      "precision": 0.236,
+      "recall": 0.779,
+      "mean_pieces_per_word": 7.047,
+      "delta_to_fst_fertility": 0.005
+    },
+    "512": {
+      "budget": 512,
+      "vocab": 521,
+      "boundary_f1": 0.374,
+      "precision": 0.245,
+      "recall": 0.791,
+      "mean_pieces_per_word": 6.907,
+      "delta_to_fst_fertility": -0.135
+    },
+    "640": {
+      "budget": 640,
+      "vocab": 649,
+      "boundary_f1": 0.376,
+      "precision": 0.25,
+      "recall": 0.76,
+      "mean_pieces_per_word": 6.579,
+      "delta_to_fst_fertility": -0.463
+    },
+    "768": {
+      "budget": 768,
+      "vocab": 776,
+      "boundary_f1": 0.39,
+      "precision": 0.261,
+      "recall": 0.772,
+      "mean_pieces_per_word": 6.42,
+      "delta_to_fst_fertility": -0.622
+    }
+  },
+  "chosen_budget": 448,
+  "chosen": {
+    "budget": 448,
+    "vocab": 459,
+    "boundary_f1": 0.363,
+    "precision": 0.236,
+    "recall": 0.779,
+    "mean_pieces_per_word": 7.047,
+    "delta_to_fst_fertility": 0.005
+  },
+  "vocabulary": {
+    "active_pieces": 459,
+    "padding": 603,
+    "total_tokens_with_specials": 1066
+  },
+  "note": "fertility is greedy longest-match pieces per benchmark word, the same encoder and the same 1,578 items as every E19 arm; F1 is against FST gold and is computed only inside score()."
+}

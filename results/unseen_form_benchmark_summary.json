@@ -1,0 +1,16 @@
+{
+  "candidates": 46409,
+  "fst_valid": 29536,
+  "benchmark_items": 1578,
+  "buckets": 22,
+  "by_boundaries": {
+    "0": 372,
+    "1": 361,
+    "2": 315,
+    "3": 271,
+    "4": 163,
+    "5": 90,
+    "6": 6
+  },
+  "mean_length": 13.91
+}

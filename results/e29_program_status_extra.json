@@ -1,0 +1,19 @@
+{
+ "label": "lstm",
+ "done": 24,
+ "total": 59,
+ "last": {
+  "job": {
+   "arm": "lstm",
+   "seed": 4,
+   "stream": "stemhold",
+   "lam": null,
+   "gpu": 3,
+   "ladder": false
+  },
+  "status": "ok",
+  "seconds": 142.7,
+  "log": "/nfs/u50/upadhh1/Archer-Robot-Vocal-Collaboration-System/research/morphology_research/logs/e29_lstm_s4_stemhold.log"
+ },
+ "at": "2026-12-04T20:12:49Z"
+}

@@ -1,0 +1,11 @@
+{
+ "arm": "morph_bpe",
+ "idx": 5,
+ "dropout": 0.1,
+ "width": 128,
+ "weight_decay": 0.1,
+ "dev_bpc": 2.456439528796177,
+ "epochs_run": 2.0,
+ "seconds": 569.3,
+ "windows": 67884
+}

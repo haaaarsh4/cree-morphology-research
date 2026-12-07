@@ -1,0 +1,452 @@
+{
+ "generated_by": "manual audit of docs/RESEARCH_COMPLETE_RECORD.md, 2026-12-06",
+ "purpose": "Numbers removed from the record because they were measured on the contaminated sentence-level test split. Used only by cree_morphology/checks/check_record_consistency.py; never cited as evidence.",
+ "contaminated_split": {
+  "test_file": "data/lm_test.jsonl",
+  "test_documents": 87,
+  "documents_also_in_train": 18,
+  "test_sentences": 1890,
+  "shared_sentences": 552,
+  "why_invalid": "18 of the 87 test documents also appear in data/lm_train.jsonl, so every test number mixes memorised documents with held-out ones."
+ },
+ "withdrawn": [
+  {
+   "experiment": "E13",
+   "number": "0.586",
+   "context": "642 to 4,138 pieces at matched parameters, nats/char",
+   "reason": "results/vocab_budget_audit.json is produced by cree_morphology/tokenization/vocab_budget.py, which takes train_sents, test_sents = LM.splits(), i.e. data/lm_test.jsonl"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.3925",
+   "context": "text BPC, bpe",
+   "reason": "cree_morphology/experiments/e28/e28_lm.py evaluates on data/lm_test.jsonl"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.3971",
+   "context": "text BPC, unigram / induced_fert",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.3906",
+   "context": "text BPC, barrier_unigram",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.4140",
+   "context": "text BPC, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.4826",
+   "context": "text BPC, position",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.6466",
+   "context": "text BPC, unigram_sample",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.4399",
+   "context": "text BPC, paradigm",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.7796",
+   "context": "unseen BPC, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.7694",
+   "context": "unseen BPC, unigram / induced_fert",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.7621",
+   "context": "unseen BPC, barrier_unigram",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.7735",
+   "context": "unseen BPC, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.8409",
+   "context": "unseen BPC, position",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.9712",
+   "context": "unseen BPC, unigram_sample",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "2.8261",
+   "context": "unseen BPC, paradigm",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0046",
+   "context": "delta text BPC, unigram / induced_fert",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0019",
+   "context": "delta text BPC, barrier_unigram",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0215",
+   "context": "delta text BPC, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0901",
+   "context": "delta text BPC, position",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.2541",
+   "context": "delta text BPC, unigram_sample",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0474",
+   "context": "delta text BPC, paradigm",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0419",
+   "context": "fresh-seed delta, paradigm",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E28",
+   "number": "0.0512",
+   "context": "fresh-seed unseen delta, paradigm",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5598",
+   "context": "C1 mean overall bits/char, e29_r5",
+   "reason": "cree_morphology/experiments/e29/e29_run.py: C1 is bits/char on data/lm_test.jsonl"
+  },
+  {
+   "experiment": "E29",
+   "number": "0.0396",
+   "context": "C1 delta vs BPE",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "6.32",
+   "context": "C1 paired t",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "0.00014",
+   "context": "C1 raw p",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "0.00041",
+   "context": "C1 Holm p",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "0.0398",
+   "context": "C1 confirmation delta",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "0.00081",
+   "context": "C1 confirmation p",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5235",
+   "context": "overall test bits/char, BPE",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5632",
+   "context": "overall test bits/char, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.3713",
+   "context": "overall test bits/char, LSTM",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "1.1639",
+   "context": "overall test bits/char, word 3-gram",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "4.0545",
+   "context": "task ladder, bpe",
+   "reason": "cree_morphology/experiments/e29/e29_run.py: the ladder sample is drawn from data/lm_test.jsonl"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5069",
+   "context": "task ladder, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.4665",
+   "context": "task ladder, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.4432",
+   "context": "task ladder, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.0495",
+   "context": "task ladder, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.8737",
+   "context": "task ladder, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.9536",
+   "context": "task ladder, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.0151",
+   "context": "task ladder, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.4069",
+   "context": "task ladder, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5469",
+   "context": "task ladder, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5370",
+   "context": "task ladder, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5803",
+   "context": "task ladder, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.7454",
+   "context": "task ladder, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5392",
+   "context": "task ladder, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.4980",
+   "context": "task ladder, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.4737",
+   "context": "task ladder, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "6.8102",
+   "context": "low-data 100k, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.9385",
+   "context": "low-data 300k, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.3228",
+   "context": "low-data 1m, bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "4.8986",
+   "context": "low-data 100k, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.3619",
+   "context": "low-data 300k, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.5496",
+   "context": "low-data 1m, char",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.0536",
+   "context": "low-data 100k, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.7299",
+   "context": "low-data 300k, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.1010",
+   "context": "low-data 1m, e29_r5",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "6.9904",
+   "context": "low-data 100k, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "3.7903",
+   "context": "low-data 300k, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E29",
+   "number": "2.3062",
+   "context": "low-data 1m, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E30",
+   "number": "0.1319",
+   "context": "E5 overall BPC on lm_test",
+   "reason": "E30 E5 is the sentence-level overall BPC and uses data/lm_test.jsonl"
+  },
+  {
+   "experiment": "E30",
+   "number": "0.0004",
+   "context": "E5 Holm p",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E30",
+   "number": "0.0803",
+   "context": "secondary overall BPC, unigram",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E30",
+   "number": "0.0937",
+   "context": "secondary overall BPC, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1153",
+   "context": "bridge column, C1 on the old E30 test, bpe",
+   "reason": "the bridge column is the old sentence-level lm_test score, kept only to show the split repair"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1198",
+   "context": "bridge column, unigram",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1097",
+   "context": "bridge column, morfessor",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1128",
+   "context": "bridge column, samds",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1180",
+   "context": "bridge column, morph_bpe",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1006",
+   "context": "bridge column, samds_no_slot",
+   "reason": "same contaminated split"
+  },
+  {
+   "experiment": "E31",
+   "number": "2.1148",
+   "context": "bridge column, samds_no_mdl",
+   "reason": "same contaminated split"
+  }
+ ]
+}

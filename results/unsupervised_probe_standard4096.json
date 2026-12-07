@@ -1,0 +1,38 @@
+{
+  "generated_by": "code/unsupervised_structure.py --probe",
+  "arm": "standard4096",
+  "design": "the LM saw no morphology of any kind. Boundary AUC is computed over the model's own token-start positions inside each benchmark word, in its B3 POS-matched context. 0.5 = the model's surprisal says nothing about where the morph boundaries are.",
+  "seeds": [
+    {
+      "seed": 0,
+      "step": 2000,
+      "auc": 0.4896,
+      "boundary_positions": 1789,
+      "non_boundary_positions": 4256
+    },
+    {
+      "seed": 1,
+      "step": 2000,
+      "auc": 0.5173,
+      "boundary_positions": 1789,
+      "non_boundary_positions": 4256
+    },
+    {
+      "seed": 2,
+      "step": 2000,
+      "auc": 0.4925,
+      "boundary_positions": 1789,
+      "non_boundary_positions": 4256
+    }
+  ],
+  "mean_auc": 0.4998,
+  "within_word_label_permutation_null": {
+    "mean": 0.5092,
+    "ci95": [
+      0.5001,
+      0.5215
+    ],
+    "reps": 20
+  },
+  "items": 1578
+}

@@ -1,0 +1,106 @@
+{
+  "design": "the strict rule (no Err/ analysis) plus the analyser's own orthographic and fragment-error pathways; a relaxation of the same lexicon, not an independent second analyser",
+  "fst": "GiellaLT lang-crk analyser-gt-desc + generator-gt-desc.borders",
+  "levels": {
+    "strict": "clean analysis regenerates the surface",
+    "orth": "only +Err/Orth analyses regenerate it (spelling variation)",
+    "fragment": "only +Err/Frag-type analyses do (tolerance, not morphology)"
+  },
+  "populations": {
+    "train_types_sample": {
+      "forms": 6000,
+      "strict": 807,
+      "strict_share": 0.1345,
+      "orth_only": 61,
+      "fragment_only": 281,
+      "none": 4851,
+      "relaxed_share": 0.1915,
+      "relaxed_gain_forms": 342,
+      "relaxed_gain_share_of_rejections": 0.0659,
+      "error_pathways": {
+        "Frag": 281,
+        "Orth": 61
+      },
+      "relaxed_gain_with_unknown_segment": 0
+    },
+    "test_types": {
+      "forms": 11102,
+      "strict": 1323,
+      "strict_share": 0.1192,
+      "orth_only": 116,
+      "fragment_only": 246,
+      "none": 9417,
+      "relaxed_share": 0.1518,
+      "relaxed_gain_forms": 362,
+      "relaxed_gain_share_of_rejections": 0.037,
+      "error_pathways": {
+        "Frag": 246,
+        "Orth": 116
+      },
+      "relaxed_gain_with_unknown_segment": 2
+    },
+    "unseen_test_types": {
+      "forms": 5589,
+      "strict": 316,
+      "strict_share": 0.0565,
+      "orth_only": 81,
+      "fragment_only": 43,
+      "none": 5149,
+      "relaxed_share": 0.0787,
+      "relaxed_gain_forms": 124,
+      "relaxed_gain_share_of_rejections": 0.0235,
+      "error_pathways": {
+        "Frag": 43,
+        "Orth": 81
+      },
+      "relaxed_gain_with_unknown_segment": 0
+    },
+    "benchmark_candidate_pool": {
+      "forms": 46409,
+      "strict": 32301,
+      "strict_share": 0.696,
+      "orth_only": 213,
+      "fragment_only": 899,
+      "none": 12996,
+      "relaxed_share": 0.72,
+      "relaxed_gain_forms": 1112,
+      "relaxed_gain_share_of_rejections": 0.0788,
+      "error_pathways": {
+        "Frag": 899,
+        "Orth": 213
+      },
+      "relaxed_gain_with_unknown_segment": 0
+    }
+  },
+  "corpus_coverage": {
+    "estimate": "strict coverage exact from the released gold; the relaxed increment is a Horvitz-Thompson sum over a uniform sample of training types (n = 6,000), so only the increment is sampled",
+    "train_types_total": 186815,
+    "train_tokens": 1048555,
+    "sample_types": 6000,
+    "strict_types": 23568,
+    "strict_type_share": 0.1262,
+    "strict_tokens": 282007,
+    "strict_token_share": 0.2689,
+    "relaxed_only_in_sample": 342,
+    "relaxed_type_increment_estimate": 10648.5,
+    "relaxed_type_share_estimate": 0.1832,
+    "relaxed_token_increment_estimate": 33626.7,
+    "relaxed_token_share_estimate": 0.301
+  },
+  "benchmark_effect": {
+    "candidate_pool": 46409,
+    "strict_analysable": 32301,
+    "relaxed_analysable": 33413,
+    "extra_candidates": 1112,
+    "extra_share_of_pool": 0.024,
+    "benchmark_items_released": 1578,
+    "note": "the released 1,578 items are unchanged: every one passes the strict rule.  This measures how much of the pool the strict rule excludes."
+  },
+  "released_benchmark_levels": {
+    "strict": 1578
+  },
+  "verdict": {
+    "share_of_rejections_that_are_orthographic": 0.6532,
+    "reading": "fragment tolerance dominates the relaxed gain, so most rejected forms are not thereby shown to be legitimate variants; the orthographic share is the defensible part of the relaxation"
+  }
+}

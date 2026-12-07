@@ -1,0 +1,68 @@
+{
+  "source": "standard1024_4k",
+  "target": "swap_hybrid1024_4k",
+  "steps": 500,
+  "vocab": 1066,
+  "seeds": {
+    "0": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "1": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "2": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "3": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "4": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "5": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "6": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "7": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "8": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "9": {
+      "copied_pieces": 563,
+      "composed_pieces": 503,
+      "missing_keys": [],
+      "unexpected_keys": []
+    }
+  }
+}

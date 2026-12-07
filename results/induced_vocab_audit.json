@@ -1,0 +1,93 @@
+{
+  "types": 186815,
+  "branching_entropy": {
+    "distinct_pieces": 108692,
+    "top20": [
+      "ki",
+      "ka",
+      "na",
+      "ta",
+      "mi",
+      "kā",
+      "ci",
+      "mā",
+      "wa",
+      "it",
+      "si",
+      "ni",
+      "oh",
+      "ma",
+      "ani",
+      "pi",
+      "isi",
+      "ko",
+      "wi",
+      "hk"
+    ],
+    "padded_to_match_budget": 0,
+    "mean_pieces_per_type": 1.973
+  },
+  "em_rejected": {
+    "distinct_pieces": 0,
+    "top20": [],
+    "padded_to_match_budget": 0,
+    "mean_pieces_per_type": 11.808
+  },
+  "source_used_for_e19": "E17e unigram LM, vocab 4096",
+  "unigram1024": {
+    "distinct_pieces": 1024,
+    "top20": [
+      "ki",
+      "kā",
+      "ka",
+      "mina",
+      "ni",
+      "ci",
+      "wa",
+      "māka",
+      "kita",
+      "ot",
+      "wi",
+      "ak",
+      "na",
+      "isi",
+      "ik",
+      "ta",
+      "ohci",
+      "in",
+      "ma",
+      "hk"
+    ],
+    "padded_to_match_budget": 32,
+    "mean_pieces_per_type": 4.538
+  },
+  "unigram4096": {
+    "distinct_pieces": 4096,
+    "top20": [
+      "ki",
+      "kā",
+      "mina",
+      "ka",
+      "māka",
+      "kita",
+      "ni",
+      "ohci",
+      "ot",
+      "ak",
+      "isi",
+      "ci",
+      "ēkosi",
+      "hk",
+      "wa",
+      "wak",
+      "cik",
+      "êkwa",
+      "na",
+      "ihk"
+    ],
+    "padded_to_match_budget": 46,
+    "mean_pieces_per_type": 3.545
+  },
+  "induced1024_pieces": 1024,
+  "induced4096_pieces": 4096
+}

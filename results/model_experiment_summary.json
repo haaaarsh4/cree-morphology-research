@@ -1,0 +1,157 @@
+{
+  "experiment": "standalone small-LM tokenizer comparison on real Cree",
+  "config": {
+    "params_approx": 1200000,
+    "layers": 4,
+    "d_model": 192,
+    "heads": 4,
+    "ctx": 128,
+    "batch": 16,
+    "steps": 4000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "merges": 600,
+    "encoder": "greedy longest-match",
+    "metric": "bits per character (comparable across tokenizers)"
+  },
+  "summary": {
+    "standard": {
+      "bits_per_char_all": {
+        "mean": 3.4817,
+        "sd": 0.0187,
+        "values": [
+          3.4573,
+          3.5028,
+          3.4851
+        ]
+      },
+      "bits_per_char_unseen": {
+        "mean": 3.9956,
+        "sd": 0.0216,
+        "values": [
+          3.9656,
+          4.0157,
+          4.0054
+        ]
+      },
+      "next_token_acc_all": {
+        "mean": 0.2098,
+        "sd": 0.0035,
+        "values": [
+          0.2145,
+          0.206,
+          0.2089
+        ]
+      },
+      "next_token_acc_unseen": {
+        "mean": 0.0339,
+        "sd": 0.0022,
+        "values": [
+          0.0307,
+          0.0357,
+          0.0352
+        ]
+      },
+      "vocab": 642,
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "barrier": {
+      "bits_per_char_all": {
+        "mean": 3.5245,
+        "sd": 0.0369,
+        "values": [
+          3.5455,
+          3.4727,
+          3.5554
+        ]
+      },
+      "bits_per_char_unseen": {
+        "mean": 4.0493,
+        "sd": 0.0279,
+        "values": [
+          4.0568,
+          4.012,
+          4.0792
+        ]
+      },
+      "next_token_acc_all": {
+        "mean": 0.2164,
+        "sd": 0.0023,
+        "values": [
+          0.2157,
+          0.2194,
+          0.214
+        ]
+      },
+      "next_token_acc_unseen": {
+        "mean": 0.0339,
+        "sd": 0.0052,
+        "values": [
+          0.0412,
+          0.0291,
+          0.0315
+        ]
+      },
+      "vocab": 642,
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "paired": {
+    "bits_per_char_all": {
+      "barrier_minus_standard": [
+        0.0882,
+        -0.0301,
+        0.0703
+      ],
+      "mean": 0.0428,
+      "sd": 0.0638,
+      "n": 3,
+      "t": 1.16
+    },
+    "bits_per_char_unseen": {
+      "barrier_minus_standard": [
+        0.0912,
+        -0.0037,
+        0.0738
+      ],
+      "mean": 0.0538,
+      "sd": 0.0505,
+      "n": 3,
+      "t": 1.84
+    },
+    "next_token_acc_all": {
+      "barrier_minus_standard": [
+        0.0012,
+        0.0134,
+        0.0051
+      ],
+      "mean": 0.0066,
+      "sd": 0.0062,
+      "n": 3,
+      "t": 1.83
+    },
+    "next_token_acc_unseen": {
+      "barrier_minus_standard": [
+        0.0105,
+        -0.0066,
+        -0.0037
+      ],
+      "mean": 0.0001,
+      "sd": 0.0092,
+      "n": 3,
+      "t": 0.01
+    }
+  },
+  "paired_note": "sd and t recomputed from the per-seed eval files with the sample standard deviation over n=3 seeds; the previous values (sd 0.0521, t 2.26 for unseen BPC) used an inconsistent denominator. Direction unchanged, confidence weaker."
+}

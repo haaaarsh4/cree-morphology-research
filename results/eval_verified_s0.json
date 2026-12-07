@@ -1,0 +1,18 @@
+{
+  "arm": "verified",
+  "final_step": 2000,
+  "vocab": 642,
+  "merges": 600,
+  "bits_per_char_all": 3.4416,
+  "bits_per_char_unseen": 3.912,
+  "next_token_acc_all": 0.2151,
+  "next_token_acc_unseen": 0.0286,
+  "word_completion_exact": 0.0,
+  "word_completion_exact_unseen": 0.0,
+  "chars": 241403,
+  "chars_unseen": 81991,
+  "unseen_tokens": 36210,
+  "completion_items": 1735,
+  "completion_items_unseen": 710,
+  "seed": 0
+}

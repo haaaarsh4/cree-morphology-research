@@ -1,0 +1,511 @@
+{
+  "seed": 5,
+  "requested": 50,
+  "new_rows_in_key": 54,
+  "by_source": {
+    "MEETCREE1981": 45,
+    "OXFORD2019": 10
+  },
+  "sample": [
+    {
+      "word": "omaskisina",
+      "split": "o|maskisin|a",
+      "gloss": "his shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (omaskisina (3s))",
+      "page_text": "omaskisina (3s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "miskîsik",
+      "split": "mi|skîsik",
+      "gloss": "an eye",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.47 (mi- 'general possessor' ... miskîsik 'an eye')",
+      "page_text": "mi- 'general possessor' ... miskîsik 'an eye'  [p.47]",
+      "concatenates": true
+    },
+    {
+      "word": "otêmiwâwak",
+      "split": "o|têm|iwâw|ak",
+      "gloss": "their horses, dogs",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (otêmiwâwak (3p pl))",
+      "page_text": "otêmiwâwak (3p pl)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nimaskisinihk",
+      "split": "ni|maskisin|ihk",
+      "gloss": "in my shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.47 (nimaskisinihk 'in my shoes' (locative ending -ihk))",
+      "page_text": "nimaskisinihk 'in my shoes' (locative ending -ihk)  [p.47]",
+      "concatenates": true
+    },
+    {
+      "word": "otastotin",
+      "split": "ot|astotin",
+      "gloss": "his cap",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.44 (otastotin 'his cap')",
+      "page_text": "otastotin 'his cap'  [p.44]",
+      "concatenates": true
+    },
+    {
+      "word": "tawâpahtam",
+      "split": "ta|wâpaht|am",
+      "gloss": "FUT-see-3SG>INAN",
+      "dialect": "Swampy Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "p.8 ((6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.)",
+      "page_text": "(6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.  [p.8]",
+      "concatenates": true
+    },
+    {
+      "word": "omaskisiniwâwa",
+      "split": "o|maskisin|iwâw|a",
+      "gloss": "their shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (omaskisiniwâwa (3p))",
+      "page_text": "omaskisiniwâwa (3p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nitêminânak",
+      "split": "ni|têm|inân|ak",
+      "gloss": "our (excl) horses, dogs",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nitêminânak (1p pl));p.19 ((20) b. ni-têm-inân-ak)",
+      "page_text": "nitêminânak (1p pl)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kimaskisina",
+      "split": "ki|maskisin|a",
+      "gloss": "your (sg) shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kimaskisina (2s))",
+      "page_text": "kimaskisina (2s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nitastotin",
+      "split": "nit|astotin",
+      "gloss": "my cap",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.44 (If the stem begins in a vowel, as astotin- 'cap', the personal prefixes end in a connective t: nitastotin)",
+      "page_text": "If the stem begins in a vowel, as astotin- 'cap', the personal prefixes end in a connective t: nitastotin  [p.44]",
+      "concatenates": true
+    },
+    {
+      "word": "minisa",
+      "split": "minis|a",
+      "gloss": "berries",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.39 (minisa 'berries' (Type I inanimate, pl))",
+      "page_text": "minisa 'berries' (Type I inanimate, pl)  [p.39]",
+      "concatenates": true
+    },
+    {
+      "word": "otêmiyiwa",
+      "split": "o|têm|iyiw|a",
+      "gloss": "his (obv) horse, dog",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (otêmiyiwa (3'))",
+      "page_text": "otêmiyiwa (3')  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kimaskisininawa",
+      "split": "ki|maskisin|inaw|a",
+      "gloss": "our (incl) shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kimaskisininawa (21))",
+      "page_text": "kimaskisininawa (21)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kitêminawak",
+      "split": "ki|têm|inaw|ak",
+      "gloss": "our (incl) horses, dogs",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kitêminawak (21 pl))",
+      "page_text": "kitêminawak (21 pl)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kitêm",
+      "split": "ki|têm",
+      "gloss": "your (sg) horse, dog",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kitêm (2s))",
+      "page_text": "kitêm (2s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nimaskisininân",
+      "split": "ni|maskisin|inân",
+      "gloss": "our (excl) shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nimaskisininân (1p))",
+      "page_text": "nimaskisininân (1p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nitêm",
+      "split": "ni|têm",
+      "gloss": "my horse, dog",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nitêm 'my horse, dog' (dependent stem -têm-))",
+      "page_text": "nitêm 'my horse, dog' (dependent stem -têm-)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "omaskisiniyiwa",
+      "split": "o|maskisin|iyiw|a",
+      "gloss": "his (obv) shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (omaskisiniyiwa (3'))",
+      "page_text": "omaskisiniyiwa (3')  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nimaskisininâna",
+      "split": "ni|maskisin|inân|a",
+      "gloss": "our (excl) shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nimaskisininâna (1p))",
+      "page_text": "nimaskisininâna (1p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "niwâpamânânak",
+      "split": "ni|wâpam|â|nân|ak",
+      "gloss": "1-see-DIR-1PL-3.AN.PL",
+      "dialect": "Plains Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "p.19 ((20) a. ni-wâpam-â-nân-ak)",
+      "page_text": "(20) a. ni-wâpam-â-nân-ak  [p.19]",
+      "concatenates": true
+    },
+    {
+      "word": "kitastotin",
+      "split": "kit|astotin",
+      "gloss": "your (sg) cap",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.44 (kitastotin 'your (sg) cap')",
+      "page_text": "kitastotin 'your (sg) cap'  [p.44]",
+      "concatenates": true
+    },
+    {
+      "word": "nôhkom",
+      "split": "n|ôhkom",
+      "gloss": "my grandmother",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.46 (nôhkom 'my grandmother')",
+      "page_text": "nôhkom 'my grandmother'  [p.46]",
+      "concatenates": true
+    },
+    {
+      "word": "kimaskisin",
+      "split": "ki|maskisin",
+      "gloss": "your (sg) shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.44 (ki- 'you (sg), your (sg)' ... kimaskisin 'your (sg) shoe');p.51 (kimaskisin (2s))",
+      "page_text": "kimaskisin (2s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "omaskisin",
+      "split": "o|maskisin",
+      "gloss": "his shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.44 (o- 'his' ... omaskisin 'his shoe');p.51 (omaskisin (3s))",
+      "page_text": "omaskisin (3s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "otêmiwâw",
+      "split": "o|têm|iwâw",
+      "gloss": "their horse, dog",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (otêmiwâw (3p))",
+      "page_text": "otêmiwâw (3p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kiwâpamâwâw",
+      "split": "ki|wâpam|â|wâw",
+      "gloss": "2-see-DIR-2PL",
+      "dialect": "Plains Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "Table 1, example (20), p.8;p.17 ((16) a. INDEPENDENT ki-wâpam-â-wâw)",
+      "page_text": "(16) a. INDEPENDENT ki-wâpam-â-wâw  [p.17]",
+      "concatenates": true
+    },
+    {
+      "word": "kitêmak",
+      "split": "ki|têm|ak",
+      "gloss": "your (sg) horses, dogs",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kitêmak (2s pl))",
+      "page_text": "kitêmak (2s pl)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kimaskisiniwâwa",
+      "split": "ki|maskisin|iwâw|a",
+      "gloss": "your (pl) shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kimaskisiniwâwa (2p))",
+      "page_text": "kimaskisiniwâwa (2p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nîki",
+      "split": "n|îki",
+      "gloss": "my home",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.46 (nîki 'my home')",
+      "page_text": "nîki 'my home'  [p.46]",
+      "concatenates": true
+    },
+    {
+      "word": "kitêmiwâwak",
+      "split": "ki|têm|iwâw|ak",
+      "gloss": "your (pl) horses, dogs",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kitêmiwâwak (2p pl))",
+      "page_text": "kitêmiwâwak (2p pl)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nimosôm",
+      "split": "ni|mosôm",
+      "gloss": "my grandfather",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.46 (nimosôm 'my grandfather')",
+      "page_text": "nimosôm 'my grandfather'  [p.46]",
+      "concatenates": true
+    },
+    {
+      "word": "kimaskisininaw",
+      "split": "ki|maskisin|inaw",
+      "gloss": "our (incl) shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kimaskisininaw (21))",
+      "page_text": "kimaskisininaw (21)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kimaskisiniwâw",
+      "split": "ki|maskisin|iwâw",
+      "gloss": "your (pl) shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (kimaskisiniwâw (2p))",
+      "page_text": "kimaskisiniwâw (2p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nikiskêyimâw",
+      "split": "ni|kiskêyim|âw",
+      "gloss": "1-know.TA-1SG>3.AN.SG",
+      "dialect": "Plains Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "p.18 ((18) b. Ni-kiskêyim-âw ê=nôhtê-sipwêhtê-t.)",
+      "page_text": "(18) b. Ni-kiskêyim-âw ê=nôhtê-sipwêhtê-t.  [p.18]",
+      "concatenates": true
+    },
+    {
+      "word": "nimaskisin",
+      "split": "ni|maskisin",
+      "gloss": "my shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.44 (ni- 'I, my' ... nimaskisin 'my shoe');p.51 (nimaskisin 'my shoe' (maskisin- paradigm, 1s))",
+      "page_text": "nimaskisin 'my shoe' (maskisin- paradigm, 1s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "kêkwâniniw",
+      "split": "kêkwân|iniw",
+      "gloss": "anything-OBV.INAN",
+      "dialect": "Swampy Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "p.8 ((6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.)",
+      "page_text": "(6) a. [Namôna awiyak] ta-wâpaht-am kêkwân-iniw.  [p.8]",
+      "concatenates": true
+    },
+    {
+      "word": "nimaskisina",
+      "split": "ni|maskisin|a",
+      "gloss": "my shoes",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nimaskisina 'my shoes' (1s))",
+      "page_text": "nimaskisina 'my shoes' (1s)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "natay",
+      "split": "n|atay",
+      "gloss": "my belly",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.46 (natay 'my belly' (dependent stem))",
+      "page_text": "natay 'my belly' (dependent stem)  [p.46]",
+      "concatenates": true
+    },
+    {
+      "word": "nitêmak",
+      "split": "ni|têm|ak",
+      "gloss": "my horses, dogs",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nitêmak (1s pl))",
+      "page_text": "nitêmak (1s pl)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "niskîsik",
+      "split": "n|iskîsik",
+      "gloss": "my eye",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.46 (niskîsik 'my eye' (dependent stem))",
+      "page_text": "niskîsik 'my eye' (dependent stem)  [p.46]",
+      "concatenates": true
+    },
+    {
+      "word": "nitêminân",
+      "split": "ni|têm|inân",
+      "gloss": "our (excl) horse, dog",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (nitêminân (1p))",
+      "page_text": "nitêminân (1p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "omaskisiniyiw",
+      "split": "o|maskisin|iyiw",
+      "gloss": "his (obv) shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (omaskisiniyiw (3' possessor))",
+      "page_text": "omaskisiniyiw (3' possessor)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "nimaskisininânihk",
+      "split": "ni|maskisin|inân|ihk",
+      "gloss": "in our (excl) shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.47 (nimaskisininânihk 'in our (excl) shoes')",
+      "page_text": "nimaskisininânihk 'in our (excl) shoes'  [p.47]",
+      "concatenates": true
+    },
+    {
+      "word": "sîsîpak",
+      "split": "sîsîp|ak",
+      "gloss": "ducks",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "paradigm table, p.36;p.39 (sîsîpak 'ducks' (Type I animate, prox pl))",
+      "page_text": "sîsîpak 'ducks' (Type I animate, prox pl)  [p.39]",
+      "concatenates": true
+    },
+    {
+      "word": "omaskisiniwâw",
+      "split": "o|maskisin|iwâw",
+      "gloss": "their shoe",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.51 (omaskisiniwâw (3p))",
+      "page_text": "omaskisiniwâw (3p)  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "wâpamihk",
+      "split": "wâpam|ihk",
+      "gloss": "see-2PL>3",
+      "dialect": "Plains Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "p.17 ((16) c. IMPERATIVE wâpam-ihk)",
+      "page_text": "(16) c. IMPERATIVE wâpam-ihk  [p.17]",
+      "concatenates": true
+    },
+    {
+      "word": "nôhtêsipwêhtêt",
+      "split": "nôhtê|sipwêhtê|t",
+      "gloss": "want-leave-3SG",
+      "dialect": "Plains Cree",
+      "source_id": "OXFORD2019",
+      "page_or_table": "p.18 ((18) a. Ni-kiskêyiht-ên ê=nôhtê-sipwêhtê-t.)",
+      "page_text": "(18) a. Ni-kiskêyiht-ên ê=nôhtê-sipwêhtê-t.  [p.18]",
+      "concatenates": true
+    },
+    {
+      "word": "otêma",
+      "split": "o|têm|a",
+      "gloss": "his horse, dog",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "Table 1, example (20), p.9;p.51 (otêma 'his horse, dog')",
+      "page_text": "otêma 'his horse, dog'  [p.51]",
+      "concatenates": true
+    },
+    {
+      "word": "niskak",
+      "split": "nisk|ak",
+      "gloss": "geese",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.39 (niskak 'geese' (Type II animate: the final a of niska disappears and -ak is added))",
+      "page_text": "niskak 'geese' (Type II animate: the final a of niska disappears and -ak is added)  [p.39]",
+      "concatenates": true
+    },
+    {
+      "word": "sîsîpa",
+      "split": "sîsîp|a",
+      "gloss": "duck or ducks",
+      "dialect": "Plains Cree",
+      "source_id": "MEETCREE1981",
+      "page_or_table": "p.39 (sîsîpa 'duck' or 'ducks' (Type I animate, obv))",
+      "page_text": "sîsîpa 'duck' or 'ducks' (Type I animate, obv)  [p.39]",
+      "concatenates": true
+    }
+  ]
+}

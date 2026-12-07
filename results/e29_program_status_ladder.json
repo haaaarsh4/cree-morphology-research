@@ -1,0 +1,19 @@
+{
+ "label": "ladder",
+ "done": 40,
+ "total": 40,
+ "last": {
+  "job": {
+   "arm": "char",
+   "seed": 9,
+   "stream": "grid",
+   "lam": null,
+   "gpu": 3,
+   "ladder": true
+  },
+  "status": "ok",
+  "seconds": 114.9,
+  "log": "/nfs/u50/upadhh1/Archer-Robot-Vocal-Collaboration-System/research/morphology_research/logs/e29_char_s9_grid.log"
+ },
+ "at": "2026-12-04T22:11:21Z"
+}

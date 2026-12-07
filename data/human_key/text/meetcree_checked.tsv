@@ -1,0 +1,57 @@
+# Meet Cree (Wolfart & Carroll 1981), transcribed from the page images of
+# archive.org item uap_9781772124125.  The PDF's tesseract text layer loses h,
+# î and the long-vowel marks (e.g. "nimöbkomân" for nimôhkomân, "sfsip" for
+# sîsîp), so it is used only to locate pages; the forms below were read off the
+# page images.  `affixes` lists the affixes the book prints beside the form,
+# prefix with a trailing hyphen, suffix with a leading one.  The builder checks
+# that they sit at the edges of the printed word and splits nowhere else.
+#
+# page	word	affixes	gloss	page_text
+44	nimaskisin	ni-	my shoe	ni- 'I, my' ... nimaskisin 'my shoe'
+44	kimaskisin	ki-	your (sg) shoe	ki- 'you (sg), your (sg)' ... kimaskisin 'your (sg) shoe'
+44	omaskisin	o-	his shoe	o- 'his' ... omaskisin 'his shoe'
+44	nitastotin	nit-	my cap	If the stem begins in a vowel, as astotin- 'cap', the personal prefixes end in a connective t: nitastotin
+44	kitastotin	kit-	your (sg) cap	kitastotin 'your (sg) cap'
+44	otastotin	ot-	his cap	otastotin 'his cap'
+51	nimaskisin	ni-	my shoe	nimaskisin 'my shoe' (maskisin- paradigm, 1s)
+51	nimaskisina	ni-;-a	my shoes	nimaskisina 'my shoes' (1s)
+51	kimaskisin	ki-	your (sg) shoe	kimaskisin (2s)
+51	kimaskisina	ki-;-a	your (sg) shoes	kimaskisina (2s)
+51	omaskisin	o-	his shoe	omaskisin (3s)
+51	omaskisina	o-;-a	his shoes	omaskisina (3s)
+51	omaskisiniyiw	o-;-iyiw	his (obv) shoe	omaskisiniyiw (3' possessor)
+51	omaskisiniyiwa	o-;-iyiw;-a	his (obv) shoes	omaskisiniyiwa (3')
+51	nimaskisininân	ni-;-inân	our (excl) shoe	nimaskisininân (1p)
+51	nimaskisininâna	ni-;-inân;-a	our (excl) shoes	nimaskisininâna (1p)
+51	kimaskisininaw	ki-;-inaw	our (incl) shoe	kimaskisininaw (21)
+51	kimaskisininawa	ki-;-inaw;-a	our (incl) shoes	kimaskisininawa (21)
+51	kimaskisiniwâw	ki-;-iwâw	your (pl) shoe	kimaskisiniwâw (2p)
+51	kimaskisiniwâwa	ki-;-iwâw;-a	your (pl) shoes	kimaskisiniwâwa (2p)
+51	omaskisiniwâw	o-;-iwâw	their shoe	omaskisiniwâw (3p)
+51	omaskisiniwâwa	o-;-iwâw;-a	their shoes	omaskisiniwâwa (3p)
+51	nitêm	ni-	my horse, dog	nitêm 'my horse, dog' (dependent stem -têm-)
+51	nitêmak	ni-;-ak	my horses, dogs	nitêmak (1s pl)
+51	kitêm	ki-	your (sg) horse, dog	kitêm (2s)
+51	kitêmak	ki-;-ak	your (sg) horses, dogs	kitêmak (2s pl)
+51	otêma	o-;-a	his horse, dog	otêma 'his horse, dog'
+51	otêmiyiwa	o-;-iyiw;-a	his (obv) horse, dog	otêmiyiwa (3')
+51	nitêminân	ni-;-inân	our (excl) horse, dog	nitêminân (1p)
+51	nitêminânak	ni-;-inân;-ak	our (excl) horses, dogs	nitêminânak (1p pl)
+51	kitêminaw	ki-;-inaw	our (incl) horse, dog	kitêminaw (21)
+51	kitêminawak	ki-;-inaw;-ak	our (incl) horses, dogs	kitêminawak (21 pl)
+51	kitêmiwâw	ki-;-iwâw	your (pl) horse, dog	kitêmiwâw (2p)
+51	kitêmiwâwak	ki-;-iwâw;-ak	your (pl) horses, dogs	kitêmiwâwak (2p pl)
+51	otêmiwâw	o-;-iwâw	their horse, dog	otêmiwâw (3p)
+51	otêmiwâwak	o-;-iwâw;-ak	their horses, dogs	otêmiwâwak (3p pl)
+39	sîsîpak	-ak	ducks	sîsîpak 'ducks' (Type I animate, prox pl)
+39	sîsîpa	-a	duck or ducks	sîsîpa 'duck' or 'ducks' (Type I animate, obv)
+39	minisa	-a	berries	minisa 'berries' (Type I inanimate, pl)
+39	niskak	-ak	geese	niskak 'geese' (Type II animate: the final a of niska disappears and -ak is added)
+46	niskîsik	n-	my eye	niskîsik 'my eye' (dependent stem)
+46	natay	n-	my belly	natay 'my belly' (dependent stem)
+46	nimosôm	ni-	my grandfather	nimosôm 'my grandfather'
+46	nôhkom	n-	my grandmother	nôhkom 'my grandmother'
+46	nîki	n-	my home	nîki 'my home'
+47	miskîsik	mi-	an eye	mi- 'general possessor' ... miskîsik 'an eye'
+47	nimaskisinihk	ni-;-ihk	in my shoe	nimaskisinihk 'in my shoes' (locative ending -ihk)
+47	nimaskisininânihk	ni-;-inân;-ihk	in our (excl) shoe	nimaskisininânihk 'in our (excl) shoes'

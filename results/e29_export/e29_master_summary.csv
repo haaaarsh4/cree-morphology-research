@@ -1,0 +1,43 @@
+endpoint,arm,n_seeds,stage,mean,sd,delta_vs_bpe,paired_t,raw_p,holm_p,floor,direction,bootstrap_ci,bootstrap_excludes_zero,confirm_n,confirm_delta,confirm_p,confirm_holm_p,confirm_status,status
+A1,char,10,null,0.1169,0.0121,-0.0729,-19.257,1.2673174191057782e-08,NA,0.05,higher,PENDING,,10,-0.0659,1.701032834176876e-07,0.0,failed_confirmation,null
+A1,e29_r5,10,null,0.0189,0.0072,-0.1709,-48.265,3.526419148200279e-12,0.0,0.05,higher,PENDING,,10,-0.1727,3.527130345765411e-13,0.0,failed_confirmation,null
+A1,gru,10,null,0.1921,0.0039,0.0023,0.702,0.5006541379435574,NA,0.05,higher,PENDING,,0,,,NA,PENDING,null
+A1,lstm,10,null,0.1878,0.0032,-0.002,-0.833,0.42628748548435313,NA,0.05,higher,PENDING,,0,,,NA,PENDING,null
+A1,morfessor,10,null,0.1868,0.004,-0.003,-1.286,0.23050795494543774,NA,0.05,higher,PENDING,,10,-0.0007,0.6350979008473684,1.0,failed_confirmation,null
+A1,ngram_units,0,,,,,,,NA,0.05,higher,PENDING,,0,,,,PENDING,NA
+A1,ngram_words,0,,,,,,,NA,0.05,higher,PENDING,,0,,,,PENDING,NA
+A2,char,10,passes_seed_level,0.8287,0.0073,0.5697,180.901,2.4513504827279374e-17,NA,0.05,higher,PENDING,,10,0.5768,4.773436364543395e-18,0.0,confirms,passes_seed_level_unregistered_arm
+A2,e29_r5,10,passes_seed_level,0.6528,0.0233,0.3938,53.187,1.4755185160839061e-12,0.0,0.05,higher,PENDING,,10,0.3971,1.9919228116410583e-09,0.0,confirms,passes_primary_and_confirmation
+A2,gru,10,null,0.262,0.0046,0.003,1.313,0.22159426182687747,NA,0.05,higher,PENDING,,0,,,NA,PENDING,null
+A2,lstm,10,null,0.26,0.0055,0.001,0.505,0.6256684435075163,NA,0.05,higher,PENDING,,0,,,NA,PENDING,null
+A2,morfessor,10,null,0.2249,0.0056,-0.0341,-11.86,8.510052368893838e-07,NA,0.05,higher,PENDING,,10,-0.0371,3.518333795420114e-07,0.0,failed_confirmation,null
+A2,ngram_units,0,,,,,,,NA,0.05,higher,PENDING,,0,,,,PENDING,NA
+A2,ngram_words,0,,,,,,,NA,0.05,higher,PENDING,,0,,,,PENDING,NA
+B1,char,0,,,,,,,NA,0.02,lower,PENDING,,0,,,,PENDING,NA
+B1,e29_r5,10,passes_seed_level,2.6768,0.0797,-0.5514,-18.743,1.6084960004522132e-08,0.0,0.02,lower,"[-0.6383, -0.4664]",True,10,-0.5174,9.909183029323687e-09,0.0,confirms,passes_primary_and_confirmation
+B1,gru,10,null,3.8738,0.2397,0.6456,8.347,1.5737839364327248e-05,NA,0.02,lower,"[0.5934, 0.6997]",True,0,,,NA,PENDING,null
+B1,lstm,10,null,3.9979,0.1735,0.7697,12.502,5.428080053779406e-07,NA,0.02,lower,"[0.683, 0.8598]",True,0,,,NA,PENDING,null
+B1,morfessor,10,null,3.2834,0.0814,0.0551,1.576,0.1494617577370399,NA,0.02,lower,"[-0.0351, 0.1417]",False,10,0.0112,0.7493705554055705,1.0,failed_confirmation,null
+B1,ngram_units,1,,2.264,,-0.9683,,,NA,0.02,lower,"[-1.0973, -0.8482]",True,0,,,,NA,single_fit_point_estimate
+B1,ngram_words,1,,1.5459,,-1.6864,,,NA,0.02,lower,"[-1.8176, -1.5527]",True,0,,,,NA,single_fit_point_estimate
+B2,char,0,,,,,,,NA,0.23,higher,PENDING,,0,,,,PENDING,NA
+B2,e29_r5,10,null,0.0,0.0,0.0,0.0,1.0,1.0,0.23,higher,"[0, 0]",False,10,0.0,1.0,1.0,failed_confirmation,null
+B2,gru,10,null,0.0,0.0,0.0,0.0,1.0,NA,0.23,higher,"[0, 0]",False,0,,,NA,PENDING,null
+B2,lstm,10,null,0.0,0.0,0.0,0.0,1.0,NA,0.23,higher,"[0, 0]",False,0,,,NA,PENDING,null
+B2,morfessor,10,null,0.0,0.0,0.0,0.0,1.0,NA,0.23,higher,"[0, 0]",False,10,0.0,1.0,1.0,failed_confirmation,null
+B2,ngram_units,1,,0.0,,0.0,,,NA,0.23,higher,"[0, 0]",False,0,,,,NA,single_fit_point_estimate
+B2,ngram_words,0,,,,,,,NA,0.23,higher,PENDING,,0,,,,PENDING,NA
+C1,char,10,null,2.9005,0.0331,0.3804,30.486,2.1521879229398173e-10,NA,0.02,lower,PENDING,,10,0.3692,2.2210859185809544e-10,0.0,failed_confirmation,null
+C1,e29_r5,10,null,2.5598,0.0177,0.0396,6.32,0.0001377152166786165,0.00041,0.02,lower,PENDING,,10,0.0398,0.0008070149598528702,0.00161,failed_confirmation,null
+C1,gru,10,null,2.5277,0.0134,0.0076,2.193,0.05599827017363122,NA,0.02,lower,PENDING,,0,,,NA,PENDING,null
+C1,lstm,10,passes_seed_level,2.3713,0.0131,-0.1488,-27.71,5.040866645292532e-10,NA,0.02,lower,PENDING,,0,,,NA,PENDING,passes_seed_level_uncorrected
+C1,morfessor,10,null,2.5562,0.0202,0.0361,4.18,0.0023745317991538317,NA,0.02,lower,PENDING,,10,0.0386,0.0005247700978942604,0.00262,failed_confirmation,null
+C1,ngram_units,1,,1.46,,-1.0532,,,NA,0.02,lower,PENDING,,0,,,,NA,single_fit_point_estimate
+C1,ngram_words,1,,1.1639,,-1.3493,,,NA,0.02,lower,PENDING,,0,,,,NA,single_fit_point_estimate
+C2,char,0,,,,,,,NA,0.02,lower,PENDING,,0,,,,PENDING,NA
+C2,e29_r5,10,passes_seed_level,2.7994,0.1398,-0.3858,-5.907,0.0002270735790191642,0.00045,0.02,lower,"[-0.4782, -0.2987]",True,10,-0.262,3.403338200950186e-05,0.0001,confirms,passes_primary_and_confirmation
+C2,gru,10,null,3.7346,0.2033,0.5493,6.651,9.358702948347161e-05,NA,0.02,lower,"[0.5083, 0.5911]",True,0,,,NA,PENDING,null
+C2,lstm,10,null,3.9131,0.1767,0.7279,12.209,6.647863190922014e-07,NA,0.02,lower,"[0.6527, 0.8079]",True,0,,,NA,PENDING,null
+C2,morfessor,10,null,3.1291,0.0749,-0.0561,-1.106,0.2974009911025227,NA,0.02,lower,"[-0.1288, 0.0156]",False,10,-0.0422,0.10654587474436242,0.42618,failed_confirmation,null
+C2,ngram_units,1,,2.3764,,-0.7419,,,NA,0.02,lower,"[-0.8455, -0.6414]",True,0,,,,NA,single_fit_point_estimate
+C2,ngram_words,1,,1.5302,,-1.5881,,,NA,0.02,lower,"[-1.7373, -1.4341]",True,0,,,,NA,single_fit_point_estimate

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results &middot; Cree Morphology Without A Key</title>
+<meta name="description" content="What the study found: no morphology-aware tokenizer beat BPE on language modelling, better agreement with the printed key did not make a better model, and one positive lead remains unconfirmed.">
+<link rel="stylesheet" href="assets/css/site.css?v=20261219h">
+</head>
+<body class="is-paper">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">PLAINS CREE</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="overview">Overview</a>
+      <a href="data">Data</a>
+      <a href="experiments">Experiments</a>
+      <a href="results" aria-current="page">Results</a>
+      <a href="demos">Demos</a>
+      <a href="future">Future</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <header class="paper-head">
+    <h1>What the study found</h1>
+  </header>
+
+  <article class="paper-body">
+
+    <section id="headline">
+      <h2>Both scores, side by side</h2>
+
+      <p>Every system that was measured on both instruments appears in one table below: how often its cuts match the human key, and how cheaply a model trained on its pieces predicts held-out text. A cell that reads "not run" means the system was never measured that way, and the note under the table gives the reason.</p>
+
+      <div class="table-card">
+        <table data-table="headline">
+          <caption>Segmentation agreement and language-model cost for every system</caption>
+        </table>
+      </div>
+      <p class="figkeynote table-note"></p>
+
+      <p>The table is deliberately not ranked. Ranking would need a single number, and the point of the study is that there is no single number: the analyser is far ahead on the key and has no language-model score at all, while BPE is last but one on the key and best on cost. The three key columns narrow the question in the same order as before: all 463 words, the 48 words from sources independent of the analyser's authors, and the 351 words that never appear in training.</p>
+    </section>
+
+    <section id="reading">
+      <h2>Reading the two scores together</h2>
+
+      <p>If better segmentation made a better model, the points below would fall in a line: the further right a system sits, the lower it would be. They do not. The system with the best agreement with the key is among the most expensive, and the cheapest system agrees with the key least.</p>
+
+      <figure class="figure is-plain" data-fig="R1" data-title="Agreement with the key against the cost of the model">
+        <div class="fig-body"></div>
+        <p class="fig-note">Each point is one system, placed by how well its cuts match the 463 key words and by how many bits per character its model needs on the document-disjoint test text. Notice the absence of a trend: moving right does not move a point down, so the two scores are measuring different things. The language-model values are the repaired comparison's, in bits per character; the follow-up's absolute values are not plotted because it used different tuning.</p>
+      </figure>
+    </section>
+
+    <section id="neural">
+      <h2>The main comparison</h2>
+
+      <p>Every alternative to BPE was either no better or worse. The comparison holds the text, the order, the number of epochs and the ten seeds fixed, and changes only where the cuts fall.</p>
+
+      <p>Five of the six alternatives are significantly worse, by between 0.1165 and 0.5100 bits per character. The sixth, BPE with its seams blocked, is flat: a difference of -0.0016 bits per character, with an interval that straddles zero. A negative difference would have been the gain the project was looking for, and none arrived.</p>
+
+      <figure class="figure is-plain" data-fig="R2" data-title="How far each system sits from BPE">
+        <div class="fig-body"></div>
+        <p class="fig-note">The difference between each system and BPE in bits per character, with its interval, sorted from smallest to largest. Notice the shaded band at zero: any difference smaller than the minimum effect fixed in advance counts as no difference, and only the seam-blocked vocabulary falls inside it.</p>
+      </figure>
+
+      <div class="table-card">
+        <table data-table="neural">
+          <caption>Language-model cost of each system against BPE</caption>
+        </table>
+      </div>
+
+      <p>The size of a difference tracks nothing useful. The unigram system has the best agreement with the key of any learned tokenizer and still costs more than BPE. SAMDS segments better than BPE on the key and pays for it on cost. The pattern is consistent across the three streams of test text: the frequency tokenizer is hard to beat at this scale, and morphological quality does not close the gap.</p>
+
+      <p>Eight epochs is not convergence. Both the reference and the alternatives were still improving when the budget ran out, and no doubling of the budget met the tolerance fixed in advance. What is measured here is a controlled difference at a fixed budget, not a claim about either tokenizer once training has settled.</p>
+    </section>
+
+    <section id="count">
+      <h2>The count model</h2>
+
+      <p>With a counting model instead of a trained one, every comparison lands inside the minimum effect. A count model is deterministic, needs no seeds and cannot express an expectation over sampled segmentations, so two systems are not scored separately here.</p>
+
+      <figure class="figure is-plain" data-fig="R5" data-title="The count model's differences, against the minimum effect">
+        <div class="fig-body"></div>
+        <p class="fig-note">Each dot is one comparison's difference from its baseline in bits per character, with the minimum effect shaded around zero. Notice that every dot sits inside the band, so the count model separates none of these systems even before the correction is applied.</p>
+      </figure>
+
+      <div class="table-card">
+        <table data-table="count">
+          <caption>Count model comparisons, ordered smallest difference first</caption>
+        </table>
+      </div>
+
+      <p>Two comparison slots hold no number, because a count model cannot score a tokenizer that samples its splits. They keep their place in the correction, which makes the threshold stricter than it would be if they were dropped. That choice changes no verdict here: the smallest corrected value in the block is far above the conventional threshold.</p>
+    </section>
+
+    <section id="key">
+      <h2>Agreement with the human key</h2>
+
+      <p>The learned systems do recover printed boundaries, and the analyser is a different order of instrument. Agreement is real but modest: the best learned system finds about a third of the printed boundaries at the quality F1 measures, while the analyser reaches 0.8823 on the words it can read.</p>
+
+      <p>Among the learned systems, Unigram agrees most often at 0.3629, then SAMDS at 0.3475, Morfessor at 0.3292, the seam-blocked vocabulary at 0.3126 and BPE at 0.2518. Removing the slot template from SAMDS lowers it, so the shape of the word is doing the segmentation work; removing the description-length price barely changes it.</p>
+
+      <figure class="figure is-plain" data-fig="R3" data-title="Agreement with the key, system by system">
+        <div class="fig-body"></div>
+        <p class="fig-note">Boundary F1 for every system on all 463 key words, with its word-level interval and two markers for the narrower subsets. Notice the two analyser bars: the first covers only the words it can read, and the second counts every word it cannot read as a missed boundary, which is the honest comparison and the one that decides the gate. The markers show the 48-word independent subset and the 351-word unseen subset.</p>
+      </figure>
+
+      <div class="table-card">
+        <table data-table="key">
+          <caption>Boundary F1 on the key, ordered best first</caption>
+        </table>
+      </div>
+
+      <p>The analyser reads 68 percent of the key's words. On those it reaches 0.8823, and on the 48 words whose source is independent of its authors it reaches 0.9554. Counting the words it cannot read as missed boundaries drops it to 0.6758 overall and 0.8824 on the independent subset. Both figures are reported, because the first flatters the instrument and the second is what a reader would actually get.</p>
+
+      <p>Two comparisons were registered on the key, and neither counts. The larger is a difference of 0.0192 F1 in favour of SAMDS over Morfessor, with a corrected value of 0.0286: statistically detectable, but smaller than the 0.03 minimum fixed in advance, so it is reported as too small to count. The other goes the wrong way and is not close.</p>
+
+      <div class="table-card">
+        <table data-table="keycmp">
+          <caption>The two registered key comparisons</caption>
+        </table>
+      </div>
+    </section>
+
+    <section id="gate">
+      <h2>The analyser's gate</h2>
+
+      <p>The analyser failed the standard the project set for it, which is why the study never grew into a larger benchmark. The gate was simple and was fixed before the numbers existed: the analyser had to agree with the key on 0.95 F1, with words it cannot read counted as misses, on all three groups of words. It reaches 0.6758 overall, 0.8824 on the independent words and 0.6320 on words absent from training.</p>
+
+      <p>The failure is a fact about coverage, not about accuracy. Where the analyser has an analysis it agrees with the printed split far more often than any learned system does. It simply cannot read about a third of the key, and a dictionary that covers two words in three cannot be the measuring stick for a benchmark that is supposed to settle an argument.</p>
+
+      <figure class="figure is-plain" data-fig="R4" data-title="What the analyser covers, and how it scores against the gate">
+        <div class="fig-body"></div>
+        <p class="fig-note">The upper bar divides the key into words the analyser reads and words it does not; the lower panel shows its score on three groups of words against the 0.95 gate. Notice that no bar reaches the gate once unread words count as misses, which is what kept the larger benchmark descriptive rather than decisive.</p>
+      </figure>
+    </section>
+
+    <section id="followup">
+      <h2>The follow-up: telling the model where a piece sits</h2>
+
+      <p>If the vocabulary is not the problem, maybe the model needs to be told something about the pieces it already has. The follow-up kept the BPE vocabulary and added one feature: where each piece sits inside a morpheme. Two arms clear the rule and neither is confirmed.</p>
+
+      <p>The follow-up used its own tuning and its own reference, so its absolute values are lower than the main block's and are not comparable with them. Its reference BPE sits at 2.9236 bits per character against the main block's 3.0505, a gap the record attributes to tuning rather than to a difference in the method.</p>
+
+      <figure class="figure is-plain" data-fig="R6" data-title="Every follow-up comparison, against the minimum effect">
+        <div class="fig-body"></div>
+        <p class="fig-note">One row per comparison with BPE, showing its difference and interval against a zero line and the 0.09 minimum effect. Notice the two filled points inside the lower band: those are the position-feature arms, and they pass the rule while remaining unconfirmed, because the control that would strip the morphology out of the feature was never run. The hollow circle is an arm whose scores were invalidated by a defect and which carries no verdict.</p>
+      </figure>
+
+      <div class="table-card">
+        <table data-table="followup">
+          <caption>Follow-up comparisons, ordered by difference</caption>
+        </table>
+      </div>
+
+      <p class="figkeynote">Two differences are printed for each row because two different quantities are involved. The first is the seed-paired difference, which is what the registered test and the minimum effect are applied to. The second is the document-level estimate, which is what the interval is built around; it is smaller, because it resamples whole documents rather than seeds. The interval belongs to the second quantity, not the first, so the two must be read as a pair rather than as one number with whiskers.</p>
+
+      <p>The largest effect in the follow-up does not count. Its seed test is decisive, but its interval is wide enough to include zero, because one document holds a large share of the scored text. The rule requires both, and the rule was fixed before the numbers existed.</p>
+
+      <p>One arm is printed and carries no verdict. Its scoring weight omitted a normalising term, so every word's score was inflated by about 3.46 bits per character, and the arm's observed excess matches that inflation. It stays in the correction family anyway, so that dropping it afterwards cannot loosen the threshold for the others.</p>
+    </section>
+
+    <section id="sure">
+      <h2>How sure we are</h2>
+
+      <ul>
+        <li><strong>One dialect, one orthography, one corpus.</strong> Plains Cree written in Roman orthography, from openly published texts. Nothing here speaks for Woods Cree, Swampy Cree or any other language, and nothing here speaks for spoken Cree.</li>
+        <li><strong>One small model and one budget.</strong> Eight epochs was the largest budget the rule allowed, and the models were still improving at the end of it. A larger model or a longer budget could change the size of these differences. It is not measured, so it is not claimed either way.</li>
+        <li><strong>The key is not speaker-validated.</strong> It holds printed splits, with no human verdicts and no second analyser. The 48-word independent subset reduces one kind of bias, because those splits were set by people who did not build the analyser, but it does not replace validation with speakers.</li>
+        <li><strong>The analyser is a ruler, not a truth.</strong> Agreement with it is not evidence about what a speaker would say, and its coverage limit is why the project could not build a larger decisive test set.</li>
+        <li><strong>The two blocks do not share a baseline.</strong> The main comparison and the follow-up were tuned separately, so their absolute values differ by more than the effects being measured. Only differences within one block are compared.</li>
+        <li><strong>Nothing here scales.</strong> The result is about this instrument at this scale. It is not a verdict on morphological tokenization in general, and it is not evidence that a large model would behave the same way.</li>
+      </ul>
+    </section>
+
+    <section id="notdone">
+      <h2>What is not done</h2>
+
+      <p>The comparison that carries the verdict is finished, and the follow-up is finished as far as it can go without its control. What remains is listed rather than left implied.</p>
+
+      <ul>
+        <li><strong>The control for the one positive lead.</strong> A run that permutes the morphology behind the position feature, so the gain could be traced to morphology rather than to the extra parameters. Without it the two passing arms stay unconfirmed.</li>
+        <li><strong>Confirmation seeds.</strong> Ten further seeds were planned only if a control cleared first. The main block licensed none, and the follow-up's passes are waiting.</li>
+        <li><strong>The follow-up's vocabulary sweep and its other two streams.</strong> One comparison has no number because its tool was never written, and no run files exist for new combinations or new stems.</li>
+        <li><strong>Speaker grading.</strong> A wug test and a speaker-graded sample were designed but never written, and they need a fluent speaker and ethics approval.</li>
+        <li><strong>Scaling and replication.</strong> The large-model block and the largest replication pair were never run for want of a smaller full pass and of hardware.</li>
+      </ul>
+
+      <figure class="figure is-plain" data-fig="R7" data-title="How much work stands behind these numbers">
+        <div class="fig-body"></div>
+        <p class="fig-note">Completed runs by block, counted from the run files rather than from a log. Notice that the tuning blocks are as large as the measurement blocks: most of the compute went into choosing settings and into the count model, and the bars say how much work was done, not how much was found.</p>
+      </figure>
+    </section>
+
+  </article>
+</main>
+
+<script src="assets/js/site.js?v=20261219c" defer></script>
+</body>
+</html>

@@ -1,0 +1,1212 @@
+{
+  "generated_by": "code/three_questions.py",
+  "question": "A discover, B reuse, C benefit",
+  "status": "exploratory analysis of released artefacts, not a pre-registered test; the pre-registered rule applies to the E19/E20 arms and is reported elsewhere",
+  "unit_identity": {
+    "design": "non-character pieces (length >= 2) compared with the 7,559 attested morph surfaces; precision over pieces, recall over morph types and over training morph tokens",
+    "morph_types_scored": 7550,
+    "morph_tokens_scored": 354198,
+    "vocabularies": {
+      "standard1024": {
+        "pieces": 1024,
+        "pieces_that_are_morphs": 163,
+        "unit_precision": 0.1592,
+        "unit_precision_ci95": [
+          0.1367,
+          0.1807
+        ],
+        "morph_type_recall": 0.0216,
+        "morph_token_recall": 0.5457,
+        "top_units": [
+          "m\u00e2ka",
+          "\u00eakwa",
+          "\u00eakosi",
+          "ak",
+          "\u00ea-",
+          "kahkiyaw",
+          "ayisiyiniw",
+          "m\u00eena",
+          "\u00eak\u00e2",
+          "anima",
+          "itw\u00ea",
+          "ihk"
+        ],
+        "note": "discovered pieces, scored against morphs they never saw"
+      },
+      "induced1024": {
+        "pieces": 1024,
+        "pieces_that_are_morphs": 181,
+        "unit_precision": 0.1768,
+        "unit_precision_ci95": [
+          0.1533,
+          0.2012
+        ],
+        "morph_type_recall": 0.024,
+        "morph_token_recall": 0.5565,
+        "top_units": [
+          "m\u00e2ka",
+          "\u00eakwa",
+          "\u00eakosi",
+          "ak",
+          "\u00ea-",
+          "\u00eaw",
+          "kahkiyaw",
+          "ayisiyiniw",
+          "m\u00eena",
+          "\u00eak\u00e2",
+          "anima",
+          "ihk"
+        ],
+        "note": "discovered pieces, scored against morphs they never saw"
+      },
+      "induced_fert": {
+        "pieces": 1024,
+        "pieces_that_are_morphs": 152,
+        "unit_precision": 0.1484,
+        "unit_precision_ci95": [
+          0.1279,
+          0.1709
+        ],
+        "morph_type_recall": 0.0201,
+        "morph_token_recall": 0.3925,
+        "top_units": [
+          "\u00eakwa",
+          "ak",
+          "\u00ea-",
+          "\u00eaw",
+          "kahkiyaw",
+          "ayisiyiniw",
+          "m\u00eena",
+          "anima",
+          "itw\u00ea",
+          "ihk",
+          "wak",
+          "piko"
+        ],
+        "note": "discovered pieces, scored against morphs they never saw"
+      },
+      "morphvocab1024": {
+        "pieces": 600,
+        "pieces_that_are_morphs": 600,
+        "unit_precision": 1.0,
+        "unit_precision_ci95": [
+          1.0,
+          1.0
+        ],
+        "morph_type_recall": 0.0795,
+        "morph_token_recall": 0.8616,
+        "top_units": [
+          "m\u00e2ka",
+          "\u00eakwa",
+          "\u00eakosi",
+          "ak",
+          "\u00ea-",
+          "\u00eaw",
+          "kahkiyaw",
+          "ayisiyiniw",
+          "m\u00eena",
+          "\u00eak\u00e2",
+          "cik\u00eam\u00e2",
+          "anima"
+        ],
+        "note": "definitional: this vocabulary is the morph list, so precision is 1.0 by construction and is not evidence"
+      }
+    }
+  },
+  "composition": {
+    "design": "deltas are within bucket, so bucket difficulty cannot produce them; unit of replication is the seed (3), items are descriptive",
+    "buckets": {
+      "monomorphemic": {
+        "items": 395
+      },
+      "both_known": {
+        "items": 731
+      },
+      "suffix_only": {
+        "items": 437
+      },
+      "stem_only": {
+        "items": 15
+      },
+      "neither": {
+        "items": 0
+      }
+    },
+    "steps": {
+      "2000": {
+        "arms": {
+          "standard": {
+            "monomorphemic": 4.6554,
+            "both_known": 5.0411,
+            "suffix_only": 5.079,
+            "stem_only": 4.8991
+          },
+          "fst_morphvocab": {
+            "monomorphemic": 4.4511,
+            "both_known": 4.6049,
+            "suffix_only": 4.809,
+            "stem_only": 4.6367
+          },
+          "induced_1024": {
+            "monomorphemic": 4.6918,
+            "both_known": 5.0959,
+            "suffix_only": 5.0915,
+            "stem_only": 4.9904
+          },
+          "induced_fertility": {
+            "monomorphemic": 4.7575,
+            "both_known": 5.2694,
+            "suffix_only": 5.1018,
+            "stem_only": 5.261
+          },
+          "rank_cut": {
+            "monomorphemic": 4.6628,
+            "both_known": 5.3724,
+            "suffix_only": 5.1601,
+            "stem_only": 5.2125
+          },
+          "merge_dropout": {
+            "monomorphemic": 4.9599,
+            "both_known": 5.4995,
+            "suffix_only": 5.3712,
+            "stem_only": 5.5318
+          }
+        },
+        "deltas": {
+          "fst_morphvocab": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": -0.2043,
+                "sd": 0.0656,
+                "t": -5.4,
+                "mde_at_t4": 0.1514,
+                "per_seed": [
+                  -0.1365,
+                  -0.2091,
+                  -0.2673
+                ]
+              },
+              "both_known": {
+                "mean_delta": -0.4363,
+                "sd": 0.0979,
+                "t": -7.72,
+                "mde_at_t4": 0.2261,
+                "per_seed": [
+                  -0.4421,
+                  -0.3355,
+                  -0.5311
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": -0.27,
+                "sd": 0.0276,
+                "t": -16.95,
+                "mde_at_t4": 0.0637,
+                "per_seed": [
+                  -0.2391,
+                  -0.2786,
+                  -0.2923
+                ]
+              },
+              "stem_only": {
+                "mean_delta": -0.2623,
+                "sd": 0.2803,
+                "t": -1.62,
+                "mde_at_t4": 0.6472,
+                "per_seed": [
+                  -0.5339,
+                  -0.279,
+                  0.0259
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": -0.3374,
+            "bucket_contribution": {
+              "monomorphemic": -0.043,
+              "both_known": -0.2135,
+              "suffix_only": -0.0772,
+              "stem_only": -0.0036
+            }
+          },
+          "induced_1024": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.0364,
+                "sd": 0.0156,
+                "t": 4.03,
+                "mde_at_t4": 0.0361,
+                "per_seed": [
+                  0.0372,
+                  0.0516,
+                  0.0204
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.0547,
+                "sd": 0.0977,
+                "t": 0.97,
+                "mde_at_t4": 0.2257,
+                "per_seed": [
+                  0.0687,
+                  0.1447,
+                  -0.0492
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.0125,
+                "sd": 0.0238,
+                "t": 0.91,
+                "mde_at_t4": 0.055,
+                "per_seed": [
+                  -0.0144,
+                  0.0311,
+                  0.0208
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.0914,
+                "sd": 0.0423,
+                "t": 3.74,
+                "mde_at_t4": 0.0976,
+                "per_seed": [
+                  0.0513,
+                  0.0873,
+                  0.1355
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.0393,
+            "bucket_contribution": {
+              "monomorphemic": 0.0077,
+              "both_known": 0.0268,
+              "suffix_only": 0.0036,
+              "stem_only": 0.0013
+            }
+          },
+          "induced_fertility": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.102,
+                "sd": 0.0934,
+                "t": 1.89,
+                "mde_at_t4": 0.2157,
+                "per_seed": [
+                  0.1962,
+                  0.1005,
+                  0.0094
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.2283,
+                "sd": 0.1806,
+                "t": 2.19,
+                "mde_at_t4": 0.4172,
+                "per_seed": [
+                  0.336,
+                  0.3291,
+                  0.0197
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.0228,
+                "sd": 0.0832,
+                "t": 0.47,
+                "mde_at_t4": 0.1922,
+                "per_seed": [
+                  0.0842,
+                  0.0562,
+                  -0.0719
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.3619,
+                "sd": 0.16,
+                "t": 3.92,
+                "mde_at_t4": 0.3696,
+                "per_seed": [
+                  0.3551,
+                  0.5252,
+                  0.2054
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.1447,
+            "bucket_contribution": {
+              "monomorphemic": 0.0215,
+              "both_known": 0.1117,
+              "suffix_only": 0.0065,
+              "stem_only": 0.005
+            }
+          },
+          "rank_cut": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.0073,
+                "sd": 0.0596,
+                "t": 0.21,
+                "mde_at_t4": 0.1375,
+                "per_seed": [
+                  -0.0597,
+                  0.0542,
+                  0.0275
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.3313,
+                "sd": 0.1288,
+                "t": 4.46,
+                "mde_at_t4": 0.2974,
+                "per_seed": [
+                  0.1937,
+                  0.3512,
+                  0.4489
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.0812,
+                "sd": 0.076,
+                "t": 1.85,
+                "mde_at_t4": 0.1756,
+                "per_seed": [
+                  -0.0041,
+                  0.1057,
+                  0.1419
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.3134,
+                "sd": 0.1502,
+                "t": 3.61,
+                "mde_at_t4": 0.3468,
+                "per_seed": [
+                  0.1574,
+                  0.326,
+                  0.457
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.1912,
+            "bucket_contribution": {
+              "monomorphemic": 0.0015,
+              "both_known": 0.1621,
+              "suffix_only": 0.0232,
+              "stem_only": 0.0043
+            }
+          },
+          "merge_dropout": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.3045,
+                "sd": 0.0413,
+                "t": 12.78,
+                "mde_at_t4": 0.0953,
+                "per_seed": [
+                  0.2572,
+                  0.3232,
+                  0.333
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.4583,
+                "sd": 0.0575,
+                "t": 13.81,
+                "mde_at_t4": 0.1328,
+                "per_seed": [
+                  0.398,
+                  0.4645,
+                  0.5125
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.2922,
+                "sd": 0.0633,
+                "t": 7.99,
+                "mde_at_t4": 0.1462,
+                "per_seed": [
+                  0.2208,
+                  0.3145,
+                  0.3414
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.6328,
+                "sd": 0.0767,
+                "t": 14.29,
+                "mde_at_t4": 0.1772,
+                "per_seed": [
+                  0.6261,
+                  0.5597,
+                  0.7126
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.3808,
+            "bucket_contribution": {
+              "monomorphemic": 0.0642,
+              "both_known": 0.2243,
+              "suffix_only": 0.0836,
+              "stem_only": 0.0087
+            }
+          }
+        }
+      },
+      "4000": {
+        "arms": {
+          "standard": {
+            "monomorphemic": 4.2688,
+            "both_known": 4.2784,
+            "suffix_only": 4.4452,
+            "stem_only": 4.3703
+          },
+          "fst_morphvocab": {
+            "monomorphemic": 4.45,
+            "both_known": 4.3017,
+            "suffix_only": 4.6675,
+            "stem_only": 4.3424
+          },
+          "induced_1024": {
+            "monomorphemic": 4.2991,
+            "both_known": 4.3433,
+            "suffix_only": 4.4895,
+            "stem_only": 4.5188
+          },
+          "induced_fertility": {
+            "monomorphemic": 4.2601,
+            "both_known": 4.2332,
+            "suffix_only": 4.3909,
+            "stem_only": 4.4809
+          },
+          "rank_cut": {
+            "monomorphemic": 4.3238,
+            "both_known": 4.2745,
+            "suffix_only": 4.4588,
+            "stem_only": 4.4174
+          },
+          "merge_dropout": {
+            "monomorphemic": 4.6018,
+            "both_known": 4.5975,
+            "suffix_only": 4.7512,
+            "stem_only": 4.8578
+          }
+        },
+        "deltas": {
+          "fst_morphvocab": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.1813,
+                "sd": 0.1353,
+                "t": 2.32,
+                "mde_at_t4": 0.3125,
+                "per_seed": [
+                  0.2913,
+                  0.2223,
+                  0.0302
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.0233,
+                "sd": 0.1245,
+                "t": 0.32,
+                "mde_at_t4": 0.2875,
+                "per_seed": [
+                  0.0722,
+                  0.1159,
+                  -0.1182
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.2224,
+                "sd": 0.1391,
+                "t": 2.77,
+                "mde_at_t4": 0.3213,
+                "per_seed": [
+                  0.331,
+                  0.2705,
+                  0.0656
+                ]
+              },
+              "stem_only": {
+                "mean_delta": -0.0279,
+                "sd": 0.1069,
+                "t": -0.45,
+                "mde_at_t4": 0.2468,
+                "per_seed": [
+                  0.0065,
+                  0.0576,
+                  -0.1477
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.1129,
+            "bucket_contribution": {
+              "monomorphemic": 0.0382,
+              "both_known": 0.0114,
+              "suffix_only": 0.0636,
+              "stem_only": -0.0004
+            }
+          },
+          "induced_1024": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.0303,
+                "sd": 0.0475,
+                "t": 1.1,
+                "mde_at_t4": 0.1097,
+                "per_seed": [
+                  0.0852,
+                  0.0027,
+                  0.0031
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.0649,
+                "sd": 0.1077,
+                "t": 1.04,
+                "mde_at_t4": 0.2487,
+                "per_seed": [
+                  0.1619,
+                  0.0837,
+                  -0.051
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.0443,
+                "sd": 0.0888,
+                "t": 0.86,
+                "mde_at_t4": 0.205,
+                "per_seed": [
+                  0.1461,
+                  0.0038,
+                  -0.0171
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.1484,
+                "sd": 0.0572,
+                "t": 4.49,
+                "mde_at_t4": 0.1321,
+                "per_seed": [
+                  0.1999,
+                  0.0869,
+                  0.1586
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.0529,
+            "bucket_contribution": {
+              "monomorphemic": 0.0064,
+              "both_known": 0.0318,
+              "suffix_only": 0.0127,
+              "stem_only": 0.002
+            }
+          },
+          "induced_fertility": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": -0.0086,
+                "sd": 0.0559,
+                "t": -0.27,
+                "mde_at_t4": 0.1291,
+                "per_seed": [
+                  -0.0105,
+                  0.0482,
+                  -0.0636
+                ]
+              },
+              "both_known": {
+                "mean_delta": -0.0452,
+                "sd": 0.0852,
+                "t": -0.92,
+                "mde_at_t4": 0.1967,
+                "per_seed": [
+                  0.0236,
+                  -0.0188,
+                  -0.1404
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": -0.0542,
+                "sd": 0.0544,
+                "t": -1.73,
+                "mde_at_t4": 0.1256,
+                "per_seed": [
+                  -0.0107,
+                  -0.0369,
+                  -0.1152
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.1106,
+                "sd": 0.071,
+                "t": 2.7,
+                "mde_at_t4": 0.1639,
+                "per_seed": [
+                  0.163,
+                  0.0298,
+                  0.139
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": -0.0379,
+            "bucket_contribution": {
+              "monomorphemic": -0.0018,
+              "both_known": -0.0221,
+              "suffix_only": -0.0155,
+              "stem_only": 0.0015
+            }
+          },
+          "rank_cut": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.055,
+                "sd": 0.0523,
+                "t": 1.82,
+                "mde_at_t4": 0.1207,
+                "per_seed": [
+                  -0.0002,
+                  0.0616,
+                  0.1037
+                ]
+              },
+              "both_known": {
+                "mean_delta": -0.0039,
+                "sd": 0.059,
+                "t": -0.11,
+                "mde_at_t4": 0.1362,
+                "per_seed": [
+                  -0.0677,
+                  0.0487,
+                  0.0072
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.0136,
+                "sd": 0.039,
+                "t": 0.6,
+                "mde_at_t4": 0.09,
+                "per_seed": [
+                  -0.0307,
+                  0.0289,
+                  0.0426
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.047,
+                "sd": 0.1577,
+                "t": 0.52,
+                "mde_at_t4": 0.3643,
+                "per_seed": [
+                  -0.1248,
+                  0.0805,
+                  0.1853
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.0142,
+            "bucket_contribution": {
+              "monomorphemic": 0.0116,
+              "both_known": -0.0019,
+              "suffix_only": 0.0039,
+              "stem_only": 0.0006
+            }
+          },
+          "merge_dropout": {
+            "by_bucket": {
+              "monomorphemic": {
+                "mean_delta": 0.333,
+                "sd": 0.0238,
+                "t": 24.23,
+                "mde_at_t4": 0.055,
+                "per_seed": [
+                  0.3487,
+                  0.3448,
+                  0.3056
+                ]
+              },
+              "both_known": {
+                "mean_delta": 0.3191,
+                "sd": 0.0546,
+                "t": 10.12,
+                "mde_at_t4": 0.1261,
+                "per_seed": [
+                  0.3783,
+                  0.3079,
+                  0.2709
+                ]
+              },
+              "suffix_only": {
+                "mean_delta": 0.306,
+                "sd": 0.0424,
+                "t": 12.5,
+                "mde_at_t4": 0.0979,
+                "per_seed": [
+                  0.3523,
+                  0.269,
+                  0.2968
+                ]
+              },
+              "stem_only": {
+                "mean_delta": 0.4875,
+                "sd": 0.0905,
+                "t": 9.33,
+                "mde_at_t4": 0.2091,
+                "per_seed": [
+                  0.5745,
+                  0.3938,
+                  0.4942
+                ]
+              }
+            },
+            "char_weight": {
+              "monomorphemic": 0.2107,
+              "both_known": 0.4894,
+              "suffix_only": 0.2861,
+              "stem_only": 0.0138
+            },
+            "weighted_total": 0.3206,
+            "bucket_contribution": {
+              "monomorphemic": 0.0702,
+              "both_known": 0.1562,
+              "suffix_only": 0.0875,
+              "stem_only": 0.0067
+            }
+          }
+        }
+      }
+    }
+  },
+  "bucket_null": {
+    "design": "random subsets of the same item count, holding each item's delta and the standard arm's character count fixed; estimator identical to the decomposition; denominator is the observed total, so a permuted subset with the opposite sign is reported, not clipped",
+    "reps": 5000,
+    "steps": {
+      "2000": {
+        "fst_morphvocab": {
+          "observed_contribution": {
+            "both_known": -0.2135,
+            "stem_only": -0.0036,
+            "monomorphemic": -0.043,
+            "suffix_only": -0.0772
+          },
+          "observed_total": -0.3374,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.6328,
+              "null_mean": 0.4634,
+              "null_sd": 0.0245,
+              "null_ci95": [
+                0.4163,
+                0.5113
+              ],
+              "permutation_p": 0.0002,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.2289,
+              "null_mean": 0.2767,
+              "null_sd": 0.022,
+              "null_ci95": [
+                0.2334,
+                0.3205
+              ],
+              "permutation_p": 0.985,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "induced_1024": {
+          "observed_contribution": {
+            "both_known": 0.0268,
+            "stem_only": 0.0013,
+            "monomorphemic": 0.0077,
+            "suffix_only": 0.0036
+          },
+          "observed_total": 0.0393,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.6819,
+              "null_mean": 0.4636,
+              "null_sd": 0.1169,
+              "null_ci95": [
+                0.2302,
+                0.6911
+              ],
+              "permutation_p": 0.0294,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.091,
+              "null_mean": 0.2769,
+              "null_sd": 0.1046,
+              "null_ci95": [
+                0.075,
+                0.4812
+              ],
+              "permutation_p": 0.9644,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "induced_fertility": {
+          "observed_contribution": {
+            "both_known": 0.1117,
+            "stem_only": 0.005,
+            "monomorphemic": 0.0215,
+            "suffix_only": 0.0065
+          },
+          "observed_total": 0.1447,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.772,
+              "null_mean": 0.4637,
+              "null_sd": 0.043,
+              "null_ci95": [
+                0.3795,
+                0.5478
+              ],
+              "permutation_p": 0.0002,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.0451,
+              "null_mean": 0.2774,
+              "null_sd": 0.0393,
+              "null_ci95": [
+                0.2011,
+                0.3546
+              ],
+              "permutation_p": 1.0,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "rank_cut": {
+          "observed_contribution": {
+            "both_known": 0.1621,
+            "stem_only": 0.0043,
+            "monomorphemic": 0.0015,
+            "suffix_only": 0.0232
+          },
+          "observed_total": 0.1912,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.848,
+              "null_mean": 0.4632,
+              "null_sd": 0.0306,
+              "null_ci95": [
+                0.4029,
+                0.5244
+              ],
+              "permutation_p": 0.0002,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.1214,
+              "null_mean": 0.2769,
+              "null_sd": 0.0274,
+              "null_ci95": [
+                0.2239,
+                0.3298
+              ],
+              "permutation_p": 1.0,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "merge_dropout": {
+          "observed_contribution": {
+            "both_known": 0.2243,
+            "stem_only": 0.0087,
+            "monomorphemic": 0.0642,
+            "suffix_only": 0.0836
+          },
+          "observed_total": 0.3808,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.5891,
+              "null_mean": 0.4633,
+              "null_sd": 0.0203,
+              "null_ci95": [
+                0.4233,
+                0.5019
+              ],
+              "permutation_p": 0.0002,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.2196,
+              "null_mean": 0.2766,
+              "null_sd": 0.0181,
+              "null_ci95": [
+                0.2412,
+                0.3127
+              ],
+              "permutation_p": 0.9998,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        }
+      },
+      "4000": {
+        "fst_morphvocab": {
+          "observed_contribution": {
+            "both_known": 0.0114,
+            "stem_only": -0.0004,
+            "monomorphemic": 0.0382,
+            "suffix_only": 0.0636
+          },
+          "observed_total": 0.1128,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.1009,
+              "null_mean": 0.4644,
+              "null_sd": 0.0662,
+              "null_ci95": [
+                0.3349,
+                0.5942
+              ],
+              "permutation_p": 1.0,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.5639,
+              "null_mean": 0.2777,
+              "null_sd": 0.0599,
+              "null_ci95": [
+                0.1582,
+                0.392
+              ],
+              "permutation_p": 0.0002,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "induced_1024": {
+          "observed_contribution": {
+            "both_known": 0.0317,
+            "stem_only": 0.002,
+            "monomorphemic": 0.0064,
+            "suffix_only": 0.0127
+          },
+          "observed_total": 0.0528,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.6008,
+              "null_mean": 0.4641,
+              "null_sd": 0.0711,
+              "null_ci95": [
+                0.3226,
+                0.6044
+              ],
+              "permutation_p": 0.0282,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.2397,
+              "null_mean": 0.2759,
+              "null_sd": 0.064,
+              "null_ci95": [
+                0.1528,
+                0.404
+              ],
+              "permutation_p": 0.7151,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "induced_fertility": {
+          "observed_contribution": {
+            "both_known": -0.0221,
+            "stem_only": 0.0015,
+            "monomorphemic": -0.0018,
+            "suffix_only": -0.0155
+          },
+          "observed_total": -0.0379,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.5831,
+              "null_mean": 0.4621,
+              "null_sd": 0.1025,
+              "null_ci95": [
+                0.2618,
+                0.662
+              ],
+              "permutation_p": 0.1186,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.409,
+              "null_mean": 0.2791,
+              "null_sd": 0.0917,
+              "null_ci95": [
+                0.1031,
+                0.4583
+              ],
+              "permutation_p": 0.084,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "rank_cut": {
+          "observed_contribution": {
+            "both_known": -0.0019,
+            "stem_only": 0.0006,
+            "monomorphemic": 0.0116,
+            "suffix_only": 0.0039
+          },
+          "observed_total": 0.0142,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": -0.1345,
+              "null_mean": 0.4648,
+              "null_sd": 0.2225,
+              "null_ci95": [
+                0.0388,
+                0.8997
+              ],
+              "permutation_p": 0.9968,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.2733,
+              "null_mean": 0.2795,
+              "null_sd": 0.1999,
+              "null_ci95": [
+                -0.1137,
+                0.6723
+              ],
+              "permutation_p": 0.5135,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        },
+        "merge_dropout": {
+          "observed_contribution": {
+            "both_known": 0.1562,
+            "stem_only": 0.0067,
+            "monomorphemic": 0.0702,
+            "suffix_only": 0.0876
+          },
+          "observed_total": 0.3206,
+          "buckets": {
+            "both_known": {
+              "items": 731,
+              "char_weight": 0.4894,
+              "observed_share": 0.4871,
+              "null_mean": 0.4626,
+              "null_sd": 0.0168,
+              "null_ci95": [
+                0.4304,
+                0.4954
+              ],
+              "permutation_p": 0.0746,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            },
+            "suffix_only": {
+              "items": 437,
+              "char_weight": 0.2861,
+              "observed_share": 0.2731,
+              "null_mean": 0.2771,
+              "null_sd": 0.0151,
+              "null_ci95": [
+                0.2475,
+                0.3065
+              ],
+              "permutation_p": 0.6055,
+              "note": "one-sided: how often a random subset of the same size carries at least this share of the observed effect"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4820 @@
+=== page 1 ===
+Cree 
+Language of the Plains 
+nehiyawewin 
+paskwāwi-pīkiskwēwin 
+Language Lab Workbook
+Cree 100 & Cree 101
+=== page 2 ===
+
+=== page 3 ===
+Cree 
+Language of the Plains
+nehiyawewin 
+paskwāwi-pīkiskwēwin 
+ 
+Language Lab Workbook
+Cree 100 & Cree 101
+Jean L. Okimasis
+=== page 4 ===
+Unless otherwise noted, Cree: Language of the Plains, Language Lab Workbook is © 2018 
+Jean L. Okimāsis. This publication was produced by University of Regina Press and is 
+licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 
+International License. See https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.
+Under the terms of the cc by-nc-nd 4.0 license, you can download and 
+share this book with others, in either digital or print form, as long as you 
+provide attribution to Jean L. Okimāsis as the author of this text and do not change this 
+book or the text in any way, or use it, in part or in whole, for commercial purposes.
+Additionally, if you redistribute this textbook in either a print or digital format, then you 
+must retain the following attribution in the redistributed material: Download this book by 
+Jean L. Okimāsis for free at www.uregina.ca/open-access/open-textbooks.
+For questions regarding this license and publication, please contact uofrpress@uregina.
+ca. To learn more about University of Regina Press’s Open Textbook Publishing Program, 
+visit www.uofrpress.ca.
+Cover image: “Powwow at the Battlefords” is © Allen Sapp. All rights reserved. This image 
+is used with the permission of the Estate of Allen Sapp and is not covered by the Creative 
+Commons license used in this book.
+Cover and text design: John van der Woude, jvdw Designs
+Library and Archives Canada Cataloguing in Publication
+Okimāsis, Jean L., 1938-, author 
+  Cree : language of the Plains = nēhiyawēwin : paskwāwi-pīkiskwēwin / Jean L. Okimāsis.
+"Language Lab Workbook, Cree 100 & Cree 101." Supplement the open access textbook Cree: 
+language of the Plains. Includes text in English and Cree. isbn 978-0-88977-630-2 (pdf)
+1. Cree language—Textbooks for second language learners—English speakers. 2. 
+Cree language—Problems, exercises, etc. 3. Problems and exercises. i. Title. ii. Title: 
+nēhiyawēwin.
+pm987.o38 2018 Suppl. 497'.3 c2018-904763-1
+University of Regina Press, University of Regina 
+Regina, Saskatchewan, Canada, s4s 0a2 
+tel: (306) 585-4758 fax: (306) 585-4699 
+web: www.uofrpress.ca
+Funding for University of Regina Press’s Open Textbook Publishing Program and all 
+publications in this program was generously provided by the Government of Saskatchewan.
+ 
+
+=== page 5 ===
+v
+Contents
+Foreword vii
+Introduction ix
+ 
+Cree 100
+Sounds and Pronunciation, Minimal Pairs, and 
+Possession 1
+Nouns, Imperatives, Numbers, and Greetings 7
+ Dialogue 2.1: Greetings 12
+Greetings, Nouns (Singular, Plural, and Diminutives), and 
+Numbers 15
+ Dialogue 3.1: Greetings—Introducing Someone 15 
+Negative Imperatives, Diminutives, Verbs, Locatives, and 
+Prepositions 24
+Greetings, Interrogatives, and Demonstrative 
+Pronouns 33 
+ Dialogue 5.1: Studying Cree 33
+Imperatives and Independent Mode, Affirmative  
+and Negative Statements, Polarity Questions,  
+and Locatives 42 
+ Dialogue 6.1: Lunch Time 48
+Lab Session 1
+Lab Session 2
+Lab Session 3
+Lab Session 4
+Lab Session 5
+Lab Session 6
+=== page 6 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+vi
+Preverbs and Inanimate Intransitive Verbs —Weather, 
+Days of the Week, and Seasons 50 
+Animate Intransitive Verbs and Pronouns, Months, and 
+Dates 59
+Animate Intransitive Verbs (continued), Independent and 
+Conjunct Modes 66
+Third Person, Future Conditional, and Vital Statistics 72
+Review of the Audio Labs in Cree 100 77
+Cree 101
+Animate Intransitive Verbs (vai) and Calendar Dates 79
+ Dialogue 12.1: Travel 82
+vai and vii in Independent and Conjunct Modes and 
+Future Conditional Form, Weather Terms 88 
+Transitive Animate Verbs (vta)—Singular and Plural 
+Objects 96 
+ Dialogue 14.1: Visiting Friends 99
+Possessive Form for Singular Animate Nouns, Kinship 
+Terms, and Interrogative Pronouns 101 
+Transitive Inanimate Verbs 107
+Conjunct Mode 112
+ Dialogue 17.1: Conversation with Family 115
+Inverse Form and vta with Plural Objects 116 
+Time 119
+ Dialogue 19.1: Talking about Time 122
+Reflexive Forms 125 
+Answer Key 130
+About the Author 143
+Lab Session 7
+Lab Session 8
+Lab Session 9
+Lab Session 10
+Lab Session 11
+Lab Session 12
+Lab Session 13
+Lab Session 14
+Lab Session 15
+Lab Session 16
+Lab Session 17
+Lab Session 18
+Lab Session 19 
+Lab Session 20
+=== page 7 ===
+vii
+Foreword
+This language lab workbook and corresponding recordings 
+have been designed to complement and supplement the Open 
+Access textbook Cree: Language of the Plains, which has been 
+redesigned and updated as an introductory study of the gram-
+matical structure of Cree. The language lab sessions attempt 
+to build on that information by presenting drills, exercises, and 
+dialogues to reinforce topics in the textbook. These exercises 
+are not meant to be used entirely on their own to teach Cree 
+but this workbook may serve as a starting point and can be 
+used along with other worksheets and activities.
+The Cree language is rich in verb forms, which require 
+agreement with all other grammatical features within a sen-
+tence. Note that in both the textbook and the language lab 
+material, nouns, pronouns, and verbs are presented as ani-
+mate or inanimate, while verbs are also classified as transi-
+tive or intransitive (depending on the number of nouns or 
+pronouns referred to). Grammatical agreement between verbs, 
+nouns, and pronouns is required.
+The precise nature of the Cree language also dictates that 
+many verbs, nouns, and particles must be introduced in the lan-
+guage lab material. The language lab sessions and workbook and 
+the textbook complement each other through vocabulary and 
+the grammatical rules that dictate the use of the right particles.
+=== page 8 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+viii
+In the textbook, Appendices B and C contain noun and par-
+ticle vocabulary lists while Appendices D and E contain verbs. 
+Ultimately these appendices provide students with diverse 
+vocabulary from which to choose when composing Cree sen-
+tences. Both the textbook and the workbook aim to teach the 
+same information about the structure of the Cree language. 
+Those studying Cree will experience the precise nature of this 
+language in all its forms: nouns, pronouns, and verbs in their 
+conjugated forms.
+The standard roman orthography (sro) is used throughout 
+this book. As a student of Cree, and probably because I am a 
+speaker of the language, I was amazed that only ten conso-
+nants and seven distinct vowels are required to elegantly spell 
+Cree vocabulary. The short vowel sounds of spoken Cree are 
+represented by a, i, and o, while ā, ī, ō, and ē represent long 
+vowel sounds. There are also ten consonants: c, h, k, m, n, 
+p, s, t, w, and y. I immediately realized that the sro indeed 
+represented the sounds and the syllables of my language. The 
+wide range of vocabulary, especially the verbs, and the rich 
+grammar were endless but precise. This was the beginning 
+of my journey towards a work that respectfully presents the 
+beautifully constructed Cree language, nēhiyawēwin.
+Jean L. Okimāsis
+=== page 9 ===
+ix
+Introduction
+This language lab workbook has been organized to complement 
+and support the grammatical material presented in the accom-
+panying Cree: Language of the Plains textbook. Each lab session, 
+drill, and exercise in this book is accompanied by a cross-ref-
+erence to the open textbook where you can find a detailed 
+explanation of the specific Cree structure being demonstrated.
+Language lab sessions are presented in order of increasing 
+difficulty and each new session builds on the previous ones. 
+Therefore, you are encouraged to undertake the sessions in the 
+order they are presented.
+Structure and Features
+The language lab sessions have been divided into two sections: 
+Cree 100 and 101. This essentially follows the two halves of the 
+introductory Cree course taught at First Nations University of 
+Canada and elsewhere. Common features in each lab session 
+include drills, dialogue, additional vocabulary, spelling, and 
+the occasional written exercise.
+How to Use the Audio Component
+In order to best use this language lab workbook, follow the 
+instructions given for each drill or exercise. General instruc-
+tions related to the audio component are outlined as follows. 
+=== page 10 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+x
+Specific instructions for the exercises and dialogues are also 
+given in the language lab sessions.
+1. Listen very carefully to each word.
+2. Repeat what you hear. The narrator will say each word 
+or sentence twice, then there will be a pause. This will 
+give you time to repeat the Cree word or sentence.
+3. In later lab sessions pay particular attention to the 
+pronunciation of each syllable then to the contractions 
+of those words in the full sentence of the spoken Cree. 
+4. If at any time you need to hear the words again, replay 
+the recording, and try again.
+5. You will be expected to know all of the vocabulary 
+words used in the spelling and translation exercises.
+Verb Conjugation Chart
+The following verb conjugation chart is important to keep 
+in mind for many of the lab sessions and will assist you in 
+understanding person-markers. It is important to know what 
+the numbers (1s, 2s, 3s, 3’s, 1p, 21, 2p, 3p, and 3’p) stand for 
+because every verb (vai, vti, and vta) follows this number-
+ing system.
+1s  indicates  the first person singular (I, me)
+2s  indicates  the second person singular (you)
+3s  indicates  the third person singular (he, she, it)
+3’s  indicates  the obviative singular (e.g.: his/her friend/s)
+1p  indicates  the first person plural (we, exclusive)
+21  indicates  the first person plural (we, inclusive)
+2p  indicates  the second person plural (you)
+3p  indicates  the third person plural (they)
+3’p  indicates  the obviative plural (e.g.: their friend/s)
+=== page 11 ===
+Cree 100
+Session
+1
+1
+CREE 1 0 0
+Language Lab Session 1
+Sounds and Pronunciation, 
+Minimal Pairs, and Possession
+Drill 1.1. Vowel Sounds
+Instructions: Pay attention to the vowel sounds as you 
+repeat the following words after me. I will say each word 
+twice. I will begin with the short vowels. 
+Short vowels: a, i, o
+a apisīs a little
+ māmaskāc! amazing!*
+ kiya you/your
+i iskotēw a fire
+ tānisi how*
+ cīki near
+o okimāhkān a chief
+ ēkosi that’s enough*
+ nēwo four
+Now listen as I say the long vowel sounds twice and repeat 
+after me.
+For Drills 1.1 and 1.2, 
+refer to Chapter 2 
+of the textbook for 
+a detailed overview 
+of the Cree 
+alphabet, short and 
+long vowel sounds, 
+and pronunciation.
+An asterisk denotes 
+that the word has 
+other meanings 
+depending on the 
+context.
+=== page 12 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+2
+Cree 100
+Session
+1
+Long vowels: ā, ī, ō, ē
+ā ācimowin a story
+ māka but
+ nōhtāwiy my father
+ī nīpin. It is summer.
+ sīsīp a duck
+ sīpiy a river
+ō ōhow an owl
+ ōcēw a fly
+ sōniyāw money
+ē ēwako that’s the one
+ mēkwāc presently*
+ tēpwē yell/shout
+Drill 1.2. Consonant Sounds
+Instructions: Pay attention to the consonant sounds as you 
+repeat the following words after me. I will say each word twice. 
+I will start with the letter “p.”
+p pīsim the sun*
+ pakān a nut
+ tēpakohp seven
+t tawāw. There is room/space.*
+ tohtōsāpoy milk
+ tānitahto? How many?
+k kohkōs a pig
+ kīspin if
+ sikāk a skunk
+c cēskwa wait
+ cīki near
+ anohc today*
+=== page 13 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+3
+Cree 100
+Session
+1
+s sēmāk right now*
+ sisonē along
+ anikwacās(k) squirrel/gopher
+m mīciso eat
+ namōya no
+ atim a dog
+n nāpēw a man
+ nīso two
+ nimis my older sister
+h āpihtaw half
+ ōhi these (inanimate)
+ osīh make it
+w wāpos a rabbit
+ nānitaw about/approximately*
+ wāhyaw far away
+y oyākan a dish
+ yīkowan. It is foggy.
+ niya I, me, my
+Drill 1.3. Minimal Pairs
+Instructions: Listen and repeat the following words after 
+me. I will read the pair of Cree words across each row. 
+sākahikan sakahikan
+a lake a nail
+niyānan niyanān
+five us
+kisitēw. kīsitēw. 
+It is hot. It is cooked.
+Refer to Chapter 
+3 for more 
+information on 
+minimal pairs: two 
+words that are 
+identical in spelling 
+except for one 
+sound. 
+Note that each 
+pair of words 
+differs in only 
+one sound (long 
+vowel versus short 
+vowel or different 
+consonants). 
+=== page 14 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+4
+Cree 100
+Session
+1
+nipiy nīpiy 
+water a leaf
+asam. asām 
+Feed him/her. a snowshoe
+kisisow. kīsisow. 
+S/he is hot. It is cooked.
+tāniwā? tāniwē? 
+Where is s/he? Where is it?
+ōma ōta 
+this here
+pakān pahkān 
+a nut different
+mōniyāw sōniyāw 
+a Caucasian money
+pōna kōna
+make a fire snow
+=== page 15 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+5
+Cree 100
+Session
+1
+Drill 1.4. Possessive Body Parts
+Instructions: Listen as I narrate each Cree word twice, then 
+repeat after me.
+mitōn a mouth
+nitōn my mouth
+kitōn your mouth
+otōn his/her mouth
+mikot a nose
+nikot my nose
+kikot your nose
+okot his/her nose
+Refer to Chapter 
+31 for a detailed 
+review of the use 
+of prefixes, which 
+are used to show 
+possession in 
+Independent and 
+Dependent nouns.
+Spelling 1.1
+Instructions: As I dictate ten Cree words, write them in the spaces pro-
+vided. I will say each one twice. You can listen to this recording as many 
+times as you like before spelling the word. Check your answers against 
+the key at the back of the book.
+1.  ____________________________________
+2.  ____________________________________
+3.   ____________________________________
+4.   ____________________________________
+5.   ____________________________________
+6.  ____________________________________
+7.  ____________________________________
+8.  ____________________________________
+9.  ____________________________________
+10.  ____________________________________
+=== page 16 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+6
+Cree 100
+Session
+1
+miskīsik an eye
+niskīsik my eye
+kiskīsik your eye
+oskīsik his/her eye
+mihtawakay an ear
+nihtawakay my ear
+kihtawakay your ear
+ohtawakay his/her ear
+miskāt a leg
+niskāt my leg
+kiskāt your leg
+oskāt his/her leg
+mispiton an arm
+nispiton my arm
+kispiton your arm
+ospiton his/her arm
+micihciy a hand
+nicihciy my hand
+kicihciy your hand
+ocihciy his/her hand
+misit a foot
+nisit my foot
+kisit your foot
+osit his/her foot
+=== page 17 ===
+7
+Cree 100
+Session
+2
+Language Lab Session 2
+Nouns, Imperatives, 
+Numbers, and Greetings
+Drill 2.1. Nouns
+Instructions: Listen as I narrate the following words twice, 
+then repeat each word. Pay attention to the long and short 
+vowels. I will read the Cree nouns in the left-hand column 
+first, then go down the right-hand column of Cree.
+sīpiy a river pakān a nut
+kinosēw a fish nāpēw a man
+piyēsīs a bird oyākan a dish
+astotin a cap/hat wāpos a rabbit
+akohp a blanket iskwēw a woman
+mīciwin food tēhtapiwin a chair
+ospwākan a pipe mīcisowināhtik a table
+atim a dog nihtiy tea
+maskisin a shoe minōs a cat
+ayīkis a frog kohkōs a pig
+ōtēnaw a town sīwinos a candy
+Refer to Chapter 
+4 for a discussion 
+on animate and 
+inanimate nouns.
+=== page 18 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+8
+Cree 100
+Session
+2
+Drill 2.2. Imperatives Said to One Person
+Instructions: Listen to and repeat the following commands 
+given to one person. 
+nipā sleep
+waniskā get up (from bed)
+kākīsimo pray (in traditional manner) 
+kistāpitēho brush your teeth
+kāsīhkwē wash your face 
+sīkaho comb your hair  
+paminawaso prepare a meal 
+api sit down 
+mīciso eat
+minihkwē drink 
+pasikō stand up
+pimohtē walk
+nakī stop (walking)
+pimipahtā run
+kwēskī turn
+pāhpi laugh
+kīsitēpo cook
+itwē say it
+nēhiyawē speak Cree
+masinahikē write*
+ākayāsīmo speak English
+sāmin touch it (animate)
+sāmina touch it (inanimate)
+kāsīcihcē wash your hands
+For Drills 2.2 
+through 2.4, refer 
+to Chapter 10 
+for a review of 
+the Imperative 
+mode, which 
+is used to give 
+orders, commands, 
+invitations, or 
+requests. 
+=== page 19 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+9
+Cree 100
+Session
+2
+Drill 2.3. Imperatives Said to More than  
+One Person
+Instructions: Listen to and repeat the following commands 
+given to more than one person. Listen carefully for the “k” 
+sound at the end of each word, which indicates that you are 
+speaking to more than one person.
+nipāk sleep 
+waniskāk get up (from bed) 
+kākīsimok pray (in traditional manner) 
+kistāpitēhok brush your teeth 
+kāsīhkwēk wash your face 
+sīkahok comb your hair 
+paminawasok prepare a meal 
+apik sit down 
+mīcisok eat
+minihkwēk drink 
+pasikōk stand up 
+pimohtēk walk 
+nakīk stop (walking)
+pimipahtāk run
+kwēskīk turn
+pāhpik laugh
+kīsitēpok cook
+itwēk say it
+nēhiyawēk speak Cree
+masinahikēk write*
+ākayāsīmok speak English
+sāminihk touch it (animate)
+sāminamok touch it (inanimate)
+kāsīcihcēk wash your hands
+=== page 20 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+10
+Cree 100
+Session
+2
+Drill 2.4. Imperatives: Including Yourself
+Instructions: Listen to and repeat the following words.  
+nipātān let’s sleep 
+waniskātān let’s get up (from bed) 
+kākīsimotān let’s pray (in traditional manner) 
+kistāpitēhotān let’s brush our teeth  
+kāsihkwētān let’s wash our faces 
+sīkahotān let’s comb our hair 
+paminawasotān let’s prepare a meal 
+apitān let’s sit down 
+mīcisotān let’s eat 
+minihkwētān let’s drink 
+pasikōtān let’s stand up 
+pimohtētān let’s walk 
+nakītān let’s stop (walking)
+pimipahtātān let’s run
+kwēskītān let’s turn
+pāhpitān let’s laugh
+kīsitēpotān let’s cook
+itwētān let’s say it
+nēhiyawētān let’s speak Cree
+masinahikētān let’s write*
+ākayāsīmotān let’s speak English
+sāminātān let’s touch it (animate)
+sāminētān let’s touch it (inanimate)
+kāsīcihcētān let’s wash our hands
+Notice that the 
+“-tan” ending 
+indicates the 
+inclusive: “Let’s 
+(you and me, all of 
+us) do something.”
+–
+=== page 21 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+11
+Cree 100
+Session
+2
+Drill 2.5. Numbers 1 to 10
+Instructions: Listen and repeat the following terms for num-
+bers. I will read each number twice. I will start with the left-
+hand column.
+pēyak one nikotwāsik six
+nīso two tēpakohp seven
+nisto three ayinānēw eight
+nēwo four kēkā-mitātaht nine
+niyānan five mitātaht ten
+Drill 2.6. Numbers 1 to 10 and Nouns
+Instructions: Listen to the following words for counting objects 
+or nouns. I will start reading down the left-hand column and 
+then go down the right one. 
+pēyak atim  nikotwāsik piyēsīsak
+one dog  six birds
+nīso minōsak  tēpakohp pahkēkinwa
+two cats  seven hides
+nisto nāpēwak  ayinānēw akohpa
+three men  eight blankets
+nēwo ayīkisak  kēkā-mitātaht oyākana
+four frogs  nine dishes
+niyānan wāposwak mitātaht masinahikana
+five rabbits  ten books
+continued…
+For an overview of 
+numbers, refer to 
+Chapter 22.
+Most nouns are 
+marked in the plural 
+form (as highlighted 
+in bold font).
+=== page 22 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+12
+Cree 100
+Session
+2
+pēyak ayīkis  nikotwāsik pakānak
+one frog  six nuts
+nīso atimwak  tēpakohp wāwa
+two dogs  seven eggs
+nisto iskwēwak  ayinānēw astotina
+three women  eight hats/caps
+nēwo maskwak  kēkā-mitātaht tēhtapiwina
+four bears  nine chairs
+niyānan ospwākanak mitātaht mīcisowināhtikwa
+five pipes  ten tables
+Dialogue 2.1. Greetings
+This dialogue drill introduces new information and additional vocabulary not 
+specifically covered in any one section of your textbook.
+Instructions: Listen to the following dialogue, which will be repeated 
+twice. Then practise the greetings below with a classmate to supplement 
+your understanding of how to converse with someone you have just met. 
+A: tānisi? Hello, how are you?
+B: namōya nānitaw.  Fine. And you? 
+ kiya māka?
+A: pēyakwan.  Just the same.  
+ tānisi ē-isiyihkāsoyan? What is your name?
+B :  ______________ n i t i s i y i h k ā s o n .  M y  n a m e  i s  ______________.  
+ tānitē ē-ohcīyan? Where are you from?
+=== page 23 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+13
+Cree 100
+Session
+2
+A :  _________________ n i t o h c ī n .  I  a m  f r o m  _________________.  
+ wāhyaw anima ōta ohci,  That’s far from here,  
+ māka ōta ēkwa niwīkin. but I live here now. 
+  
+  tānitē māka kiya ē-ohcīyan? Where are you from?
+B :  _________________ n i y a  o h c i .  I  a m  f r o m  _________________.
+Dialogue Vocabulary
+Instructions: Listen to the following vocabulary and repeat the words 
+after me. I will say each word twice.
+tānisi? How? (colloquially: How are you?)
+namōya no
+nānitaw approximately/about/perhaps
+namōya nānitaw  fine (a colloquial expression)
+kiya you (sg.)
+māka but
+kiya māka? And you? (a colloquial expression)
+pēyakwan the same
+ē-isiyihkāsoyan as you are called/named
+nitisiyihkāson I am called/named
+tānitē? Where?
+ē-ohcīyan as you are from ______________
+nitohcīn I am from ______________
+wāhyaw far away
+anima that
+ōta here
+ohcī be from somewhere
+ēkwa and/now
+niwīkin I live/reside
+niya I/me
+=== page 24 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+14
+Cree 100
+Session
+2
+Spelling 2.1 
+Instructions: As I dictate vocabulary from the previous pages, write the 
+words in the spaces provided. You may replay the recording to listen to 
+the words before spelling them. I will dictate each word twice. Check 
+your answers against the key at the back of the book.
+1.  ____________________________________
+2.  ____________________________________
+3.   ____________________________________
+4.   ____________________________________
+5.   ____________________________________
+6.  ____________________________________
+7.  ____________________________________
+8.  ____________________________________
+9.  ____________________________________
+10.  ____________________________________
+11.  ____________________________________
+12.  ____________________________________
+13.  ____________________________________
+14.  ____________________________________
+15.  ____________________________________
+16.  ____________________________________
+17.  ____________________________________
+18.  ____________________________________
+19.  ____________________________________
+20.  ____________________________________
+=== page 25 ===
+15
+Cree 100
+Session
+3
+Language Lab Session 3
+Greetings, Nouns  
+(Singular, Plural, and 
+Diminutives), and Numbers
+Dialogue 3.1. Greetings —Introducing Someone
+Instructions: Listen to the following dialogue, which will be repeated 
+twice, then practise the greetings below with a classmate to supplement 
+your understanding of how to converse with someone you have met. 
+ 
+Use the additional vocabulary to enhance your ability to have a basic 
+conversation in Cree.
+A: tānisi? Hello, how are you?
+B: ay, takahki! Great! / Really good!  
+ kiya māka? How about you?
+A: ēyiwēhk. I’m getting by.  
+ awīna wiya awa? [pointing to C] Who is this? 
+  
+=== page 26 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+16
+Cree 100
+Session
+3
+B: nitōtēm awa. This is my friend.  
+ ______________ i s i y i h k ā s o w .  H i s / h e r  n a m e  i s  ______________.
+  ______________ ē - o h c ī t .  H e / s h e  c o m e s  f r o m  _____________.
+A: wāhyaw anima. That’s far away.  
+ tānisi? [said to C] How are you?
+Dialogue Vocabulary
+Instructions: Listen to the following vocabulary and repeat the words. I 
+will say each word twice.
+tānisi How? (colloquially: How are you?)
+ay! colloquial expression meaning “hey!” (with a   
+  positive intonation)
+takahki extremely good
+kiya you (sg.)
+māka but
+ēyiwēhk alright/just fine
+awīna? Who?
+wiya him/her
+awa this one (here)
+nitōtēm my friend
+isiyihkāsow He/she is called/named ______________.
+ē-ohcīt as he/she comes from ______________
+wāhyaw far (away)
+anima  that*
+=== page 27 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+17
+Cree 100
+Session
+3
+Drill 3.1. Nouns — Plurals
+Instructions: Listen carefully to the difference in stress pat-
+terns of the following nouns as I narrate them in the singular 
+and plural forms. Try to mimic this pronunciation. I will move 
+across the rows saying the singular form first followed by the 
+plural form. Repeat after me.
+Inanimate Nouns
+Singular Plural
+wāpikwaniy wāpikwaniya
+masinahikan masinahikana
+tēhtapiwin tēhtapiwina
+iskwāhtēm iskwāhtēma
+Animate Nouns
+I’ll read the singular and then the plural forms just as I did 
+before. Repeat after me.
+Singular Plural
+astis astisak
+atim atimwak
+minōs minōsak
+sēhkēpayīs sēhkēpayīsak
+piyēsīs piyēsīsak
+iskwēw iskwēwak
+askihk askihkwak
+Refer to Chapter 4 
+for more information 
+on how to pluralize 
+animate and 
+inanimate nouns 
+using suffixes.
+=== page 28 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+18
+Cree 100
+Session
+3
+Spelling 3.1
+Instructions: Listen carefully to the words as I say them and spell the 
+words in the spaces provided. I will say each word twice. You can replay 
+the audio several times before attempting to spell the words. Check 
+your answers against the key at the back of the book.
+1.  ____________________________________
+2.  ____________________________________
+3.   ____________________________________
+4.   ____________________________________
+5.   ____________________________________
+6.  ____________________________________
+7.  ____________________________________
+8.  ____________________________________
+9.  ____________________________________
+10.  ____________________________________
+11.  ____________________________________
+12.  ____________________________________
+13.  ____________________________________
+14.  ____________________________________
+Drill 3.2. Nouns — Diminutives:  
+Gender and Number
+Instructions: Listen to and repeat the following Cree words. I 
+will say the singular form first followed by the plural form.
+asiniy a rock/stone
+asiniyak rocks/stones
+asinīsis a little rock/pebble
+asinīsisak little rocks/pebbles
+Refer to Chapter 
+5 for more 
+information on how 
+to create nouns for 
+items or objects 
+that are smaller 
+than the norm.
+=== page 29 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+19
+Cree 100
+Session
+3
+sīsīp a duck
+sīsīpak ducks
+sīsīpisis a duckling
+sīsīpisisak ducklings
+maskwa a bear
+maskwak bears
+maskosis a cub
+maskosisak cubs
+ayīkis a frog
+ayīkisak frogs
+ayīkisis a little frog
+ayīkisisak little frogs
+kinēpik a snake
+kinēpikwak snakes
+kinēpikos a little snake
+kinēpikosak little snakes
+atim a dog
+atimwak dogs
+acimosis a little dog/puppy
+acimosisak little dogs/puppies
+astotin a cap/hat
+astotina caps/hats
+=== page 30 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+20
+Cree 100
+Session
+3
+ascocinis a little cap/hat
+ascocinisa little caps/hats
+tēhtapiwin a chair*
+tēhtapiwina chairs
+cēhcapiwinis a little chair
+cēhcapiwinisa little chairs
+Drill 3.3. Numbers 11 to 20
+Instructions: Listen to the following number terms. I will read 
+each word twice. Repeat after me. 
+pēyakosāp eleven 
+nīsosāp twelve 
+nistosāp thirteen 
+nēwosāp fourteen
+niyānanosāp fifteen 
+nikotwāsosāp sixteen
+tēpakohposāp seventeen
+ayinānēwosāp eighteen
+kēkā-mitātahtosāp nineteen
+nīsitanaw twenty
+For more 
+information on 
+numbers, please see 
+Chapter 22.
+=== page 31 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+21
+Cree 100
+Session
+3
+Drill 3.4. Conversion Drill
+Instructions: For this drill, I will read out a list of nouns, such 
+as “pēyak atim,” which means “one dog,” followed by a number 
+other than one. Change the singular noun to its plural form. 
+Check your answers against the key at the back of the book.
+Before we begin, listen and follow along as I say the follow-
+ing three examples:
+pēyak atim pēyakosāp atimwak
+nīsosāp nīsosāp atimwak
+pēyak minōs pēyakosāp minōsak
+I will now begin the drill. Listen as I read the following nine 
+noun and number combinations, then write the plural form of 
+the noun in the space provided. 
+Drill Leader Student
+1. pēyak sīsīp nīsosāp ____________________________________
+2. p ē y a k  m a s k w a  n i s t o s ā p  ___________________________________  
+3. pēyak sēhkēpayīs nēwosāp ___________________________________
+4. pēyak tēhtapiwin niyānanosāp _____________________________  
+5. pēyak wāpikwaniy nikotwāsosāp ____________________________
+6. pēyak askihk tēpakohposāp ____________________________
+7. pēyak ospwākan ayinānēwosāp ____________________________
+8. pēyak kinēpik kēkā-mitātahtosāp ______________________
+9. pēyak iskwēw nīsitanaw __________________________________
+Notice that 
+numbers 11 to 19 
+are represented by 
+numbers 1 to 9 and 
+all have the same 
+additional ending.
+=== page 32 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+22
+Cree 100
+Session
+3
+Spelling 3.2
+Instructions: Listen carefully to the words as I say them and spell the 
+words in the spaces provided. I will repeat them twice. You can replay 
+the audio several times before attempting to spell the words. Check 
+your answers against the key at the back of the book.
+1.  ____________________________________
+2.  ____________________________________
+3.   ____________________________________
+4.   ____________________________________
+5.   ____________________________________
+6.  ____________________________________
+7.  ____________________________________
+8.  ____________________________________
+9.  ____________________________________
+10.  ____________________________________
+11.  ____________________________________
+12.  ____________________________________
+13.  ____________________________________
+14.  ____________________________________
+15.  ____________________________________
+16.  ____________________________________
+17.  ____________________________________
+18.  ____________________________________
+19.  ____________________________________
+20.  ____________________________________
+ 
+=== page 33 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+23
+Cree 100
+Session
+3
+Exercise 3.1. Fill in the Blank
+Instructions: In this exercise, I will say the Cree word for each of the 
+English translations listed. To help you enhance your listening skills, I 
+will say the words in random order. Listen to and replay the recording 
+as often as necessary. Then write each word on the appropriate line 
+provided. Check your answers against the key at the back of the book.
+1.  ____________________________________
+a pail
+2.  ____________________________________
+a cup
+3.   ____________________________________
+today
+4.   ____________________________________
+a dish
+5.   ____________________________________
+a bear
+6.  ____________________________________
+one
+7.  ____________________________________
+a book
+8.  ____________________________________
+a chair
+=== page 34 ===
+24
+Cree 100
+Session
+4
+Language Lab Session 4
+Negative Imperatives, 
+Diminutives, Verbs, 
+Locatives, and Prepositions 
+Drill 4.1. Verbs: Negative Imperatives  
+or Commands
+Instructions: I will say the following negative commands twice 
+in the second person singular (2s), second person plural (2p), 
+and first person plural (21) forms. Listen to the commands said 
+in Cree and then repeat them. 
+2s ēkāwiya pasikō. Don’t stand up. (you, sg.)
+2p ēkāwiya pasikōk. Don’t stand up. (you, pl.)
+21 ēkā pasikōtan. Let’s not stand up.
+2s ēkāwiya api. Don’t sit. (you, sg.)
+2p ēkāwiya apik. Don’t sit. (you, pl.)
+21 ēkā apitān. Let’s not sit.
+2s ēkāwiya mīciso. Don’t eat. (you, sg.)
+2p ēkāwiya mīcisok. Don’t eat. (you, pl.)
+21 ēkā mīcisotān. Let’s not eat.
+Refer to Chapter 
+13 for an in-depth 
+review of negative 
+imperatives—how to 
+tell someone not to 
+do something.
+Also note the 
+different form of 
+the negations for 
+first person plural  
+(21) forms.
+=== page 35 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+25
+Cree 100
+Session
+4
+2s ēkāwiya ayamihcikē. Don’t read. (you, sg.)
+2p ēkāwiya ayamihcikēk. Don’t read. (you, pl.)
+21 ēkā ayamihcikētān. Let’s not read.
+2s ēkāwiya kwēskī. Don’t turn. (you, sg.)
+2p ēkāwiya kwēskīk. Don’t turn. (you, pl.)
+21 ēkā kwēskītān. Let’s not turn.
+2s ēkāwiya itwē. Don’t say it. (you, sg.)
+2p ēkāwiya itwēk. Don’t say it. (you, pl.)
+21 ēkā itwētān. Let’s not say it.
+2s ēkāwiya nēhiyawē. Don’t speak Cree. (you, sg.)
+2p ēkāwiya nēhiyawēk. Don’t speak Cree. (you, pl.)
+21 ēkā nēhiyawētān. Let’s not speak Cree.
+Drill 4.2. Review of Diminutives
+Instructions: Listen to and repeat the following words. I will 
+start narrating the singular nouns on the left then I will say 
+the diminutive form of each noun. Notice that the diminutive 
+forms all end in “-is” and are highlighted in bold font only to 
+show the changes to the nouns. Note that some of the nouns 
+change “t” to “c” then add the “-is” ending.
+The second part of this drill lists the nouns in their plural 
+diminutive forms.
+Singular Diminutives
+minōs minōsis 
+asikan asikanis 
+oyākan oyākanis
+sīsīp sīsīpisis
+astotin ascocinis
+masinahikan masinahikanis
+Refer to Chapter 5 
+in the textbook for 
+more information 
+on this subject.
+“-is” changes the 
+noun to a smaller 
+version. For 
+instance, the term 
+“asikan – a stocking/
+sock” becomes 
+“asikanis – a little 
+stocking/sock.” 
+=== page 36 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+26
+Cree 100
+Session
+4
+wāpos wāposis
+maskwa maskosis
+ayīkis ayīkisis
+tēhtapiwin cēhcapiwinis
+Plural Diminutives
+I will now read the plural diminutives, starting with the left-
+hand column. You will notice that one adds the plural form 
+“-ak” or “-a” after the diminutive ending “-is.”
+minōsis minōsisak 
+asikanis asikanisak 
+oyākanis oyākanisa 
+sīsīpisis sīsīpisisak 
+ascocinis ascocinisa 
+masinahikanis masinahikanisa
+wāposis wāposisak
+maskosis maskosisak
+ayīkisis ayīkisisak
+cēhcapiwinis cēhcapiwinisa
+=== page 37 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+27
+Cree 100
+Session
+4
+Refer to Chapters 
+10 and 11 for 
+more information 
+on verbs in the 
+Imperative mode.
+Drill 4.3. Review of Verbs
+Instructions: Listen to the audio and repeat the following 
+imperative verb forms. I will say the verbs in Cree from left to 
+right on each row.
+api mīciso nipā 
+sit eat sleep
+sīkaho sāmina pāhpi 
+comb your hair touch it laugh
+pimipahtā nakī ākayāsīmo 
+run stop speak English
+minihkwē itwē nēhiyawē 
+drink say it speak Cree
+ayamihcikē masinahikē kāsīhkwē 
+read write wash your face
+kāsīcihcē waniskā pimohtē 
+wash your hands get up walk
+=== page 38 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+28
+Cree 100
+Session
+4
+Drill 4.4. Locatives
+Instructions: Listen to and repeat the following words used 
+to show location. Again, I will say the words across each row, 
+starting with the regular noun, followed by the locative form.
+ 
+1. tēhtapiwin tēhtapiwinihk 
+ a chair on the chair 
+2. wāskahikan wāskāhikanihk 
+ a house in/at the house
+3. akocikan  akocikanihk 
+ a cupboard* in the cupboard*
+4. oyākan oyākanihk 
+ a dish/plate in/on the dish/plate
+5. minihkwācikan minihkwācikanihk 
+ a cup in the cup
+6. tahkascikan tahkascikanihk 
+ a refrigerator in/on the refrigerator
+7. askihk askihkohk 
+ a pail in the pail
+8. atāwēwikamik atāwēwikamikohk 
+ a store at/in the store
+9. mētawēwikamik mētawēwikamikohk 
+ a gymnasium in/at the gymnasium
+For the following 
+three drills, refer 
+to Chapter 9 for 
+more information 
+on how to indicate 
+the location of 
+something or 
+someone.
+You will notice the 
+change in meaning 
+just by adding 
+locative suffixes.
+=== page 39 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+29
+Cree 100
+Session
+4
+10. mīcisowikamik mīcisowikamikohk 
+ a cafe at/in the cafe
+11. mīcisowināhtik mīcisowināhtikohk 
+ a table on the table
+12. ōtēnaw ōtēnāhk 
+ a town in town
+13. nēhiyaw nēhiyānāhk 
+ a Cree person Cree reserve/country
+14. pwāta pwātināhk 
+ a Dakota Sioux person Dakota Sioux reserve/country
+15. asinīwipwāt asinīwipwātināhk 
+ an Assiniboine person Assiniboine reserve/country
+16. nahkawiyiniw nahkawiyinīnāhk 
+ a Saulteaux person Saulteaux reserve/country
+=== page 40 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+30
+Cree 100
+Session
+4
+Drill 4.5. Prepositions
+Instructions: Listen to the audio and repeat each term after 
+me. I will say each word twice. 
+nohcimihk inland (Literally: at the far end  
+  or extreme); e.g.: (sit) at the 
+  far end 
+asicāyihk beside/against
+ispimihk up/upstairs
+nīhcāyihk down/downstairs
+mohcihk down (as on the floor/ground)
+pīhcāyihk inside
+wayawītimihk outside
+atāmihk beneath/under the pile
+atāmipīhk underwater
+sīpā/sīpāyihk under (as under the chair)
+capasīs lower down
+tahkohc on top of
+sisonē along (as along the road)
+cīki near
+tāwāyihk in the middle
+tastawāyihk in between
+āyētawāyihk/ayitawāyihk on either side
+āstamāstihk in bright sunlight
+ākawāstēhk in the shade
+mohcihtakāhk/mohcihk on the floor
+Note that the 
+English translation 
+doesn’t show that 
+an action has 
+occurred. Notice 
+also that most of 
+the words end in 
+“-ihk” while four 
+other words are 
+altogether different.
+=== page 41 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+31
+Cree 100
+Session
+4
+Drill 4.6. Locatives, Prepositions,  
+and Other Vocabulary
+Instructions: Listen as I say the following ten sentences and 
+concentrate on the pronunciation of the locative endings. I will 
+narrate each sentence twice, then repeat after me.
+1. oyākan astēw tahkohc tahkascikanihk.  
+ The dish is on top of the refrigerator.
+2. sīpā tēhtapiwinihk mēkwāc nipāw ana minōs.  
+ That cat is sleeping under the chair right now.
+3. ispimihk ici wiyawāw ta-nipāwak.  
+ They will sleep upstairs.
+4. kiyānaw ōta nīhcāyihk kika-nipānaw.  
+ We (incl.) will sleep down here. (downstairs)
+5. mohcihk ōta astā pitamā anihi masinahikana.  
+ Put those books here on the floor for now.
+6. mahti capasīs nawac masinahikē.  
+ Please write a little lower.
+7. cīki atāwēwikamikohk mahti kakwē-nakīhkan.  
+ Try to park/stop near/close to the store.
+8. nētē nohcimihk kiyawāw apik.  
+ Sit over there at the other end.
+9. wayawītimihk aspin awāsisak ē-mētawēcik.  
+ The children were playing outside.
+10. ispimihk anita wiya kī-iskwāhtawīw.  
+ S/he climbed up there.
+=== page 42 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+32
+Cree 100
+Session
+4
+Spelling 4.1
+Instructions: Listen carefully to the words as I say them, then fill in the 
+missing vowels. I will repeat them twice. You can replay the audio sev-
+eral times before attempting to fill in the missing vowels. Check your 
+answers against the key at the back of the book.
+1.  ____ t ____ m
+2.   t ____ h k ____ h c
+3.   s ____ p ____
+4.   w ____ y ____ w ____ t ____ m ____ h k
+5.   ____ s p ____ m ____ h k
+6.   s ____ s ____ p
+7.   t ____ p w ____
+8.   c ____ p ____ s ____ s
+9.   ____ n ____ h c
+=== page 43 ===
+33
+Cree 100
+Session
+5
+Language Lab Session 5
+Greetings, Interrogatives, 
+and Demonstrative Pronouns
+Dialogue 5.1. Studying Cree
+Instructions: Listen to the following dialogue. The dialogue will be 
+narrated twice, then practise the greetings below with a classmate to 
+supplement your understanding of how to converse with someone who 
+is also studying Cree. 
+A: tānisi?
+B: mōy nānitaw. 
+ awīna kiya? 
+A: _______________ niya nitisiyihkāson. 
+ kiya māka?
+B: _______________ nitisiyihkāson niya. 
+ ē-kakwē-nēhiyawēyān ōma.
+A: nīsta mīna, māka mētoni āyiman.
+B: ahpō ētikwē apisīs wīpac ka-nēhiyawānānaw.
+A: ahpō ētikwē.
+=== page 44 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+34
+Cree 100
+Session
+5
+Dialogue Vocabulary
+Instructions: We will now go over the dialogue vocabulary. Listen as 
+I narrate the following words and phrases twice, then repeat after me.
+tānisi? How? How are you?
+mōy nānitaw. I am fine. (collapsed version of  
+   namōya nānitaw)
+awīna? Who?
+kiya  you (sg.)
+niya  I/me
+nitisiyihkāson I am named/called _______________________.
+kiya māka? And you?
+ē-kakwē-nēhiyawēyān. I am trying to speak Cree.
+ōma  this* (colloquial usage)
+nīsta   me too/also
+mīna also
+māka but
+āyiman. It is difficult.
+ahpō ētikwē perhaps/maybe eventually
+wīpac soon/early
+apisīs a little bit
+kika-nēhiyawānaw We (incl.) will speak Cree.
+=== page 45 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+35
+Cree 100
+Session
+5
+Drill 5.1. Interrogatives
+Instructions: Listen as I narrate the following interrogative 
+words in Cree. I will say them twice, then repeat after me. Pay 
+attention to the stress pattern but also realize that the words 
+are being said out of context.
+tāniwā? Where is s/he? (animate, sg.) 
+tāniwēhkāk? Where are they? (animate, pl.)
+tāniwē? Where is it? (inanimate, sg.) 
+tāniwēhā? Where are they? (inanimate, pl.)
+tāna? Which one? (animate, sg.) 
+tāniki? Which ones? (animate, pl.)
+tānima? Which one? (inanimate, sg.)
+tānihi? Which ones? (inanimate, pl.)
+awīna? Who? (animate, sg.) 
+awīniki? Who? (animate, pl.)
+tānisi? How? / How are you? 
+tānēhki? Why? 
+tānispīhk? When? 
+tānitē? Where?
+tānitahto? How many? (numbers) 
+tānitahtwāw? How many times?
+tāniyikohk? How much? (quantity) 
+tānimayikohk? How much? (quantity)
+tānitowahk? What kind? 
+kīko? What kind?
+Refer to Chapter 
+8 for an overview 
+of the use of 
+interrogatives to 
+ask a question 
+and the question 
+indicator “ci.” 
+=== page 46 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+36
+Cree 100
+Session
+5
+Exercise 5.1. Fill in the Blank
+Instructions: Fill in the blanks using the list of nouns below. I will say 
+each noun listed, moving from left to right. Repeat the word before 
+writing it in the correct space provided. Check your answers against the 
+key at the back of the book.
+The words given in questions 1 to 10 are the interrogatives and the nouns 
+to be written in the blanks complete the question. You need to know 
+the classification of nouns and the rules that dictate gender and number 
+agreement to correctly fill in the answers. 
+Nouns: astotin, nāpēwak, oyākana, iskwēsisak, maskisin, Bill, piyēsīs, 
+tēhtapiwina, masinahikana, nēhiyawak
+1.  tāniwēhkāk _______________________?
+2.  tāniwē _____________________________?
+3. tāniwā _____________________________?
+4. tānihi ______________________________?
+5. tāniwēhā _________________________?
+6. tāna ________________________________?
+7. tāniki ______________________________?
+8. tānima _____________________________ ?
+9. tāniwēhkāk _______________________?
+10. tāniwēhā __________________________?
+Now that you have finished filling in the blanks, replay the audio and 
+repeat the phrases. Concentrate on the stress and intonation. 
+=== page 47 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+37
+Cree 100
+Session
+5
+Exercise 5.2. Fill in the Blank
+Instructions: Listen as I say the following sentences. Fill in the blanks 
+with the appropriate “-tān” word. Check your answers against the key 
+at the back of the book.
+1.  _____________________________  ohci kiya?
+ Where are you from?
+2.  ____________________________________ ōma ōta kā-kī-astāyan?
+ Why did you put this here?
+3.   ____________________________________  anima? 
+ What is that?
+Drill 5.2. Demonstrative Pronouns
+Instructions: Listen as I narrate the following demonstrative 
+pronouns in the animate singular and plural forms. I will 
+read across the row, saying the animate singular pronoun 
+first then the plural pronoun. Repeat the sentences with me 
+while listening.
+Animate Singular Animate Plural
+awa sīsīp ōki asikanak  
+this duck (here) these socks (here)
+awa minōs ōki mitāsak 
+this cat (here) these pants (here)
+ana wāpos aniki āmowak 
+that rabbit (there) those bees (there)
+Refer to Chapter 8 
+of your textbook for 
+more information 
+on demonstrative 
+pronouns.
+Notice that the 
+singular nouns 
+require only 
+the animate 
+demonstrative 
+pronoun. The plural 
+nouns have both 
+the plural form of 
+the demonstrative 
+pronoun and a 
+plural suffix. Both of 
+these changes are 
+in bold font.
+=== page 48 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+38
+Cree 100
+Session
+5
+ana awāsis aniki atimwak 
+that child (there) those dogs (there)
+nāha askihk nēki minōsak 
+that pail (over there) those cats (over there)
+nāha atim nēki awāsisak 
+that dog (over there) those children (over there)
+Now I will say the inanimate singular then the inani-
+mate plural demonstrative pronouns and repeat them once. 
+Repeat the sentences with me while listening. Again I will 
+go across the row.
+Inanimate Singular Inanimate Plural
+ōma masinahikan ōhi oyākana 
+this book (here) these dishes (here)
+ōma astotin ōhi masinahikana 
+this hat (here) these books (here)
+anima oyākan anihi tēhtapiwina 
+that dish (there) those chairs (there)
+anima mōhkomān anihi mōhkomāna 
+that knife (there) those knives (there)
+nēma tēhtapiwin nēhi maskisina 
+that chair (over there) those shoes (over there)
+nēma maskisin nēhi astotina 
+that shoe (over there) those hats (over there)
+=== page 49 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+39
+Cree 100
+Session
+5
+Exercise 5.3. Demonstrative Pronouns
+Instructions: Listen to the following sentences as I narrate them and 
+write the appropriate demonstrative pronouns in the spaces provided. 
+Check your answers against the key at the back of the book.
+1.  ___________________________ a t i m  ā s a y  k ī - m ī c i s o w .
+ This dog ate already.
+2.  ___________________________ n ā p ē s i s a k  w ī - a y a m i h c i k ē w a k .
+ These boys are going to read.
+3.  ___________________________ a w ā s i s a k  n ō h t ē - m ī c i s o w a k .
+ Those (over there) children want to eat.
+4.  n i k ā w i y  n i t a w ē y i h t a m  ___________________________ o y ā k a n .
+ My mother wants this dish.
+5. kikī-wāpahtēn cī ___________________________ astotin kā-kī-atāwēyān?
+ Did you see that hat that I bought?
+6.  p ē t ā  ___________________________ m a s i n a h i k a n a  ō t a .
+ Bring those (over there) books here.
+7. kī-nitawēyihtam ana ___________________________ maskisina.
+ S/he wanted those shoes.
+8. āsay cī kī-kisīpēkinamwak ___________________________ oyākana?
+ Did they already wash those dishes?
+9. kī-wanihkēwak aniki ___________________________ minihkwācikana.
+ They forgot those (over there) cups.
+10.  ___________________________ m i n ō s  n a - n i p ā w  m ē k w ā c .
+ That cat is sleeping at the moment/right now.
+=== page 50 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+40
+Cree 100
+Session
+5
+Spelling. 5.1
+Instructions: Listen carefully to the words as I say them and fill in the 
+missing vowels in the words below. I will repeat the words twice. You 
+can replay the audio several times before attempting to fill in the blanks. 
+Check your answers against the key at the back of the book.
+1.   t ____ n ____ h k ____  
+2.   k ____ s p ____ n
+3.   n ____ p ____ s ____ s
+4.   p ____ y ____ s ____ s
+5.   t ____ n ____ t ____
+6.   t ____ p ____ k ____ h p
+7.   t ____ n ____
+8.   n ____ k ____
+9.   t ____ n ____ w ____ h k ____ k
+10.  t ____ n ____ w ____ h ____
+11.  ____ w ____ s ____ s
+12.  ____ s k w ____ s ____ s
+13.  ____ s k w ____ h t ____ m
+14.  t ____ n ____ s ____
+15.  m ____ n ____ s
+16.  ____ n ____ h c
+17.  n ____ h ____
+18.  t ____ n ____ w ____
+19.  ____ s p w ____ k ____ n
+20.  ____ s t ____ t ____ n ____
+When you have finished this exercise, replay the audio and repeat the 
+words as they are being said. Make note of the short and long vowel 
+sounds. 
+=== page 51 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+41
+Cree 100
+Session
+5
+Spelling 5.2. 
+Instructions: Listen carefully to the verbs as I dictate them and fill in the 
+missing vowels. I will repeat the words twice. You can replay the audio 
+several times before attempting to fill in the correct vowel. Check your 
+answers against the key at the back of the book.
+1.   ____ p ____   
+2.   k ____ w ____   
+3.   n ____ k ____   
+4.   s ____ k ____ h ____   
+5.  ____ t w ____   
+6.   p ____ s ____ k ____   
+7.   n ____ p ____
+8.   k w ____ s k ____
+9.   m ____ c ____ s ____
+10.  m ____ s ____ n ____ h ____ k ____
+11.  n ____ p ____ w ____
+12.  m ____ n ____ h k w ____  
+=== page 52 ===
+42
+Cree 100
+Session
+6
+Language Lab Session 6
+Imperatives and 
+Independent Mode, 
+Affirmative and Negative 
+Statements, Polarity 
+Questions, and Locatives 
+Drill 6.1. Imperatives and Independent Mode
+Instructions: Listen to the audio and repeat the following 
+verbs. I will narrate the verbs moving across the rows. First, I 
+will say the verb in the Imperative form of the second person 
+singular (2s), second person plural (2p), or first person plural 
+(21) in the left-hand column. Then I will say the verb in this 
+stem form inflected for various forms of the Independent 
+mode in the right-hand column. It may help for you to under-
+line or highlight the verb stem within the inflected form. The 
+first one is done for you.
+Imperatives Independent 
+2s pāhpi 1s nipāhpin
+2s mīciso 1s nimīcison
+2s pimohtē 1s nipimohtān
+For the first 
+two drills, refer 
+to Chapters 10 
+and 11 for more 
+explanations.
+=== page 53 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+43
+Cree 100
+Session
+6
+2s masinahikē 1s nimasinahikān
+2s kīwē 2s kikīwān
+2s mīciso 2s kimīcison
+2s atoskē 2s kitatoskān
+2s itohtē 2s kititohtān
+2p pāhpik 1p nipāhpinān
+2p mīcisok 1p nimīcisonān
+2p masinahikēk 1p nimasinahikānān
+2p nēhiyawēk 1p ninēhiyawānān
+2p pimohtēk 1p nipimohtānān
+21 mīcisotān 21 kimīcisonaw
+21 atoskētān 21 kitatoskānaw
+21 pimipahtātān 21 kipimipahtānaw
+21 kīwētān 21 kikīwānaw
+Drill 6.2. Affirmatives and Negatives  
+in Present Tense
+Instructions: Listen to the audio and repeat the following sen-
+tences in the present tense. I will say the affirmative statement 
+first, followed by the negative form. 
+Affirmative Statement Negative Statement
+1. nipāhpin. namōya nipāhpin. 
+ I laugh. I do not laugh.
+2. nimīcison. namōya nimīcison. 
+ I eat.  I do not eat.
+3. kinipān. namōya kinipān. 
+ You (sg.) sleep. You (sg.) are not asleep.
+4. kipimohtān. namōya kipimohtān. 
+ You (sg.) walk. You (sg.) are not walking.
+Note that the 
+placement of the 
+term “namoya” 
+changes the 
+sentence to a 
+negative statement.
+=== page 54 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+44
+Cree 100
+Session
+6
+5. kimasinahikān. namōya kimasinahikān. 
+ You (sg.) write. You (sg.) do not write.
+6. nēhiyawēw. namōya nēhiyawēw. 
+ S/he speaks Cree. S/he does not speak Cree.
+7. mostohtēw. namōya mostohtēw. 
+ S/he goes on foot. S/he does not go on foot.
+Drill 6.3. Affirmatives and Negatives  
+in Past Tense
+Instructions: Listen to the audio and repeat the following sen-
+tences in the past tense. I will say the affirmative statement first, 
+followed by the negative statement, moving across the row. 
+Affirmative Statement  Negative Statement
+1. nikī-kīwānān. namōya nikī-kīwānān. 
+ We (excl.) went home. We (excl.) did not go home.
+2. nikī-mīcisonān. namōya nikī-mīcisonān. 
+ We (excl.) ate. We (excl.) did not eat.
+3. kikī-itohtānaw. namōya kikī-itohtānaw. 
+ We (incl.) went. We (incl.) did not go.
+4. kikī-pāhpinaw. namōya kikī-pāhpinaw. 
+ We (incl.) laughed. We (incl.) did not laugh.
+5. kikī-nipānāwāw. namōya kikī-nipānāwāw. 
+ You (pl.) slept. You (pl.) did not sleep.
+6. kikī-atoskānāwāw. namōya kikī-atoskānāwāw. 
+ You (pl.) worked. You (pl.) did not work.
+Again, notice that 
+the placement of 
+the term “namoya” 
+changes the 
+sentence to a 
+negative statement.
+=== page 55 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+45
+Cree 100
+Session
+6
+7. kī-pimipahtāwak. namōya kī-pimipahtāwak. 
+ They ran. They did not run.
+8. kī-itohtēwak. namōya kī-itohtēwak. 
+ They went. They did not go.
+Drill 6.4. Polarity Questions
+Instructions: Listen to the audio and repeat the following sen-
+tences after me. Keep in mind that you can easily just say “yes” 
+or “no” in response to the questions below.
+1. q. kinēhiyawān cī? Do you (sg.) speak Cree?
+ a. āha, ninēhiyawān. Yes, I speak Cree.
+ a. namōya ninēhiyawān;  I do not speak Cree; 
+ nitākayāsīmon piko. I speak English only.
+ a. namōya, namōya ninēhiyawān. No, I do not speak Cree.
+2. q. kikī-mīcison cī? Did you (sg.) eat?
+ a. āha nikī-mīcison. Yes, I ate.
+ a. namōya nikī-mīcison;  I did not eat; 
+ nikī-mwēstasisinin. I was late.
+ a. namōya, namōya nikī-mīcison. No, I did not eat.
+ a. namēskwa nikī-mīcison. I did not eat yet.
+3. q. kikī-kīwān cī. Did you (sg.) go home?
+ a. āha, nikī-kīwān. Yes, I went home.
+ a. namōya nikī-kīwān;  I did not go home; 
+ nikī-otami-atoskān. I was busy working
+ a. namōya, namōya nikī-kīwān. No, I did not go home.
+Refer to Chapter 
+6 for a review of 
+polarity questions.
+Refer to Chapter 9 
+for the vocabulary 
+in this drill.
+=== page 56 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+46
+Cree 100
+Session
+6
+4. q. kikī-nipān cī? Did you (sg.) sleep?
+ a. āha, nikī-nipān. Yes, I slept.
+ a. namōya nikī-nipān; I did not sleep;
+  nikī-atoskān. I worked.
+ a. namōya, namōya nikī-nipān. No, I did not sleep.
+5. q. kikī-mīcisonāwāw cī? Did you (pl.) eat?
+ a. āha, nikī-mīcisonān. Yes, we (excl.) ate.
+ a. namōya nikī-mīcisonān;  We (excl.) did not eat;  
+ nikī-kīsitēponān. we cooked.
+ a. namōya, namōya No, we (excl.) did not eat.
+  nikī-mīcisonān.
+Drill 6.5. Locative Prepositions
+Instructions: Listen to the audio and repeat the following 
+words after me. I will dictate the words according to numerical 
+order. These terms are used to point to a specific location.
+1. nohcimihk inland; at the far end
+2. nīhcāyihk below; downstairs
+3. atāmihk  beneath; under
+4. wayawītimihk  outside; outdoors
+5. sīpā  under; underneath something
+6. ispimihk up; high up; upstairs
+7. atāmipīhk underwater
+8. pīhcāyihk in; inside; indoors
+=== page 57 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+47
+Cree 100
+Session
+6
+Spelling 6.1
+Instructions: Listen carefully to the following words as I say them and 
+fill in the missing vowels in the words below. I will repeat the words 
+twice. You can replay the audio several times before filling in the blanks. 
+Check your answers against the key at the back of the book.
+1.  n ____ p ____ h p ____ n ____ n  
+2.  n ____ h ____ y ____ w ____ w
+3.  k ____ m ____ c ____ s ____ n
+4. k____n____p____n____w____w 
+5.   n ____ p ____ w ____ k
+6.   k ____ m ____ s ____ n ____ h ____ k ____ n
+7.   n ____ m ____ c ____ s ____ n ____ n
+8.   m ____ s t ____ h t ____ w
+9.   k ____ n ____ h ____ y ____ w ____ n ____ w
+10.  k ____ p ____ h p ____ n ____ w
+11.  m ____ s ____ n ____ h ____ k ____ w
+12.  m ____ c ____ s ____ w ____ k
+13.  n ____ n ____ h ____ y ____ w ____ n
+14.  n ____ t ____ t ____ s k ____ n ____ n
+15.  p ____ h p ____ w
+16.  n ____ h ____ y ____ w ____ w ____ k
+17.  p ____ m ____ h t ____ w ____ k
+18.  k ____ m ____ c ____ s ____ n ____ w ____ w
+19.  n ____ m ____ s t ____ h t ____ n ____ n
+20.  ____ t ____ s k ____ w
+=== page 58 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+48
+Cree 100
+Session
+6
+Spelling 6.2
+Instructions: Listen to the following words and sentences as I say them 
+in numerical order and place macrons over the vowels with the long 
+sounds, if there are any. You may listen to the recording several times 
+before placing the macrons. Check your answers against the key at the 
+back of the book.
+ Note that periods have been placed at the end of sentences. 
+1.  atamihk 8.  anohc 15. masinahikan
+2.  namoya 9.  napew 16. nimasinahikan.
+3.  pahpiw. 10. nikotwasik 17. soniyaw
+4.  atoskew. 11. iskwesis 18. sipiy
+5.  niyanan 12. moswa 19. wahyaw
+6.  tepakohp 13. minos 20. apisis
+7.  taniwe. 14. niyanan 21. tapwe.
+Dialogue 6.1. Lunch Time
+Instructions: Listen to the following dialogue, illustrating a conversa-
+tion between a mother and her son as she calls her children in for lunch. 
+The dialogue will be repeated twice. Then practise the dialogue with a 
+classmate. 
+Mother: Darren, tāniwēhkāk awāsisak?
+Darren: wayawītimihk mētawēwak.
+Mother: āstamitik awāsisak, pē-mīcisok ēkwa.
+Darren: kīkwāy?
+Mother: pē-pīhtokwēk sēmāk.
+Darren: ahāw.
+  nitawi-mīcisotān!
+Mother: kāsīcihcēk ēkwa.
+=== page 59 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+49
+Cree 100
+Session
+6
+Dialogue Vocabulary
+Instructions: We will now review the dialogue vocabulary. Listen to the 
+following words and phrases, which I will repeat twice. Then repeat the 
+words and phrases after me.
+tāniwēhkāk? Where are they?
+awāsisak children
+wayawītimihk outside/outdoors
+mētawēwak. They are playing outside.
+āstamitik. Come. (said to more than one person)
+pē-  preverb denotes that the action comes  
+   towards the speaker.
+mīcisok. Eat. (said to more than one person.)
+ēkwa and/now
+kīkwāy? What?
+pīhtokwēk come in/go in (depending where the speaker is)
+sēmāk right away/immediately
+ahāw okay
+nitawi- go and ____ (preverb)
+mīcisotān. Let’s eat.
+kāsīcihcēk! Wash your hands! (said to more than one person)
+=== page 60 ===
+50
+Cree 100
+Session
+7
+Language Lab Session 7
+Preverbs and Inanimate 
+Intransitive Verbs— 
+Weather, Days of the 
+Week, and Seasons
+Drill 7.1. Verbs with Preverbs
+Instructions: Listen to the audio. I will say each sentence twice, 
+then repeat after me. You will notice that the preverbs make a 
+difference to the command.
+1.  kīwē! Go home! (sg.)
+2.  ati-kīwē ēkwa! Be on your way home!
+3.  pē-kīwē sēmāk! Come home immediately!
+4.  mētawē! Play! (sg.)
+5.  nitawi-mētawē! Go and play! (sg.)
+6.  pōni-mētawēk ēkwa! Stop playing now! (pl.)
+7.  waniskā! Get up/wake up! (sg.)
+8.  kakwē-waniskā ēkwa. Try getting up.
+9.  atoskēk! Work! (pl.)
+10. kakwē-sōhki-atoskēk. Try working hard.
+11. nitawi-sōhki-atoskētān. Let’s go and work hard.
+Refer to Chapter 
+6 for a detailed 
+explanation of 
+preverbs and their 
+use.
+=== page 61 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+51
+Cree 100
+Session
+7
+12. masinahikēw ana nāpēsis. That boy writes.
+13. nihtā-masinahikēw That boy can write well.
+  ana nāpēsis.
+14. ati-nihtā-masinahikēw  That boy is on his way to  
+  ēkwa ana nāpēsis.   being a good writer.
+15. māci-nihtā-masinahikēw S/he is starting to write  
+  ēkwa wiya.   well.
+16. mīcisowak mēkwāc The children are  
+  awāsisak.   presently eating. 
+17. kīsi-mīcisowak ēkwa The children are  
+  awāsisak.  finished eating.
+18. mahti kakwē-kīsi- Please try to finish  
+  mīcisok.  eating. (pl.) 
+19. pa-pēyako-mētawēw  That girl usually plays by  
+  māna ana iskwēsis.   herself. (alone) 
+20. nōhtē-atoskēwak. They want to work.
+21. nōhtē-nihtā-ayamihcikēwak These children want to  
+  ōki awāsisak.    be able to read well.
+22. pē-yōskapi ōta. Come and sit here.  
+   (on a soft seat) (pl.)
+Drill 7.2. Inanimate Intransitive Verbs  
+(VII-1)—Weather
+Instructions: Listen to the audio and notice that the 
+Independent word translates to a whole sentence in English. 
+I will say the word in each row first in the Independent mode 
+and then in the Conjunct mode. Repeat the words more than 
+once so that you remember the terms for weather.
+First, I will ask the question:
+q. tānisi ē-isiwēpahk? What is the weather like?
+For the next 
+three drills, refer 
+to Chapter 14 
+for a detailed 
+explanation of the 
+use of inanimate 
+intransitive verbs 
+to express natural 
+happenings or 
+states such as 
+weather, days of the 
+week, and seasons.
+=== page 62 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+52
+Cree 100
+Session
+7
+The following are possible answers to this question.
+Independent English Conjunct 
+Mode Translation Mode
+wāsēskwan. It is sunny. ē-wāsēskwahk
+yōtin. It is windy. ē-yōtik
+sōhkiyowēw. It is a strong wind. ē-sōhkiyowēk
+kimiwan. It is raining. ē-kimiwahk
+kimiwasin. It is drizzling. ē-kimiwasik
+pahkipēstāw. Raindrops are ē-pahkipēstāk
+  beginning to fall.
+sīkipēstāw. It is pouring rain. ē-sīkipēstāk
+kaskanawipēstāw. It is misty.  ē-kaskaniwipēstāk 
+  (light drizzle) 
+yīkwaskwan. It is cloudy. ē-yīkwaskwahk
+yīkowan. It is foggy. ē-yīkowahk
+pīwan. It is drifting. (snow) ē-pīwahk
+mispon. It is snowing. ē-mispok
+kisināw. It is very cold.  ē-kisināk
+  (weather only)
+tahkāyāw. It is cold.   ē-tahkāyāk
+  (temperature)
+aywēstin. It is calm. ē-aywēstik
+papēskwatāstan. The snow is drifting ē-papēskwatāstahk
+  into piles/ridges.
+kāmwātan. It is calm. ē-kāmwātahk
+māyi-kīsikāw. It’s a miserable day. ē-māyi-kīsikāk
+maci-kīsikāw. It’s a miserable day. ē-maci-kīsikāk
+=== page 63 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+53
+Cree 100
+Session
+7
+Drill 7.3. VII-1—Time of Day
+Instructions: Listen to the audio. I will say the word in each 
+row first in the Independent mode and then in the Conjunct 
+mode. Repeat the words more than once so that you remem-
+ber the terms for the time of day.
+Independent English Conjunct
+Mode Translation Mode
+kīsikāw. It is day. ē-kīsikāk
+kīkisēpāyāw. It is morning. ē-kīkisēpāyāk
+āpihtā-kīsikāw. It is midday. ē-āpihtā-kīsikāk
+otākosin. It is evening. ē-otākosik
+tipiskāw. It is dark/night. ē-tipiskāk
+āpihtā-tipiskāw. It is midnight. ē-āpihtā-tipiskāk
+wawāninākwan. It is twilight. ē-wawāninākwahk
+Drill 7.4. VII-1—Days of the Week  
+Instructions: Listen to the audio. I will say the word in each 
+row first in the Independent mode and then in the Conjunct 
+mode. Repeat the words more than once so that you remem-
+ber the terms for the days of the week.
+Independent English Conjunct
+Mode Translation Mode
+pēyako-kīsikāw. It is the first day.  ē-pēyako-kīsikāk
+  (Monday)
+nīso-kīsikāw. It is the second day.  ē-nīso-kīsikāk
+  (Tuesday)
+nisto-kīsikāw. It is the third day.  ē-nisto-kīsikāk
+  (Wednesday) 
+nēwo-kīsikāw. It is the fourth day.  ē-nēwo-kīsikāk
+  (Thursday) 
+=== page 64 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+54
+Cree 100
+Session
+7
+niyānano-kīsikāw. It is the fifth day. ē-niyānano-kīsikāk
+  (Friday)
+nikotwāso-kīsikāw. It is the sixth day.  ē-nikotwāso-kīsikāk
+  (Saturday)
+ayamihēwi-kīsikāw. It is prayer day. ē-ayamihēwi-kīsikāk
+  (Sunday)
+Listen as I narrate additional vocabulary to express time. 
+Repeat after me.
+wāpahki tomorrow 
+awasi-wāpahki the day after tomorrow
+otākosīhk yesterday
+awasotākosīhk the day before yesterday
+Spelling 7.1 
+Instructions: Listen as I say the following weather terms then place 
+macrons over the appropriate long vowel sounds. I will say each term 
+twice. Check your answers against the key at the back of the book.
+1. yotin
+2. sikipestaw
+3. piwan
+4. pahkipestaw
+5. ayamihewi-kisikaw
+6. kisinaw
+7.  waseskwan
+8. yikwaskwan
+9.  newo-kisikaw
+10. yikowan
+11. tahkayaw
+12. sohkiyowew
+=== page 65 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+55
+Cree 100
+Session
+7
+Spelling 7.2
+Instructions: Fill in the missing vowels as I dictate the following words. 
+I will repeat them twice. Remember that long vowel sounds require 
+macrons. You can replay the audio several times before attempting to 
+fill in the blanks. Check your answers against the key at the back of 
+the book.
+1.  k ____ m ____ w ____ n
+2.  n ____ s ____ - k ____ s ____ k ____ w
+3.  ____ y w ____ s t ____ n
+4.  p ____ p ____ s k w ____ t ____ s t ____ n
+5.  k ____ m w ____ t ____ n
+6.  n ____ s t ____ - k ____ s ____ k ____ w
+7.  w ____ s ____ s k w ____ n
+8.  s ____ k ____ p ____ s t ____ w
+9.  p ____ w ____ n
+10.  n ___ y ___ n ___ n ___ - k ___ s ___ k ___ w
+11.  m ____ s p ____ n
+12.  k ____ s k ____ n ____ w ____ p ____ s t ____ w
+13. y____kw____skw____n
+14.  n ____ k ____ t w ____ s ____ - k ____ s ____ k ____ w
+15.  t ____ h k ____ y ____ w
+16.  k ____ m ____ w ____ s ____ n
+17. ___y___m___h___w___-k___s___k___w
+18.  p ____ y ____ k ____ - k ____ s ____ k ____ w
+19.  y ____ t ____ n
+20.  y ____ k ____ w ____ n
+=== page 66 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+56
+Cree 100
+Session
+7
+Drill 7.5. Inanimate Intransitive Verbs  
+with Preverbs
+Instructions: Listen to the audio and repeat the following sen-
+tences after me. I will say each sentence twice.
+1. māci-mispon. It is beginning to snow.
+2. pōni-mispon. It stopped snowing.
+3. māci-kimiwan. It is beginning to rain.
+4. pōni-kimiwan. It stopped raining.
+5. pē-yīkwaskwan. It is getting cloudy. 
+   (in the distance)
+Drill 7.6. Seasons
+Instructions: Listen to the audio and repeat the following sen-
+tences after me. I will say each sentence twice, starting with 
+the present tense.
+Present Tense
+1. pipon. It is winter.
+2. sīkwan/miyoskamin. It is spring.
+3. nīpin. It is summer.
+4. takwākin. It is fall.
+Now I will narrate the terms used to refer to seasons past. 
+Notice that the ending “-ohk” does not work for the term 
+“miyoskamin” in the past, unlike the other terms here. 
+Past 
+1. piponohk last winter/this past winter
+2. sīkwanohk last spring/this past spring
+3. nīpinohk last summer/this past summer
+4. takwākohk last fall/this past fall
+Refer to both 
+Chapters 6 and 14 
+for this drill.
+Refer to Chapter 
+15 for further 
+information for this 
+drill.
+=== page 67 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+57
+Cree 100
+Session
+7
+Next, I will dictate the same terms used to refer to future 
+seasons. 
+Future 
+1. pipohki when it is winter/this coming  
+   winter
+2. sīkwahki/miyoskamiki when it is spring/this coming  
+   spring
+3. nīpihki when it is summer/this  
+   coming summer
+4. takwākiki when it is fall/this coming fall
+Exercise 7.1. Matching: Weather, Days of the Week,  
+and Seasons
+Instructions: Match column A with the correct meaning in column B. 
+Listen as I say the words in column A, then place the number beside 
+the correct meaning in column B. Check your answers against the key 
+at the back of the book.
+A  B
+1.  mispon. a. _____ It is windy.
+2. nīpin. b. _____ It is cold. (refers to temperature)
+3. nisto-kīsikāw. c. _____ It is fall/autumn.
+4. wāsēskwan. d. _____ It is snowing.
+5. takwākin. e. _____ It is spring.
+6. yōtin. f. _____ It is summer.
+7. kisināw. g. _____ It is clear/sunny.
+8. ayamihēwi-kīsikāw. h. _____ It is Wednesday/the third day.
+9. sīkwan. i. _____ It is very cold. (refers to weather) 
+10. tahkāyāw. j. _____ It is prayer day.
+=== page 68 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+58
+Cree 100
+Session
+7
+Spelling 7.3
+Instructions: Fill in the missing vowels as I dictate the following terms 
+for weather and seasons. I will repeat them twice. Remember that long 
+vowel sounds require macrons. You can replay the audio several times 
+before attempting to fill in the blanks. Check your answers against the 
+key at the back of the book.
+1.  n ____ p ____ n
+2.  p ____ p ____ n
+3.  s ____ k w ____ n
+4.  p ____ p ____ n ____ h k
+5.  m ____ y ____ s k ____ m ____ k ____
+6.  w ____ s ____ s k w ____ n
+7.  t ____ k w ____ k ____ h k
+8.  k ____ s ____ n ____ w
+9.  t ____ k w ____ k ____ n
+10.  n ____ p ____ n ____ h k
+11.  m ____ y ____ s k ____ m ____ n
+12.  p ____ p ____ h k ____
+13.  s ____ k w ____ n ____ h k
+14.  n ____ p ____ h k ____
+=== page 69 ===
+59
+Cree 100
+Session
+8
+Language Lab Session 8
+Animate Intransitive 
+Verbs and Pronouns, 
+Months, and Dates 
+Drill 8.1. Review of Imperatives
+Instructions: Listen to the audio and repeat the following 
+commands after me. Note that the placement of the Cree 
+term to tell someone “Don’t (do something)” is located before 
+verb forms 2s, 2p, and 21. I will start with the affirmative com-
+mands in the Imperative mode and say each word twice.
+Imperative Mode
+2s  api! Sit!
+2p apik! Sit!
+21 apitān. Let’s sit.
+Negative Imperative
+2s  ēkāwiya api! Don’t sit!
+2p  ēkāwiya apik! Don’t sit!
+21  ēkāwiya apitān. Let’s not sit.
+Refer to Chapter 
+10 for a review 
+of the Imperative 
+mode, which 
+is used to give 
+orders, commands, 
+invitations, or 
+requests. 
+=== page 70 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+60
+Cree 100
+Session
+8
+Drill 8.2. Conjugation of Animate  
+Intransitive Verbs
+Instructions: Listen as I say each sentence twice, then repeat 
+after me. You may want to review this drill more than once. I 
+will start with the present tense. 
+Present Tense
+1s nimīcison. I eat.
+2s kimīcison. You (sg.) eat. 
+3s mīcisow. S/he eats.
+3’s mīcisoyiwa. His/her ____ (sg.) eats.
+1p nimīcisonān. We (excl.) eat. 
+21 kimīcisonaw. We (incl.) eat. 
+2p kimīcisonāwāw. You (pl.) eat. 
+3p mīcisowak. They eat.
+3’p mīcisoyiwa. His/her____ (pl.) eat. 
+Now I will narrate the following sentences in the past tense. 
+Notice that the past tense form is underlined for emphasis. 
+Repeat after me.
+Past Tense
+1s nikī-pahkwēsikanihkān. I made bannock. 
+2s kikī-pahkwēsikanihkān. You (sg.) made   
+   bannock.
+3s kī-pahkwēsikanihkēw. S/he made bannock.
+3’s kī-pahkwēsikanihkēyiwa. His/her ____ (sg.) made  
+   bannock.
+1p nikī-pahkwēsikanihkānān. We (excl.) made  
+   bannock. 
+21 kikī-pahkwēsikanihkānaw. We (incl.) made  
+   bannock. 
+For a detailed 
+explanation of the 
+conjugation of 
+animate intransitive 
+verbs, refer to 
+Chapter 11.
+Notice that the 
+vowel “o” on the 
+verb stem does not 
+change. 
+=== page 71 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+61
+Cree 100
+Session
+8
+2p kikī-pahkwēsikanihkānāwāw. You (pl.) made   
+   bannock. 
+3p kī-pahkwēsikanihkēwak. They made bannock.
+3’p kī-pahkwēsikanihkēyiwa. His/her _______ (pl.)  
+   made bannock.
+Drill 8.3. Personal Pronouns
+Instructions: Listen to the audio and repeat the following 
+pronouns.
+1s  niya  I/me
+2s  kiya  you (sg.)
+3s  wiya her/him/it
+1p  niyanān  we/us (excl.)
+21  kiyānaw  we/us (incl.)
+2p  kiyawāw  you (pl.)
+3p  wiyawāw  they/them
+Drill 8.4. Inclusive Personal Pronouns 
+Instructions: Listen as I say the following inclusive pronouns, 
+then repeat after me. 
+1s  nīsta  me too/also
+2s  kīsta  you too/also (sg.)
+3s  wīsta  him/her too/also
+1p  nīstanān  us too/also (excl.)
+21  kīstanaw  us too/also (incl.)
+2p  kīstawāw  you too/also (pl.)
+3p  wīstawāw  them/they too/also
+For the next two 
+drills and others 
+below, refer to 
+Chapter 7 for more 
+information on 
+personal pronouns 
+and inclusive 
+pronouns.
+Recall that these 
+pronouns can mean 
+“me too/also,” “you 
+too/also,” etc., 
+depending on the 
+situation.
+=== page 72 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+62
+Cree 100
+Session
+8
+Drill 8.5. More Animate Intransitive Verbs
+Instructions: As you listen to the audio and repeat the follow-
+ing verbs, remember that they are in the Imperative mode and 
+say each command twice. 
+atoskē work
+māto cry
+sēsāwipahtā jog
+pāhpi laugh
+nīmā pack a lunch
+kiyokē visit
+pwātisimo dance pow-wow
+sipwēhtē leave
+pahkwēsikanihkē make bannock
+nīmihito dance
+kotawē make a fire
+itahtopiponē be of a certain age
+Drill 8.6. Imperatives and Personal Pronouns
+Instructions: Listen to the audio and repeat the following words 
+after me. While doing so, remember that the second word is a 
+personal pronoun. I will read each column beginning at the top. 
+2s  api kiya 2s pimohtē kiya
+2s  atoskē kiya 2s pāhpi kiya
+2s  pwātisimo kiya 2s pimipahtā kiya
+2s  māto kiya 2s nīmihito kiya
+2p  pasikōk kiyawāw 2p ākayāsīmok kiyawāw
+2p  waniskāk kiyawāw 2p nipāk kiyawāw
+2p kīwēk kiyawāw 2p mīcisok kiyawāw
+21 nahapitān kiyānaw 21 nēhiyawētān kiyānaw
+21 nīmātān kiyānaw 21 minihkwētān kiyānaw
+21 sipwēhtētān kiyānaw 21 sēsāwipahtātān kiyānaw
+21 kīsitēpotān kiyānaw 21 kotawētān kiyānaw
+You can review 
+Chapters 7 and 10 
+to help with this 
+drill.
+=== page 73 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+63
+Cree 100
+Session
+8
+Drill 8.7. Inclusive Personal Pronouns  
+and Animate Intransitive Verbs 
+Instructions: Listen to the audio and repeat the following sen-
+tences. Note that the sentences translate as “me too/also,” “you 
+too/also,” etc. 
+1s niwī-kawisimon nīsta.
+ I am going to bed too.
+2s  kiwī-ayamihcikān cī kīsta.
+ Are you (sg.) going to read too?
+3s kī-mīcisow āsay wīsta.
+ S/he, too, ate already.
+1p nīstanān nikī-atoskānān otākosīhk.
+ We, too, worked yesterday.
+21 kīstanaw kika-nitawi-sēsāwipahtānaw mwēstas.
+ We, too, will go and jog later.
+2p kikī-mīcisonāwāw cī kīstawāw.
+ Did you (pl.) eat too?
+3p wī-pē-kiyokēwak anohc wīstawāw.
+ They, too, are intending to come to visit today.
+=== page 74 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+64
+Cree 100
+Session
+8
+Drill 8.8. Months
+Instructions: Listen to the audio and repeat the following 
+words. I will say each term twice. Notice that the Cree word 
+for moon, “pīsim,” is constant in these names for the months. 
+1. kisē-pīsim January
+2. mikisiwi-pīsim February
+3. niski-pīsim March
+4. ayīki-pīsim April
+5. sākipakāwi-pīsim May
+6. pāskāwihowi-pīsim June
+7. paskowi-pīsim July
+8. ohpahowi-pīsim August
+9. takwāki-pīsim/nōcihitowi-pīsim September
+10. pimihāwi-pīsim October
+11. iyīkopīwi-pīsim November
+12. pawācakinasīsi-pīsim December
+Drill 8.9. Numbers 20 to 31
+Instructions: Listen to the audio and repeat the following 
+words for numbers. I will say each number twice. Remember 
+that, except for the numbers 20 and 30, one adds the teen 
+numbers to 20.
+20 nīsitanaw
+21 nīsitanaw pēyakosāp
+22 nīsitanaw nīsosāp
+23 nīsitanaw nistosāp
+24 nīsitanaw nēwosāp
+25 nīsitanaw niyānanosāp
+26 nīsitanaw nikotwāsosāp
+27 nīsitanaw tēpakohposāp
+Refer to Chapter 15 
+for a more detailed 
+explanation of the 
+use of inanimate 
+intransitive verbs to 
+refer to the passage 
+of time.
+Refer to Chapter 
+22 for more 
+information on 
+numbers.
+=== page 75 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+65
+Cree 100
+Session
+8
+28 nīsitanaw ayinānēwosāp
+29 nīsitanaw kēkā-mitātahtosāp
+30 nistomitanaw
+31 nistomitanaw pēyakosāp
+Drill 8.10. Month, Date, and Day of the Week 
+Instructions: Read along as I narrate the following sentences 
+and note the suffixes “-yiki,” which is used for future days, and 
+“-ihci” and “-ki,” which are used for calendar dates showing 
+that a person is going to do something. 
+1.  ayēnānēw akimāw awa takwāki-pīsim.
+   This Autumn Moon is counted eight. or
+ It is September 8th.
+2.  nīso-kīsikāw anohc, niyānanosāp akimāw awa 
+  takwāki-pīsim.
+   It is Tuesday, the 15th of September.
+3.  nīsosāp akimihci ayīki-pīsim cōniy ta-tipiskam.
+   When the Frog Moon is counted twelve, Joan will have 
+  a birthday. or
+   Joan will have her birthday on the 12th of April.
+4.  nikotwāso-kīsikāyiki nōhkom wī-pē-kiyokēw.
+   When it is the sixth day, my grandmother is coming to 
+  visit. or
+   My grandmother is coming to visit on Saturday.
+5.  ayamihēwi-kīsikāki niwī-nipān kapē-kīsik.
+   When it is Sunday, I am going to sleep all day.
+Refer to Chapter 
+15 for a detailed 
+explanation of 
+seasons, months, 
+weekdays, and time.
+The sentences 
+below are for 
+practice and 
+will help you 
+gain a better 
+understanding of 
+Future Conditional 
+forms.
+=== page 76 ===
+66
+Cree 100
+Session
+9
+Language Lab Session 9
+Animate Intransitive Verbs 
+(continued), Independent 
+and Conjunct Modes
+Drill 9.1. Independent Mode
+Instructions: Listen to the audio and repeat the following sen-
+tences. I will say each sentence twice. 
+1s ninēhiyawān. I speak Cree.
+2s kinēhiyawān. You (sg.) speak Cree.
+3s nēhiyawēw. S/he speaks Cree.
+3’s nēhiyawēyiwa. His/her ____ (sg.) speaks Cree.
+1p ninēhiyawānān. We (excl.) speak Cree. 
+21 kinēhiyawānaw. We (incl.) speak Cree. 
+2p kinēhiyawānāwāw. You (pl.) speak Cree.
+3p nēhiyawēwak. They speak Cree.
+3’p nēhiyawēyiwa. Their ____ (pl.) speak Cree.
+For a detailed 
+explanation of the 
+conjugation of 
+animate intransitive 
+verbs, refer to 
+Chapter 11.
+Remember that the 
+“e” changes to an 
+“a” in 1s, 2s, 1p, 21, 
+and 2p.
+=== page 77 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+67
+Cree 100
+Session
+9
+Drill 9.2. Conjunct Mode
+Instructions: Listen to the audio and repeat the following 
+phrases after me. I will say each one twice. 
+1s ē-nēhiyawēyān as I speak Cree
+2s ē-nēhiyawēyan as you (sg.) speak Cree
+3s ē-nēhiyawēt as s/he speaks Cree
+3’s ē-nēhiyawēyit as his/her _____ (sg.)  
+   speaks Cree
+1p ē-nēhiyawēyāhk as we (excl.) speak Cree 
+21 ē-nēhiyawēyahk as we (incl.) speak Cree 
+2p ē-nēhiyawēyēk as you (pl.) speak Cree
+3p ē-nēhiyawēcik as they speak Cree
+3’p ē-nēhiyawēyit as their ____ (pl.) speak Cree
+Drill 9.3. Review of Sentences
+Instructions: Read along as I narrate the following sentences 
+and pay attention to the Cree and English verb forms, especial-
+ly the suffixes (endings).
+1. tānitē minōs ē-nipāt?
+ Where is the cat sleeping?
+2. anita sīpā mīcisowināhtikohk māna nipāw.
+ It usually sleeps right there under the table.
+3. ē-nihtā-nēhiyawēt cī ana iskwēsis?
+ Is that little girl able to speak Cree?
+4. āha, nihtā-nēhiyawēw.
+ Yes, she can speak Cree.
+Remember that 
+when one uses the 
+Conjunct mode, it 
+may be translated 
+as “I am speaking 
+Cree.”
+=== page 78 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+68
+Cree 100
+Session
+9
+5. nikī-wāpamāwak aniki awāsisak ē-mētawēcik   
+  wayawītimihk otākosīhk.
+ I saw those children playing outside yesterday.
+6. tānitahto tipahikan māna ē-waniskāyan?
+ What time do you (sg.) usually get up?
+Drill 9.4. Questions and Answers
+Instructions: Read along as I narrate the following sentences 
+and pay attention to the Cree and English verb forms.
+1. tānitē ē-wī-itohtēyan?
+ Where are you intending to go?
+2. ōtēnāhk kēhcināc nika-itohtān.
+ It is possible that I will go to town.
+3. aspin wiyawāw mētawēwikamikohk ē-itohtēcik.
+ They’re gone to the gym.
+4. tāniwā ēkwa wiya kitōtēm?
+  Where is your friend?
+5. sōniyāwikamikohk.
+ At the bank.
+6. tāniwēhā kimasinahikana?
+ Where are your books?
+7. mīcisowināhtikohk astēwa.
+ They are on the table.
+=== page 79 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+69
+Cree 100
+Session
+9
+8. tāniwēhkāk kiskinwahamawākanak?
+ Where are the students?
+9. āsay ati-kīwēwak.
+ They are already on their way home.
+Exercise 9.1. Independent and Conjunct Modes
+Instructions: Listen as I dictate the verb in the Independent mode on 
+the left side two times, then write each verb in the Conjunct mode in 
+the space provided. Check your answers against the key at the back of 
+the book.
+Before we begin this exercise, listen as I say the following three 
+examples. Note that I will only be saying the words in the left-hand 
+column. I will not be saying the verb in the Conjunct mode, which you 
+will have to write.
+Independent Mode Conjunct Mode
+1s nimīcison ē-mīcisoyān
+1s ninipān ē-nipāyān
+1s niwaniskān ē-waniskāyān
+We will now begin the exercise.
+Independent Mode Conjunct Mode
+1. (1s )  n i p ā h p i n  ___________________________________________ 
+2. (2s )  k i m ī c i s o n  ___________________________________________ 
+3. (2s )  k i n i p ā n  ___________________________________________ 
+4. (2s )  k i w a n i s k ā n  ___________________________________________
+=== page 80 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+70
+Cree 100
+Session
+9
+5. (2s )  k i p ā h p i n  ___________________________________________ 
+6. (3s )  a p i w  ___________________________________________ 
+7. (3s )  a y a m i h c i k ē w  ___________________________________________ 
+8. (3s )  m a s i n a h i k ē w  ___________________________________________ 
+9. (3s )  k ī w ē w  ___________________________________________ 
+10. (3’ s )  a p i y i w a  ___________________________________________ 
+11. (3’ s )  a y a m i h c i k ē y i w a  ___________________________________________ 
+12. (3’ s )  m a s i n a h i k ē y i w a  ___________________________________________ 
+13. (3’ s )  k ī w ē y i w a  ___________________________________________ 
+14. (1p )  n i s i p w ē h t ā n ā n  ___________________________________________ 
+15. (1p )  n i p i m o h t ā n ā n  ___________________________________________ 
+16. (1p )  n i p i m i p a h t ā n ā n  ___________________________________________ 
+17. (1p )  n i s ē s ā w i p a h t ā n ā n  ___________________________________________ 
+18. (21)  k i s i p w ē h t ā n a w  ___________________________________________ 
+19. (21)  k i p i m o h t ā n a w  ___________________________________________ 
+20. (21)  k i p i m i p a h t ā n a w  ___________________________________________ 
+21. (21)  k i s ē s ā w i p a h t ā n a w  ___________________________________________
+=== page 81 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+71
+Cree 100
+Session
+9
+22. (2p )  k i p a m i n a w a s o n ā w ā w  ___________________________________________
+23. (2p )  k i k ī s i t ē p o n ā w ā w  ___________________________________________
+24. (2p )  k i p a h k w ē s i k a n i h k ā n ā w ā w  _________________________________________
+25. (2p )  k i n ī m ā n ā w ā w  ___________________________________________
+26. (3p )  i t o h t ē w a k  ___________________________________________
+27. (3p )  m ē t a w ē w a k  ___________________________________________
+28. (3p )  p ā h p i w a k  ___________________________________________
+29. (3p )  p w ā t i s i m o w a k  ___________________________________________
+30. (3’ p )  n a k ī y i w a  ___________________________________________
+31. (3’ p )  m ē t a w ē y i w a   ___________________________________________
+32. (3’ p )  k o t a w ē y i w a  ___________________________________________
+=== page 82 ===
+72
+Cree 100
+Session
+10
+Language Lab Session 10
+Third Person,  
+Future Conditional, 
+and Vital Statistics 
+Drill 10.1. Third Person Singular, Plural,  
+and Obviative
+Instructions: Listen to the audio and repeat the following 
+sentences. Read along as I narrate the Cree sentences, then 
+underline only the verb stems in each. Notice the suffixes for 
+the third person singular and plural and the obviative. The first 
+sentence is done for you. You may have to listen to these more 
+than once. Check your answers against the key at the back of 
+the book.
+Talking about Talking about
+Third Person Third Person’s Friend
+1. cāc awa isiyihkāsow. hēriy isiyihkāsoyiwa cāc  
+   otōtēma.  
+ This one is named George’s friend is called
+  George.  Harry.
+Refer to Chapters 11 
+and 17 for detailed 
+descriptions and 
+information on 
+these third person 
+forms.
+=== page 83 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+73
+Cree 100
+Session
+10
+2. miywēyihtam cāc. miywēyihtamiyiwa cāc   
+   otōtēma ēkosi mistahi 
+   pāhpiyiwa.  
+ George is happy.  George’s friend is happy, so 
+   he (his friend) laughs a lot.
+3. masinahikēw mēriy,  māka wiya otōtēma  
+  namōya ayamihcikēw.  mēriy ayamihcikēyiwa. 
+ Mary is writing, not But Mary’s friend is reading.
+  reading.
+4. cāc ēkwa mēriy otōtēmiwāwa mīna  
+  mīcisowak mēkwāc.   mīcisoyiwa. 
+ George and Mary are Their friends are eating also. 
+  eating right now.
+5. cāniy mētoni tāhcipow. otōtēma mīna cāniy  
+   tāhcipoyiwa.  
+ Johnny is very stout/fat. Johnny’s friend is also 
+   stout/fat.
+Drill 10.2. Future Conditionals
+Instructions: Listen as I narrate the following sentences in 
+Cree and repeat after me. I will dictate the present tense first 
+and then move across the row to the Future Conditional 
+example. Observe the changes that occur to the present tense 
+of the inanimate intransitive verb when it is in the Future 
+Conditional form.
+Present Tense Future Conditional
+1. wāpan. wāpahki 
+ It is daylight/morning. when/if it is daylight/morning
+For the following 
+drill and exercises, 
+refer to Chapter 
+14 for a detailed 
+look at the Future 
+Conditional form.
+=== page 84 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+74
+Cree 100
+Session
+10
+2. kīkisēpāyāw. kīkisēpāyāki 
+ It is morning. when/if it is morning
+3. āpihtā-kīsikāw. āpihtā-kīsikāki 
+ It is noon. when/if it is noon (at noon)
+4. pōn-āpihtā-kīsikāw. pōn-āpihtā-kīsikāki 
+ It is afternoon. when/if it is afternoon (in 
+   the/this afternoon)
+5. otākosin. otākosiki 
+ It is late afternoon/ when/if it is late afternoon/ 
+  evening.   evening (in the/this evening)
+6. tipiskāw. tipiskāki 
+ It is dark/night. when/if it is dark/night
+   (tonight)
+Exercise 10.1. Time of Day
+Instructions: Listen to the following sentences as I read them and fill 
+in the blanks by translating the English words to Cree. Check your 
+answers against the key at the back of the book.
+1.   n i w ī - i t o h t ā n ā n  m ī c i s o w i k a m i k o h k  _________________________________________.
+               at noon
+2.   k ī - p ē - k i y o k ē w a k  a n i k i  _________________________________________.
+        last night
+3.   k a w i s i m o t ā n  ē k w a .  _________________________________________.
+       It is dark/night.
+=== page 85 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+75
+Cree 100
+Session
+10
+4. pōni-kimiwahki ici kika-mētawānāwāw wayawītimihk  
+ _________________________________________.  
+           this evening
+5.  _________________________________________ i c i  k i k a - s i p w ē h t ā n a w .
+       When it is daylight
+6.  w ī - n i t a w i - p a k ā s i m o w a k  a w ā s i s a k  a n o h c  _____________________________________.
+            this afternoon
+Drill 10.3 Miscellaneous Vocabulary
+Instructions: Listen to the audio. I will say each Cree word 
+twice, then repeat after me.
+wīpac early/soon  
+otākosīhk yesterday
+āskaw sometimes
+mwēstas later
+pātimā later on
+āsay  already
+kīsowahpison a scarf 
+pōsiw. S/he boards. 
+mitās trousers
+nikamow. S/he sings.
+namōya wīhkāc  never
+namōya cēskwa  not yet
+awasotākosīhk  the day before yesterday
+namōya pitamā  not for now
+wīpacīs in a little while
+apihkēw. S/he has braids. (hair)
+=== page 86 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+76
+Cree 100
+Session
+10
+osāwistikwānēw.  S/he has red hair.
+kapāw. S/he comes ashore.
+kinwāniskwēw. S/he has long hair.
+asikanak socks/stockings
+Drill 10.4. Vital Statistics
+Instructions: Listen as I narrate the following sentences in Cree 
+twice and repeat after me. Take note of the Future Conditional 
+forms of the verbs. 
+1.  pēyak akimihci ohpahowi-pīsim nimis ta-tipiskam.
+   My older sister will have a birthday on August 1st.
+   My older sister’s birthday is August 1st.
+2.  tānispīhk kiya kā-tipiskaman?
+   When is your birthday?
+3.  kēkā-mitātaht akimihci pāskāwihowi-pīsim.
+   On June 9th.
+4.  tānitahto kīcisānak ihtasiwak?
+   How many siblings do you have?
+5.  nēwo nīcisānak, nisto iskwēsisak ēkwa pēyak nāpēsis.
+  My four siblings, three girls and one boy. 
+6.  tānitahtopiponēyan?
+   How old are you?
+7.  nīsitanaw nistosāp nitispīhtisīn.
+   I am 23 years old.
+=== page 87 ===
+77
+Cree 100
+Session
+11
+Language Lab Session 11
+Review of the Audio 
+Labs in Cree 100
+Drill 11.1. Miscellaneous Vocabulary 
+Instructions: Listen to the audio. I will say each word twice, 
+then repeat after me.
+1. nāpēw a man
+2. mitās a pair of trousers
+3. astis a mitten
+4. tāpiskākan a scarf
+5. masinahikanāhtik a pen     
+6. nāpēsis a boy    
+7. iskwēsis a girl    
+8. iskwēw a woman
+9. astotin a hat/cap
+10. iskwāhtēm a door
+11. masinahikan a book
+12. wāsēnikan a window
+13. maskisin a shoe
+14. miskotākay a coat/dress
+15. mīcisowināhtik a table 
+=== page 88 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+78
+Cree 100
+Session
+11
+16. masinahikēwināpisk a chalkboard
+17. masinahikēwināhtik a desk
+18. tēhtapiwin a chair
+19. kāsīhikan a chalkboard brush
+20. masinahikēwasiniy chalk
+21. asikan a sock 
+Exercise 11.1. Matching Months
+Instructions: Listen to the narration of Cree months in column B. Then 
+match the English translations in column A with the Cree months in 
+column B. The first one is done for you. Check your answers against the 
+key at the back of the book.
+A  B
+1. The Budding Moon a. _______  pāskāwihowi-pīsim
+2. The Flying Up Moon b. _______  ihkopiwi-pīsim
+3. The Great Moon c. _______  sākipakāwi-pīsim
+4. The Frog Moon d. _______  takwāki-pīsim
+5. The Autumn Moon e. _______  kisē-pīsim
+6. The Frost-Exploding f. _______  ohpahowi-pīsim 
+  Trees Moon 
+7. The Hatching Moon g. _______  ayīki-pīsim
+8. The Goose Moon h. _______  paskowi-pīsim
+9. The Moulting Moon i. _______  pawācakinasīsi-pīsim
+10. The Frost Moon j. _______  niski-pīsim
+11. The Eagle Moon k. _______  pimihāwi-pīsim
+12. The Migrating Moon l. _______  mikisiwi-pīsim
+This concludes the Cree 100 language lab sessions.
+7
+Cree 100
+Session
+11
+=== page 89 ===
+79
+Cree 101
+Session
+12
+CREE 1 0 1
+Language Lab Session 12
+Animate Intransitive Verbs 
+(VAI) and Calendar Dates 
+Drill 12.1. Review of VAI Verb Conjugation
+Instructions: Sit with your eyes closed and listen as I conjugate 
+a vai verb “api,” which means “to sit.” Do you remember the 
+difference between the Independent and Conjunct modes? 
+Remind yourself of the significance of the numbers, the person 
+indicators, and the placement of the verb stem.
+I will conjugate the verb “api” first in the Independent mode 
+and then in the Conjunct. Repeat after me.
+“api – sit”
+Independent Mode Conjunct Mode
+1s nitapin 1s ē-apiyān
+2s kitapin 2s ē-apiyan
+3s apiw 3s ē-apit
+3’s apiyiwa 3’s ē-apiyit
+1p nitapinān 1p ē-apiyāhk
+21 kitapinaw 21 ē-apiyahk
+2p kitapināwāw 2p ē-apiyēk
+3p apiwak 3p ē-apicik
+3’p apiyiwa 3’p ē-apiyit
+Refer to Chapter 
+11 for a detailed 
+explanation of the 
+conjugation of 
+animate intransitive 
+verbs.
+=== page 90 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+80
+Cree 101
+Session
+12
+Drill 12.2. Review of Additional Verbs
+Instructions: In this second drill, notice that several additional 
+verbs are used to demonstrate the vai conjugation. I will con-
+jugate the verbs first in the Independent mode and then in the 
+Conjunct. Repeat after me. 
+Independent Mode Conjunct Mode
+1s nimīcison 1s ē-mīcisoyān
+2s kipāhpin 2s ē-pāhpiyan
+3s nēhiyawēw 3s ē-nēhiyawēt
+3’s minihkwēyiwa 3’s ē-minihkwēyit
+1p nimīcisonān 1p ē-mīcisoyāhk
+21 kipāhpinaw 21 ē-pāhpiyahk
+2p kinēhiyawānāwāw 2p ē-nēhiyawēyēk
+3p itohtēwak 3p ē-itohtēcik
+3’p kīwēyiwa 3’p ē-kīwēyit
+You may wish 
+to consult the 
+vocabulary list in 
+your textbook.
+=== page 91 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+81
+Cree 101
+Session
+12
+Exercise 12.1. Verb Stems
+Instructions: Listen as I narrate the verb stems. Write each verb stem in 
+the spaces provided. Then in the second and third columns, write the 
+inflections (prefixes and suffixes or endings) that mark the Independent 
+and Conjunct modes. Note that I will only narrate the verb stems. The 
+rest of this exercise is written. Check your answers against the key at 
+the back of the book.
+ Verb Stems Independent Conjunct
+  Inflections Inflections
+1s   ____________________________ ____________________________ ____________________________ 
+2s   ____________________________ ____________________________  ____________________________
+3s   ____________________________ ____________________________  ____________________________
+3’ s  ____________________________ ____________________________  ____________________________
+1p  ____________________________ ____________________________  ____________________________
+21 ____________________________ ____________________________  ____________________________
+2p  ____________________________ ____________________________  ____________________________
+3p  ____________________________ ____________________________  ____________________________
+3’ p  ____________________________ ____________________________  ____________________________
+=== page 92 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+82
+Cree 101
+Session
+12
+Dialogue 12.1. Travel
+Instructions: This dialogue section has been divided into two parts. 
+The first is a list of vocabulary, which we will dictate. Second, there is 
+a sample conversation phrase using the vocabulary, which we will read. 
+Listen and follow along with the vocabulary and sample phrasing. We 
+will repeat the entire conversation at the end. Afterwards role play the 
+dialogue with a fellow student in the role of Bob or Betty.
+1. Vocabulary: tānitē?   where?
+  ē-itohtēyan  as you (sg.) go
+  wī-   preverb: Future Intentional
+  Bob:  tānitē ē-wī-itohtēyan? 
+ Where are you going?
+2. Vocabulary: mīnisihk    City of Saskatoon
+  ispiso    travel by vehicle
+  wī-   preverb: Future Intentional
+  niwī-ispisonān we (excl.) are travelling to
+  niyānano-kīsikāw Friday
+  niyānano-kīsikāki when it is Friday 
+  niya    me/mine
+  ēkwa   and
+Betty:  niya ēkwa Mary niwī-ispisonān mīnisihk niyāno-kīsikāki. 
+ Mary and I are going (travelling) to Saskatoon on Friday.
+3. Vocabulary: awīna?    who?
+  wī-   preverb: Future Intentional
+  wāpam   see him/her
+  ēkotē   over there
+Bob:  awīna ē-wī-wāpamāyēk ēkotē?
+ Who are you going to see there?
+=== page 93 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+83
+Cree 101
+Session
+12
+4. Vocabulary: nimis   my older sister
+  otōtēma   his/her friend
+  ēkwa   and
+  mīna   also
+Betty:  nimis Joan ēkwa mīna Joe, Mary otōtēma. 
+ My older sister Joan and also Joe, Mary’s friend.
+5. Vocabulary: ahpō ētikwē  perhaps
+  mīna   also
+  kiyokaw   visit him/her 
+  kīspin   if
+  api   be at home
+  nōhkom   my grandmother
+Betty:  ahpō ētikwē nika-kiyokawāw nōhkom kīspin apici. 
+ Perhaps I will visit my grandmother if she’s home.
+6. Vocabulary: mīciso    eat
+  nitawi-   go and (preverb)
+  nōhtēhkatē  to be hungry
+  cī   question indicator
+  ōma   this (demonstrative pronoun)
+Bob:  ē-nitawi-mīcisoyān ōma, kinōhtēhkatān cī? 
+ I’m going to eat. Are you hungry?
+7. Vocabulary: āha yes 
+  tānitē where?
+  māka but
+  kē- (preverb) shall
+  mīciso eat
+Betty:  āha, tānitē māka kē-mīcisoyahk? 
+ Yes, where shall we eat?
+=== page 94 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+84
+Cree 101
+Session
+12
+8. Vocabulary: piko ita   anywhere (colloquial)
+  tānitē   where?
+  kiya   you
+  nōhtē-   want to 
+  mīciso   eat
+Bob:  piko ita, tānitē kiya kinōhtē-mīcison? 
+ Anywhere. Where do you want to eat? 
+Betty:  piko ita. 
+ Anywhere.
+Bob:  ahāw.
+ Okay.
+Conversation without Vocabulary Breakdown
+Bob: tānitē ē-wī-itohtēyan?
+Betty: niya ēkwa Mary niwī-ispisonān mīnisihk niyāno-kīsikāki.
+Bob: awīna ē-wī-wāpamāyēk ēkotē?
+Betty: nimis Joan ēwa mīna Joe, Mary otōtēma.
+ ahpō ētikwē nika-kiyokawāw nōhkom kīspin apici.
+Bob: ē-nitawi-mīcisoyān ōma, kinōhtēhkatān cī?
+Betty: āha, tānitē māka kē-mīcisoyahk?
+Bob: piko ita, tānitē kiya kinōhtē-mīcison?
+Betty: piko ita.
+Bob: ahāw.
+=== page 95 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+85
+Cree 101
+Session
+12
+Drill 12.3. Calendar Dates
+Instructions: Listen to the audio and repeat the following 
+numbers for calendar dates. I will move across each row, say-
+ing the date in the Independent mode first, followed by the 
+Conjunct. First, I will start with the dates from 1 to 10. 
+ Independent Mode Conjunct Mode
+1 pēyak akimāw pēyak ē-akimiht
+2 nīso akimāw nīso ē-akimiht
+3 nisto akimāw nisto ē-akimiht
+4 nēwo akimāw nēwo ē-akimiht
+5 niyānan akimāw niyānan ē-akimiht
+6 nikotwāsik akimāw nikotwāsik ē-akimiht
+7 tēpakohp akimāw tēpakohp ē-akimiht
+8 ayēnānēw akimāw ayēnānēw ē-akimiht
+9 kēkā-mitātaht akimāw kēkā-mitātaht ē-akimiht
+10 mitātaht akimāw mitātaht ē-akimiht
+Next, the teen numbers are fairly straightforward. Listen to 
+and repeat after me as I say the following numbers for calendar 
+dates from 11 to 19. I will start with the Independent mode 
+and continue across with the Conjunct mode of the calendar 
+date. Notice there are two ways to say 19.
+ Independent Mode Conjunct Mode
+11 pēyakosāp akimāw pēyakosāp ē-akimiht
+12 nīsosāp akimāw nīsosāp ē-akimiht
+13 nistosāp akimāw nīstosāp ē-akimiht
+14 nēwosāp akimāw nēwosāp ē-akimiht
+15 niyānanosāp akimāw niyānanosāp ē-akimiht
+16 nikotwāsosāp akimāw nikotwāsosāp ē-akimiht
+17 tēpakohposāp akimāw tēpakohposāp ē-akimiht
+18 ayēnānēwosāp akimāw ayēnānēwosāp ē-akimiht
+Refer to Chapter 
+15 for more 
+information on the 
+seasons, months, 
+and weekdays. 
+Since there were 
+no weekdays or 
+calendars, the Cree 
+people used the 
+moon to determine 
+the seasons and 
+months. Note 
+that the following 
+numbers are used 
+only for calendar 
+dates. For more 
+information, refer 
+to the dictionary by 
+Arok Wolvengrey, 
+nehiyawewin: 
+itwewina/Cree: 
+Words, Volume 2: 
+English–Cree, page 
+622.
+–
+–
+–
+=== page 96 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+86
+Cree 101
+Session
+12
+19 kēkā-mitātahtosāp akimāw kēkā-mitātahtosāp  
+   ē-akimiht
+ (or kēkāc-nīsitanaw akimāw) (or kēkāc-nīsitanaw 
+   ē-akimiht)
+Finally, listen and repeat as I say the following numbers for 
+calendar dates from 20 to 31. As above, I will start with the 
+Independent mode and continue across with the Conjunct 
+mode of the calendar date.
+ Independent Mode Conjunct Mode
+20 nīsitanaw akimāw nīsitanaw ē-akimiht
+21 nīsitanaw-pēyakosāp nīsitanaw-pēyakosāp  
+  akimāw   ē-akimiht
+22 nīsitanaw-nīsosāp nīsitanaw-nīsosāp  
+  akimāw  ē-akimiht
+23 nīsitanaw-nistosāp nīsitanaw-nistosāp 
+  akimāw   ē-akimiht
+24 nīsitanaw-nēwosāp nīsitanaw nēwosāp 
+  akimāw  ē-akimiht
+25 nīsitanaw-niyānanosāp nīsitanaw-niyānanosāp 
+  akimāw   ē-akimiht
+26 nīsitanaw-nikotwāsosāp nīsitanaw-nikotwāsosāp 
+  akimāw   ē-akimiht
+27 nīsitanaw-tēpakohposāp nīsitanaw-tēpakohposāp 
+  akimāw   ē-akimiht
+28 nīsitanaw-ayēnānēwosāp nīsitanaw ayēnānēwosāp
+  akimāw   ē-akimiht
+29 kēkāc-nistomitanaw kēkāc-nistomitanaw 
+  akimāw   ē-akimiht
+30 nistomitanaw akimāw nistomitanaw ē-akimiht
+31 nistomitanaw-pēyakosāp nistomitanaw-pēyakosāp 
+  akimāw   ē-akimiht
+=== page 97 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+87
+Cree 101
+Session
+12
+Exercise 12.2. Today’s Date
+Instructions: Listen as I narrate the following question twice, then repeat 
+the question. Provide your own answer with the correct date for today.
+ tāniyikohk awa pīsim ē-akimiht? 
+ How much is this moon counted? or What is the date?
+ ___________________________________________________________________________________
+=== page 98 ===
+88
+Cree 101
+Session
+13
+Language Lab Session 13
+VAI and VII in Independent 
+and Conjunct Modes 
+and Future Conditional 
+Form, Weather Terms
+Drill 13.1. VAI—Singular Actors
+Instructions: The following sentences provide examples of 
+Independent and Conjunct mode singular actors. Listen to 
+the audio and repeat the following sentences. I will say each 
+sentence twice. 
+1. nitapin tahkohc mīcisowināhtikohk.  
+ I am sitting on (top of) the table.
+2. nīsta ōma ōta ē-apiyān.  
+ I also am sitting here.
+3. kitapin kiya mohcihk.  
+ You (sg.) are sitting on the ground/floor.
+4. ē-wī-apiyan cī kīsta anita?  
+ Are you (sg.) going to sit there too?
+For the next two 
+drills, refer to 
+Chapter 11 for a 
+detailed explanation 
+of the conjugation 
+of animate 
+intransitive verbs.
+Underlining the verb 
+stem and looking at 
+the person indicator 
+and the suffix in 
+each sentence will 
+help you to see 
+who is doing the 
+actions, which are 
+not directed at 
+another person (i.e., 
+intransitive).
+=== page 99 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+89
+Cree 101
+Session
+13
+5. apiw cī mēkwāc mēriy?  
+ Is Mary home right now?
+6. ta-apiw cī mēriy tipiskāyiki?  
+ Will Mary be home tonight? (Literally: Will Mary be 
+  home when it is dark?)
+7. nēhiyawēyiwa cī otōtēma?  
+ Does his/her friend speak Cree?
+8. otēma anihi ē-kī-nipāyit sīpā tēhtapiwinihk.  
+ His/her dog slept under the chair.
+Drill 13.2. VAI—Plural Actors
+Instructions: The sentences in this drill show that there is more 
+than one person involved in the action. Listen to the audio and 
+repeat the following sentences. I will say each sentence twice.
+1. niwī-kakwē-nisitohtēnān ōma nēhiyawēwin.  
+ We (excl.) are going to try to understand Cree. 
+2. kēyāpic ōma ē-wī-kakwē-nisitohtamāhk nēhiyawēwin.  
+ We (excl.) are still going to try to understand Cree.
+3. kiwī-ayamihtānaw ōma ācimowin anohc.  
+ We (incl.) are going to read this story today.
+4. namōya, kotak anima kā-wī-ayamihtāyahk.  
+ No, it is the other one that we are going to read.
+5. nēhiyawasinahikēwin wīpac kika-nihtā-ayamihtānāwāw.  
+ You (pl.) will be able to read Cree soon.
+Underline the verb 
+stem and examine 
+the suffixes. This 
+will help you to 
+recognize who is 
+doing the action.
+=== page 100 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+90
+Cree 101
+Session
+13
+6. āsay cī ē-kī-mīcisoyēk kiyawāw?  
+ Have you eaten already?
+7. kī-itohtēwak ōtēnāhk tipiskohk.  
+ They went to town last night.
+8. ē-kī-itohtēcik cī wīstawāw ēkotē?  
+ Did they go over there too?
+Drill 13.3. VII Conjunct Mode — Weather
+Instructions: Listen carefully as I say each term twice. Repeat 
+after me. The first three examples demonstrate how you can 
+compose a sentence regarding the weather.
+1.  ē-wāsēskwahk ōma, nitawi-mētawētān wayawītimihk.
+ It’s sunny. Let’s go out and play.  
+  or Let’s go and play outside as it is sunny.
+2.  postastotinē ē-yōtik ōma anohc.
+ Put on your hat as it is windy today.
+3.  mētoni ē-māci-sōhkiyowēk nikī-pihtokwānān.
+ We came inside as it is really starting to be very windy.
+Let’s begin with the terms.
+ 
+ ē-kimiwahk as it is raining
+ ē-kimiwasik as it is raining a little
+ ē-sīkipēstāk as it is pouring (rain)
+ ē-pahkipēstāk as it is raining (big drops of rain)
+ ē-kaskanawipēstāk as it is misty
+ ē-yīkwaskwahk as it is cloudy
+ ē-yīkowahk as it is foggy
+For the next drill 
+and exercise, 
+refer to Chapter 
+14 for a detailed 
+explanation of VII 
+verbs and their use 
+to describe weather 
+in the Conjunct 
+mode and Future 
+Conditional form.
+=== page 101 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+91
+Cree 101
+Session
+13
+ ē-pīwahk as it is drifting (snow)
+ ē-mispok as it is snowing
+ ē-āhkwatik as it is freezing
+ ē-kisināk as it is cold
+ ē-tahkāyāk  as it is cold
+ ē-kisāstēk as it is hot (weather)
+ ē-kisitēk as it is hot
+ ē-kīsapwēyāk as it is a warm day
+ ē-tihkitēk as it is melting
+ ē-saskahk as it is breaking up
+ ē-kīsikāk as it is daytime
+ ē-miyo-kīsikāk as it is a nice day
+ ē-māyi-kīsikāk as it is not a nice day
+ ē-tipiskāk as it is dark/night
+ ē-nīpāyāstēk  as it is moonlight
+Exercise 13.1. Future Conditional Weather Terms
+Instructions: Listen carefully as I say each weather term in the Future 
+Conditional form and then repeat after me. I will say each term twice. 
+Then, in the space below, translate the Future Conditional weather 
+terms into English. Next, write the present tense of these weather terms 
+and again provide the English translation. I will give you a hint: parts 
+of these terms may be familiar from other vocabulary used in previous 
+drills. Check your answers against the key at the back of the book.
+1. Future Conditional:  wāsēskwahki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+=== page 102 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+92
+Cree 101
+Session
+13
+2. Future Conditional:  yōtiki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+3. Future Conditional:  sōhkiyowēki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+4. Future Conditional:  kimiwahki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+5. Future Conditional:  sīkipēstāki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+6. Future Conditional:  pahkipēstāki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+=== page 103 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+93
+Cree 101
+Session
+13
+7. Future Conditional:  kaskanawipēstāki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+8. Future Conditional:  yīkwaskwahki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+9. Future Conditional:  yīkowahki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+10. Future Conditional:  pīwahki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+11. Future Conditional:  mispoki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+=== page 104 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+94
+Cree 101
+Session
+13
+12. Future Conditional:  āhkwatiki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+13. Future Conditional:  kisināki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+14. Future Conditional:  tahkāyāki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+15. Future Conditional:  kisāstēki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+16. Future Conditional:  kisitēki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+=== page 105 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+95
+Cree 101
+Session
+13
+17. Future Conditional:  kīsapwēyāki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+18. Future Conditional:  tihkitēki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+19. Future Conditional:  saskahki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+20. Future Conditional:  kimiwasiki
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+ P r e s e n t  T e n s e  I n d e p e n d e n t :  __________________________________________
+ E n g l i s h  T r a n s l a t i o n :  __________________________________________
+=== page 106 ===
+96
+Cree 101
+Session
+14
+Language Lab Session 14
+Transitive Animate 
+Verbs (VTA), Singular 
+and Plural Objects
+Drill 14.1. Transitive Animate Verbs  
+with Singular Objects
+Instructions: Listen to the audio and repeat the following tran-
+sitive animate verbs with singular objects. I will say each word 
+twice.
+1s nipēhtawāw. I hear him/her/it.
+2s kipēhtawāw. You (sg.) hear him/her/it.
+3s pēhtawēw. He/she/it hears him/her/it.
+3’s pēhtawēyiwa. His/her ____________ (sg.) hears  
+   him/her/it.
+1p ninisitohtawānān. We understand him/her.
+21 kiwāpamānaw. We see him/her/it.
+2p kipāhpihāwāw. You (pl.) laugh at him/her/it.
+3p asamēwak. They feed him/her/it.
+3’p ohpinēyiwa. His/her ____________ (pl.) lift him/ 
+   her/it.
+Refer to Chapters 
+18 to 21 of the 
+textbook for a 
+detailed explanation 
+of transitive 
+animate verbs 
+(VTA).
+=== page 107 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+97
+Cree 101
+Session
+14
+Drill 14.2. More Transitive Animate Verbs  
+with Singular Objects
+Instructions: Listen as I dictate the following sentences. 
+Then repeat after me. Listen carefully to the pronunciation 
+of the verb as spoken where the object is seen, heard, or fed. 
+Ask yourself: Is the object singular? Is it also performing an 
+action? The translation will help you to understand the verb 
+construction.
+1. nipēhtawāw piyēsīs ē-nikamot.  
+ I hear a bird singing.
+2.  kipēhtawāw cī kīsta?  
+ Do you (sg.) hear it too?
+3. Johnny wīsta pēhtawēw piyēsīsa ē-nikamoyit.  
+ Johnny hears the bird singing too.
+4. omisa asamēyiwa atimwa.  
+ His/her sister feeds the dog.
+5. ninisitohtawānān kiskinwahamākēw āskaw.  
+ We (excl.) understand the teacher sometimes.
+6. kika-wāpamānaw ici wīpac.  
+ We (incl.) will see him/her soon.
+7. kikī-pāhpihāwāw cī ana ē-mōhcohkāsot?  
+ Did you (pl.) laugh at him/her when he/she was  
+  acting silly?
+8. kī-asamēwak awāsisa.  
+ They fed the child.
+9. ostēsa kī-ohpinēyiwa anihi mītosa.  
+ His/her brother lifted the tree.
+=== page 108 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+98
+Cree 101
+Session
+14
+Drill 14.3. Transitive Animate Verbs  
+with Plural Objects 
+Instructions: Listen as I say the following sentences. I will say 
+each sentence twice. Then repeat after me.
+ 
+1s niwīsāmāwak. I invite them.
+2s kiwāpamāwak. You (sg.) see them.
+3s wīcēwēw. He/she accompanies them.
+3’s wīcēwēyiwa. His/her ____ (sg.)  
+   accompanies them.
+1p nipāhpihānānak. We (excl.) laugh at them.
+21 kikiyokawānawak. We (incl.) visit them.
+2p kiwīsāmāwāwak. You (pl.) invite them.
+3p pēhtawēw. They hear them.
+3’p kiyokawēyiwa. His/her ___ (pl.) visit them.
+Drill 14.4. More Transitive Animate Verbs  
+with Plural Objects
+Instructions: Listen as I say the following sentences. Repeat 
+after me. I will say each sentence twice. 
+1. nipēhtawāwak piyēsīsak ē-nikamocik.  
+ I hear the birds singing.
+2. kipēhtawāwak cī kīsta?  
+ Do you (sg.) hear them too?
+3. Johnny pēhtawēw wīsta.  
+ Johnny hears them too.
+4. omisa asamēyiwa atimwa.  
+ His/her sisters feeds the dogs.
+Note that these 
+verbs have almost 
+the same form, 
+except that some 
+add the suffix “-ak” 
+(as underlined) to 
+indicate a plural 
+object.
+This part of your 
+lab session gives 
+you an opportunity 
+to practise talking 
+about hearing, 
+feeding, seeing, and 
+lifting more than 
+one object. One can 
+apply these verbs 
+to interactions with 
+family, friends, or 
+pets. 
+=== page 109 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+99
+Cree 101
+Session
+14
+5. ninisitohtawānānak āskaw kiskinwahamākēwak.  
+ We (excl.) understand the teachers sometimes.
+6. kika-wāpamānawak sīsīpak sākahikanihk.  
+ We (incl.) will see the ducks at the lake.
+7. kikī-pāhpihāwāwak cī aniki ē-mōhcohkāsocik?  
+ Did you (pl.) laugh at them when they were acting silly?
+8. kī-asamēwak kahkiyaw awāsisa.  
+ They fed all the children.
+9. ostēsa kī-ohpinēyiwa anihi mītosa.  
+ His/her brothers lifted the trees.
+Dialogue 14.1. Visiting Friends
+Instructions: Listen to the following dialogue illustrating a conversation 
+between two friends. The dialogue will be repeated twice. Then practise 
+the dialogue with a partner. 
+Betty: tānisi ēkwa kiya, nitōtēm?  
+ How are you, my friend?
+Darren: namōya nānitaw. tānitē ē-ohtohtēyan?  
+ Fine. Where are you coming (arriving) from?
+Betty: pīt ē-kī-nitawi-wāpamak māka namōya apiw.  
+ I went to see Pete, but he’s not at home.
+Darren: aspin ana ē-kī-nitawi-kiyokēt iskonikanihk. ahpō ētikwē  
+  kī-kapēsiw ēkotē.  
+ He went to visit at the reserve. Perhaps he stayed (camped)  
+  overnight out there.
+=== page 110 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+100
+Cree 101
+Session
+14
+Betty: pīhtokwēk. nikī-nihtīhkān.  
+ Come in. I made tea.
+Darren: ahāw.  
+ Okay.
+Betty: ahāw.  
+ Okay.
+=== page 111 ===
+101
+Cree 101
+Session
+15
+Language Lab Session 15
+Possessive Form for 
+Singular Animate Nouns, 
+Kinship Terms, and 
+Interrogative Pronouns
+Drill 15.1. Possessive Form for  
+Singular Animate Nouns
+Instructions: Listen as I conjugate the noun “sīsīp,” which 
+means “duck.” I will say each conjugated form twice, then 
+repeat after me. Notice the special suffix “-im,” which is added 
+to some nouns before all regular suffixes.
+“sīsīp – duck”
+1s nisīsīpim my duck
+2s kisīsīpim your (sg.) duck
+3s osīsīpima his/her duck
+3’s osīsīpimiyiwa his/her _____’s (sg.) duck
+1p nisīsīpiminān our (excl.) duck
+21 kisīsīpiminaw our (incl.) duck
+2p kisīsīpimiwāw your (pl.) duck
+3p osīsīpimiwāwa their duck
+3’p osīsīpimiyiwa their ______s’ (pl.) duck
+Refer to Chapter 
+31 for a detailed 
+explanation of the 
+possessive and how 
+it is formed.
+=== page 112 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+102
+Cree 101
+Session
+15
+Drill 15.2. Possessive of atim/misatim
+Instructions: Listen as I say the following words. I will say each 
+conjugation twice, then repeat after me. Notice that these are 
+irregular possessive forms used to refer to either a dog (atim) 
+or a horse (misatim). To pluralize you can add “-ak” to the first 
+person (1s, 1p) or second person (2s, 2p, 21) forms only. Add 
+“-a” to third person forms (3s, 3p).
+“atim – dog” / “misatim – horse”
+1s nitēm my dog/horse
+2s kitēm your (sg.) dog/horse
+3s otēma his/her dog/horse
+3’s otēmiyiwa his/her _____’s (sg.) dog/horse
+1p nitēminān our (excl.) dog/horse
+21 kitēminaw our (incl.) dog/horse
+2p kitēmiwāw your (pl.) dog/horse
+3p otēmiwāwa their dog/horse
+3’p otēmiyiwa their ______s’ (pl.) dog/horse
+Drill 15.3. Possessive of -napem-
+Instructions: Listen as I conjugate the word “-nāpēm-,” which 
+means “husband.” I will say each conjugation twice, then 
+repeat after me. Note that the change in the Cree word for 
+“man” (nāpēw) to mean “husband” includes a form of the “-im” 
+suffix. 
+“-nāpēm- – husband”
+1s nināpēm my man/husband
+2s kināpēm your (sg.) man/husband
+3s onāpēma her man/husband
+– –
+=== page 113 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+103
+Cree 101
+Session
+15
+3’s onāpēmiyiwa her/his_____’s (sg.) man/ 
+   husband
+1p nināpēminānak our (excl.) men/husbands
+21 kināpēminawak our (incl.) men/husbands
+2p kināpēmiwāwak your (pl.) men/husbands
+3p onāpēmiwāwa their men/husbands
+3’p onāpēmiyiwa their _____s’ (pl.) men/ 
+   husbands
+Drill 15.4 Kinship Terms
+Instructions: Listen as I conjugate the word “-mosōm-,” which 
+means “grandfather” or “grandpa.” I will say the conjugated 
+word twice, then repeat after me.
+“-mosōm- – grandfather/grandpa”
+1s nimosōm my grandfather
+2s kimosōm your (sg.) grandfather
+3s omosōma his/her grandfather
+3’s omosōmiyiwa his/her ______’s (sg.)  
+   grandfather
+1p nimosōminān our (excl.) grandfather
+21 kimosōminaw our (incl.) grandfather
+2p kimosōmiwāw your (pl.) grandfather
+3p omosōmiwāwa their grandfather
+3’p omosōmiyiwa their _____s’ (pl.) grandfather
+Notice that only  
+1P, 21, and 2P 
+require the 
+additional suffix 
+“-ak” to show 
+the plural form 
+“men/husbands”; 
+otherwise, the 
+translation would 
+read “our man/
+husband,” etc. 
+Another noun 
+that follows this 
+pattern is the word 
+“iskwew,” which 
+means “woman.” 
+It requires a 
+connective “t” with 
+all of the prefixes 
+(e.g.: “nitiskwem – 
+my wife”).
+–
+–
+Notice that all 
+the kinship terms 
+have their unique 
+forms and must 
+be learned as they 
+appear.
+=== page 114 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+104
+Cree 101
+Session
+15
+Drill 15.5. Review of Possessives, Interrogative 
+Pronouns, Kinship Terms, Tense, and Preverbs
+Instructions: Listen as I say the following sentences. I will say 
+each sentence twice, then repeat after me. 
+1. tāniwā kisīsīpim?  
+ Where is your (sg.) duck?
+2. tānitē kitēmiwāw ē-nipāt?  
+ Where is your (pl.) dog sleeping?
+3. onāpēma cī apiyiwa?  
+ Is her husband home?
+4. nimosōminān wī-pē-kiyokēw.  
+ Our grandfather is coming to visit.
+5. wīpac ōma ēkwa ta-kī-takosihk.  
+  kika-wīci-mīcisōmikonaw.  
+ He should be arriving soon. He will eat with us.
+6. omosōmiwāwa kī-kiyokawēwak otākosīhk.  
+ They visited their grandfather yesterday.
+You may wish 
+to consult your 
+textbook on one or 
+all of these topics in 
+this drill.
+=== page 115 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+105
+Cree 101
+Session
+15
+Exercise 15.1. Dictation and Translation
+Instructions: Listen as I dictate ten Cree words. I will say each word 
+twice, then write each word in the spaces below and translate them in 
+the right-hand column. Check your answers against the key at the back 
+of the book.
+ Dictation Translation
+1.   ________________________________________ ________________________________________
+2.   ________________________________________ ________________________________________
+3.   ________________________________________ ________________________________________
+4.   ________________________________________ ________________________________________
+5.   ________________________________________ ________________________________________
+6.   ________________________________________ ________________________________________
+7.   ________________________________________ ________________________________________
+8.   ________________________________________ ________________________________________
+9.   ________________________________________ ________________________________________
+10.  ________________________________________ ________________________________________
+=== page 116 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+106
+Cree 101
+Session
+15
+Exercise 15.2. Possessive Form
+Instructions: Listen as I dictate the following words in the left-hand 
+column. In the space provided, write the appropriate possessive form 
+for the following words. I have completed the first one for you. Check 
+your answers against the key at the back of the book.
+1. atim, niya  e.g.: nitēm_______________________________________________
+2.  a t i m ,  w i y a  _____________________________________________________________ 
+3.  m o s ō m ,  k i y a  _____________________________________________________________ 
+4.  a s i k a n ,  n i y a  _____________________________________________________________ 
+5.  n ā p ē w ,  n i y a  _____________________________________________________________ 
+6.  i s k w ē w ,  k i y a  _____________________________________________________________ 
+7.  a s t o t i n ,  w i y a  _____________________________________________________________ 
+=== page 117 ===
+107
+Cree 101
+Session
+16
+Language Lab Session 16
+Transitive Inanimate Verbs
+Drill 16.1. VTI-1 
+Instructions: Listen as I conjugate the verb “pēhta,” which 
+means “to hear it.” I will say each conjugated form twice, then 
+repeat after me. 
+vti-1 “pēhta – hear it”
+1s nipēhtēn. I hear it.
+2s kipēhtēn. You (sg.) hear it.
+3s pēhtam. He/she/it hears it.
+3’s pēhtamiyiwa. His/her/its ______’s (sg.) hears it.
+1p nipēhtēnān. We (excl.) hear it.
+21 kipēhtēnaw. We (incl.) hear it.
+2p kipēhtēnāwāw. You (pl.) hear it.
+3p pēhtamwak. They hear it.
+3’p pēhtamiyiwa. His/her/its ______s’ (pl.) hears it.
+Other vti-1 include:
+nisitohta understand it postiska put in on (clothing)
+wāpahta see it natona  look for it
+Refer to Chapter 
+17 for a detailed 
+overview of 
+transitive inanimate 
+verbs (VTI) and 
+their conjugation.
+Recall the rule for 
+conjugating VTI-1 
+verbs: drop the 
+“a” from the 2s 
+Imperative verb 
+form. Place that in 
+the slot between 
+the person indicator 
+and the ending.
+=== page 118 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+108
+Cree 101
+Session
+16
+Drill 16.2. VTI-1 in Sentences
+Instructions: Listen as I say the following sentences and repeat 
+after me.
+1. nipēhtēn kitohcikan.
+ I hear the musical instrument.
+2. kikī-pēhtēn cī ē-kimiwahk tipiskohk?
+ Did you (sg.) hear it raining last night?
+3. kī-pēhtam cī wīsta kā-kimiwaniyik tipiskohk?
+ Did he/she hear it raining last night too?
+4. omosōmiyiwa wī-nātamiyiwa anihi masinahikana.
+ His/her grandfather is going for those books.
+5. nika-masinahēnān niwīhowināna anita  
+  masinahikanihk.
+ We will write our names on that paper.
+Exercise 16.1. VTI-1
+Instructions: Listen as I narrate the following sentences, then fill in the 
+blanks with the appropriate form of a vti-1. I will say each sentence 
+twice. Check your answers against the key at the back of the book.
+1.  _____________________________ o t a s t o t i n i w ā w a .
+ They put on their hats.
+2. John ēkwa Mary ______________________________ otastotiniwāwa wīstawāw.
+ John and Mary put on their hats too.
+=== page 119 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+109
+Cree 101
+Session
+16
+3.  ______________________________________  k i m a s k i s i n a  s ī p ā  t ē h t a p i w i n i h k .
+ I saw your (sg.) shoes under the chair.
+4.  _______________________________________  k i m a s k i s i n a ,  ē k ā w i y a  m ā t o .
+ We (incl.) will look for your shoes, don’t cry.
+5.  _______________________________________  c ī  ō m a  k ī k w ā y  k ā - i t w ē h k ?
+ Do you (sg.) understand what is being said?
+Drill 16.3. VTI-2  
+Instructions: Listen as I conjugate the verb “pimohtatā,” which 
+means “take it along.” I will say each conjugated form twice, 
+then repeat after me. 
+vti-2 “pimohtatā – take it along”
+1s nipimohtatān. I take it along.
+2s kipimohtatān. You (sg.) take it along.
+3s pimohtatāw. He/she takes it along.
+3’s pimohtatāyiwa. His/her ____ (sg.) takes it along.
+1p nipimohtatānān. We (excl.) take it along. 
+21 kipimohtatānaw. We (incl.) take it along. 
+2p kipimohtatānāwāw. You (pl.) take it along.
+3p pimohtatāwak. They take it along.
+3’p pimohtatāyiwa. His/her ____ (pl.) take it along.
+Other vti-2 include:
+āpacihtā  use it osīhtā  make it
+kātā  hide it pētā  bring it
+wanihtā lose it kitā eat all of it
+ayamihtā read it ayā have it
+Recall that VTI-2 are 
+conjugated like VAI. 
+Consult Chapter 
+17 where this 
+particular verb form 
+is discussed.
+=== page 120 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+110
+Cree 101
+Session
+16
+Exercise 16.2. VTI-2
+Instructions: Listen as I narrate the following sentences. I will say each 
+sentence twice, then fill in the blanks with the appropriate form of a 
+vti-2. Check your answers against the key at the back of the book.
+1. _______________________________________ nitastotin anohc. wī-kisāstēw. 
+ I will take (it) my hat today. It’s going to be hot.
+2. ocīmānimiwāw _______________________________________ sākahikanihk  
+  itohtētwāwi. 
+ They will take (it) their canoe along if they go to the lake.
+3. nimaskisina cī āsay _______________________________________? 
+ Did you finish my moccasins?
+4. John _______________________________________ nitastotin. 
+ John hid my hat.
+5. nīstanān _______________________________________ anihi masinahikana. 
+ We (excl.) will use those books too.
+Drill 16.4. VTI-3
+Instructions: Listen as I conjugate the verb “mīci,” which 
+means “eat it.” I will say each conjugated form twice, then 
+repeat after me. 
+vti-3 “mīci – eat it” 
+1s nimīcin. I eat it. (refers to inanimate nouns)
+2s kimīcin. You (sg.) eat it.
+3s mīciw. He/she/it eats it.
+You will recall that 
+there are three 
+forms of the verb 
+“eat.” The “mici” 
+form is used to refer 
+to eating foods that 
+are of the inanimate 
+noun category.
+–
+=== page 121 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+111
+Cree 101
+Session
+16
+3’s mīciyiwa. His/her/its ____ (sg.) eats it.
+1p nimīcinān. We (excl.) eat it.
+21 kimīcinaw. We (incl.) eat it.
+2p kimīcināwāw. You (pl.) eat it.
+3p mīciwak. They eat it.
+3’p mīciyiwa. His/her/its _____ (pl.) eats it.
+Exercise 16.3. Fill in the Blank
+Instructions: Listen as I narrate the following sentences twice, then fill 
+in the blanks with the appropriate verb, person, and tense. Check your 
+answers against the key at the back of the book.
+1. _______________________________________ anima mīcimāpoy. 
+ I ate that soup.
+2. _______________________________________ anihi masinahikana. 
+ They lost their books.
+3. _______________________________________ cī ātiht kocawākanisa?  
+ Do you have some matches?
+4. _______________________________________ cī kitastotin?  
+ Did you (sg.) lose your cap?
+5. _______________________________________ anihi nīso masinahikana tipiskohk.  
+ We (excl.) read those two books last night.
+=== page 122 ===
+112
+Cree 101
+Session
+17
+Language Lab Session 17
+Conjunct Mode
+Refer to Chapter 32 of the textbook for a detailed explanation of the 
+Conjunct mode.
+Exercise 17.1. Verbs in a Text  
+Instructions: In the following paragraph, identify the verb stems by 
+drawing a box around each of them. There are eleven. Then listen to the 
+recording while you read the paragraph. Check your answers against 
+the key at the back of the book.
+nikī-waniskān wīpac kīkisēp. wayawītimihk mētoni ē-tahkāyāk  
+ēkosi namōya ninōhtē-itohtān kihci-ōtēnāhk māka ē-kīsi-mīcisoyān  
+nikī-wayawīn. āta ē-tahkāyāk kī-wāsēskwan. mihcēt piyēsīsak 
+nikī-wāpamāwak ē-nikamocik mītosihk. nitēm nikī-wīcēwik. 
+kī-papāmipahtāw misiwē mēskanāhk.
+=== page 123 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+113
+Cree 101
+Session
+17
+Exercise 17.2. Conjunct Mode—  
+Past and Future Intentional
+Instructions: Listen as I narrate the following sentences, first in the 
+past tense and then in the Future Intentional form. Identify all the verb 
+stems by drawing a box around each of them. I will say each sentence 
+twice. Check your answers against the key at the back of the book.
+1. ē-kī-itohtēyān sākahikanihk ēkosi namōya nikī-wāpamāwak.
+ I went to the lake, so I didn’t see them.
+ ē-wī-itohtēyān ōma sākahikanihk wāpahki.
+ I’m going to the lake tomorrow.
+2. ē-kī-mīcisoyan cī āsay kīsta?
+ Did you eat already too?
+ mwēstas cī kīsta ē-wī-mīcisoyan?
+ Are you going to eat later too? 
+3. ē-kī-wīcēwāt cī John omosōma?
+ Did John go with his grandfather?
+ omosōma cī ē-wī-wīcēwāt?
+ Is he/she going with/accompanying his/her grandfather?
+4. ē-kī-kiyokākoyāhk ana kisēyiniw tipiskohk.
+ That old man visited us last night.
+ ē-wī-wīcēwikoyāhk awa ōtēnāhk itohtēyāhki.
+ He/she is going with us if we go to town.
+=== page 124 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+114
+Cree 101
+Session
+17
+Exercise 17.3. Dictation Practice
+Instructions: Listen carefully to the audio. I will dictate six Cree words. 
+Write each word in the spaces below. Remember you can and should 
+replay the audio so you can decipher the sounds. Check your answers 
+against the key at the back of the book.
+1.   __________________________________________________
+2.   __________________________________________________
+3.   __________________________________________________
+4.   __________________________________________________
+5.   __________________________________________________
+6.   __________________________________________________
+ 
+=== page 125 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+115
+Cree 101
+Session
+17
+Dialogue 17.1. Conversation with Family
+Instructions: Listen to the following dialogue illustrating a conversation 
+between a grandmother and her grandchild who has come to visit her. 
+The dialogue will be repeated twice. Then practise the dialogue with a 
+classmate. 
+Bob: tānisi, nōhkom?  
+ How are you, grandma?
+ohkoma: namōya nānitaw, nōsisim. kiya māka, kimiyomahcihon  
+  cī ēkwa? 
+ I’m fine, grandchild. And you? Are you feeling well now?
+Bob: āha, nimiyomahcihon ēkwa māka nisīmisak kēyāpic  
+  āhkosiwak.  
+ Yes, I am feeling better/well now, but my brothers/sisters 
+  are still sick. 
+ nah, nimāmā ē-kī-pahkwēsikanihkēt kīkisēp.  
+ Here, my mom baked bannock this morning.
+ohkoma: āy, nitatamihik. api, nika-nihtīhkān.  
+ Thanks, she pleases me. Sit down, I’ll make tea. 
+ kika-mōwānaw awa pahkwēsikan mēkwāc kēyāpic  
+  ē-kisisot.  
+ We’ll eat this bannock while it is still warm.
+Bob: tāniwā nimosōm?  
+ Where is my grandfather?
+ohkoma: aspin kistikānihk ē-kī-nitawi-ātoskēt.  
+ He went to work in the field. 
+ wīpac ōma ēkwa ta-kī-takosihk.  
+  kika-wīci-mīcisōmikonaw.  
+ He should be arriving soon now. He will eat with us.
+=== page 126 ===
+116
+Cree 101
+Session
+18
+Language Lab Session 18
+Inverse Form and VTA 
+with Plural Objects
+Drill 18.1. VTA Direct and Inverse
+Instructions: Listen as I narrate the following vta verbs and 
+note the alternation of the endings in the Independent Direct 
+and Inverse forms. I will say the Direct form of the vta verb 
+and then move across the row and say the Inverse form. I will 
+say each row twice, then repeat after me.
+ Direct Inverse
+1s niwāpamāw. niwāpamik.
+ I see him/her. He/she/it sees me.
+2s kiwāpamāw. kiwāpamik.
+ You see him/her/it. He/she/it sees you.
+3s wāpamēw. wāpamikow.
+ He/she sees him/her/it. He/she/it is seen by him/her. 
+3’s wāpamēyiwa. wāpamikoyiwa.
+ His/her ____ (sg.) sees His/her ____ (sg.) is seen   
+  him/her.   by him/her.
+Review Chapters 23 
+to 26 for a detailed 
+explanation of the 
+Inverse form.
+=== page 127 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+117
+Cree 101
+Session
+18
+1p niwīcēwānān. niwīcēwikonān.
+ We accompany him/her. He/she accompanies us.
+21 kikiskēyimānaw. kikiskēyimikonaw.
+ We know him/her. He/she knows us.
+2p kipāhpihāwāw. kipāhpihikowāw.
+ You (pl.) laugh at him/her. He/she laughs at you. (pl.) 
+3p wīsāmēwak. wīsāmikowak.
+ They invite him/her. They are invited by him/her.
+3’p kakwēcimēyiwa. kakwēcimikoyiwa.
+ His/her ___ (pl.) asks His/her ____ (pl.) was asked  
+  him/her.   by him/her.
+Drill 18.2. VTA Direct and Inverse in Sentences
+Instructions: Listen as I narrate the following sentences, then 
+repeat after me. I will say each sentence twice. Pay attention to 
+the person indicators and the verb stems’ suffixes.
+1. niwī-wīsāmāw nisīmis atāwēwikamikohk  
+  ta-itohtēyāhk.
+ I’m going to invite my younger brother/sister to go  
+  to the store.
+2. nikī-wīsāmik nimis atāwēwikamikohk ē-wī-itohtēt.
+ My older sister invited me along as she is intending  
+  to go to the store.
+3. kī-wāpamēw cī otōtēma tipiskohk?
+ Did he/she see his/her friend last night?
+4. kī-wāpamikow cī otōtēma?
+ Was he/she seen by his/her friend?
+=== page 128 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+118
+Cree 101
+Session
+18
+5. kinōhtē-kakwēcimāwāw cī kīkway kimosōmiwāw?
+ Do you (pl.) want to ask your (pl.) grandfather  
+  something?
+6. kimosōmiwāw kinōhtē-kakwēcimikowāw kīkway.
+ Your (pl.) grandfather wants to ask you (pl.)  
+  something.
+Drill 18.3. Transitive Animate Verbs and  
+Plural Objects
+Instructions: Listen as I narrate the following sentences, then 
+repeat after me. I will say each sentence twice. As you listen 
+to the examples, note the plural endings, which are marked in 
+bold font below.
+1. nikī-wāpamāwak awāsisak ē-mētawēcik.
+ I saw the children playing.
+2. kikī-asamāwak cī āsay pāhkahāhkwānak?
+ Did you feed the chickens yet?
+3. nika-nitawi-kiyokawānānak nitōtēminānak.
+ We (excl.) will go and visit our friends.
+4. kika-kakwē-asamānawak wīpac.  
+  wī-kīwēwak ōki anohc.
+ We (incl.) will try to serve them a meal soon.  
+  They are going home today. (Literally: try to feed)
+5. nitawāsimisak cī kikī-wāpamāwāwak ē-nīmihitocik?
+ Did you (pl.) see my children dancing?
+Refer to Chapters 
+18 to 21 of the 
+textbook for a full 
+review of transitive 
+animate verbs.
+=== page 129 ===
+119
+Cree 101
+Session
+19
+Language Lab Session 19
+Time
+Drill 19.1. On the Hour
+Instructions: Listen as I narrate the sentences below express-
+ing time. I will repeat each sentence twice, then repeat after 
+me. Keep in mind that the word “ispayin” changes with the 
+different tenses. I will start with the present tense.
+ Present Tense
+1. pēyak tipahikan ispayin.
+ It is one o’clock.
+2. nīso tipahikan ispayin. 
+ It is two o’clock.
+3. nisto tipahikan ispayin. 
+ It is three o’clock.
+4. nēwo tipahikan ispayin. 
+ It is four o’clock.
+5. niyānan tipahikan ispayin. 
+ It is five o’clock.
+6. nikotwāsik tipahikan ispayin. 
+ It is six o’clock.
+For these drills, 
+refer to Chapter 
+15 for a detailed 
+review of seasons, 
+months, weekdays, 
+and time. Although 
+the references 
+in the textbook 
+to “clock” time 
+are minimal, one 
+can tell time by 
+following that 
+description.
+=== page 130 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+120
+Cree 101
+Session
+19
+Now I will narrate time in the Future Conditional form.
+ Future Conditional
+7. tēpakohp tipahikan ispayiki…
+ When it is seven o’clock…
+8. ayēnānēw tipahikan ispayiki… 
+ When it is eight o’clock…
+9. kēkā-mitātaht tipahikan ispayiki… 
+ When it is nine o’clock…
+10. mitātaht tipahikan ispayiki… 
+ When it is ten o’clock…
+11. pēyakosāp tipahikan ispayiki… 
+ When it is eleven o’clock…
+12. nīsosāp tipahikan ispayiki… 
+ When it is twelve o’clock… 
+=== page 131 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+121
+Cree 101
+Session
+19
+Drill 19.2. On the Half-Hour
+Instructions: Listen as I narrate each sentence below express-
+ing time on the half-hour. I will repeat each sentence twice, 
+then repeat after me. Note that “mīna āpihtaw,” which can 
+mean “also half,” is used to indicate the half-hour.
+1. pēyak tipahikan mīna āpihtaw ispayin. 
+ It is 1:30.
+2. nīso tipahikan mīna āpihtaw ispayin. 
+ It is 2:30.
+3. nisto tipahikan mīna āpihtaw ispayin. 
+ It is 3:30.
+4. nēwo tipahikan mīna āpihtaw ispayin. 
+ It is 4:30.
+5. niyānan tipahikan mīna āpihtaw ispayin. 
+ It is 5:30.
+6. nikotwāsik tipahikan mīna āpihtaw ispayin. 
+ It is 6:30.
+=== page 132 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+122
+Cree 101
+Session
+19
+Dialogue 19.1. Talking about Time
+Instructions: Listen to the following dialogue, illustrating a conversa-
+tion about time. The dialogue will be repeated twice. Then practise 
+the dialogue with a classmate. Note the brackets ( ) are meant to show 
+optional material.
+Solomon: tānitahto tipahikan ōma (ē-ispayik mēkwāc)?  
+ What time is it (right now)?
+Mrs. Bear: nēwo tipahikan (ispayin mēkwāc).  
+ It is four o’clock (right now).
+ wīpac ēkwa kisīmisak ta-takohtēwak.  
+ Your younger brothers and sisters will be arriving soon.
+Solomon: sōskwāc cī kika-ati-mīcisonaw takohtētwāwi?  
+ Will we (incl.) be eating as soon as they arrive?
+Mrs. Bear: āha, ayisk Bobbi ēkwa Joseph wī-nitawi-pwātisimowak  
+  otākosiki.  
+ Yes, because Bobbi and Joseph are going to dance pow- 
+   wow this evening.
+Solomon: tānispīhk ē-wī-sipwēhtēyēk?  
+ When are you (pl.) leaving?
+Mrs. Bear: nānitaw nikotwāsik mīna āpihtaw tipahikan ispayiki.  
+ When it is about 6:30.
+Solomon: kika-wīcēwitināwāw.  
+ I will go with you. (pl.)
+Mrs. Bear: namōya, kita-kanawēyimāwasoyan ōma kiya,  
+  kisīmisak ōki.  
+ No, you will babysit your younger siblings  
+  (brothers and sisters).
+=== page 133 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+123
+Cree 101
+Session
+19
+Drill 19.3. Month and Date
+Instructions: This short drill is a reminder of how one would 
+ask somebody about the month and date. Listen carefully as I 
+narrate the questions and answers below, then you can prac-
+tise with a partner. I will say each question and answer twice.
+1.  q. tāna ēwako pīsim?
+  What month (moon) is it?
+ a. takwāki-pīsim mēkwāc.
+  It is September.
+2.  q. tāniyikohk ē-akimiht ēwako pīsim?
+  What date is it?
+ a. nisto akimāw.
+  It is the third.
+Drill 19.4 Months
+Instructions: Listen as I narrate the names of the months 
+below in Cree. I will say each month twice, then repeat after 
+me. Note that there are two different ways to say “September.” 
+After listening to this list of months, select the month when 
+your birthday occurs.
+kisē-pīsim  January — The Great Moon
+mikisiwi-pīsim February — The Eagle Moon
+niski-pīsim March — The Goose Moon
+ayīki-pīsim April — The Frog Moon
+sākipakāwi-pīsim May — The Budding Moon
+pāskāwihowi-pīsim June — The Hatching Moon
+paskowi-pīsim July — The Moulting Moon
+ohpahowi-pīsim August — The Flying Up Moon
+=== page 134 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+124
+Cree 101
+Session
+19
+nōcihitowi-pīsim September — The Mating Moon
+takwāki-pīsim     (or)      — The Autumn Moon
+pimihāwi-pīsim October — The Migrating Moon
+ihkopiwi-pīsim November — The Frost Moon
+pawācakinasīsi-pīsim December — The Frost-Exploding  
+   Trees Moon 
+=== page 135 ===
+125
+Cree 101
+Session
+20
+Language Lab Session 20
+Reflexive Forms
+Drill 20.1. Independent Mode Reflexive
+Instructions: Listen as I conjugate the vta verb “tipēyim,” 
+which means “be in charge of him/her,” in the Reflexive form. 
+Note that when a vta verb stem is written in the Reflexive 
+form, it follows the vai conjugation chart. The vta form of 
+the verb “tipēyim,” which means “be in charge of him/her,” 
+changes to “tipēyimiso” meaning to “be in charge of oneself” in 
+the Reflexive form.
+I will say the conjugation twice, then repeat after me.
+vta “tipēyim – be in charge of him/her” /  
+vai (Reflexive) “tipēyimiso – be in charge of oneself” 
+1s nitipēyimison. I am in charge of myself.
+2s kitipēyimison. You (sg.) are in charge of  
+   yourself.
+3s tipēyimisow. He/she is in charge of him/ 
+   herself.
+3’s tipēyimisoyiwa. His/her ____ (sg.) is in charge  
+   of him/herself.
+Refer to Chapter 29 
+for details on the 
+Reflexive form of 
+verbs.
+=== page 136 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+126
+Cree 101
+Session
+20
+1p nitipēyimisonān. We (excl.) are in charge of  
+   ourselves.
+21 kitipēyimisonaw. We (incl.) are in charge of  
+   ourselves.
+2p kitipēyimisonāwāw. You (pl.) are in charge of  
+   yourselves.
+3p tipēyimisowak. They are in charge of  
+   themselves.
+3’p tipēyimisoyiwa. His/her ____ (pl.) are in  
+   charge of themselves.
+Other verbs which follow this conjugation include:
+ kisīpēkiniso bathe oneself  
+ asamiso feed oneself 
+ wīcihiso help oneself
+ minahiso give oneself a drink
+Drill 20.2. Conjunct Mode Reflexive
+Instructions: Listen as I conjugate the vta verb “asamiso,” 
+which means “to feed oneself.” Again, notice that the Reflexive 
+form of the verb follows the vai conjugation chart. I will say 
+the conjugated verb twice, then repeat after me.
+“asamiso – to feed oneself”
+1s ē-asamisoyān as I feed myself
+2s ē-asamisoyan as you (sg.) feed yourself
+3s ē-asamisot as he/she feeds himself/herself
+3’s ē-asamisoyit as his/her ____ (sg.) feeds  
+   him/herself
+1p ē-asamisoyāhk as we (excl.) feed ourselves
+21 ē-asamisoyahk as we (incl.) feed ourselves
+2p ē-asamisoyēk as you (pl.) feed yourselves
+3p ē-asamisocik as they feed themselves
+3’p ē-asamisoyit as his/her ____ (pl.) feed themselves
+=== page 137 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+127
+Cree 101
+Session
+20
+Drill 20.3. Reflexives in Sentences
+Instructions: Listen carefully as I narrate the following sen-
+tences in Cree. I will say each sentence twice, then repeat after 
+me. Notice that the Reflexive verbs ending in “-iso” and “-āso” 
+mean “doing [something] for oneself.”
+1. kika-tipēyimison kīsihtāyani  
+  ē-kiskinwahamākawiyan.  
+ You will be in charge of yourself when you finish  
+  your education. or 
+ You will be on your own when you finish school.
+2. nihtā-asamisowak nicawāsimak āta ē-apisīsisicik.  
+ My children can feed themselves although they are little.
+3. kipēpīm cī āsay nihtā-minahisow?  
+ Can your baby already give himself a drink?
+4. āha, miciminamāsow māna minihkwācikanis.  
+ Yes, he usually holds the cup for himself.
+Drill 20.4. Questions and Answers
+Instructions: Follow the example and answer the questions. 
+I will dictate the question, pause for you to write the answer, 
+and then repeat the question again and provide the correct 
+answer, which you will repeat after me. Check your answers 
+against the key at the back of the book.
+Listen as I narrate the example:
+ q: kikī-ayamihtān cī pēyak masinahikan?
+ a: āha, nikī-ayamihtān masinahikan.
+=== page 138 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+128
+Cree 101
+Session
+20
+Let’s begin the drill. Notice that some of the sentences are 
+in the past tense. 
+1. q:  kikī-ayamihtān cī pēyak masinahikan? 
+ a:   _______________________________________________________________
+2. q: kikī-miskēn cī astotin? 
+ a:   _______________________________________________________________
+3. q: kinisitohtēn cī nēhiyawēwin? 
+ a:   _______________________________________________________________
+4. q: kinōhtē-mīcin cī askipwāwa? 
+ a:   _______________________________________________________________
+5. q: kikī-yōhtēnēn cī wāsēnikan? 
+ a:   _______________________________________________________________
+6. q: kiwāpahtēn cī atāwēwikamik? 
+ a:   _______________________________________________________________
+7. Q: kitayān cī oyākan? 
+ A :   _______________________________________________________________
+=== page 139 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+129
+Cree 101
+Session
+20
+Exercise 20.1. Complete the Sentences
+Instructions: Listen carefully as I narrate the partial sentences below. I 
+will pause after each sentence to give you time to circle the right noun 
+to complete the sentence. I will then narrate the full sentence and pause 
+for you to repeat after me. Check your answers against the key at the 
+back of the book.
+1. wīpac cī kika-pētān (awāsis, masinahikan).
+2. kikiskēyimāw cī ana (oskinīkiskwēw, astis).
+3. māskōc kika-wāpahtēnāwāw (sākahikan, pahkwēsikan).
+4. tāpwē ninōhtē-ayamihānān (astotin, nikāwīnān).
+5. namōya nikī-wāpamāw anohc (cīmān, acimosis).
+This concludes the Cree 101 language lab sessions.
+=== page 140 ===
+130
+Answer Key
+Cree 100
+Language Lab Session 1 
+Spelling 1.1 (page 5)
+1.  pakān 6.  kīsitēw
+2.  pahkān 7.  sakahikan
+3.  asām 8.  sākahikan
+4.  asam 9.  niyānan
+5.  kisistēw 10. niyanān
+Language Lab Session 2 
+Spelling 2.1 (page 14) 
+1. apisīs 8. wāwa  15. mēkwāc
+2.  kiya  9.  mitōn 16. atim 
+3.  cīki  10.  miskāt  17.  kinēpikos 
+4.  ēkosi  11.  tānisi  18.  akohp 
+5.  nēwo 12.  nīpin  19.  tēhtapiwin 
+6. minōs  13.  māka  20.  misit 
+7.  iskwēw 14.  sōniyāw 
+   
+=== page 141 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+131
+Language Lab Session 3
+Spelling 3.1 (page 18)  
+1.  maskwa 6.  cēskwa  11.  maskosis
+2.  nitōtēm 7.  asiniy  12.  sikākwak 
+3.  ospwākan  8.  acimosis  13.  mispiton 
+4.  tohtōsāpoy  9.  masinahikan  14.  ayinānēw 
+5.  pēyak 10. wāhyaw    
+Drill 3.4 (page 21) 
+1. sīsīpak 6.  askihkwak
+2.  maskwak 7.  ospwākanak
+3.  sēhkēpayīsak 8.  kinēpikwak
+4.  tēhtapiwina 9.  iskwēwak
+5.  wāpikwaniya 
+Spelling 3.2 (page 22) 
+1.  sīsīpis 8.  nakī 15.  nimis 
+2.  nīpin  9.  pasikō  16.  masinahikē
+3.  tēpakohp 10.  itwē  17.  mitātaht 
+4.  ayinānēwosāp  11.  niskīsik  18.  ayamihcikē 
+5.  kinosēw  12.  kihtawakay  19.  sīkaho 
+6.  nihtiy 13.  ocihciy 20.  yīkowan 
+7.  api 14.  sēmāk    
+Exercise 3.1 (page 23) 
+1.  askihk 5.  maskwa 
+2.  minihkwācikan 6.  pēyak 
+3.  anohc 7.  masinahikan 
+4.  oyākan 8.  tēhtapiwin 
+=== page 142 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+132
+Language Lab Session 4 
+Spelling 4.1 (page 32)
+1. atim 4. wayawītimihk  7. tāpwē
+2. tahkohc 5. ispimihk  8. capisīs
+3. sīpā 6. sīsīp  9. anohc
+Language Lab Session 5
+Exercise 5.1 (page 36) 
+1.  nāpēwak 6.  piyēsīs
+2.  astotin 7.  iskwēsisak
+3.  Bill 8.  maskisin
+4.  oyākana 9.  nēhiyawak
+5.  tēhtapiwina 10. masinahikana
+Exercise 5.2 (page 37) 
+1. tānitē 2.  tānēhki  3.  kīkwāy
+Exercise 5.3 (page 39) 
+1.  awa 6.  nēhi
+2.  ōki 7.  anihi
+3.  nēki 8.  anihi
+4.  ōma 9.  nēhi
+5.  anima 10.  ana
+Spelling 5.1 (page 40) 
+1.  tānēhki 8.  nakī  15.  minōs
+2.  kīspin 9.  tāniwēhkāk 16.  anohc
+3.  nāpēsis  10.  tāniwēhā 17.  nāha
+4.  piyēsīs 11.  awāsis 18.  tāniwā
+5.  tānitē 12.  iskwēsis 19.  ospwākan
+6.  tēpakohp 13.  iskwāhtēm 20.  astotina
+7.  tāna 14.  tānisi 
+=== page 143 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+133
+Spelling 5.2 (page 41) 
+1.  api 5.  itwē 9.  mīciso
+2.  kīwē 6.  pasikō 10.  masinahikē
+3.  nakī 7.  nipā 11.  nīpawi
+4.  sīkaho 8.  kwēskī 12.  minihkwē
+Language Lab Session 6
+Spelling 6.1 (page 47) 
+1.  nipāhpinān 11.  masinahikēw
+2.  nēhiyawēw  12.  mīcisowak 
+3.  kimīcison  13.  ninēhiyawān
+4.  kinipānāwāw 14.  nitatoskānān
+5.  nipāwak  15.  pāhpiw
+6.  kimasinahikān 16.  nēhiyawēwak
+7.  nimīcisonān  17.  pimohtēwak
+8.  mostohtēw 18.  kimīcisonāwāw
+9.  kinēhiyawānaw 19.  nimostohtānān
+10.  kipāhpinaw 20.  atoskēw
+Spelling 6.2 (page 48)
+1.  atāmihk 8.  anohc  15.  masinahikan 
+2.  namōya  9.  nāpēw 16. nimasinahikān. 
+3.  pāhpiw. 10.  nikotwāsik 17. sōniyāw
+4.  atoskēw. 11.  iskwēsis 18.  sīpiy  
+5.  niyanān  12.  mōswa 19.  wāhyaw
+6.  tēpakohp 13.  minōs 20.  apisīs 
+7.  tāniwē. 14.  niyānan 21.  tāpwē.
+=== page 144 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+134
+Language Lab Session 7
+Spelling 7.1 (page 54) 
+1.  yōtin 7.  wāsēskwan
+2.  sīkipēstāw 8.  yīkwaskwan
+3.  pīwan 9.  nēwo-kīsikāw
+4.  pahkipēstāw 10.  yīkowan
+5.  ayamihēwi-kīsikāw 11.  tahkāyāw
+6.  kisināw 12.  sōhkiyowēw 
+Spelling 7.2 (page 55)
+1.  kimiwan 11.  mispon 
+2.  nīso-kīsikāw 12.  kaskanawipēstāw 
+3.  aywēstin 13.  yīkwaskwan 
+4.  papēskwatāstan 14.  nikotwāso-kīsikāw
+5.  kāmwātan 15.  tahkāyāw 
+6.  nisto-kīsikāw 16.  kimiwasin
+7.  wāsēskwan 17. ayamihēwi-kīsikāw
+8.  sīkipēstāw 18.  pēyako-kīsikāw
+9.  pīwan 19.  yōtin
+10.  niyānano-kīsikāw 20.  yīkowan
+Exercise 7.1 (page 57) 
+Column b
+a.  6
+b.  10
+c.  5
+d.  1
+e.  9
+f.  2
+g.  4
+h.  3
+i.  7
+j.  8
+Spelling 7.3 (page 58)
+1.  nīpin 6.  wāsēskwan  11.  miyoskamin
+2.  pipon  7.  takwākohk  12.  pipohki
+3.  sīkwan 8.  kisināw 13.  sīkwanohk
+4.  piponohk 9.  takwākin 14.  nīpihki
+5.  miyoskamiki 10.  nīpinohk 
+=== page 145 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+135
+Language Lab Session 9 
+Exercise 9.1 (page 69) 
+1.  (1s)  ē-pāhpiyān 
+2.  (2s)  ē-mīcisoyan 
+3.  (2s)  ē-nipāyan 
+4.  (2s)  ē-waniskāyan 
+5.  (2s)  ē-pāhpiyan 
+6.  (3s)  ē-apit 
+7.  (3s)  ē-ayamihcikēt 
+8.  (3s)  ē-masinahikēt 
+9.  (3s)  ē-kīwēt
+10. (3’s) ē-apiyit
+11. (3’s)  ē-ayamihcikēyit
+12. (3’s)  ē-masinahikēyit
+13. (3’s)  ē-kīwēyit
+14. (1p)  ē-sipwēhtēyāhk
+15. (1p)  ē-pimohtēyāhk
+16. (1p)  ē-pimipahtāyāhk
+17. (1p)  ē-sēsāwipahtāyāhk
+18. (21)  ē-sipwēhtēyahk
+19. (21)  ē-pimohtēyahk
+20. (21)  ē-pimipahtāyahk
+21. (21)  ē-sēsāwipahtāyahk
+22. (2p)  ē-paminawasoyēk
+23. (2p)  ē-kīsitēpoyēk
+24. (2p)  ē-pahkwēsikanihkēyēk
+25. (2p)  ē-nīmāyēk
+26. (3p)  ē-itohtēcik
+27. (3p)  ē-mētawēcik
+28. (3p)  ē-pāhpicik
+29. (3p)  ē-pwātisimocik
+30. (3’p) ē-nakīyit
+31. (3’p) ē-mētawēyit 
+32. (3’p) ē-kotawēyit
+Language Lab Session 10 
+Drill 10.1 (page 72) 
+1. isiyihkāsow. isiyihkāsoyiwa
+2. miywēyihtam miywēyihtamiyiwa
+3. masinahikēw/ayamihcikēw ayamihcikēyiwa
+4. mīcisowak mīcisoyiwa
+5. tāhcipow tāhcipoyiwa
+Exercise 10.1 (page 74) 
+1.  āpihtā-kīsikāki 4.  otākosiki
+2.  tipiskohk 5.  wāpahki
+3.  tipiskāw 6.  pōn-āpihtā-kīsikāki
+=== page 146 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+136
+Language Lab Session 11
+Exercise 11.1 (page 78) 
+Column b
+a.  7
+b.  10
+c.  1
+d.  5
+e.  3
+f.  2
+g.  4
+h.  9
+i.  6
+j.  8
+k.  12
+l.   11
+CREE 101
+Language Lab Session 12
+Exercise 12.1 (page 81)
+Note: The Independent and Conjunct inflections are highlight-
+ed in bold font. 
+ Verb Independent Conjunct
+ Stems Inflections Inflections
+1s  nikamo ninikamon ē-nikamoyān
+2s  nipā kinipān ē-nipāyan
+3s  mīciso mīcisow ē-mīcisot
+3’s ayamihcikē ayamihcikēyiwa ē-ayamihcikēyit
+1p minihkwē niminihkwānān ē-minihkwēyāhk
+21 pāhpi kipāhpinaw ē-pāhpiyahk
+2p kawisimo kikawisimonāwāw ē-kawisimoyēk
+3p itohtē itohtēwak ē-itohtēcik
+3’p api apiyiwa ē-apiyit
+=== page 147 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+137
+Language Lab Session 13
+Exercise 13.1 (page 91) 
+1. Future Conditional: wāsēskwahki
+ English Translation:  if/when it is sunny
+ Present Tense Independent: wāsēskwan
+ English Translation:  it is sunny
+2. Future Conditional: yōtiki
+ English Translation:  if/when it is windy
+ Present Tense Independent: yōtin
+ English Translation:  it is windy
+3. Future Conditional: sōhkiyowēki
+ English Translation:  if/when it very windy
+ Present Tense Independent: sōhkiyowēw
+ English Translation:  it is very windy
+4. Future Conditional: kimiwahki
+ English Translation:  if/when it rains
+ Present Tense Independent: kimiwan
+ English Translation:  it is raining
+5. Future Conditional: sīkipēstāki
+ English Translation:  if/when it is pouring
+ Present Tense Independent: sīkipēstāw
+ English Translation:  it is pouring rain
+6. Future Conditional: pahkipēstāki
+ English Translation:  if/when raindrops fall
+ Present Tense Independent: pahkipēstāw
+ English Translation:  raindrops are falling
+=== page 148 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+138
+7. Future Conditional: kaskanawipēstāki
+ English Translation:  if/when it drizzles
+ Present Tense Independent: kaskanawipēstāw
+ English Translation:  it is drizzling
+8. Future Conditional: yīkwaskwahki
+ English Translation:  if/when it is cloudy
+ Present Tense Independent: yīkwaskwan
+ English Translation:  it is cloudy
+9. Future Conditional: yīkowahki
+ English Translation:  if/when it is foggy
+ Present Tense Independent: yīkowan
+ English Translation:  it is foggy
+10. Future Conditional: pīwahki
+ English Translation:  if/when it drifts
+ Present Tense Independent: pīwan
+ English Translation:  it is drifting
+11. Future Conditional: mispoki
+ English Translation:  if/when it snows
+ Present Tense Independent: mispon
+ English Translation:  it is snowing
+12. Future Conditional: āhkwatiki
+ English Translation:  if/when it is freezing
+ Present Tense Independent: āhkwatin
+ English Translation:  it is freezing
+13. Future Conditional: kisināki
+ English Translation:  if/when it is very cold
+ Present Tense Independent: kisināw
+ English Translation:  it is very cold
+=== page 149 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+139
+14. Future Conditional: tahkāyāki
+ English Translation:  if/when it is cold
+ Present Tense Independent: tahkāyāw
+ English Translation:  it is cold
+15. Future Conditional: kisāstēki
+ English Translation:  if/when it is hot (weather)
+ Present Tense Independent: kisāstēw
+ English Translation:  it is hot (weather)
+16. Future Conditional: kisitēki
+ English Translation:  if/when it is hot
+ Present Tense Independent: kisitēw
+ English Translation:  it is hot
+17. Future Conditional: kīsapwēyāki
+ English Translation:  if/when it is warm (weather)
+ Present Tense Independent: kīsapwēyāw
+ English Translation:  it is warm (weather)
+18. Future Conditional: tihkitēki
+ English Translation:  if/when it melts
+ Present Tense Independent: tihkitēw
+ English Translation:  it melts
+19. Future Conditional: saskahki
+ English Translation:  if/when it is breakup
+ Present Tense Independent: saskan
+ English Translation:  it is spring breakup
+20. Future Conditional: kimiwasiki
+ English Translation:  if/when it rains a bit
+ Present Tense Independent: kimiwasin
+ English Translation:  it is raining a bit
+=== page 150 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+140
+Language Lab Session 15
+Exercise 15.1 (page 105) 
+ Dictation Translation
+1. kiskinwahamākēw teacher
+2. nōhkom my grandmother
+3. ostēsa his/her older brother
+4. ē-kisināk as it is very cold
+5. ē-sīkipēstāk as it is pouring (rain)
+6. onāpēma her husband
+7. kiwīkimākan your spouse/your husband/ 
+   your wife
+8. niyānanosāp fifteen
+9. nitōtēm my friend
+10. kimis your older sister
+Exercise 15.2 (page 106) 
+1. nitēm
+2. otēma
+3. kimosōm
+4. nitasikan
+5. nināpēm
+6. kitiskwēm
+7. otastotin
+Language Lab Session 16
+Exercise 16.1 (page 108) 
+1.  (kī-)postiskamwak
+2.  (kī-)postiskamwak
+3.  nikī-wāpahtēn
+4.  kika-natonē(nā)naw
+5.  kinisitohtēn
+Exercise 16.2 (page 110) 
+1.  nika-pimohtatān
+2.  ta-pimohtatāwak
+3.  kikī-kīsihtān
+4.  kī-kātāw
+5.  nika-āpacihtānān
+=== page 151 ===
+Cree: Language of the Plains    Jean L. Okimasis—
+141
+Exercise 16.3 (page 111) 
+1.  nikī-mīcin
+2.  kī-wanihtāwak
+3.  kitayān
+4.  kikī-wanihtān
+5.  nikī-ayamihtānān
+Language Lab Session 17
+Exercise 17.1 (page 112) 
+The verbs stems in this short text are:
+1.  waniskā  7.  wāsēskwan
+2.  tahkāyāw 8.  wāpam
+3.  itohtē 9.  nikamo
+4.  mīciso 10.  wīcēw
+5.  wayawī 11.  papāmipahtā
+6.  tahkāyāw
+Exercise 17.2 (page 113) 
+1.  itohtē/wāpam 3.  wīcēw 
+     itohtē  wīcēw 
+2.  mīciso  4.  kiyokaw 
+     mīciso  wīcēw
+   itohtē
+Exercise 17.3 (page 114) 
+1.  ocīmānimiwāw 4.  mītosihk
+2.  wayawītimihk 5.  kisēyiniw
+3.  mēskanāhk 6.  misiwē
+=== page 152 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+142
+Language Lab Session 20
+Drill 20.4 (page 127) 
+1.  āha, nikī-ayamihtān pēyak masinahikan.
+2.  āha, nikī-miskēn astotin.
+3.  āha, ninisitohtēn nēhiyawēwin.
+4.  āha, ninōhtē-mīcin askipwāwa.
+5.  āha, nikī-yōhtēnēn wāsēnikan.
+6.  āha, niwāpahtēn atāwēwikamik.
+7.  āha, nitayān oyākan.
+Exercise 20.1 (page 129) 
+1.  masinahikan
+2.  oskinīkiskwēw
+3.  sākahikan
+4.  nikāwīnān
+5.  acimosis
+=== page 153 ===
+143
+About the Author
+Jean Okimāsis was born Jean 
+Lillian Littlechief to parents 
+Dawson and Lillian (née Still) 
+of White Bear First Nation in 
+southeastern Saskatchewan. 
+Her maternal grandparents 
+were Joseph and Caroline 
+(née Thomas) Still and her 
+paternal grandparents were 
+John and Annie (née Kaka-
+kaway) Littlechief. It is her small kohkom, Annie, who appears 
+on the cover of the White Bear Conversational Cree cd and 
+booklet along with Jean (center) and her three cousins, Francis 
+(standing next to Jean), Florence (far right), and Bernice (baby).
+Jean received her elementary education on-reserve before 
+completing high school at the Lebret Residential School. Jean 
+holds a B.A. and LL.D. from the University of Regina. 
+During her university studies, Jean rediscovered a pride in 
+her first language, Cree, and joined the late Dr. Ahab Spence in 
+the fledgling Languages program at the Saskatchewan Indian 
+Federated College (sifc, which is now First Nations University 
+of Canada) in 1982. Her own work, and collaboration with her 
+student Solomon Ratt, quickly led to the publication of Cree: 
+
+=== page 154 ===
+nehiyawewin: paskwawi-pikiskwewin    waseyawiskwew— — — — — — ———
+144
+Language of the Plains, a language instructional set including 
+textbook, workbook, and audio tapes, available from sifc in 
+many editions and printings through the 1980s and 1990s. 
+These materials were eventually republished in 1999 by the 
+Canadian Plains Research Center, with a major revision of the 
+textbook completed in 2004. Jean’s books and cds are currently 
+used in Cree language programs throughout western Canada. 
+At sifc, Jean was a driving force behind the establishment 
+of the Department of Indian Languages, Literatures, and 
+Linguistics, for which she served as the first department head 
+(1985–1988) and for a second term before her retirement from 
+teaching (in 2002). She also contributed greatly to the creation 
+of the first and only full degree programs in First Nations lan-
+guages—Cree and Saulteaux (Ojibway)—in Canada. In spring 
+2005, Jean received an honorary Doctorate of Literature from 
+the University of Regina. 
+Other accomplishments include her work on two First 
+Nations language curricula (for Sask Learning and the 
+Western Canadian Protocol), her constant participation in 
+the Saskatchewan Cree Language Retention Committee, and 
+numerous contributions to Cree language literacy through 
+instruction, editing, and translation. In addition, Jean has 
+made important contributions to the Algonquian Linguistic 
+Atlas (www.atlasling.ca) and the ongoing research project 
+“21st Century Tools for Indigenous Languages” (altlab.ualber-
+ta.ca/itwewina), partnering with the Universities of Alberta 
+and Tromsø in Norway. Jean continues to work to transcribe 
+recordings of the Elders.
+=== page 155 ===
+

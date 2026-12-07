@@ -1,0 +1,43 @@
+{
+ "arm": "morfessor",
+ "seed": 0,
+ "stream": "grid",
+ "steps": 100,
+ "sentences": 64361,
+ "lam": null,
+ "params": 1923992,
+ "delta_params_pct": 0.0,
+ "train": {
+  "seconds": 2.6,
+  "first_loss": 33.8742,
+  "last_loss": 9.0871,
+  "sentences": 64361,
+  "steps": 100
+ },
+ "device": "cuda:1",
+ "torch": "2.6.0+cu124",
+ "C1_bpc": 4.6317,
+ "dev_bpc": 4.3551,
+ "B1_bpc": 3.7944,
+ "C2_bpc": 4.1352,
+ "B2_exact_match": 0.0,
+ "B2_items": 80,
+ "A1_same_ending_cosine": 0.2593,
+ "A1_other_cosine": 0.0741,
+ "A1_gap": 0.1852,
+ "A2_offset_cosine": 0.2255,
+ "A1_pairs": 106953,
+ "A2_pairs": 816,
+ "boundary_f1_key": {
+  "precision": 0.2252,
+  "recall": 0.6121,
+  "f1": 0.3292,
+  "exact": 0.0216,
+  "words": 463
+ },
+ "per_word_items": {
+  "B1": 80,
+  "C2": 77
+ },
+ "eval_seconds": 44.4
+}

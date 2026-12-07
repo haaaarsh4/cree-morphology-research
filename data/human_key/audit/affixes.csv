@@ -1,0 +1,708 @@
+side,affix,count,words
+prefix,ni,78,nicânis nicânisitik nicîman nicîmaninân nicîmânipan nika nikawanihâw nikiskinwahamâkowin nikiskêyihtên nikiskêyimâw nikiskîthihtamwân nikiskîthihtîn nikocîhtân nikocîhtânân nikosis nikosî nikâwiy nikâwiyipan nikîatimamîthoayânân nikîatimâciayânân nikîatinisitohtîn nikîkakwîasotamawâw nikîmithwâpisinin nikînitawikimotinân nikîsiswânân nikîsiswâw nikîâhationikânân nimaskisin nimaskisina nimaskisinihk nimaskisininân nimaskisininâna nimaskisininânihk nimihtâtânân nimihtâtânânak nimihtâtâw nimihtâtâwak nimosô nimosôm nimosômipan nimowânân nimowânânak nimowâw nimowâwak nimâton nimâtonân nimîcin nimîcinân nimôhkomânipan ninakiskawânân ninakiskawânânak ninakiskawâw ninakiskawâwak niokimâwiminân niotâpânâskwihk nipapâhpimohtân nipimahothikawinân nipôsinân nistîsipan nisîsîpiakohpiminânihk nitihtihkosiyihk nitêm nitêmak nitêminân nitêminânak nitôtîm niwâhkômâkanitik niwâpahtên niwâpahtênân niwâpahtîn niwâpamik niwâpamikonân niwâpamânân niwâpamânânak niwâpamâw niwâpin niwîpinîn niôhnisitohtawâwak
+prefix,ki,61,kicihciy kika kikakotawân kikocîhtân kikocîhtânaw kikocîhtânâwâw kikîsiswânaw kikîsiswâw kikîsiswâwâw kimaskisin kimaskisina kimaskisininaw kimaskisininawa kimaskisiniwâw kimaskisiniwâwa kimihtâtânaw kimihtâtânawak kimihtâtâw kimihtâtâwak kimihtâtâwâw kimihtâtâwâwak kimosôminâhk kimosômipaninawak kimosômpwâtinâhk kimowânaw kimowânawak kimowâw kimowâwak kimowâwâw kimowâwâwak kimâton kimâtonaw kimâtonâwâw kimîcin kimîcinaw kimîcinâwâw kinakatitin kinakiskawânaw kinakiskawânawak kinakiskawâw kinakiskawâwak kinakiskawâwâw kinakiskawâwâwak kitêm kitêmak kitêminaw kitêminawak kitêmiwâw kitêmiwâwak kiwâpahtên kiwâpahtênaw kiwâpahtênâwâw kiwâpamik kiwâpamikonaw kiwâpamikowâw kiwâpamin kiwâpamitin kiwâpamânaw kiwâpamâw kiwâpamâwâw kiônîkânîwimiwâwak
+prefix,kâ,42,kâanahâwâkwê kâathahâwâkwî kâatoskîyin kâcîhkathât kâisisâkihitân kâitwêt kâkakwâtakikwîtawîthimat kâkanawîthihtamwat kâkîisiitôtaman kâkîisimiyowaskawîstamâsot kâkîisiwanâhikoyân kâkîpêisikanâcipimâtisit kâkîpîisinîhithawipimâtisiyân kâkîsipwîhtahikawiyân kâkîwâskânapicik kâmoscikakitâpamicik kâmâmiskôcikâtîki kâmâwacimihcîticik kânisitohtahk kânitawipîhtokwêyân kânitawîthihtaman kânîhithawinâkosit kâosihtâthân kâosihtâyân kâotiniht kâpimwêwêhahk kâpâhpahkikawanithik kâpîisikiskisiyân kâpôsiyân kâsakîcipathit kâsâkihikot kâtîpwâtiht kâwâhkomâyâhkwâ kâwâpahtamân kâwîispathik kâwîkihitocik kâwîmîciyâ kâwîâcimowân kââcimat kââcimostawikowâ kââcimostâkowâ kâôhmâtowin
+prefix,ta,42,taapiw taatoskâtamwak taatoskêt taatoskît taitohtêyâhk takakwîkîsitipahamâ takaotihtikonaw takimiwan takosta takîkakwêwîcihât takîmanâskwîhtay takîmowât takînipâhtay takîtakosihk takîwêw takîwêwak takîwêyiwa takîâmaciwîyan takîâpacihtâw tamanisikoyan tamispon tamiyoskamin tamêtawêw tamîcisowak tanawacît tanipâwak tanitawipakâsimowak taosihtâyân tapimohtatâwak tapêkiyokêwak tapêtakosinwak tapêwîcihiyan tapîkiskîthihtamân tasâhsihkimâwasot tatakohtêwak tatipiskam tatôtamân tatôtawin tawâpahtam tawîmîtawâkâtat taâpacihtâw taâpacihtâyân
+suffix,ak,28,amiskwak asiniyak astisak atihkwak atimwak ithiniwak kimosômipaninawak kitêmak kitêminawak kitêmiwâwak kiyâskwak kiônîkânîwimiwâwak kâhkâkiwak maskasiyak mistikwak mîkisak niskak nitêmak nitêminânak niwâpamânânak nâpêwak ospwâkanak otâpânâskwak otêmiwâwak pithîsîsak sâkwîsiwak sîsîpak êwâpamak
+prefix,kî,24,kîatoskîw kîayâwak kîihtakwan kîkisinâw kîmanâskwîhtay kîmisimispon kîmiyokîsikâw kîmowât kîmâhmisikiticik kîmîthwîthihtam kînipahikohtay kînipahiyani kînitawikiyokêwak kînitawipakâsimowak kîohciihtakwa kîohciihtakwahk kîohcimâhmanâ kîpapamihitinâwâw kîpapâmôtêhowak kîsâkihisohtay kîtahkâyâw kîwâpahtam kîâmaciwîyan kîâpacihtâw
+suffix,ihk,23,asamihk iskonikanihk ithiniwihk kihcithôskitîhtapiwinihk kotawânihk kotawânâpiskwihk matâwisihk mihkiwâhpihk miskotâkayihk mistahisâkahikanihk mistikwihk nakatihk nimaskisinihk nimaskisininânihk niotâpânâskwihk nisîsîpiakohpiminânihk nitihtihkosiyihk nîpisîhkopâwihk otâpânâskwihk pêtamawihk waskwayihk wâpamihk âhkosîwikamikwihk
+prefix,ê,23,êkîkiskêyihtahkik êkînôhtêwawâhwâpamitân êkînôhtêwawâhwâpamiyan êkîpêisikakîmôcihitân êkîpêkiskinowâpahtihicik êkîpêkiskinowâpatihicik êkîwîkakwêmiyôsîhtâcik êkîwîmîcisoyân êmâcît êmâhmisinâhnôcihikocik ênakacihtât ênanâhnâkatohkêyân ênanâhnôcihikocik ênanôcihikocik ênâhnanôcihikocik ênâhnôcihikocik ênêhiyawastêki êtipiskâk êwâpahtamân êwâpamak êwâpamât êwâpiyân êwînitawinîmihitoyân
+prefix,wâpam,22,wâpamaci wâpamaki wâpamihk wâpamik wâpamikow wâpamikoyiwa wâpamikwak wâpamâci wâpamâhkahkok wâpamâhkanik wâpamâhkêkok wâpamâtwâwi wâpamâtân wâpamâyahko wâpamâyici wâpamâyâhki wâpamâyêk wâpamâyêko wâpamêw wâpamêwak wâpamêyiwa wâpamîw
+suffix,a,20,astotina atoskâta cîmâna kimaskisina kimaskisininawa kimaskisiniwâwa minisa misita nimaskisina nimaskisininâna omaskisina omaskisiniwâwa omaskisiniyiwa oskâtâskwa otêma otêmiyiwa oyâkana pahkwêsikana sîsîpa wâpahta
+suffix,wak,16,atimwak kocîhtâwak kâhkisîtisahikîwak kîayâwak mihcîtiwak miskitiwak mâtowak mîciwak napakatihkwîwak nôtinitowak sikâkwak taatoskâtamwak wâpahtamwak wâpamihitowak wâpamikwak wâpamêwak
+prefix,ka,16,kaatoskît kaatoskîw kakaskihtân kakîitohtân kakîmasinaham kakîpapamihitinâwâw kamêscihikawinaw kanitawiatoskêyiwa kanitawimâcîyiwa kanêhiyawânânaw kapêkîwêw kapêpîhtokwêw kapônimâtoyiwa kawanâhtâwiht kawâhwanisininaw kawîhthahk
+prefix,kaskikwâtamaw,13,kaskikwâtamawaci kaskikwâtamawaki kaskikwâtamawakwâwi kaskikwâtamawatwâwi kaskikwâtamawâci kaskikwâtamawâtwâwi kaskikwâtamawâyahko kaskikwâtamawâyahkwâwi kaskikwâtamawâyici kaskikwâtamawâyâhki kaskikwâtamawâyâhkwâwi kaskikwâtamawâyêko kaskikwâtamawâyêkwâwi
+prefix,kika,13,kikaatikîwânaw kikaatimîcisonaw kikaatisipwêhtânaw kikaitohtân kikakotawân kikakîitohtân kikakîmiskîn kikakîsâkihisohtay kikanitawipakâsimonaw kikanitawisêsâwipahtânaw kikanitawiwâpamânaw kikanitawiwâpamânawak kikawâhwanisininaw
+suffix,âw,13,kikîsiswâw kimihtâtâw kimowâw kinakiskawâw nanitonawâw nikawanihâw nikiskêyimâw nikîkakwîasotamawâw nikîsiswâw nimihtâtâw nimowâw ninakiskawâw nitayâwâw
+suffix,is,13,amiskwis athapiyis iskwîwisis kaskitîwikiyâskwis maskihkiyis minôsis miskîsikwis mîskanawis ocâpânâskwis oyâkanis piskitis pôtâcikanis sîpiyisis
+prefix,nât,13,nâtaci nâtaki nâtakwâwi nâtatwâwi nâtâci nâtâtwâwi nâtâyahko nâtâyahkwâwi nâtâyici nâtâyâhki nâtâyâhkwâwi nâtâyêko nâtâyêkwâwi
+prefix,pakamahw,13,pakamahwaci pakamahwaki pakamahwakwâwi pakamahwatwâwi pakamahwâci pakamahwâtwâwi pakamahwâyahko pakamahwâyahkwâwi pakamahwâyici pakamahwâyâhki pakamahwâyâhkwâwi pakamahwâyêko pakamahwâyêkwâwi
+prefix,misi,12,misiatim misikinîpik misikinîpikw misikinîpikwa misimaskêk misimîkiwâhp misimôhkahosiw misimôhkomân misimôswa misiniska misisikâk misiyôtin
+prefix,kîsisw,11,kîsiswâhkahk kîsiswâhkahkok kîsiswâhkan kîsiswâhkanik kîsiswâhkêk kîsiswâhkêkok kîsiswâtân kîsiswâtânik kîsiswêw kîsiswêwak kîsiswêyiwa
+prefix,nikî,11,nikîatimamîthoayânân nikîatimâciayânân nikîatinisitohtîn nikîkakwîasotamawâw nikîmasinahîn nikîmithwâpisinin nikînipan nikînitawikimotinân nikîohciayân nikîâhationikânân nikîâpacihtân
+prefix,pêtamaw,11,pêtamawihk pêtamawihkok pêtamawik pêtamawâhkahk pêtamawâhkahkok pêtamawâhkan pêtamawâhkanik pêtamawâhkêk pêtamawâhkêkok pêtamawâtân pêtamawâtânik
+suffix,am,11,kiskîthihtam kostam kîmîthwîthihtam kîwâpahtam manisam otinam pîkwîthihtam tawâpahtam tîpwâtam wâpahtam wâpam
+prefix,kihci,10,kihcikiskinwahamâtowikamik kihcikîsik kihcimithomîcisowin kihcimitâtahtomitanaw kihcimêskanaw kihcimôhkomân kihcimôhkomâninâhk kihcioyâkan kihcithôskitîhtapiwinihk kihciôtênâhk
+suffix,n,10,kikocîhtân kimâton kimîcin kiwâpamin kiwâpamitin nikocîhtân nimâton nimîcin niwâpahtên niwâpin
+suffix,nân,10,nikocîhtânân nikîatimamîthoayânân nikîatimâciayânân nikînitawikimotinân nikîâhationikânân nimâtonân nimîcinân nipôsinân niwâpamikonân niwâpamânân
+prefix,o,10,omaskisin omaskisina omaskisiniwâw omaskisiniwâwa omaskisiniyiw omaskisiniyiwa otêma otêmiwâw otêmiwâwak otêmiyiwa
+suffix,w,9,kiwâpamâw kocîhtâw mowêw mâtow mîcisow mîciw niwâpamâw wâpamêw wâpiskâw
+prefix,nika,9,nikaatikîwânân nikaatimithopimohtân nikakakwêmiyonêhiyawân nikakînipahikohtay nikanipân nikanitawikiyokawânânak nikanitawipakâsimonân nikanitawisêsâwipahtân nikawanihâw
+prefix,asam,8,asamihk asamihkok asamik asamâhkahk asamâhkan asamâhkêk asamâtân asamâtânik
+suffix,ik,8,asamik kakwîcimik kiwâpamik nakasik niwâpamik pêtamawik wâpamik âyîkwik
+prefix,kakwêcim,8,kakwêcimakwâwi kakwêcimatwâwi kakwêcimâci kakwêcimâtwâwi kakwêcimâyahkwâwi kakwêcimâyici kakwêcimâyâhkwâwi kakwêcimâyêkwâwi
+prefix,mi,8,micihciy mikâwiy miskotâkayihk miskîsik miskîsikwis mistikwân mistîs mitânis
+prefix,mîci,8,mîcihkahk mîcihkan mîcihkêk mîcik mîcitân mîciw mîciwak mîciyiwa
+prefix,nisitoht,8,nisitohtahki nisitohtahkwâwi nisitohtamahko nisitohtamani nisitohtamiyici nisitohtamâhki nisitohtamâni nisitohtamêko
+prefix,nitawi,8,nitawimêtawê nitawimêtawêtân nitawimîcisok nitawimîcisotân nitawinahapitân nitawisôhkiatoskêtân nitawiwâpahtamohkan nitawiwâpahtamoihkan
+prefix,takohtê,8,takohtêci takohtêtwâwi takohtêyahko takohtêyani takohtêyici takohtêyâhki takohtêyâni takohtêyêko
+suffix,ipan,8,awênaipan cânipan môniyâskwîwipan nicîmânipan nikâwiyipan nimosômipan nimôhkomânipan nistîsipan
+suffix,âwak,7,kimihtâtâwak kimowâwak kinakiskawâwak nimihtâtâwak nimowâwak ninakiskawâwak niôhnisitohtawâwak
+prefix,ati,6,atiitohtîw atikîwê atikîwêwak atinihtâmasinahikêw atitâhtihtipîpathiw atiâyitwahîw
+suffix,k,6,kanâcihtâk maskwak mîcik mîcisok niskak nêhiyawêk
+suffix,tân,6,kanâcihtâtân mîcisotân mîcitân nêhiyawêtân wâpamâtân wâpitân
+suffix,wâw,6,kikîsiswâwâw kiwâpamikowâw kiwâpamâwâw piyakwâw âyâhkwâw âyîkwwâw
+suffix,yiwa,6,kocîhtâyiwa mowêyiwa mâtoyiwa mîciyiwa wâpamikoyiwa wâpamêyiwa
+suffix,nôcihikocik,6,nâhnanôcihikocik êmâhmisinâhnôcihikocik ênanâhnôcihikocik ênanôcihikocik ênâhnanôcihikocik ênâhnôcihikocik
+prefix,piminawat,6,piminawatâhkahk piminawatâhkahkok piminawatâhkan piminawatâhkanik piminawatâhkêk piminawatâhkêkok
+suffix,îw,6,atiâyitwahîw kostîw mîthîw nisiwanâcihîw ohtawîmîw wâpamîw
+suffix,win,6,kapîsiwin kaskihtâwin kâôhmâtowin mikîwin pimâtisiwin tîhtapiwin
+prefix,kita,6,kitaaspihikwak kitaitohtîwâkwê kitaitohtîwâkwî kitakitimâkan kitakôkîthiwa kitamithopathihikoyîk
+prefix,non,6,nondependent nonkinship nonphonemic nonsentient nonspeech nonsystematic
+suffix,yici,5,amiyici asamisoyici kîsisamâsoyici sîkahosoyici takohtêyici
+suffix,twâwi,5,amâtwâwi asamisotwâwi kîsisamâsotwâwi sîkahosotwâwi takohtêtwâwi
+suffix,âci,5,kakwêcimâci kaskikwâtamawâci nâtâci pakamahwâci wâpamâci
+suffix,âtwâwi,5,kakwêcimâtwâwi kaskikwâtamawâtwâwi nâtâtwâwi pakamahwâtwâwi wâpamâtwâwi
+suffix,âyici,5,kakwêcimâyici kaskikwâtamawâyici nâtâyici pakamahwâyici wâpamâyici
+prefix,kanâcihtâ,5,kanâcihtâhkahk kanâcihtâhkan kanâcihtâhkêk kanâcihtâk kanâcihtâtân
+suffix,naw,5,kikocîhtânaw kimâtonaw kimîcinaw kiwâpamikonaw kiwâpamânaw
+prefix,kêkâ,5,kêkâmitatahtomitanaw kêkâmitâtaht kêkâmitâtahtomitanaw kêkâmitâtahtosâp kêkâmitâtahtwâpisk
+suffix,êw,5,kîsiswêw mihtâtêw mowêw nakiskawêw wâpamêw
+suffix,êwak,5,kîsiswêwak mihtâtêwak mowêwak nakiskawêwak wâpamêwak
+suffix,inân,5,cîmaninân nicîmaninân nimaskisininân niokimâwiminân nitêminân
+prefix,niwî,5,niwîatikîwânân niwînipân niwînitawimâcînân niwîsipwêhtân niwîsipwîhtân
+suffix,yâni,5,nipiyâni takohtêyâni wanikiskisiyâni wâhitohtîyâni wâpiyâni
+prefix,wâpaht,5,wâpahta wâpahtam wâpahtamiyiwa wâpahtamwak wâpahtamâni
+suffix,ân,5,kikakotawân naitôhikân nipapâhpimohtân êkînôhtêwawâhwâpamitân êwâpahtamân
+suffix,in,5,kîskiswin mithin nikîmithwâpisinin nitonawin tatôtawin
+prefix,asamiso,4,asamisotwâwi asamisoyici asamisoyâhki asamisoyêko
+suffix,yâhki,4,asamisoyâhki kîsisamâsoyâhki sîkahosoyâhki takohtêyâhki
+suffix,yêko,4,asamisoyêko kîsisamâsoyêko sîkahosoyêko takohtêyêko
+suffix,âhkahk,4,asamâhkahk kîsiswâhkahk piminawatâhkahk pêtamawâhkahk
+suffix,âhkan,4,asamâhkan kîsiswâhkan piminawatâhkan pêtamawâhkan
+suffix,âhkêk,4,asamâhkêk kîsiswâhkêk piminawatâhkêk pêtamawâhkêk
+suffix,âtân,4,asamâtân kîsiswâtân nakatâtân pêtamawâtân
+suffix,âtânik,4,asamâtânik kîsiswâtânik nakatâtânik pêtamawâtânik
+suffix,akwâwi,4,kakwêcimakwâwi kaskikwâtamawakwâwi nâtakwâwi pakamahwakwâwi
+suffix,atwâwi,4,kakwêcimatwâwi kaskikwâtamawatwâwi nâtatwâwi pakamahwatwâwi
+suffix,âyahkwâwi,4,kakwêcimâyahkwâwi kaskikwâtamawâyahkwâwi nâtâyahkwâwi pakamahwâyahkwâwi
+suffix,âyâhkwâwi,4,kakwêcimâyâhkwâwi kaskikwâtamawâyâhkwâwi nâtâyâhkwâwi pakamahwâyâhkwâwi
+suffix,âyêkwâwi,4,kakwêcimâyêkwâwi kaskikwâtamawâyêkwâwi nâtâyêkwâwi pakamahwâyêkwâwi
+suffix,aci,4,kaskikwâtamawaci nâtaci pakamahwaci wâpamaci
+suffix,aki,4,kaskikwâtamawaki nâtaki pakamahwaki wâpamaki
+suffix,âyahko,4,kaskikwâtamawâyahko nâtâyahko pakamahwâyahko wâpamâyahko
+suffix,âyâhki,4,kaskikwâtamawâyâhki nâtâyâhki pakamahwâyâhki wâpamâyâhki
+suffix,âyêko,4,kaskikwâtamawâyêko nâtâyêko pakamahwâyêko wâpamâyêko
+suffix,mitâtahtomitanaw,4,kihcimitâtahtomitanaw kêkâckêkâmitâtahtomitanaw kêkâmitâtahtomitanaw kîkâmitâtahtomitanaw
+suffix,ânaw,4,kikîsiswânaw kimihtâtânaw kimowânaw kinakiskawânaw
+suffix,iwâw,4,kimaskisiniwâw kitêmiwâw omaskisiniwâw otêmiwâw
+prefix,kîsisamâso,4,kîsisamâsotwâwi kîsisamâsoyici kîsisamâsoyâhki kîsisamâsoyêko
+suffix,âhkahkok,4,kîsiswâhkahkok piminawatâhkahkok pêtamawâhkahkok wâpamâhkahkok
+suffix,âhkanik,4,kîsiswâhkanik piminawatâhkanik pêtamawâhkanik wâpamâhkanik
+suffix,âhkêkok,4,kîsiswâhkêkok piminawatâhkêkok pêtamawâhkêkok wâpamâhkêkok
+suffix,êyiwa,4,kîsiswêyiwa mihtâtêyiwa mowêyiwa nakiskawêyiwa
+prefix,nakat,4,nakatihk nakatihkok nakatâtân nakatâtânik
+prefix,n,4,natay niskîsik nîki nôhkom
+suffix,ânân,4,nikîsiswânân nimihtâtânân nimowânân ninakiskawânân
+prefix,sîkahoso,4,sîkahosotwâwi sîkahosoyici sîkahosoyâhki sîkahosoyêko
+prefix,sîsîp,4,sîsîpa sîsîpak sîsîpaskihk sîsîpisis
+suffix,yân,4,kâkîpîisinîhithawipimâtisiyân kâpîisikiskisiyân kâpôsiyân êwâpiyân
+suffix,ikan,4,akwanahikan cîkahikan kihtimikan âpacihtikan
+suffix,itik,4,ayitik iskwîwitik nicânisitik niwâhkômâkanitik
+prefix,itohtî,4,itohtîihkahk itohtîihkan itohtîihkîk itohtîitân
+suffix,mitanaw,4,kihcimitâtahtomitanaw mitâhtomitanaw nistomitanaw nîsomitanaw
+prefix,kîkâ,4,kîkâmitâtaht kîkâmitâtahtomitanaw kîkâmitâtahtomitanawâ kîkâmitâtahtwâ
+prefix,na,4,naitôhikân nanipâw nanitonawâw nanâhnipâw
+suffix,în,4,nikiskîthihtîn nikîatinisitohtîn niwâpahtîn niwîpinîn
+prefix,sâkih,4,sâkihakipan sâkihikotokînak sâkihiwânî sâkihîtokînak
+suffix,ihkok,3,asamihkok nakatihkok pêtamawihkok
+prefix,atoskât,3,atoskâta atoskâtamok atoskâtêtân
+prefix,kanaw,3,kanawêyim kanawêyimiskwêwê kanawêyimiskwêwêski
+suffix,môhkomân,3,kihcimôhkomân misimôhkomân mistimôhkomân
+suffix,nâwâw,3,kikocîhtânâwâw kimâtonâwâw kimîcinâwâw
+suffix,maskisin,3,kimaskisin nimaskisin omaskisin
+suffix,inaw,3,kikawâhwanisininaw kimaskisininaw kitêminaw
+suffix,ânawak,3,kimihtâtânawak kimowânawak kinakiskawânawak
+suffix,âwâw,3,kimihtâtâwâw kimowâwâw kinakiskawâwâw
+suffix,âwâwak,3,kimihtâtâwâwak kimowâwâwak kinakiskawâwâwak
+suffix,astotin,3,kitastotin nitastotin otastotin
+suffix,ên,3,kiwâpahtên nikiskêyihtên niwâpahtên
+prefix,kocîhtâ,3,kocîhtâw kocîhtâwak kocîhtâyiwa
+suffix,kîsikâw,3,kîmiyokîsikâw miyokîsikâw wîmiyokîsikâw
+prefix,kîsis,3,kîsisohk kîsisohkok kîsisok
+prefix,mihtât,3,mihtâtêw mihtâtêwak mihtâtêyiwa
+prefix,miyo,3,miyoakohpêw miyoatoskêw miyokîsikâw
+prefix,mow,3,mowêw mowêwak mowêyiwa
+prefix,mâto,3,mâtow mâtowak mâtoyiwa
+prefix,mîciso,3,mîcisok mîcisotân mîcisow
+prefix,nakiskaw,3,nakiskawêw nakiskawêwak nakiskawêyiwa
+prefix,nitoht,3,nitohtamohkahk nitohtamohkan nitohtamohkêk
+suffix,sis,3,nâpêsis pihêsis âmosis
+prefix,nêhiyaw,3,nêhiyawmawimoscikêwin nêhiyawpwât nêhiyawpwâtinâhk
+suffix,ci,3,mîkwânitawipîskiskwîstamâkîci nipici takohtêci
+suffix,âpacihtâw,3,kîâpacihtâw takîâpacihtâw taâpacihtâw
+prefix,wî,3,wîatoskîw wîmiyokîsikâw wînitawipwâtisimowak
+prefix,ay,3,ayitik ayâpihtaw ayâsay
+suffix,ihkan,3,câhcikâstîpitamoihkan itohtîihkan nitawiwâpahtamoihkan
+prefix,ithiniw,3,ithiniwak ithiniwihk ithiniwinâhk
+suffix,inâhk,3,ithiniwinâhk kimosôminâhk kimosômpwâtinâhk
+suffix,atoskîw,3,kaatoskîw kîatoskîw wîatoskîw
+suffix,itohtân,3,kakîitohtân kikaitohtân kikakîitohtân
+suffix,at,3,kâkakwâtakikwîtawîthimat kââcimat tawîmîtawâkâtat
+suffix,cik,3,kâkîwâskânapicik kâmâwacimihcîticik kâwîkihitocik
+suffix,htay,3,kîmanâskwîhtay kînipahikohtay kîsâkihisohtay
+suffix,nipâw,3,nanipâw nanâhnipâw nâhnipâw
+suffix,osâp,3,nistoosâp niyânanosâp piyakosâp
+prefix,nîhithaw,3,nîhithawitwîwasinahikanihk nîhithawitwîwina nîhithawâcathôhkâniwin
+prefix,pâh,3,pâhpitos pâhpîtos pâhpîyak
+prefix,wîci,3,wîcikapîsiim wîcikapîsîmin wîciwacistoniim
+suffix,kîwêwak,2,atikîwêwak takîwêwak
+suffix,hkahk,2,kanâcihtâhkahk mîcihkahk
+suffix,hkan,2,kanâcihtâhkan mîcihkan
+suffix,hkêk,2,kanâcihtâhkêk mîcihkêk
+suffix,kîwêw,2,kapêkîwêw takîwêw
+suffix,os,2,kinêpikos sikâkos
+suffix,têm,2,kitêm nitêm
+suffix,mitâtaht,2,kêkâmitâtaht kîkâmitâtaht
+suffix,mispon,2,kîmisimispon tamispon
+suffix,kiyokêwak,2,kînitawikiyokêwak tapêkiyokêwak
+suffix,pakâsimowak,2,kînitawipakâsimowak tanitawipakâsimowak
+suffix,môswa,2,misimôswa mistimôswa
+prefix,misti,2,mistimôhkomân mistimôswa
+suffix,kîwânân,2,nikaatikîwânân niwîatikîwânân
+suffix,nêhiyawân,2,nikakakwêmiyonêhiyawân nikakwêmiyonêhiyawân
+suffix,ânânak,2,nimihtâtânânak ninakiskawânânak
+suffix,amani,2,nisitohtamani nitawîthihtamani
+prefix,nit,2,nitastotin nitayâwâw
+prefix,nâh,2,nâhnanôcihikocik nâhnipâw
+suffix,pwâtinâhk,2,kimosômpwâtinâhk nêhiyawpwâtinâhk
+prefix,nêhiyawê,2,nêhiyawêk nêhiyawêtân
+prefix,ot,2,otastotin otâskwah
+prefix,oyâkan,2,oyâkana oyâkanis
+prefix,pê,2,pêitohtêw pênôhtênipayân
+prefix,sikâk,2,sikâkos sikâkwak
+prefix,wâpi,2,wâpitân wâpiyâni
+prefix,âh,2,âhacithaw âhâyîtaw
+prefix,amiskw,2,amiskwak amiskwis
+suffix,tokînak,2,ayîskohtîtokînak nipâtokînak
+prefix,câh,2,câhcikâstîpitamoihkan câhcikâstîpitamôhkan
+prefix,iskwîw,2,iskwîwisis iskwîwitik
+suffix,itân,2,itohtîitân kâisisâkihitân
+suffix,iwânî,2,itîthimiwânî sâkihiwânî
+suffix,atoskît,2,kaatoskît taatoskît
+prefix,kaskitîwi,2,kaskitîwikiyâskos kaskitîwikiyâskwis
+suffix,cihciy,2,kicihciy micihciy
+suffix,ka,2,kika nika
+suffix,maskisina,2,kimaskisina oskimaskisina
+suffix,itin,2,kinakatitin kiwâpamitin
+prefix,kisî,2,kisîaya kisîmanitow
+prefix,kost,2,kostam kostîw
+suffix,ât,2,kâcîhkathât kîmowât
+prefix,kâh,2,kâhkiswâk kâhkisîtisahikîwak
+suffix,osihtâyân,2,kâosihtâyân taosihtâyân
+suffix,iht,2,kâotiniht kâtîpwâtiht
+suffix,ayak,2,kîhtiayak kîhtîayak
+suffix,yan,2,kîâmaciwîyan otinikêyan
+prefix,maci,2,macikîsikâtokwê macipisiskiw
+suffix,âpacihcikanihkân,2,mamahtawâpacihcikanihkân nîhithawimamahtawâpacihcikanihkân
+suffix,ithiw,2,masinahikanithiw tîhtipiwinithiw
+suffix,asiniy,2,mihkoasiniy môsoasiniy
+suffix,kâwiy,2,mikâwiy nikâwiy
+suffix,sâkahikan,2,mistasiniysâkahikan sîsîpisâkahikan
+suffix,cîmân,2,mistikocîmân pîwâpiskocîmân
+prefix,mistiko,2,mistikocîmân mistikonâpîw
+prefix,mistikw,2,mistikwak mistikwihk
+prefix,mâh,2,mâhmahkâhan mâhmisikitithiwa
+prefix,mîtho,2,mîthoitithîhcikîwin mîthonîhithawîwâpacihcikana
+suffix,âkan,2,môhkotâkan wîcîwâkan
+suffix,pimohtân,2,nikaatimithopimohtân nipapâhpimohtân
+suffix,nipân,2,nikanipân niwînipân
+suffix,ayânân,2,nikîatimamîthoayânân nikîatimâciayânân
+prefix,nipi,2,nipici nipiyâni
+prefix,nipâ,2,nipâtokînak nipâtokînik
+prefix,nisto,2,nistomitanaw nistoosâp
+suffix,ikow,2,nitonawikow wâpamikow
+prefix,nitonaw,2,nitonawikow nitonawin
+prefix,nîhithawi,2,nîhithawimamahtawâpacihcikanihkân nîhithawipîkiskwîwin
+prefix,nôtinito,2,nôtinitonâniwan nôtinitowak
+prefix,oski,2,oskimaskisina oskiwîwa
+prefix,otâpânâskw,2,otâpânâskwak otâpânâskwihk
+suffix,tense,2,pasttense tensetense
+prefix,piyak,2,piyakosâp piyakwâw
+prefix,pî,2,pîsâkamaciwîw pîwâpan
+prefix,sakâw,2,sakâwithiniwak sakâwiyiniwak
+prefix,sîsîpi,2,sîsîpipîway sîsîpisâkahikan
+suffix,tens,2,tentens twotens
+prefix,two,2,twotens twoweek
+prefix,tân,2,tânitahto tânithikohk
+prefix,wâp,2,wâpam wâpinâkwisi
+suffix,im,2,wîcikapîsiim wîciwacistoniim
+prefix,âhkosîwikamikw,2,âhkosîwikamikwihk âhkosîwikamikwihkîaw
+prefix,âyîkw,2,âyîkwik âyîkwwâw
+prefix,ami,1,amiyici
+prefix,amâ,1,amâtwâwi
+prefix,asiniy,1,asiniyak
+prefix,astis,1,astisak
+prefix,astotin,1,astotina
+suffix,kîwê,1,atikîwê
+prefix,atim,1,atimwak
+suffix,masinahikêw,1,atinihtâmasinahikêw
+suffix,amok,1,atoskâtamok
+suffix,êtân,1,atoskâtêtân
+prefix,cîmân,1,cîmâna
+suffix,mêscihikawinaw,1,kamêscihikawinaw
+suffix,m,1,kanawêyim
+suffix,ê,1,kanawêyimiskwêwê
+suffix,ski,1,kanawêyimiskwêwêski
+suffix,atoskêyiwa,1,kanitawiatoskêyiwa
+suffix,mâcîyiwa,1,kanitawimâcîyiwa
+suffix,nêhiyawânânaw,1,kanêhiyawânânaw
+suffix,pîhtokwêw,1,kapêpîhtokwêw
+suffix,mâtoyiwa,1,kapônimâtoyiwa
+suffix,kiskinwahamâtowikamik,1,kihcikiskinwahamâtowikamik
+suffix,kîsik,1,kihcikîsik
+suffix,mêskanaw,1,kihcimêskanaw
+suffix,môhkomâninâhk,1,kihcimôhkomâninâhk
+suffix,oyâkan,1,kihcioyâkan
+suffix,ôtênâhk,1,kihciôtênâhk
+suffix,kîwânaw,1,kikaatikîwânaw
+suffix,mîcisonaw,1,kikaatimîcisonaw
+suffix,sipwêhtânaw,1,kikaatisipwêhtânaw
+suffix,pakâsimonaw,1,kikanitawipakâsimonaw
+suffix,sêsâwipahtânaw,1,kikanitawisêsâwipahtânaw
+suffix,wâpamânaw,1,kikanitawiwâpamânaw
+suffix,wâpamânawak,1,kikanitawiwâpamânawak
+prefix,kinêpik,1,kinêpikos
+suffix,sîpiy,1,kisiskâciwanisîpiy
+prefix,kisiskâciwani,1,kisiskâciwanisîpiy
+prefix,kit,1,kitastotin
+suffix,ênaw,1,kiwâpahtênaw
+suffix,ênâwâw,1,kiwâpahtênâwâw
+suffix,itwêt,1,kâitwêt
+suffix,itôtaman,1,kâkîisiitôtaman
+suffix,waskawîstamâsot,1,kâkîisimiyowaskawîstamâsot
+suffix,pimâtisit,1,kâkîpêisikanâcipimâtisit
+suffix,kitâpamicik,1,kâmoscikakitâpamicik
+suffix,pîhtokwêyân,1,kânitawipîhtokwêyân
+suffix,pimwêwêhahk,1,kâpimwêwêhahk
+prefix,kêkâc,1,kêkâckêkâmitâtahtomitanaw
+suffix,mitatahtomitanaw,1,kêkâmitatahtomitanaw
+suffix,mitâtahtosâp,1,kêkâmitâtahtosâp
+suffix,mitâtahtwâpisk,1,kêkâmitâtahtwâpisk
+suffix,êtwêt,1,kêtwêt
+prefix,k,1,kêtwêt
+suffix,ohk,1,kîsisohk
+suffix,ohkok,1,kîsisohkok
+suffix,ok,1,kîsisok
+prefix,maskasiy,1,maskasiyak
+prefix,maskwa,1,maskwak
+prefix,minis,1,minisa
+prefix,minôs,1,minôsis
+suffix,atim,1,misiatim
+suffix,maskêk,1,misimaskêk
+suffix,niska,1,misiniska
+suffix,sikâk,1,misisikâk
+prefix,misit,1,misita
+suffix,yôtin,1,misiyôtin
+suffix,skîsik,1,miskîsik
+suffix,akohpêw,1,miyoakohpêw
+suffix,atoskêw,1,miyoatoskêw
+prefix,mîkis,1,mîkisak
+prefix,nakas,1,nakasik
+suffix,atay,1,natay
+prefix,nikakwê,1,nikakwêmiyonêhiyawân
+suffix,kiyokawânânak,1,nikanitawikiyokawânânak
+suffix,pakâsimonân,1,nikanitawipakâsimonân
+suffix,sêsâwipahtân,1,nikanitawisêsâwipahtân
+suffix,nipan,1,nikînipan
+suffix,mosôm,1,nimosôm
+suffix,nânak,1,nimowânânak
+suffix,ahki,1,nisitohtahki
+suffix,ahkwâwi,1,nisitohtahkwâwi
+suffix,amahko,1,nisitohtamahko
+suffix,amiyici,1,nisitohtamiyici
+suffix,amâhki,1,nisitohtamâhki
+suffix,amâni,1,nisitohtamâni
+suffix,amêko,1,nisitohtamêko
+prefix,niska,1,niskak
+prefix,nisk,1,niskak
+suffix,iskîsik,1,niskîsik
+suffix,mêtawê,1,nitawimêtawê
+suffix,mêtawêtân,1,nitawimêtawêtân
+suffix,mîcisok,1,nitawimîcisok
+suffix,mîcisotân,1,nitawimîcisotân
+suffix,nahapitân,1,nitawinahapitân
+suffix,atoskêtân,1,nitawisôhkiatoskêtân
+suffix,amohkahk,1,nitohtamohkahk
+suffix,amohkan,1,nitohtamohkan
+suffix,amohkêk,1,nitohtamohkêk
+suffix,ênân,1,niwâpahtênân
+suffix,mâcînân,1,niwînitawimâcînân
+prefix,nâpê,1,nâpêsis
+prefix,nâpêw,1,nâpêwak
+suffix,mawimoscikêwin,1,nêhiyawmawimoscikêwin
+suffix,pwât,1,nêhiyawpwât
+suffix,îki,1,nîki
+suffix,ôhkom,1,nôhkom
+suffix,t,1,nôhtêsipwêhtêt
+prefix,nôhtê,1,nôhtêsipwêhtêt
+suffix,iyiw,1,omaskisiniyiw
+prefix,oskâtâskw,1,oskâtâskwa
+prefix,ospwâkan,1,ospwâkanak
+prefix,pahkwêsikan,1,pahkwêsikana
+suffix,pîkiskwêwin,1,paskwâwipîkiskwêwin
+prefix,paskwâwi,1,paskwâwipîkiskwêwin
+prefix,pihê,1,pihêsis
+suffix,itohtêw,1,pêitohtêw
+suffix,nipayân,1,pênôhtênipayân
+suffix,isis,1,sîsîpisis
+suffix,apiw,1,taapiw
+suffix,atoskêt,1,taatoskêt
+suffix,itohtêyâhk,1,taitohtêyâhk
+suffix,kimiwan,1,takimiwan
+suffix,yahko,1,takohtêyahko
+suffix,yani,1,takohtêyani
+suffix,wîcihât,1,takîkakwêwîcihât
+suffix,takosihk,1,takîtakosihk
+suffix,kîwêyiwa,1,takîwêyiwa
+suffix,miyoskamin,1,tamiyoskamin
+suffix,mêtawêw,1,tamêtawêw
+suffix,mîcisowak,1,tamîcisowak
+suffix,nipâwak,1,tanipâwak
+suffix,pimohtatâwak,1,tapimohtatâwak
+suffix,takosinwak,1,tapêtakosinwak
+suffix,wîcihiyan,1,tapêwîcihiyan
+suffix,takohtêwak,1,tatakohtêwak
+suffix,tipiskam,1,tatipiskam
+suffix,âpacihtâyân,1,taâpacihtâyân
+suffix,amiyiwa,1,wâpahtamiyiwa
+suffix,amwak,1,wâpahtamwak
+suffix,âni,1,wâpahtamâni
+suffix,yêk,1,wâpamâyêk
+prefix,wâpiskâ,1,wâpiskâw
+suffix,âcimowina,1,wâskahikaniwiyiniwâcimowina
+prefix,wâskahikaniwiyiniw,1,wâskahikaniwiyiniwâcimowina
+suffix,i,1,wâwi
+prefix,wâw,1,wâwi
+suffix,pwâtisimowak,1,wînitawipwâtisimowak
+suffix,nêhiyawêwin,1,mâcinêhiyawêwin
+prefix,mâci,1,mâcinêhiyawêwin
+suffix,âyîtaw,1,âhâyîtaw
+prefix,âmo,1,âmosis
+suffix,kiskêyihtahkik,1,êkîkiskêyihtahkik
+suffix,iyan,1,êkînôhtêwawâhwâpamiyan
+suffix,kîmôcihitân,1,êkîpêisikakîmôcihitân
+suffix,kiskinowâpahtihicik,1,êkîpêkiskinowâpahtihicik
+suffix,kiskinowâpatihicik,1,êkîpêkiskinowâpatihicik
+suffix,ôsîhtâcik,1,êkîwîkakwêmiyôsîhtâcik
+suffix,mîcisoyân,1,êkîwîmîcisoyân
+suffix,mâcît,1,êmâcît
+suffix,nakacihtât,1,ênakacihtât
+suffix,nâkatohkêyân,1,ênanâhnâkatohkêyân
+suffix,nêhiyawastêki,1,ênêhiyawastêki
+suffix,tipiskâk,1,êtipiskâk
+suffix,wâpamât,1,êwâpamât
+suffix,nîmihitoyân,1,êwînitawinîmihitoyân
+suffix,iniw,1,kêkwâniniw
+prefix,kêkwân,1,kêkwâniniw
+prefix,akwanah,1,akwanahikan
+suffix,pan,1,apipan
+prefix,api,1,apipan
+suffix,nîhithawîwin,1,asinîskâwinîhithawîwin
+prefix,asinîskâwi,1,asinîskâwinîhithawîwin
+prefix,athapiy,1,athapiyis
+prefix,atihkw,1,atihkwak
+suffix,itohtîw,1,atiitohtîw
+prefix,atimw,1,atimwak
+suffix,tihtipîpathiw,1,atitâhtihtipîpathiw
+suffix,itwahîw,1,atiâyitwahîw
+prefix,awêna,1,awênaipan
+suffix,niwin,1,ayamihâniwin
+prefix,ayamihâ,1,ayamihâniwin
+suffix,âpihtaw,1,ayâpihtaw
+suffix,âsay,1,ayâsay
+prefix,ayîskohtî,1,ayîskohtîtokînak
+suffix,cikâstîpitamôhkan,1,câhcikâstîpitamôhkan
+prefix,cân,1,cânipan
+prefix,cîkah,1,cîkahikan
+prefix,cîman,1,cîmaninân
+suffix,emphasis,1,deemphasis
+prefix,de,1,deemphasis
+suffix,mîcisot,1,îmîcisot
+prefix,î,1,îmîcisot
+prefix,iskonikan,1,iskonikanihk
+suffix,cîmâna,1,ithinitocîmâna
+prefix,ithinito,1,ithinitocîmâna
+suffix,ihkahk,1,itohtîihkahk
+suffix,ihkîk,1,itohtîihkîk
+prefix,itîthim,1,itîthimiwânî
+suffix,kaskihtân,1,kakaskihtân
+prefix,kakwîcim,1,kakwîcimik
+suffix,masinaham,1,kakîmasinaham
+suffix,pamihitinâwâw,1,kakîpapamihitinâwâw
+prefix,kapîsi,1,kapîsiwin
+prefix,kaskihtâ,1,kaskihtâwin
+suffix,kiyâskos,1,kaskitîwikiyâskos
+suffix,wanâhtâwiht,1,kawanâhtâwiht
+suffix,wiht,1,kawanâhtâwiht
+suffix,wanisininaw,1,kawâhwanisininaw
+suffix,wîhthahk,1,kawîhthahk
+suffix,mîcisowin,1,kihcimithomîcisowin
+suffix,tîhtapiwinihk,1,kihcithôskitîhtapiwinihk
+prefix,kihtim,1,kihtimikan
+suffix,kotawân,1,kikakotawân
+suffix,miskîn,1,kikakîmiskîn
+suffix,sâkihisohtay,1,kikakîsâkihisohtay
+prefix,kimosôm,1,kimosômpwâtinâhk
+prefix,kiskîthiht,1,kiskîthihtam
+suffix,aya,1,kisîaya
+suffix,manitow,1,kisîmanitow
+suffix,ikwak,1,kitaaspihikwak
+suffix,itohtîwâkwê,1,kitaitohtîwâkwê
+suffix,itohtîwâkwî,1,kitaitohtîwâkwî
+suffix,wâkwî,1,kitaitohtîwâkwî
+suffix,kitimâkan,1,kitakitimâkan
+suffix,kôkîthiwa,1,kitakôkîthiwa
+suffix,mithopathihikoyîk,1,kitamithopathihikoyîk
+suffix,yîk,1,kitamithopathihikoyîk
+prefix,kiyâskw,1,kiyâskwak
+prefix,kotawân,1,kotawânihk
+prefix,kotawânâpiskw,1,kotawânâpiskwihk
+suffix,anahâwâkwê,1,kâanahâwâkwê
+suffix,athahâwâkwî,1,kâathahâwâkwî
+suffix,atoskîyin,1,kâatoskîyin
+suffix,kiswâk,1,kâhkiswâk
+suffix,kisîtisahikîwak,1,kâhkisîtisahikîwak
+prefix,kâhkâkiw,1,kâhkâkiwak
+suffix,sâkihitân,1,kâisisâkihitân
+suffix,kwîtawîthimat,1,kâkakwâtakikwîtawîthimat
+suffix,amwat,1,kâkanawîthihtamwat
+suffix,wanâhikoyân,1,kâkîisiwanâhikoyân
+suffix,ikoyân,1,kâkîisiwanâhikoyân
+suffix,pimâtisiyân,1,kâkîpîisinîhithawipimâtisiyân
+suffix,sipwîhtahikawiyân,1,kâkîsipwîhtahikawiyân
+suffix,wâskânapicik,1,kâkîwâskânapicik
+suffix,mâmiskôcikâtîki,1,kâmâmiskôcikâtîki
+suffix,mihcîticik,1,kâmâwacimihcîticik
+suffix,nisitohtahk,1,kânisitohtahk
+suffix,nitawîthihtaman,1,kânitawîthihtaman
+suffix,aman,1,kânitawîthihtaman
+suffix,nîhithawinâkosit,1,kânîhithawinâkosit
+suffix,osihtâthân,1,kâosihtâthân
+suffix,thân,1,kâosihtâthân
+suffix,otiniht,1,kâotiniht
+suffix,pahkikawanithik,1,kâpâhpahkikawanithik
+suffix,ithik,1,kâpâhpahkikawanithik
+suffix,kiskisiyân,1,kâpîisikiskisiyân
+suffix,pôsiyân,1,kâpôsiyân
+suffix,sakîcipathit,1,kâsakîcipathit
+suffix,sâkihikot,1,kâsâkihikot
+suffix,ikot,1,kâsâkihikot
+suffix,tîpwâtiht,1,kâtîpwâtiht
+suffix,âyâhkwâ,1,kâwâhkomâyâhkwâ
+suffix,wâhkomâyâhkwâ,1,kâwâhkomâyâhkwâ
+suffix,wâpahtamân,1,kâwâpahtamân
+suffix,ispathik,1,kâwîispathik
+suffix,wîkihitocik,1,kâwîkihitocik
+suffix,mîciyâ,1,kâwîmîciyâ
+suffix,yâ,1,kâwîmîciyâ
+suffix,âcimowân,1,kâwîâcimowân
+suffix,wân,1,kâwîâcimowân
+suffix,âcimat,1,kââcimat
+suffix,ikowâ,1,kââcimostawikowâ
+suffix,âcimostâkowâ,1,kââcimostâkowâ
+suffix,mâtowin,1,kâôhmâtowin
+suffix,ayâwak,1,kîayâwak
+prefix,kîhti,1,kîhtiayak
+prefix,kîhtî,1,kîhtîayak
+suffix,ihtakwan,1,kîihtakwan
+suffix,kisinâw,1,kîkisinâw
+suffix,mitâtahtomitanawâ,1,kîkâmitâtahtomitanawâ
+suffix,mitâtahtwâ,1,kîkâmitâtahtwâ
+suffix,misikiticik,1,kîmâhmisikiticik
+suffix,mîthwîthihtam,1,kîmîthwîthihtam
+suffix,nipahiyani,1,kînipahiyani
+suffix,iyani,1,kînipahiyani
+suffix,ihtakwa,1,kîohciihtakwa
+suffix,ihtakwahk,1,kîohciihtakwahk
+suffix,manâ,1,kîohcimâhmanâ
+suffix,itinâwâw,1,kîpapamihitinâwâw
+suffix,papâmôtêhowak,1,kîpapâmôtêhowak
+prefix,kîskisw,1,kîskiswin
+suffix,tahkâyâw,1,kîtahkâyâw
+suffix,wâpahtam,1,kîwâpahtam
+suffix,kîsikâtokwê,1,macikîsikâtokwê
+suffix,tokwê,1,macikîsikâtokwê
+suffix,pisiskiw,1,macipisiskiw
+prefix,mamahtaw,1,mamahtawâpacihcikanihkân
+prefix,manis,1,manisam
+prefix,masinahikan,1,masinahikanithiw
+suffix,ikâso,1,masinâpiskahikâso
+prefix,masin,1,masinâpiskahikâso
+prefix,maskihkiy,1,maskihkiyis
+prefix,matâwis,1,matâwisihk
+suffix,sentence,1,midsentence
+prefix,mid,1,midsentence
+prefix,mihcîti,1,mihcîtiwak
+prefix,mihkiwâhp,1,mihkiwâhpihk
+prefix,mihko,1,mihkoasiniy
+prefix,mikî,1,mikîwin
+suffix,kinîpik,1,misikinîpik
+suffix,kinîpikw,1,misikinîpikw
+suffix,kinîpikwa,1,misikinîpikwa
+suffix,mîkiwâhp,1,misimîkiwâhp
+suffix,môhkahosiw,1,misimôhkahosiw
+prefix,miskiti,1,miskitiwak
+suffix,sâkahikanihk,1,mistahisâkahikanihk
+prefix,mistahi,1,mistahisâkahikanihk
+prefix,mistasiniy,1,mistasiniysâkahikan
+suffix,nâpîw,1,mistikonâpîw
+suffix,stikwân,1,mistikwân
+suffix,stîs,1,mistîs
+suffix,wa,1,misâwa
+prefix,misâ,1,misâwa
+prefix,mith,1,mithin
+suffix,mîskanaw,1,mithomîskanaw
+prefix,mitho,1,mithomîskanaw
+prefix,mitâhto,1,mitâhtomitanaw
+suffix,tânis,1,mitânis
+suffix,tan,1,mâcîtan
+prefix,mâcî,1,mâcîtan
+suffix,mahkâhan,1,mâhmahkâhan
+suffix,misikitithiwa,1,mâhmisikitithiwa
+suffix,thiwa,1,mâhmisikitithiwa
+suffix,pîskiskwîstamâkîci,1,mîkwânitawipîskiskwîstamâkîci
+prefix,mîkwâ,1,mîkwânitawipîskiskwîstamâkîci
+suffix,amithiw,1,mîsahamithiw
+prefix,mîsah,1,mîsahamithiw
+prefix,mîskanaw,1,mîskanawis
+suffix,itithîhcikîwin,1,mîthoitithîhcikîwin
+suffix,âpacihcikana,1,mîthonîhithawîwâpacihcikana
+prefix,mîth,1,mîthîw
+prefix,môhkot,1,môhkotâkan
+prefix,môniyâskwîw,1,môniyâskwîwipan
+prefix,môso,1,môsoasiniy
+suffix,itôhikân,1,naitôhikân
+suffix,nitonawâw,1,nanitonawâw
+prefix,napakatihkwî,1,napakatihkwîwak
+suffix,cânis,1,nicânis
+suffix,cîman,1,nicîman
+suffix,nipahikohtay,1,nikakînipahikohtay
+suffix,wanihâw,1,nikawanihâw
+suffix,kiskinwahamâkowin,1,nikiskinwahamâkowin
+suffix,amwân,1,nikiskîthihtamwân
+suffix,kosis,1,nikosis
+suffix,kosî,1,nikosî
+suffix,nisitohtîn,1,nikîatinisitohtîn
+suffix,asotamawâw,1,nikîkakwîasotamawâw
+suffix,masinahîn,1,nikîmasinahîn
+suffix,mithwâpisinin,1,nikîmithwâpisinin
+suffix,kimotinân,1,nikînitawikimotinân
+suffix,ayân,1,nikîohciayân
+suffix,onikânân,1,nikîâhationikânân
+suffix,âpacihtân,1,nikîâpacihtân
+suffix,mosô,1,nimosô
+suffix,nihithawân,1,ninohtîpakaskinihithawân
+prefix,ninohtî,1,ninohtîpakaskinihithawân
+prefix,nipa,1,nipapâhpimohtân
+suffix,ikawinân,1,nipimahothikawinân
+suffix,tokînik,1,nipâtokînik
+prefix,nisiwanâcih,1,nisiwanâcihîw
+suffix,akohpiminâhk,1,nisîsîpakohpiminâhk
+prefix,nisîsîp,1,nisîsîpakohpiminâhk
+suffix,wâpahtamohkan,1,nitawiwâpahtamohkan
+prefix,nitawîthiht,1,nitawîthihtamani
+suffix,iwîkwî,1,nitawîthimiwîkwî
+prefix,nitawîthim,1,nitawîthimiwîkwî
+suffix,tôtîm,1,nitôtîm
+suffix,sipwêhtân,1,niwîsipwêhtân
+suffix,sipwîhtân,1,niwîsipwîhtân
+prefix,niyânan,1,niyânanosâp
+suffix,mîcisow,1,nohtîmîcisow
+prefix,nohtî,1,nohtîmîcisow
+suffix,dependent,1,nondependent
+suffix,kinship,1,nonkinship
+suffix,phonemic,1,nonphonemic
+suffix,sentient,1,nonsentient
+suffix,speech,1,nonspeech
+suffix,systematic,1,nonsystematic
+suffix,pîkiskwîwin,1,nîhithawipîkiskwîwin
+suffix,itwîwasinahikanihk,1,nîhithawitwîwasinahikanihk
+suffix,itwîwina,1,nîhithawitwîwina
+suffix,âcathôhkâniwin,1,nîhithawâcathôhkâniwin
+prefix,nîpisîhkopâw,1,nîpisîhkopâwihk
+prefix,nîso,1,nîsomitanaw
+suffix,nâniwan,1,nôtinitonâniwan
+prefix,ocâpânâskw,1,ocâpânâskwis
+prefix,ohtawîm,1,ohtawîmîw
+suffix,past,1,onepast
+prefix,one,1,onepast
+suffix,wîwa,1,oskiwîwa
+suffix,âyak,1,oskâyak
+prefix,osk,1,oskâyak
+prefix,otin,1,otinam
+prefix,otinikê,1,otinikêyan
+suffix,ah,1,otâskwah
+suffix,piyâhtik,1,papiyâhtik
+prefix,pa,1,papiyâhtik
+prefix,past,1,pasttense
+prefix,pimâtisi,1,pimâtisiwin
+prefix,piskit,1,piskitis
+prefix,pithîsîs,1,pithîsîsak
+suffix,hoc,1,posthoc
+prefix,post,1,posthoc
+suffix,pitos,1,pâhpitos
+suffix,pîtos,1,pâhpîtos
+suffix,pîyak,1,pâhpîyak
+prefix,pîkwîthiht,1,pîkwîthihtam
+suffix,sâkamaciwîw,1,pîsâkamaciwîw
+suffix,wâpan,1,pîwâpan
+prefix,pîwâpisko,1,pîwâpiskocîmân
+prefix,pôtâcikan,1,pôtâcikanis
+suffix,ithiniwak,1,sakâwithiniwak
+suffix,iyiniwak,1,sakâwiyiniwak
+suffix,independent,1,semiindependent
+prefix,semi,1,semiindependent
+suffix,wide,1,sitewide
+prefix,site,1,sitewide
+suffix,akipan,1,sâkihakipan
+suffix,ikotokînak,1,sâkihikotokînak
+suffix,îtokînak,1,sâkihîtokînak
+prefix,sâkwîsiw,1,sâkwîsiwak
+prefix,sîpiy,1,sîpiyisis
+suffix,askihk,1,sîsîpaskihk
+suffix,pîway,1,sîsîpipîway
+suffix,atoskâtamwak,1,taatoskâtamwak
+suffix,tipahamâ,1,takakwîkîsitipahamâ
+suffix,otihtikonaw,1,takaotihtikonaw
+suffix,ikonaw,1,takaotihtikonaw
+suffix,iyahki,1,takosiniyahki
+prefix,takosin,1,takosiniyahki
+suffix,kosta,1,takosta
+suffix,manâskwîhtay,1,takîmanâskwîhtay
+suffix,mowât,1,takîmowât
+suffix,nipâhtay,1,takînipâhtay
+suffix,âmaciwîyan,1,takîâmaciwîyan
+suffix,manisikoyan,1,tamanisikoyan
+suffix,ikoyan,1,tamanisikoyan
+suffix,nawacît,1,tanawacît
+suffix,kiskîthihtamân,1,tapîkiskîthihtamân
+suffix,sihkimâwasot,1,tasâhsihkimâwasot
+suffix,tôtamân,1,tatôtamân
+suffix,tôtawin,1,tatôtawin
+suffix,mîtawâkâtat,1,tawîmîtawâkâtat
+prefix,tense,1,tensetense
+prefix,ten,1,tentens
+suffix,week,1,twoweek
+suffix,itahto,1,tânitahto
+suffix,ithikohk,1,tânithikohk
+prefix,tîhtapi,1,tîhtapiwin
+prefix,tîhtipiwin,1,tîhtipiwinithiw
+prefix,tîpwât,1,tîpwâtam
+prefix,wanikiskisi,1,wanikiskisiyâni
+prefix,waskway,1,waskwayihk
+suffix,east,1,westtoeast
+prefix,west,1,westtoeast
+suffix,itohtîyâni,1,wâhitohtîyâni
+prefix,wâh,1,wâhitohtîyâni
+prefix,wâpahtam,1,wâpahtamwak
+prefix,wâpamihito,1,wâpamihitowak
+suffix,isi,1,wâpinâkwisi
+suffix,ihkî,1,wâskahikanihkî
+prefix,wâskahikan,1,wâskahikanihkî
+suffix,kapîsîmin,1,wîcikapîsîmin
+prefix,wîcîw,1,wîcîwâkan
+suffix,acithaw,1,âhacithaw
+suffix,aw,1,âhkosîwikamikwihkîaw
+prefix,âpaciht,1,âpacihtikan
+prefix,âyâhk,1,âyâhkwâw

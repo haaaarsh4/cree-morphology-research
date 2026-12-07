@@ -1,0 +1,1263 @@
+{
+  "generated_by": "code/granularity_summary.py",
+  "question": "is E13's 2,000-step morphology advantage a morphological effect or an effect of segmentation granularity?",
+  "design": {
+    "budget": "1,066-token vocabulary, d_model 188, parameters matched to the 642-token baseline (1,927,680) within 0.5%",
+    "target_fertility": 7.042,
+    "rank_cut": {
+      "rank_cut": 512,
+      "vocab_tokens": 1066,
+      "active_pieces": 550,
+      "bench_fertility": 7.03,
+      "heldout_fertility": 3.648
+    },
+    "merge_dropout": {
+      "dropout": 0.1,
+      "bench_fertility": 7.082,
+      "heldout_fertility": 3.827,
+      "pieces_emitted_on_top30k_types": 1025,
+      "vocab_tokens": 1066
+    },
+    "induced_fertility": {
+      "budget": 448,
+      "vocab": 459,
+      "boundary_f1": 0.363,
+      "precision": 0.236,
+      "recall": 0.779,
+      "mean_pieces_per_word": 7.047,
+      "delta_to_fst_fertility": 0.005
+    },
+    "seeds_reported_per_comparison": true,
+    "success_rule": "lower mean in-context BPC than the matched baseline, seed-paired |t| >= 4, held-out degradation <= 0.05 all and <= 0.10 unseen"
+  },
+  "steps": {
+    "2000": {
+      "arms": {
+        "standard": {
+          "arm": "standard1024",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 4.9628,
+          "bpc_control_mean": 3.4985,
+          "heldout_all_mean": 3.7814,
+          "heldout_unseen_mean": 4.3843,
+          "fertility": 6.255,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "none",
+          "final_step": 2000
+        },
+        "fst_morphvocab": {
+          "arm": "morphvocab1024",
+          "n": 3,
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "bpc_target_mean": 4.6313,
+          "bpc_control_mean": 3.1961,
+          "heldout_all_mean": 3.7406,
+          "heldout_unseen_mean": 4.3271,
+          "fertility": 7.042,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "none",
+          "final_step": 2000
+        },
+        "induced_1024": {
+          "arm": "induced1024",
+          "n": 3,
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "bpc_target_mean": 5.008,
+          "bpc_control_mean": 3.4448,
+          "heldout_all_mean": 3.8026,
+          "heldout_unseen_mean": 4.3947,
+          "fertility": 5.842,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "none",
+          "final_step": 2000
+        },
+        "rank_cut": {
+          "arm": "standard1024_fine",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 5.0995,
+          "bpc_control_mean": 3.4955,
+          "heldout_all_mean": 3.7998,
+          "heldout_unseen_mean": 4.3509,
+          "fertility": 7.03,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "rank_cut",
+          "final_step": 2000
+        },
+        "merge_dropout": {
+          "arm": "standard1024_drop",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 5.2909,
+          "bpc_control_mean": 3.9534,
+          "heldout_all_mean": 4.0249,
+          "heldout_unseen_mean": 4.6072,
+          "fertility": 7.082,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "merge_dropout",
+          "final_step": 2000
+        },
+        "induced_fertility": {
+          "arm": "induced_fert",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 5.1337,
+          "bpc_control_mean": 3.4895,
+          "heldout_all_mean": 3.8139,
+          "heldout_unseen_mean": 4.3601,
+          "fertility": 7.047,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "active_list",
+          "final_step": 2000
+        }
+      },
+      "comparisons": {
+        "rank_cut_vs_standard": {
+          "paired": {
+            "baseline": "standard1024",
+            "n": 10,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "per_seed_bpc_target_delta": [
+              0.0832,
+              0.2181,
+              0.2724,
+              0.1719,
+              0.144,
+              0.1474,
+              0.0526,
+              0.1568,
+              0.012,
+              0.1087
+            ],
+            "mean_bpc_target_delta": 0.1367,
+            "sd": 0.0768,
+            "t": 5.63,
+            "mde_at_t4": 0.0972,
+            "per_seed_heldout_all_delta": [
+              -0.0069,
+              0.0306,
+              0.019,
+              0.0352,
+              0.0508,
+              0.0186,
+              0.0206,
+              0.0184,
+              0.0111,
+              -0.0141
+            ],
+            "mean_heldout_all_delta": 0.0183,
+            "mean_heldout_unseen_delta": -0.0334
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "rank_cut_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.4041,
+              0.5099,
+              0.6719
+            ],
+            "mean_bpc_target_delta": 0.5286,
+            "sd": 0.1349,
+            "t": 6.79,
+            "mde_at_t4": 0.3115,
+            "per_seed_heldout_all_delta": [
+              0.059,
+              0.067,
+              0.054
+            ],
+            "mean_heldout_all_delta": 0.06,
+            "mean_heldout_unseen_delta": 0.0178
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "merge_dropout_vs_standard": {
+          "paired": {
+            "baseline": "standard1024",
+            "n": 10,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "per_seed_bpc_target_delta": [
+              0.3207,
+              0.3931,
+              0.4285,
+              0.3437,
+              0.3505,
+              0.2829,
+              0.3234,
+              0.3334,
+              0.1314,
+              0.3733
+            ],
+            "mean_bpc_target_delta": 0.3281,
+            "sd": 0.0802,
+            "t": 12.93,
+            "mde_at_t4": 0.1015,
+            "per_seed_heldout_all_delta": [
+              0.2294,
+              0.2604,
+              0.2674,
+              0.2213,
+              0.2834,
+              0.2395,
+              0.2326,
+              0.2285,
+              0.2262,
+              0.2465
+            ],
+            "mean_heldout_all_delta": 0.2435,
+            "mean_heldout_unseen_delta": 0.2229
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "merge_dropout_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.6416,
+              0.6849,
+              0.828
+            ],
+            "mean_bpc_target_delta": 0.7182,
+            "sd": 0.0976,
+            "t": 12.75,
+            "mde_at_t4": 0.2253,
+            "per_seed_heldout_all_delta": [
+              0.2953,
+              0.2968,
+              0.3024
+            ],
+            "mean_heldout_all_delta": 0.2982,
+            "mean_heldout_unseen_delta": 0.3107
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "induced_fertility_vs_standard": {
+          "paired": {
+            "baseline": "standard1024",
+            "n": 10,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "per_seed_bpc_target_delta": [
+              0.2347,
+              0.2056,
+              -0.0061,
+              0.3871,
+              0.2407,
+              0.1675,
+              -0.0103,
+              0.0272,
+              0.2564,
+              0.2059
+            ],
+            "mean_bpc_target_delta": 0.1709,
+            "sd": 0.1292,
+            "t": 4.18,
+            "mde_at_t4": 0.1634,
+            "per_seed_heldout_all_delta": [
+              0.0315,
+              0.0537,
+              -0.0461,
+              0.0259,
+              0.0831,
+              0.0809,
+              -0.0244,
+              0.018,
+              0.0494,
+              0.0531
+            ],
+            "mean_heldout_all_delta": 0.0325,
+            "mean_heldout_unseen_delta": -0.0242
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "induced_fertility_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.5556,
+              0.4974,
+              0.3934
+            ],
+            "mean_bpc_target_delta": 0.4821,
+            "sd": 0.0822,
+            "t": 10.16,
+            "mde_at_t4": 0.1898,
+            "per_seed_heldout_all_delta": [
+              0.0974,
+              0.0901,
+              -0.0111
+            ],
+            "mean_heldout_all_delta": 0.0588,
+            "mean_heldout_unseen_delta": 0.0318
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "induced_1024_vs_standard": {
+          "paired": {
+            "baseline": "standard1024",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.038,
+              0.0918,
+              -0.0119
+            ],
+            "mean_bpc_target_delta": 0.0393,
+            "sd": 0.0519,
+            "t": 1.31,
+            "mde_at_t4": 0.1198,
+            "per_seed_heldout_all_delta": [
+              0.008,
+              0.0227,
+              0.0179
+            ],
+            "mean_heldout_all_delta": 0.0162,
+            "mean_heldout_unseen_delta": 0.0136
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "induced_1024_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.3589,
+              0.3836,
+              0.3876
+            ],
+            "mean_bpc_target_delta": 0.3767,
+            "sd": 0.0155,
+            "t": 41.97,
+            "mde_at_t4": 0.0359,
+            "per_seed_heldout_all_delta": [
+              0.0739,
+              0.0591,
+              0.0529
+            ],
+            "mean_heldout_all_delta": 0.062,
+            "mean_heldout_unseen_delta": 0.0676
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "fst_morphvocab_vs_standard": {
+          "paired": {
+            "baseline": "standard1024",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              -0.3209,
+              -0.2918,
+              -0.3995
+            ],
+            "mean_bpc_target_delta": -0.3374,
+            "sd": 0.0557,
+            "t": -10.49,
+            "mde_at_t4": 0.1287,
+            "per_seed_heldout_all_delta": [
+              -0.0659,
+              -0.0364,
+              -0.035
+            ],
+            "mean_heldout_all_delta": -0.0458,
+            "mean_heldout_unseen_delta": -0.054
+          },
+          "verdict": {
+            "primary_improves": true,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": true,
+            "passes": true
+          }
+        }
+      }
+    },
+    "4000": {
+      "arms": {
+        "standard": {
+          "arm": "standard1024_4k",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 4.3949,
+          "bpc_control_mean": 3.5177,
+          "heldout_all_mean": 3.4551,
+          "heldout_unseen_mean": 4.0237,
+          "fertility": 6.255,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "none",
+          "final_step": 4000
+        },
+        "fst_morphvocab": {
+          "arm": "morphvocab1024_4k",
+          "n": 3,
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "bpc_target_mean": 4.4382,
+          "bpc_control_mean": 3.7976,
+          "heldout_all_mean": 3.7892,
+          "heldout_unseen_mean": 4.2832,
+          "fertility": 7.042,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "none",
+          "final_step": 4000
+        },
+        "induced_1024": {
+          "arm": "induced1024_4k",
+          "n": 3,
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "bpc_target_mean": 4.3782,
+          "bpc_control_mean": 3.4912,
+          "heldout_all_mean": 3.4718,
+          "heldout_unseen_mean": 4.0062,
+          "fertility": 5.842,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "none",
+          "final_step": 4000
+        },
+        "rank_cut": {
+          "arm": "standard1024_fine_4k",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 4.3604,
+          "bpc_control_mean": 3.5771,
+          "heldout_all_mean": 3.4943,
+          "heldout_unseen_mean": 3.9917,
+          "fertility": 7.03,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "rank_cut",
+          "final_step": 4000
+        },
+        "merge_dropout": {
+          "arm": "standard1024_drop_4k",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 4.7046,
+          "bpc_control_mean": 3.9523,
+          "heldout_all_mean": 3.7631,
+          "heldout_unseen_mean": 4.3098,
+          "fertility": 7.082,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "merge_dropout",
+          "final_step": 4000
+        },
+        "induced_fertility": {
+          "arm": "induced_fert_4k",
+          "n": 10,
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "bpc_target_mean": 4.3067,
+          "bpc_control_mean": 3.5862,
+          "heldout_all_mean": 3.4911,
+          "heldout_unseen_mean": 3.9573,
+          "fertility": 7.047,
+          "vocab_tokens": 1066,
+          "parameters": 1931136,
+          "restriction": "active_list",
+          "final_step": 4000
+        }
+      },
+      "comparisons": {
+        "rank_cut_vs_standard": {
+          "paired": {
+            "baseline": "standard1024_4k",
+            "n": 10,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "per_seed_bpc_target_delta": [
+              -0.0437,
+              0.0462,
+              0.0402,
+              0.0247,
+              -0.0188,
+              -0.1484,
+              -0.0538,
+              -0.1097,
+              -0.0404,
+              -0.0418
+            ],
+            "mean_bpc_target_delta": -0.0345,
+            "sd": 0.0624,
+            "t": -1.75,
+            "mde_at_t4": 0.0789,
+            "per_seed_heldout_all_delta": [
+              0.0371,
+              0.0858,
+              0.0591,
+              0.1012,
+              0.078,
+              0.0316,
+              0.0036,
+              0.0122,
+              0.0208,
+              -0.0375
+            ],
+            "mean_heldout_all_delta": 0.0392,
+            "mean_heldout_unseen_delta": -0.032
+          },
+          "verdict": {
+            "primary_improves": true,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "rank_cut_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024_4k",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              -0.2352,
+              -0.1355,
+              0.075
+            ],
+            "mean_bpc_target_delta": -0.0986,
+            "sd": 0.1584,
+            "t": -1.08,
+            "mde_at_t4": 0.3657,
+            "per_seed_heldout_all_delta": [
+              -0.3776,
+              -0.3316,
+              -0.2238
+            ],
+            "mean_heldout_all_delta": -0.311,
+            "mean_heldout_unseen_delta": -0.3191
+          },
+          "verdict": {
+            "primary_improves": true,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "merge_dropout_vs_standard": {
+          "paired": {
+            "baseline": "standard1024_4k",
+            "n": 10,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "per_seed_bpc_target_delta": [
+              0.3673,
+              0.3057,
+              0.2887,
+              0.3606,
+              0.3062,
+              0.2541,
+              0.3291,
+              0.2872,
+              0.2891,
+              0.309
+            ],
+            "mean_bpc_target_delta": 0.3097,
+            "sd": 0.0346,
+            "t": 28.3,
+            "mde_at_t4": 0.0438,
+            "per_seed_heldout_all_delta": [
+              0.3211,
+              0.3086,
+              0.2975,
+              0.3554,
+              0.314,
+              0.2952,
+              0.2729,
+              0.3153,
+              0.3022,
+              0.2975
+            ],
+            "mean_heldout_all_delta": 0.308,
+            "mean_heldout_unseen_delta": 0.2861
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "merge_dropout_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024_4k",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.1758,
+              0.124,
+              0.3235
+            ],
+            "mean_bpc_target_delta": 0.2078,
+            "sd": 0.1035,
+            "t": 3.48,
+            "mde_at_t4": 0.2391,
+            "per_seed_heldout_all_delta": [
+              -0.0936,
+              -0.1088,
+              0.0146
+            ],
+            "mean_heldout_all_delta": -0.0626,
+            "mean_heldout_unseen_delta": -0.0231
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "induced_fertility_vs_standard": {
+          "paired": {
+            "baseline": "standard1024_4k",
+            "n": 10,
+            "seeds": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "per_seed_bpc_target_delta": [
+              0.0085,
+              -0.0092,
+              -0.1132,
+              -0.0989,
+              -0.1449,
+              -0.1516,
+              -0.1396,
+              -0.1199,
+              -0.0571,
+              -0.0563
+            ],
+            "mean_bpc_target_delta": -0.0882,
+            "sd": 0.057,
+            "t": -4.9,
+            "mde_at_t4": 0.072,
+            "per_seed_heldout_all_delta": [
+              0.0686,
+              0.0783,
+              0.025,
+              0.0376,
+              0.0309,
+              0.0509,
+              0.0078,
+              -0.0008,
+              0.0829,
+              -0.0212
+            ],
+            "mean_heldout_all_delta": 0.036,
+            "mean_heldout_unseen_delta": -0.0664
+          },
+          "verdict": {
+            "primary_improves": true,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": true,
+            "passes": true
+          }
+        },
+        "induced_fertility_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024_4k",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              -0.183,
+              -0.1909,
+              -0.0784
+            ],
+            "mean_bpc_target_delta": -0.1508,
+            "sd": 0.0628,
+            "t": -4.16,
+            "mde_at_t4": 0.145,
+            "per_seed_heldout_all_delta": [
+              -0.3461,
+              -0.3391,
+              -0.2579
+            ],
+            "mean_heldout_all_delta": -0.3144,
+            "mean_heldout_unseen_delta": -0.3441
+          },
+          "verdict": {
+            "primary_improves": true,
+            "seed_level_t_at_least_4": true,
+            "no_heldout_degradation": true,
+            "passes": true
+          }
+        },
+        "induced_1024_vs_standard": {
+          "paired": {
+            "baseline": "standard1024_4k",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.1417,
+              0.0438,
+              -0.027
+            ],
+            "mean_bpc_target_delta": 0.0528,
+            "sd": 0.0847,
+            "t": 1.08,
+            "mde_at_t4": 0.1956,
+            "per_seed_heldout_all_delta": [
+              0.0936,
+              0.0321,
+              0.0371
+            ],
+            "mean_heldout_all_delta": 0.0543,
+            "mean_heldout_unseen_delta": 0.0389
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        },
+        "induced_1024_vs_fst_morphvocab": {
+          "paired": {
+            "baseline": "morphvocab1024_4k",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              -0.0498,
+              -0.1379,
+              0.0078
+            ],
+            "mean_bpc_target_delta": -0.06,
+            "sd": 0.0734,
+            "t": -1.42,
+            "mde_at_t4": 0.1695,
+            "per_seed_heldout_all_delta": [
+              -0.3211,
+              -0.3853,
+              -0.2458
+            ],
+            "mean_heldout_all_delta": -0.3174,
+            "mean_heldout_unseen_delta": -0.277
+          },
+          "verdict": {
+            "primary_improves": true,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": true,
+            "passes": false
+          }
+        },
+        "fst_morphvocab_vs_standard": {
+          "paired": {
+            "baseline": "standard1024_4k",
+            "n": 3,
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "per_seed_bpc_target_delta": [
+              0.1915,
+              0.1817,
+              -0.0348
+            ],
+            "mean_bpc_target_delta": 0.1128,
+            "sd": 0.1279,
+            "t": 1.53,
+            "mde_at_t4": 0.2954,
+            "per_seed_heldout_all_delta": [
+              0.4147,
+              0.4174,
+              0.2829
+            ],
+            "mean_heldout_all_delta": 0.3717,
+            "mean_heldout_unseen_delta": 0.3159
+          },
+          "verdict": {
+            "primary_improves": false,
+            "seed_level_t_at_least_4": false,
+            "no_heldout_degradation": false,
+            "passes": false
+          }
+        }
+      }
+    }
+  },
+  "power": {
+    "2000": {
+      "rank_cut_vs_standard": {
+        "n": 10,
+        "mde_at_t4": 0.0972,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "rank_cut_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.3115,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "merge_dropout_vs_standard": {
+        "n": 10,
+        "mde_at_t4": 0.1015,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "merge_dropout_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.2253,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "induced_fertility_vs_standard": {
+        "n": 10,
+        "mde_at_t4": 0.1634,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "induced_fertility_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.1898,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "induced_1024_vs_standard": {
+        "n": 3,
+        "mde_at_t4": 0.1198,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "induced_1024_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.0359,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "fst_morphvocab_vs_standard": {
+        "n": 3,
+        "mde_at_t4": 0.1287,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "4000": {
+      "rank_cut_vs_standard": {
+        "n": 10,
+        "mde_at_t4": 0.0789,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "rank_cut_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.3657,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "merge_dropout_vs_standard": {
+        "n": 10,
+        "mde_at_t4": 0.0438,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "merge_dropout_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.2391,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "induced_fertility_vs_standard": {
+        "n": 10,
+        "mde_at_t4": 0.072,
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "induced_fertility_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.145,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "induced_1024_vs_standard": {
+        "n": 3,
+        "mde_at_t4": 0.1956,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "induced_1024_vs_fst_morphvocab": {
+        "n": 3,
+        "mde_at_t4": 0.1695,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      },
+      "fst_morphvocab_vs_standard": {
+        "n": 3,
+        "mde_at_t4": 0.2954,
+        "seeds": [
+          0,
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "verdict": {
+    "fertility_controls_vs_standard": {
+      "rank_cut": 0.1367,
+      "merge_dropout": 0.3281
+    },
+    "fst_morphvocab_vs_standard": -0.3374,
+    "granularity_reproduces_morphology_advantage": false,
+    "n": {
+      "rank_cut_vs_standard": 10,
+      "merge_dropout_vs_standard": 10,
+      "fst_morphvocab_vs_standard": 3
+    },
+    "note": "the controls reproduce the FST arm's advantage only if their delta is at least as negative; a 0.05 bits/char slack is the study's own noise floor.  The control comparisons are at ten seeds after E20b; the FST comparison remains at three."
+  }
+}

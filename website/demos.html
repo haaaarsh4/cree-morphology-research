@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demos &middot; Cree Morphology Without A Key</title>
+<meta name="description" content="Split a Plains Cree word with any released system: attested key boundaries, the FST benchmark, the BPE vocabulary, the E28 baselines, or the model trained here.">
+<link rel="stylesheet" href="assets/css/site.css?v=20261219y">
+</head>
+<body class="is-paper">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">PLAINS CREE</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="overview">Overview</a>
+      <a href="data">Data</a>
+      <a href="experiments">Experiments</a>
+      <a href="results">Results</a>
+      <a href="demos" aria-current="page">Demos</a>
+      <a href="future">Future</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" data-demos>
+
+  <header class="paper-head">
+    <h1>Where a word breaks</h1>
+  </header>
+
+  <article class="paper-body">
+
+    <p class="paper-abstract">Every view on this page reads a file in the repository. The attested splits and the human key are published text; the machine splits are each system's own output on the same words; one view is only a reading aid.</p>
+
+    <div class="why-figures data-figures">
+      <div class="why-figure">
+        <b>1,600</b>
+        <span>Inventory units by frequency</span>
+      </div>
+      <div class="why-figure">
+        <b>1,024</b>
+        <span>BPE merges, as released</span>
+      </div>
+      <div class="why-figure">
+        <b>48</b>
+        <span>Benchmark forms shown below</span>
+      </div>
+    </div>
+
+    <section id="word">
+      <h2>Split a word</h2>
+      <p>Type a Plains Cree word and pick a system. The page shows that system's own split, not a reconstruction: attested rows come from the published key and benchmark, the baselines from the E28 export, and the trained model from its own run.</p>
+
+      <div class="data-card lab-card">
+        <div class="card-head">
+          <span class="card-title">One word, system by system</span>
+          <span class="card-unit" id="lab-unit"></span>
+        </div>
+
+        <div class="lab-controls">
+          <label class="lab-field" for="lab-word">
+            <span class="lab-field-label">Word</span>
+            <input id="lab-word" class="lab-input" type="text" spellcheck="false" autocomplete="off" placeholder="Type a Plains Cree word">
+          </label>
+          <div class="lab-field lab-field-select">
+            <label class="lab-field-label" id="lab-model-label" for="lab-select-trigger">System</label>
+            <div class="lab-select-wrap" id="lab-select-wrap">
+              <button type="button" class="lab-select-trigger" id="lab-select-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="lab-select-menu" aria-labelledby="lab-model-label lab-select-value" disabled>
+                <span class="lab-select-value" id="lab-select-value">Loading systems</span>
+              </button>
+              <div class="lab-select-menu" id="lab-select-menu" role="listbox" aria-labelledby="lab-model-label" tabindex="-1" hidden></div>
+            </div>
+            <input type="hidden" id="lab-model" value="attested">
+          </div>
+        </div>
+
+        <div class="lab-out" id="lab-out" aria-live="polite">
+          <p class="lab-note">Loading the released artefacts.</p>
+        </div>
+
+        <p class="card-note" id="lab-about"></p>
+      </div>
+
+      <div class="chips" aria-label="Example words">
+        <span class="chip-label">Try</span>
+        <button class="chip" type="button" data-word="kimaskisiniwâwa">kimaskisiniwâwa</button>
+        <button class="chip" type="button" data-word="kimowâwâwak">kimowâwâwak</button>
+        <button class="chip" type="button" data-word="kikocîhtânaw">kikocîhtânaw</button>
+        <button class="chip" type="button" data-word="amiyici">amiyici</button>
+        <button class="chip" type="button" data-word="amâtwâwi">amâtwâwi</button>
+        <button class="chip" type="button" data-word="asamihk">asamihk</button>
+      </div>
+
+      <p><strong>Attested</strong> looks the word up in the FST-validated benchmark and in the human key, and says which one it found it in. The benchmark entries are the analyser's own segmentations; the key entries are the printed human ones. If neither contains the word, the page says so instead of inventing a split. <strong>BPE</strong> applies the released merge list to raw characters and works on any word. <strong>Inventory</strong> is a greedy longest match against the most frequent units, included to show what a dictionary-free reading looks like; it is not a reported method. The remaining systems are the baselines and the trained model, each shown on the words it was actually run on.</p>
+    </section>
+
+    <section id="units">
+      <h2>The inventory</h2>
+      <p>What actually repeats in the gold training split. Search a unit or an example word, and each row shows how many gold training words contain it, its most common slot, and up to three examples.</p>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Most frequent units</span>
+          <span class="card-unit" id="inv-count">1,600 units by frequency</span>
+        </div>
+        <input id="inv-search" class="inv-search" type="search" placeholder="Search a unit or an example word" aria-label="Search the morphology inventory">
+        <div class="inv-table">
+          <div class="inv-head">
+            <span>Unit</span><span class="n">Words</span><span>Slot</span><span>Examples</span>
+          </div>
+          <div class="inv-list" id="inv-list"></div>
+        </div>
+        <p class="card-note">Each count is the number of gold training words that contain the unit, and the slot is where it most often sits. The examples are the first gold words it appears in.</p>
+      </div>
+
+      <p>The top of the list is dominated by the preverbs <span class="mono-inline">ê-</span>, <span class="mono-inline">ka-</span> and <span class="mono-inline">kî-</span>, which is why a frequency tokenizer learns them before it learns anything about stems.</p>
+    </section>
+
+    <section id="stems">
+      <h2>Stem by ending</h2>
+      <p>Which combinations actually occur in the corpus. Each cell counts attested stem and ending pairs, so the empty shapes are as informative as the full ones: a stem with many endings is what the slot model looks for.</p>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Attested stem and ending pairs</span>
+          <span class="card-unit">counts in the training corpus</span>
+        </div>
+        <div class="matrix-scroll"><div id="matrix"></div></div>
+        <p class="card-note" id="matrix-note"></p>
+      </div>
+    </section>
+
+    <section id="splits">
+      <h2>Attested splits</h2>
+      <p>Forty-eight benchmark forms, read from the file. Each is the FST segmentation as released, with boundaries shown as middle dots. A dot marks a boundary the analyser recognises, not a boundary that every Cree speaker would draw in the same place.</p>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Benchmark forms</span>
+          <div class="seg" id="score-filter" role="group" aria-label="Filter by part of speech">
+            <button type="button" data-pos="all" aria-pressed="true">All</button>
+            <button type="button" data-pos="N" aria-pressed="false">Nouns</button>
+            <button type="button" data-pos="V" aria-pressed="false">Verbs</button>
+          </div>
+        </div>
+        <div class="score-list" id="scoreboard"></div>
+        <p class="card-note">The benchmark holds 1,578 forms in total and 1,048,555 tokens of running text behind the model. The 48 here are a sample chosen for this page, not the evaluation set.</p>
+      </div>
+    </section>
+
+  </article>
+</main>
+
+<script src="assets/js/site.js?v=20261219c" defer></script>
+<script src="assets/js/demos.js?v=20261219n" defer></script>
+</body>
+</html>

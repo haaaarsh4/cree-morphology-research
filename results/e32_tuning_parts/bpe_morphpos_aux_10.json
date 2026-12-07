@@ -1,0 +1,10 @@
+{
+ "arm": "bpe_morphpos_aux",
+ "idx": 10,
+ "dropout": 0.3,
+ "width": 256,
+ "weight_decay": 0.01,
+ "dev_bpc": 3.400508312768067,
+ "epochs_run": 2,
+ "seconds": 664.2
+}

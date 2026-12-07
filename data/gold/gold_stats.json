@@ -1,0 +1,156 @@
+{
+  "generated_by": "code/build_gold_dataset.py",
+  "fst_build": "analyser-crk 0.1.1-dev.20261119T211436Z+build.71",
+  "verification_layers": [
+    "L1: reject analyses containing +Err/",
+    "L2: descriptive generator with borders must reproduce the word exactly",
+    "L3: released morphs must join to the word; boundary count must match"
+  ],
+  "training_types": {
+    "released": 23568,
+    "corpus_types": 186815,
+    "verified_share_of_types": 0.1262,
+    "tokens_covered": 282007,
+    "corpus_tokens": 1048555,
+    "verified_share_of_tokens": 0.2689,
+    "consistency": {
+      "rows": 23568,
+      "bad_join": 0,
+      "bad_boundary_count": 0,
+      "bad_empty": 0
+    },
+    "in_lexicon": 11073,
+    "in_lexicon_share": 0.4698
+  },
+  "heldout_benchmark": {
+    "released": 1578,
+    "consistency": {
+      "rows": 1578,
+      "bad_join": 0,
+      "bad_boundary_count": 0,
+      "bad_empty": 0
+    },
+    "seen_in_training": 0,
+    "in_lexicon": 1578,
+    "in_lexicon_share": 1.0,
+    "pos_distribution": {
+      "V": 1162,
+      "N": 332,
+      "Ipc": 82,
+      "Pron": 1,
+      "Num": 1
+    },
+    "boundary_distribution": {
+      "0": 395,
+      "1": 362,
+      "2": 294,
+      "3": 268,
+      "4": 163,
+      "5": 90,
+      "6": 6
+    }
+  },
+  "ambiguity": {
+    "sample_types": 5000,
+    "sample_types_with_multiple_analyses": 391,
+    "sample_share_multiple": 0.0782,
+    "sample_same_analysis_different_segmentation": 196,
+    "benchmark_items": 1578,
+    "benchmark_items_with_multiple_analyses": 150,
+    "benchmark_share_multiple": 0.0951,
+    "benchmark_same_analysis_different_segmentation": 116,
+    "note": "Multiple analyses are not errors: the analyser is deliberately ambiguous. They bound how precisely 'the' segmentation is defined."
+  },
+  "morph_inventory": {
+    "distinct_surfaces": 7559,
+    "hapax_surfaces": 3454,
+    "top20": [
+      [
+        "\u00ea-",
+        3237
+      ],
+      [
+        "a",
+        1620
+      ],
+      [
+        "ki",
+        1443
+      ],
+      [
+        "w",
+        1392
+      ],
+      [
+        "ka-",
+        1370
+      ],
+      [
+        "k\u00e2-",
+        1363
+      ],
+      [
+        "ni",
+        1233
+      ],
+      [
+        "t",
+        1016
+      ],
+      [
+        "ta-",
+        985
+      ],
+      [
+        "k\u00ee-",
+        903
+      ],
+      [
+        "wak",
+        814
+      ],
+      [
+        "n",
+        789
+      ],
+      [
+        "\u00eaw",
+        630
+      ],
+      [
+        "k",
+        625
+      ],
+      [
+        "cik",
+        622
+      ],
+      [
+        "yit",
+        598
+      ],
+      [
+        "ak",
+        564
+      ],
+      [
+        "hk",
+        547
+      ],
+      [
+        "ihk",
+        532
+      ],
+      [
+        "m",
+        520
+      ]
+    ],
+    "mean_morphs_per_word": 2.456
+  },
+  "audit_sample": {
+    "rows": 378,
+    "verdicts_recorded": 0,
+    "note": "No human audit has been performed. The CSV is the instrument for one; until it is filled in, FST output is a reference implementation, not independently validated ground truth."
+  }
+}

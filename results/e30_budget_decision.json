@@ -1,0 +1,80 @@
+{
+ "decision": {
+  "status": "done",
+  "chosen_epochs": 4,
+  "stable_at": {
+   "1": false,
+   "2": false
+  },
+  "gap_dev_bpc": {
+   "1": -0.1772,
+   "2": -0.1714,
+   "4": 0.0408
+  },
+  "rule": "smallest E in {1,2,4} with |BPC(E)-BPC(2E)| < 0.01 for both arms, else 4; dev carve-out, seeds 0-2",
+  "tolerance": 0.01
+ },
+ "means": {
+  "bpe|1": {
+   "n": 3,
+   "mean": 2.7191,
+   "sd": 0.097,
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "bpe|2": {
+   "n": 3,
+   "mean": 2.6437,
+   "sd": 0.0176,
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "bpe|4": {
+   "n": 3,
+   "mean": 2.3876,
+   "sd": 0.0591,
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "e29_r5|1": {
+   "n": 3,
+   "mean": 2.5419,
+   "sd": 0.0268,
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "e29_r5|2": {
+   "n": 3,
+   "mean": 2.4723,
+   "sd": 0.011,
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  },
+  "e29_r5|4": {
+   "n": 3,
+   "mean": 2.4284,
+   "sd": 0.0541,
+   "seeds": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "text": "| arm | epochs | seeds | dev bits/char | between-seed SD |\n|---|---:|---:|---:|---:|\n| bpe | 1 | 3 | 2.7191 | 0.097 |\n| bpe | 2 | 3 | 2.6437 | 0.0176 |\n| bpe | 4 | 3 | 2.3876 | 0.0591 |\n| e29_r5 | 1 | 3 | 2.5419 | 0.0268 |\n| e29_r5 | 2 | 3 | 2.4723 | 0.011 |\n| e29_r5 | 4 | 3 | 2.4284 | 0.0541 |\n\nDev gap `e29_r5 \u2212 bpe`: 1 epoch -0.1772, 2 epochs -0.1714, 4 epochs +0.0408 nats/char. Stable at 1 epoch: False; at 2 epochs: False. **Chosen budget: 4 epochs.**"
+}

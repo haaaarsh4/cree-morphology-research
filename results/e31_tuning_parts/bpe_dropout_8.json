@@ -1,0 +1,11 @@
+{
+ "arm": "bpe_dropout",
+ "idx": 8,
+ "dropout": 0.3,
+ "width": 128,
+ "weight_decay": 0.01,
+ "dev_bpc": 2.55344825662346,
+ "epochs_run": 2.0,
+ "seconds": 274.4,
+ "windows": 67710
+}

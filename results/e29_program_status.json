@@ -1,0 +1,19 @@
+{
+ "label": "fresh_b",
+ "done": 27,
+ "total": 27,
+ "last": {
+  "job": {
+   "arm": "e29_r5",
+   "seed": 19,
+   "stream": "stemhold",
+   "lam": 0.1,
+   "gpu": 2,
+   "ladder": false
+  },
+  "status": "ok",
+  "seconds": 448.5,
+  "log": "/nfs/u50/upadhh1/Archer-Robot-Vocal-Collaboration-System/research/morphology_research/logs/e29_e29_r5_s19_stemhold_lam0.1.log"
+ },
+ "at": "2026-12-04T21:57:57Z"
+}

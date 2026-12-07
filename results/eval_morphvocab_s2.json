@@ -1,0 +1,18 @@
+{
+  "arm": "morphvocab",
+  "final_step": 4000,
+  "vocab": 642,
+  "merges": 600,
+  "bits_per_char_all": 3.8595,
+  "bits_per_char_unseen": 4.3637,
+  "next_token_acc_all": 0.1686,
+  "next_token_acc_unseen": 0.0658,
+  "word_completion_exact": 0.0,
+  "word_completion_exact_unseen": 0.0,
+  "chars": 219870,
+  "chars_unseen": 74169,
+  "unseen_tokens": 49539,
+  "completion_items": 1494,
+  "completion_items_unseen": 617,
+  "seed": 2
+}

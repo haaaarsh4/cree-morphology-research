@@ -1,0 +1,462 @@
+{
+  "generated_by": "code/unsupervised_structure.py --induce",
+  "supervision": "none: only corpus type/token counts enter the learners; the FST is read only inside the scoring functions",
+  "corpus": {
+    "types": 186815,
+    "tokens": 1048555,
+    "affix_strings": 761663
+  },
+  "e16_free_unit_duality": {
+    "config": {
+      "word_min_tokens": 3,
+      "affix_min_distinct_types": 15,
+      "max_unit_length": 10,
+      "max_pieces": 5
+    },
+    "units": {
+      "dual": 2707,
+      "affix_only": 18748,
+      "word_only": 12486
+    },
+    "dual": {
+      "precision": 0.19,
+      "recall": 0.269,
+      "f1": 0.223,
+      "words": 1578,
+      "mean_pieces_per_word": 3.595,
+      "morph_coverage": 0.457,
+      "top_units": [
+        "ki",
+        "na",
+        "ka",
+        "in",
+        "ak",
+        "mi",
+        "an",
+        "ta",
+        "it",
+        "wa",
+        "ci",
+        "ik",
+        "ma",
+        "ina",
+        "ni"
+      ]
+    },
+    "affix_only": {
+      "precision": 0.134,
+      "recall": 0.181,
+      "f1": 0.154,
+      "words": 1578,
+      "mean_pieces_per_word": 3.477,
+      "morph_coverage": 0.681,
+      "top_units": [
+        "ki",
+        "na",
+        "ka",
+        "in",
+        "ak",
+        "mi",
+        "an",
+        "ta",
+        "it",
+        "wa",
+        "ci",
+        "ik",
+        "hk",
+        "ma",
+        "ina"
+      ]
+    },
+    "word_only": {
+      "precision": 0.194,
+      "recall": 0.267,
+      "f1": 0.225,
+      "words": 1578,
+      "mean_pieces_per_word": 3.52,
+      "morph_coverage": 0.468,
+      "top_units": [
+        "ki",
+        "na",
+        "ka",
+        "in",
+        "ak",
+        "mi",
+        "an",
+        "ta",
+        "it",
+        "wa",
+        "ci",
+        "ik",
+        "ma",
+        "ina",
+        "ni"
+      ]
+    },
+    "bootstrap": {
+      "dual_minus_affix_only": {
+        "mean": 0.069,
+        "ci95": [
+          0.052,
+          0.085
+        ],
+        "share_positive": 1.0
+      },
+      "dual_minus_word_only": {
+        "mean": -0.002,
+        "ci95": [
+          -0.009,
+          0.004
+        ],
+        "share_positive": 0.188
+      }
+    }
+  },
+  "e17_recurrent_substring": {
+    "default": {
+      "min_count": 20,
+      "max_pieces": 4,
+      "anchor_bonus": 0.5,
+      "precision": 0.138,
+      "recall": 0.024,
+      "f1": 0.041,
+      "words": 1578,
+      "mean_pieces_per_word": 1.317
+    },
+    "grid": {
+      "min5_max3": {
+        "precision": 0.174,
+        "recall": 0.058,
+        "f1": 0.087,
+        "words": 1578,
+        "mean_pieces_per_word": 1.608
+      },
+      "min5_max4": {
+        "precision": 0.172,
+        "recall": 0.059,
+        "f1": 0.088,
+        "words": 1578,
+        "mean_pieces_per_word": 1.627
+      },
+      "min5_max5": {
+        "precision": 0.171,
+        "recall": 0.059,
+        "f1": 0.087,
+        "words": 1578,
+        "mean_pieces_per_word": 1.63
+      },
+      "min10_max3": {
+        "precision": 0.157,
+        "recall": 0.038,
+        "f1": 0.061,
+        "words": 1578,
+        "mean_pieces_per_word": 1.444
+      },
+      "min10_max4": {
+        "precision": 0.154,
+        "recall": 0.038,
+        "f1": 0.061,
+        "words": 1578,
+        "mean_pieces_per_word": 1.451
+      },
+      "min10_max5": {
+        "precision": 0.154,
+        "recall": 0.038,
+        "f1": 0.061,
+        "words": 1578,
+        "mean_pieces_per_word": 1.451
+      },
+      "min20_max3": {
+        "precision": 0.139,
+        "recall": 0.024,
+        "f1": 0.041,
+        "words": 1578,
+        "mean_pieces_per_word": 1.314
+      },
+      "min20_max4": {
+        "precision": 0.138,
+        "recall": 0.024,
+        "f1": 0.041,
+        "words": 1578,
+        "mean_pieces_per_word": 1.317
+      },
+      "min20_max5": {
+        "precision": 0.138,
+        "recall": 0.024,
+        "f1": 0.041,
+        "words": 1578,
+        "mean_pieces_per_word": 1.317
+      },
+      "min50_max3": {
+        "precision": 0.134,
+        "recall": 0.013,
+        "f1": 0.023,
+        "words": 1578,
+        "mean_pieces_per_word": 1.175
+      },
+      "min50_max4": {
+        "precision": 0.134,
+        "recall": 0.013,
+        "f1": 0.023,
+        "words": 1578,
+        "mean_pieces_per_word": 1.176
+      },
+      "min50_max5": {
+        "precision": 0.134,
+        "recall": 0.013,
+        "f1": 0.023,
+        "words": 1578,
+        "mean_pieces_per_word": 1.176
+      }
+    },
+    "best_grid_point": {
+      "name": "min5_max4",
+      "precision": 0.172,
+      "recall": 0.059,
+      "f1": 0.088,
+      "words": 1578,
+      "mean_pieces_per_word": 1.627
+    },
+    "anchored_min10": {
+      "precision": 0.156,
+      "recall": 0.038,
+      "f1": 0.062,
+      "words": 1578,
+      "mean_pieces_per_word": 1.452
+    },
+    "anchored_min20": {
+      "precision": 0.142,
+      "recall": 0.025,
+      "f1": 0.042,
+      "words": 1578,
+      "mean_pieces_per_word": 1.317
+    },
+    "anchored_min50": {
+      "precision": 0.134,
+      "recall": 0.013,
+      "f1": 0.023,
+      "words": 1578,
+      "mean_pieces_per_word": 1.176
+    }
+  },
+  "references": {
+    "note": "dictionary-derived arms from the earlier experiments, same encoder rule (greedy longest match) and same benchmark items",
+    "standard4096": {
+      "precision": 0.296,
+      "recall": 0.619,
+      "f1": 0.4,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 6045
+    },
+    "morphvocab4096": {
+      "precision": 0.386,
+      "recall": 0.889,
+      "f1": 0.538,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 6659
+    },
+    "standard": {
+      "precision": 0.258,
+      "recall": 0.826,
+      "f1": 0.393,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 9257
+    },
+    "morphvocab": {
+      "precision": 0.232,
+      "recall": 0.863,
+      "f1": 0.366,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 10751
+    }
+  },
+  "chance": {
+    "random_count_matched": "0.212 boundary F1 on this benchmark (E11)",
+    "chance_f1_for_reading": 0.212
+  },
+  "e17d_branching_entropy": {
+    "design": "boundary at interior positions where min(left,right branching entropy) is a local maximum above `floor` bits; no training, no free parameters except the floor, whose whole grid is reported",
+    "floor_grid": {
+      "floor0.0": {
+        "precision": 0.108,
+        "recall": 0.041,
+        "f1": 0.06,
+        "words": 1578,
+        "mean_pieces_per_word": 1.705
+      },
+      "floor0.5": {
+        "precision": 0.126,
+        "recall": 0.035,
+        "f1": 0.055,
+        "words": 1578,
+        "mean_pieces_per_word": 1.515
+      },
+      "floor1.0": {
+        "precision": 0.144,
+        "recall": 0.029,
+        "f1": 0.048,
+        "words": 1578,
+        "mean_pieces_per_word": 1.364
+      },
+      "floor1.5": {
+        "precision": 0.18,
+        "recall": 0.019,
+        "f1": 0.034,
+        "words": 1578,
+        "mean_pieces_per_word": 1.194
+      },
+      "floor2.0": {
+        "precision": 0.242,
+        "recall": 0.008,
+        "f1": 0.015,
+        "words": 1578,
+        "mean_pieces_per_word": 1.058
+      }
+    },
+    "floor_used_for_e19": 0.5
+  },
+  "e17c_em_viterbi": {
+    "design": "unigram morph model, EM with Viterbi segmentation; `lam` is the per-morph grammar cost and is selected on a 10% type split by corpus code length only",
+    "lam_grid": {
+      "0.5": {
+        "dev_cost_per_token": 27.9173,
+        "dev_mean_pieces": 11.772
+      },
+      "1.0": {
+        "dev_cost_per_token": 32.1867,
+        "dev_mean_pieces": 11.772
+      },
+      "1.5": {
+        "dev_cost_per_token": 36.4561,
+        "dev_mean_pieces": 11.772
+      },
+      "2.0": {
+        "dev_cost_per_token": 40.7255,
+        "dev_mean_pieces": 11.772
+      },
+      "2.5": {
+        "dev_cost_per_token": 44.9949,
+        "dev_mean_pieces": 11.772
+      },
+      "3.0": {
+        "dev_cost_per_token": 49.2643,
+        "dev_mean_pieces": 11.772
+      },
+      "4.0": {
+        "dev_cost_per_token": 57.8031,
+        "dev_mean_pieces": 11.772
+      },
+      "6.0": {
+        "dev_cost_per_token": 74.8807,
+        "dev_mean_pieces": 11.772
+      }
+    },
+    "lam_selected": 0.5,
+    "note": "this is the Morfessor-Baseline family, i.e. prior art in kind; the contribution is the Cree evaluation and the use of its output as an LM tokenizer, not the algorithm",
+    "benchmark": {
+      "precision": 0.142,
+      "recall": 1.0,
+      "f1": 0.249,
+      "words": 1578,
+      "mean_pieces_per_word": 13.91
+    },
+    "verdict": "rejected: the dev cost is monotone in `lam`, so the objective has no interior optimum and the learner degenerates to characters (recall 1.0, precision 0.142). At 1M tokens a unigram morph code cannot pay for its own inventory, so two-part MDL needs a prior on the morph count, not a corpus code alone. Recorded as a failure (F22); no E19 arm was built from it."
+  },
+  "e17e_unigram_lm": {
+    "design": "Kudo (2018) unigram LM: seed with frequent substrings, EM with Viterbi E-step, prune to the target vocabulary, refit; trained on raw types only",
+    "vocab1024": {
+      "vocab": 1032,
+      "viterbi": {
+        "precision": 0.295,
+        "recall": 0.778,
+        "f1": 0.428,
+        "words": 1578,
+        "mean_pieces_per_word": 5.824
+      },
+      "longest_match": {
+        "precision": 0.281,
+        "recall": 0.757,
+        "f1": 0.41,
+        "words": 1578,
+        "skipped_no_gold": 0,
+        "gold_boundaries": 2892,
+        "predicted_boundaries": 7785
+      },
+      "mean_pieces_per_word": 5.824,
+      "top20": [
+        "ki",
+        "kā",
+        "ka",
+        "a",
+        "i",
+        "mina",
+        "ni",
+        "k",
+        "n",
+        "wa",
+        "-",
+        "ci",
+        "t",
+        "māka",
+        "kita",
+        "o",
+        "w",
+        "m",
+        "ot",
+        "ak"
+      ],
+      "e19_pieces": 994
+    },
+    "vocab4096": {
+      "vocab": 4098,
+      "viterbi": {
+        "precision": 0.324,
+        "recall": 0.604,
+        "f1": 0.422,
+        "words": 1578,
+        "mean_pieces_per_word": 4.414
+      },
+      "longest_match": {
+        "precision": 0.25,
+        "recall": 0.48,
+        "f1": 0.328,
+        "words": 1578,
+        "skipped_no_gold": 0,
+        "gold_boundaries": 2892,
+        "predicted_boundaries": 5556
+      },
+      "mean_pieces_per_word": 4.414,
+      "top20": [
+        "ki",
+        "kā",
+        "mina",
+        "ka",
+        "māka",
+        "kita",
+        "a",
+        "n",
+        "ni",
+        "t",
+        "ohci",
+        "w",
+        "k",
+        "o",
+        "ot",
+        "ak",
+        "isi",
+        "ci",
+        "ēkosi",
+        "hk"
+      ],
+      "e19_pieces": 4060
+    }
+  }
+}

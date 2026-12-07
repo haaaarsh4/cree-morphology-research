@@ -1,0 +1,41 @@
+{
+  "fst": "GiellaLT lang-crk analyser-gt-desc + generator-gt-desc.borders",
+  "f1_difference_standard_minus_barrier_95ci": [
+    -0.003,
+    0.058
+  ],
+  "f1_difference_positive_share": 0.953,
+  "coverage": {
+    "test_types": 11102,
+    "test_types_with_fst_gold": 1191,
+    "test_tokens_with_fst_gold": 5507,
+    "unseen_test_types": 5589,
+    "unseen_test_types_with_fst_gold": 280,
+    "unseen_test_tokens": 6822,
+    "unseen_test_tokens_with_fst_gold": 373,
+    "lexicon_forms_absent_from_train": 46493,
+    "lexicon_forms_absent_with_fst_gold": 29592,
+    "lookups": 57511,
+    "refused_error_only": 35765
+  },
+  "heuristic_vs_fst": {
+    "precision": 0.125,
+    "recall": 0.252,
+    "f1": 0.167
+  },
+  "tokenizers_vs_fst": {
+    "standard": {
+      "precision": 0.081,
+      "recall": 0.447,
+      "f1": 0.136,
+      "words_scored": 1191
+    },
+    "barrier": {
+      "precision": 0.063,
+      "recall": 0.45,
+      "f1": 0.111,
+      "words_scored": 1191
+    }
+  },
+  "note": "error-tolerant analyses (+Err/) are rejected; forms with no clean analysis count as unverifiable, not as non-words"
+}

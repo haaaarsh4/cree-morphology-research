@@ -1,0 +1,10 @@
+{
+ "arm": "morf_samp_bestpath",
+ "idx": 5,
+ "dropout": 0.1,
+ "width": 128,
+ "weight_decay": 0.1,
+ "dev_bpc": 3.7038620908697943,
+ "epochs_run": 2,
+ "seconds": 2562.5
+}

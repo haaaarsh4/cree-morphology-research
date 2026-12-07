@@ -1,0 +1,25 @@
+{
+ "arm": "samds",
+ "seed": 0,
+ "epochs": 8,
+ "dev_bpc": 2.1716,
+ "seconds": 506.5,
+ "windows": 67954,
+ "config": {
+  "dropout": 0.0,
+  "width": 188,
+  "weight_decay": 0.01
+ },
+ "train": {
+  "seconds": 502.8,
+  "steps": 33976,
+  "steps_run": 33976,
+  "epochs": 8,
+  "epochs_run": 8.0,
+  "first_loss": 33.6061,
+  "last_loss": 2.891,
+  "dev_history": [],
+  "best_dev_bpc": null,
+  "best_step": 0
+ }
+}

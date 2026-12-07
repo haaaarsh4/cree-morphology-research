@@ -1,0 +1,259 @@
+{
+  "vocab_size_target": 642,
+  "chance_baselines": {
+    "random_count": {
+      "precision": 0.212,
+      "recall": 0.212,
+      "f1": 0.212,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 2892
+    },
+    "random_p": {
+      "precision": 0.143,
+      "recall": 0.201,
+      "f1": 0.167,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 4047
+    },
+    "stride:3": {
+      "precision": 0.136,
+      "recall": 0.296,
+      "f1": 0.186,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 6299
+    },
+    "stride:4": {
+      "precision": 0.101,
+      "recall": 0.157,
+      "f1": 0.123,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 4501
+    },
+    "stride:5": {
+      "precision": 0.199,
+      "recall": 0.238,
+      "f1": 0.216,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 3465
+    }
+  },
+  "benchmark": {
+    "standard": {
+      "precision": 0.258,
+      "recall": 0.826,
+      "f1": 0.393,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 9257
+    },
+    "barrier": {
+      "precision": 0.241,
+      "recall": 0.795,
+      "f1": 0.37,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 9521
+    },
+    "fstbarrier": {
+      "precision": 0.266,
+      "recall": 0.804,
+      "f1": 0.4,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 8733
+    },
+    "morphvocab": {
+      "precision": 0.232,
+      "recall": 0.863,
+      "f1": 0.366,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 10751
+    },
+    "fstseg_oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 2892
+    },
+    "morphvocab_full": {
+      "precision": 0.453,
+      "recall": 0.89,
+      "f1": 0.6,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 5689
+    }
+  },
+  "heldout_text": {
+    "standard": {
+      "precision": 0.097,
+      "recall": 0.611,
+      "f1": 0.168,
+      "words": 1271,
+      "skipped_no_gold": 9831,
+      "gold_boundaries": 1574,
+      "predicted_boundaries": 9887
+    },
+    "barrier": {
+      "precision": 0.073,
+      "recall": 0.579,
+      "f1": 0.129,
+      "words": 1271,
+      "skipped_no_gold": 9831,
+      "gold_boundaries": 1574,
+      "predicted_boundaries": 12565
+    },
+    "fstbarrier": {
+      "precision": 0.095,
+      "recall": 0.659,
+      "f1": 0.166,
+      "words": 1271,
+      "skipped_no_gold": 9831,
+      "gold_boundaries": 1574,
+      "predicted_boundaries": 10942
+    },
+    "morphvocab": {
+      "precision": 0.085,
+      "recall": 0.854,
+      "f1": 0.155,
+      "words": 1271,
+      "skipped_no_gold": 9831,
+      "gold_boundaries": 1574,
+      "predicted_boundaries": 15763
+    }
+  },
+  "train_in_sample": {
+    "standard": {
+      "precision": 0.149,
+      "recall": 0.486,
+      "f1": 0.228,
+      "words": 23568,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 110363,
+      "predicted_boundaries": 360657
+    },
+    "barrier": {
+      "precision": 0.127,
+      "recall": 0.555,
+      "f1": 0.207,
+      "words": 23568,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 110363,
+      "predicted_boundaries": 481841
+    },
+    "fstbarrier": {
+      "precision": 0.166,
+      "recall": 0.69,
+      "f1": 0.268,
+      "words": 23568,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 110363,
+      "predicted_boundaries": 457803
+    },
+    "morphvocab": {
+      "precision": 0.122,
+      "recall": 0.825,
+      "f1": 0.212,
+      "words": 23568,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 110363,
+      "predicted_boundaries": 748324
+    }
+  },
+  "morph_coverage": {
+    "benchmark_morphs": 4470,
+    "morphs_in_vocabulary": 2718,
+    "morph_share_in_vocabulary": 0.608,
+    "items_all_morphs_known": 157,
+    "items": 1578,
+    "f1_morphvocab_all_morphs_known": {
+      "precision": 0.984,
+      "recall": 0.978,
+      "f1": 0.981,
+      "words": 157,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 451,
+      "predicted_boundaries": 448
+    },
+    "f1_fstseg_all_morphs_known": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "words": 1578,
+      "skipped_no_gold": 0,
+      "gold_boundaries": 2892,
+      "predicted_boundaries": 2892
+    }
+  },
+  "full_morph_vocabulary": 7588,
+  "bootstrap_vs_baseline": {
+    "morphvocab_minus_standard": {
+      "mean": -0.028,
+      "ci95": [
+        -0.037,
+        -0.018
+      ],
+      "share_positive": 0.0
+    },
+    "morphvocab_minus_barrier": {
+      "mean": -0.005,
+      "ci95": [
+        -0.014,
+        0.005
+      ],
+      "share_positive": 0.134
+    },
+    "fstbarrier_minus_barrier": {
+      "mean": 0.03,
+      "ci95": [
+        0.023,
+        0.035
+      ],
+      "share_positive": 1.0
+    },
+    "standard_minus_barrier": {
+      "mean": 0.023,
+      "ci95": [
+        0.017,
+        0.03
+      ],
+      "share_positive": 1.0
+    },
+    "fstbarrier_minus_standard": {
+      "mean": 0.006,
+      "ci95": [
+        -0.001,
+        0.014
+      ],
+      "share_positive": 0.935
+    },
+    "morphvocab_full_minus_standard": {
+      "mean": 0.207,
+      "ci95": [
+        0.19,
+        0.223
+      ],
+      "share_positive": 1.0
+    }
+  },
+  "note": "F1 is weighted by corpus token count on held-out text and unweighted on benchmark items (each item counts once). fstseg_oracle is an upper bound that uses the FST at inference."
+}

@@ -1,0 +1,26 @@
+{
+  "generated_by": "code/verified_text.py",
+  "selection": "documents ranked by verified token share until the token target",
+  "target_tokens": 250000,
+  "min_words": 4,
+  "mean_verified_share_selected": 0.6134,
+  "mean_verified_share_eligible": 0.2996,
+  "full_corpus": {
+    "docs": 66361,
+    "words": 1048555
+  },
+  "verified": {
+    "docs": 20246,
+    "words": 250015,
+    "share_of_corpus_words": 0.2384,
+    "min_doc_verified_share": 0.3611,
+    "max_doc_verified_share": 1.0
+  },
+  "control": {
+    "docs": 15780,
+    "words": 250026,
+    "mean_doc_verified_share": 0.2988
+  },
+  "token_budget_matched": true,
+  "note": "Control is a uniform random document sample matched on the number of word tokens, so only text quality differs."
+}

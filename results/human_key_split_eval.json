@@ -1,0 +1,699 @@
+{
+  "experiment": "E27 — enlarged human key: dev/test, lineage split, analysis choice",
+  "generated_by": "code/eval_human_key_split.py",
+  "key_file": "data/human_key/cree_splits.csv",
+  "plains_words": 463,
+  "dev_test": {
+    "dev_size": 100,
+    "test_size": 363,
+    "seed": 23,
+    "rule": "sorted Plains words, random.Random(23).sample(100) for development; every other word is test",
+    "dev_words": [
+      "asamisoyâhki",
+      "asamisoyêko",
+      "asamâhkan",
+      "asamâtân",
+      "atikîwêwak",
+      "atimwak",
+      "kakwêcimâyahkwâwi",
+      "kanâcihtâk",
+      "kanâcihtâtân",
+      "kaskikwâtamawakwâwi",
+      "kaskikwâtamawâyahko",
+      "kaskikwâtamawâyahkwâwi",
+      "kaskikwâtamawâyâhkwâwi",
+      "kihcikiskinwahamâtowikamik",
+      "kihcimôhkomâninâhk",
+      "kikocîhtân",
+      "kimaskisina",
+      "kimihtâtânaw",
+      "kimihtâtâw",
+      "kimihtâtâwak",
+      "kimihtâtâwâwak",
+      "kimowâwâw",
+      "kimâton",
+      "kimîcinâwâw",
+      "kinakiskawâwâw",
+      "kinakiskawâwâwak",
+      "kisiskâciwanisîpiy",
+      "kiwâpahtên",
+      "kocîhtâw",
+      "kâkîisiitôtaman",
+      "kâpimwêwêhahk",
+      "kêkâmitatahtomitanaw",
+      "kêkâmitâtaht",
+      "kêkâmitâtahtwâpisk",
+      "kêtwêt",
+      "kîsisamâsoyêko",
+      "kîsisohk",
+      "kîsiswâhkahk",
+      "kîsiswâhkêkok",
+      "kîsiswêw",
+      "kîsiswêwak",
+      "misisikâk",
+      "misiyôtin",
+      "mistimôswa",
+      "miyoakohpêw",
+      "mowêyiwa",
+      "nakiskawêw",
+      "nakiskawêwak",
+      "natay",
+      "nikakakwêmiyonêhiyawân",
+      "nikocîhtân",
+      "nikînipan",
+      "nimaskisin",
+      "nimosôm",
+      "nimâton",
+      "ninakiskawânânak",
+      "nisitohtahki",
+      "nisitohtamêko",
+      "nitawimêtawê",
+      "nitawisôhkiatoskêtân",
+      "nitohtamohkan",
+      "nitêminân",
+      "niwâpamik",
+      "nâhnanôcihikocik",
+      "nâpêsis",
+      "nâtaci",
+      "nâtaki",
+      "nâtâyahko",
+      "nâtâyâhki",
+      "nâtâyâhkwâwi",
+      "nâtâyêko",
+      "omaskisiniwâwa",
+      "ospwâkanak",
+      "oyâkanis",
+      "pakamahwâyahko",
+      "pakamahwâyici",
+      "pihêsis",
+      "piminawatâhkahk",
+      "pêtamawâtân",
+      "pêtamawâtânik",
+      "sîkahosoyici",
+      "sîsîpak",
+      "taitohtêyâhk",
+      "takimiwan",
+      "takîwêyiwa",
+      "tamîcisowak",
+      "tapêtakosinwak",
+      "tapêwîcihiyan",
+      "taâpacihtâw",
+      "wâpahtamâni",
+      "wâpamâtwâwi",
+      "wâpamâyici",
+      "wâpamâyâhki",
+      "âmosis",
+      "êkîkiskêyihtahkik",
+      "êkînôhtêwawâhwâpamiyan",
+      "êkîpêisikakîmôcihitân",
+      "ênanâhnâkatohkêyân",
+      "ênêhiyawastêki",
+      "êwâpahtamân"
+    ]
+  },
+  "lineage": {
+    "definition": "rows whose source is OKIMASIS_TEXT, OKIMASIS_WORKBOOK, SNOEK2014, HARRIGAN2017, SCHMIRLER2020 or ARPPE2019",
+    "lineage_words": 411,
+    "independent_words": 52,
+    "test_lineage_words": 318,
+    "test_independent_words": 45
+  },
+  "test_set": {
+    "all": {
+      "first": {
+        "words": 251,
+        "tp": 300,
+        "fp": 25,
+        "fn": 61,
+        "precision": 0.9231,
+        "recall": 0.831,
+        "f1": 0.8746,
+        "exact_match": 0.7809,
+        "words_with_boundary": 251,
+        "exact_match_on_boundary_words": 0.7809,
+        "coverage": 0.6915,
+        "f1_penalising_no_analysis": 0.6795,
+        "f1_ci95": [
+          0.8392,
+          0.9064
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "any_match": {
+        "words": 251,
+        "tp": 303,
+        "fp": 24,
+        "fn": 58,
+        "precision": 0.9266,
+        "recall": 0.8393,
+        "f1": 0.8808,
+        "exact_match": 0.7928,
+        "words_with_boundary": 251,
+        "exact_match_on_boundary_words": 0.7928,
+        "coverage": 0.6915,
+        "f1_penalising_no_analysis": 0.6847,
+        "f1_ci95": [
+          0.8466,
+          0.9113
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "best_f1": {
+        "words": 251,
+        "tp": 303,
+        "fp": 24,
+        "fn": 58,
+        "precision": 0.9266,
+        "recall": 0.8393,
+        "f1": 0.8808,
+        "exact_match": 0.7928,
+        "words_with_boundary": 251,
+        "exact_match_on_boundary_words": 0.7928,
+        "coverage": 0.6915,
+        "f1_penalising_no_analysis": 0.6847,
+        "f1_ci95": [
+          0.8466,
+          0.9113
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    },
+    "independent": {
+      "first": {
+        "words": 39,
+        "tp": 69,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9452,
+        "recall": 0.92,
+        "f1": 0.9324,
+        "exact_match": 0.8462,
+        "words_with_boundary": 39,
+        "exact_match_on_boundary_words": 0.8462,
+        "coverage": 0.8667,
+        "f1_penalising_no_analysis": 0.8571,
+        "f1_ci95": [
+          0.8758,
+          0.9799
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "any_match": {
+        "words": 39,
+        "tp": 69,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9452,
+        "recall": 0.92,
+        "f1": 0.9324,
+        "exact_match": 0.8462,
+        "words_with_boundary": 39,
+        "exact_match_on_boundary_words": 0.8462,
+        "coverage": 0.8667,
+        "f1_penalising_no_analysis": 0.8571,
+        "f1_ci95": [
+          0.8758,
+          0.9799
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "best_f1": {
+        "words": 39,
+        "tp": 69,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9452,
+        "recall": 0.92,
+        "f1": 0.9324,
+        "exact_match": 0.8462,
+        "words_with_boundary": 39,
+        "exact_match_on_boundary_words": 0.8462,
+        "coverage": 0.8667,
+        "f1_penalising_no_analysis": 0.8571,
+        "f1_ci95": [
+          0.8758,
+          0.9799
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    },
+    "lineage": {
+      "first": {
+        "words": 212,
+        "tp": 231,
+        "fp": 21,
+        "fn": 55,
+        "precision": 0.9167,
+        "recall": 0.8077,
+        "f1": 0.8587,
+        "exact_match": 0.7689,
+        "words_with_boundary": 212,
+        "exact_match_on_boundary_words": 0.7689,
+        "coverage": 0.6667,
+        "f1_penalising_no_analysis": 0.6399,
+        "f1_ci95": [
+          0.8178,
+          0.8968
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "any_match": {
+        "words": 212,
+        "tp": 234,
+        "fp": 20,
+        "fn": 52,
+        "precision": 0.9213,
+        "recall": 0.8182,
+        "f1": 0.8667,
+        "exact_match": 0.783,
+        "words_with_boundary": 212,
+        "exact_match_on_boundary_words": 0.783,
+        "coverage": 0.6667,
+        "f1_penalising_no_analysis": 0.6464,
+        "f1_ci95": [
+          0.8277,
+          0.9032
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "best_f1": {
+        "words": 212,
+        "tp": 234,
+        "fp": 20,
+        "fn": 52,
+        "precision": 0.9213,
+        "recall": 0.8182,
+        "f1": 0.8667,
+        "exact_match": 0.783,
+        "words_with_boundary": 212,
+        "exact_match_on_boundary_words": 0.783,
+        "coverage": 0.6667,
+        "f1_penalising_no_analysis": 0.6464,
+        "f1_ci95": [
+          0.8277,
+          0.9032
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    }
+  },
+  "dev_set": {
+    "first": {
+      "words": 64,
+      "tp": 72,
+      "fp": 5,
+      "fn": 11,
+      "precision": 0.9351,
+      "recall": 0.8675,
+      "f1": 0.9,
+      "exact_match": 0.8438,
+      "words_with_boundary": 64,
+      "exact_match_on_boundary_words": 0.8438,
+      "coverage": 0.64,
+      "f1_penalising_no_analysis": 0.6545,
+      "f1_ci95": [
+        0.8302,
+        0.9565
+      ],
+      "bootstrap_reps": 2000,
+      "seed": 17
+    },
+    "any_match": {
+      "words": 64,
+      "tp": 73,
+      "fp": 5,
+      "fn": 10,
+      "precision": 0.9359,
+      "recall": 0.8795,
+      "f1": 0.9068,
+      "exact_match": 0.8594,
+      "words_with_boundary": 64,
+      "exact_match_on_boundary_words": 0.8594,
+      "coverage": 0.64,
+      "f1_penalising_no_analysis": 0.6606,
+      "f1_ci95": [
+        0.8369,
+        0.963
+      ],
+      "bootstrap_reps": 2000,
+      "seed": 17
+    },
+    "best_f1": {
+      "words": 64,
+      "tp": 73,
+      "fp": 5,
+      "fn": 10,
+      "precision": 0.9359,
+      "recall": 0.8795,
+      "f1": 0.9068,
+      "exact_match": 0.8594,
+      "words_with_boundary": 64,
+      "exact_match_on_boundary_words": 0.8594,
+      "coverage": 0.64,
+      "f1_penalising_no_analysis": 0.6606,
+      "f1_ci95": [
+        0.8369,
+        0.963
+      ],
+      "bootstrap_reps": 2000,
+      "seed": 17
+    }
+  },
+  "whole_key_arms": {
+    "independent": {
+      "first": {
+        "words": 46,
+        "tp": 80,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9524,
+        "recall": 0.9302,
+        "f1": 0.9412,
+        "exact_match": 0.8696,
+        "words_with_boundary": 46,
+        "exact_match_on_boundary_words": 0.8696,
+        "coverage": 0.8846,
+        "f1_penalising_no_analysis": 0.8743,
+        "f1_ci95": [
+          0.8902,
+          0.982
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "any_match": {
+        "words": 46,
+        "tp": 80,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9524,
+        "recall": 0.9302,
+        "f1": 0.9412,
+        "exact_match": 0.8696,
+        "words_with_boundary": 46,
+        "exact_match_on_boundary_words": 0.8696,
+        "coverage": 0.8846,
+        "f1_penalising_no_analysis": 0.8743,
+        "f1_ci95": [
+          0.8902,
+          0.982
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "best_f1": {
+        "words": 46,
+        "tp": 80,
+        "fp": 4,
+        "fn": 6,
+        "precision": 0.9524,
+        "recall": 0.9302,
+        "f1": 0.9412,
+        "exact_match": 0.8696,
+        "words_with_boundary": 46,
+        "exact_match_on_boundary_words": 0.8696,
+        "coverage": 0.8846,
+        "f1_penalising_no_analysis": 0.8743,
+        "f1_ci95": [
+          0.8902,
+          0.982
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    },
+    "lineage": {
+      "first": {
+        "words": 269,
+        "tp": 292,
+        "fp": 26,
+        "fn": 66,
+        "precision": 0.9182,
+        "recall": 0.8156,
+        "f1": 0.8639,
+        "exact_match": 0.7807,
+        "words_with_boundary": 269,
+        "exact_match_on_boundary_words": 0.7807,
+        "coverage": 0.6545,
+        "f1_penalising_no_analysis": 0.6348,
+        "f1_ci95": [
+          0.827,
+          0.8964
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "any_match": {
+        "words": 269,
+        "tp": 296,
+        "fp": 25,
+        "fn": 62,
+        "precision": 0.9221,
+        "recall": 0.8268,
+        "f1": 0.8719,
+        "exact_match": 0.7955,
+        "words_with_boundary": 269,
+        "exact_match_on_boundary_words": 0.7955,
+        "coverage": 0.6545,
+        "f1_penalising_no_analysis": 0.6414,
+        "f1_ci95": [
+          0.8341,
+          0.9028
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "best_f1": {
+        "words": 269,
+        "tp": 296,
+        "fp": 25,
+        "fn": 62,
+        "precision": 0.9221,
+        "recall": 0.8268,
+        "f1": 0.8719,
+        "exact_match": 0.7955,
+        "words_with_boundary": 269,
+        "exact_match_on_boundary_words": 0.7955,
+        "coverage": 0.6545,
+        "f1_penalising_no_analysis": 0.6414,
+        "f1_ci95": [
+          0.8341,
+          0.9028
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    }
+  },
+  "baselines": {
+    "test_all": {
+      "unigram_lm_1000": {
+        "words": 363,
+        "tp": 363,
+        "fp": 963,
+        "fn": 195,
+        "precision": 0.2738,
+        "recall": 0.6505,
+        "f1": 0.3854,
+        "exact_match": 0.0055,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0055,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.3854,
+        "f1_ci95": [
+          0.3593,
+          0.4115
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "bpe_1000": {
+        "words": 363,
+        "tp": 285,
+        "fp": 1130,
+        "fn": 273,
+        "precision": 0.2014,
+        "recall": 0.5108,
+        "f1": 0.2889,
+        "exact_match": 0.0,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.2889,
+        "f1_ci95": [
+          0.2604,
+          0.3168
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "random_cut": {
+        "words": 363,
+        "tp": 149,
+        "fp": 812,
+        "fn": 409,
+        "precision": 0.155,
+        "recall": 0.267,
+        "f1": 0.1962,
+        "exact_match": 0.0303,
+        "words_with_boundary": 363,
+        "exact_match_on_boundary_words": 0.0303,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.1962,
+        "f1_ci95": [
+          0.171,
+          0.2196
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    },
+    "test_independent": {
+      "unigram_lm_1000": {
+        "words": 45,
+        "tp": 43,
+        "fp": 88,
+        "fn": 45,
+        "precision": 0.3282,
+        "recall": 0.4886,
+        "f1": 0.3927,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.3927,
+        "f1_ci95": [
+          0.328,
+          0.4583
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "bpe_1000": {
+        "words": 45,
+        "tp": 35,
+        "fp": 107,
+        "fn": 53,
+        "precision": 0.2465,
+        "recall": 0.3977,
+        "f1": 0.3043,
+        "exact_match": 0.0,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.3043,
+        "f1_ci95": [
+          0.2458,
+          0.3568
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "random_cut": {
+        "words": 45,
+        "tp": 23,
+        "fp": 95,
+        "fn": 65,
+        "precision": 0.1949,
+        "recall": 0.2614,
+        "f1": 0.2233,
+        "exact_match": 0.0444,
+        "words_with_boundary": 45,
+        "exact_match_on_boundary_words": 0.0444,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.2233,
+        "f1_ci95": [
+          0.1524,
+          0.2925
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    },
+    "test_lineage": {
+      "unigram_lm_1000": {
+        "words": 318,
+        "tp": 320,
+        "fp": 875,
+        "fn": 150,
+        "precision": 0.2678,
+        "recall": 0.6809,
+        "f1": 0.3844,
+        "exact_match": 0.0063,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0063,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.3844,
+        "f1_ci95": [
+          0.3549,
+          0.4122
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "bpe_1000": {
+        "words": 318,
+        "tp": 250,
+        "fp": 1023,
+        "fn": 220,
+        "precision": 0.1964,
+        "recall": 0.5319,
+        "f1": 0.2869,
+        "exact_match": 0.0,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.2869,
+        "f1_ci95": [
+          0.2558,
+          0.3164
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      },
+      "random_cut": {
+        "words": 318,
+        "tp": 126,
+        "fp": 717,
+        "fn": 344,
+        "precision": 0.1495,
+        "recall": 0.2681,
+        "f1": 0.1919,
+        "exact_match": 0.0283,
+        "words_with_boundary": 318,
+        "exact_match_on_boundary_words": 0.0283,
+        "coverage": 1.0,
+        "f1_penalising_no_analysis": 0.1919,
+        "f1_ci95": [
+          0.1659,
+          0.2175
+        ],
+        "bootstrap_reps": 2000,
+        "seed": 17
+      }
+    }
+  },
+  "multiplicity": {
+    "words": 463,
+    "analysed": 315,
+    "distribution_analyses_per_word": {
+      "0": 148,
+      "1": 307,
+      "2": 8
+    },
+    "distribution_splits_per_word": {
+      "0": 148,
+      "1": 307,
+      "2": 8
+    }
+  }
+}

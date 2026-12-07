@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &middot; Cree Morphology Without A Key</title>
+<meta name="description" content="The Plains Cree corpus, its splits, the 469-row human key, analyser coverage and the licence position.">
+<link rel="stylesheet" href="assets/css/site.css?v=20261219h">
+</head>
+<body class="is-paper">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="./">PLAINS CREE</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="overview">Overview</a>
+      <a href="data" aria-current="page">Data</a>
+      <a href="experiments">Experiments</a>
+      <a href="results">Results</a>
+      <a href="demos">Demos</a>
+      <a href="future">Future</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <header class="paper-head">
+    <h1>One corpus, two ways to score it</h1>
+  </header>
+
+  <article class="paper-body data-body">
+
+    <p class="paper-abstract">1,048,555 tokens of published Plains Cree, a 1,578-item benchmark validated by a finite-state analyser, and a 469-row human key that never enters a fit.</p>
+
+    <div class="why-figures data-figures">
+      <div class="why-figure">
+        <b>1,048,555</b>
+        <span>Word tokens of training text</span>
+      </div>
+      <div class="why-figure">
+        <b>186,815</b>
+        <span>Distinct word types</span>
+      </div>
+      <div class="why-figure">
+        <b>69.3%</b>
+        <span>Types that occur exactly once</span>
+      </div>
+    </div>
+
+    <section id="text">
+      <h2>The text</h2>
+      <p>The corpus is a collection of openly published Plains Cree texts gathered by the surrounding project. Every document carries its source path in the <span class="mono-inline">source</span> field, so any sentence can be traced back to the repository it came from. It is not a new elicitation and no speaker was recorded for it.</p>
+
+      <div class="table-card">
+        <table>
+          <caption>Corpus files used by every experiment</caption>
+          <thead>
+            <tr>
+              <th>File</th>
+              <th class="num">Size</th>
+              <th class="num">Documents</th>
+              <th class="num">Word tokens</th>
+              <th class="num">Types</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono" data-label="File">data/lm_train.jsonl</td>
+              <td class="num" data-label="Size">22 MB</td>
+              <td class="num" data-label="Documents">66,361</td>
+              <td class="num" data-label="Word tokens">1,048,555</td>
+              <td class="num" data-label="Types">186,815</td>
+            </tr>
+            <tr>
+              <td class="mono" data-label="File">data/lm_test.jsonl</td>
+              <td class="num" data-label="Size">652 KB</td>
+              <td class="num" data-label="Documents">1,890</td>
+              <td class="num" data-label="Word tokens">26,672</td>
+              <td class="num" data-label="Types">11,102</td>
+            </tr>
+            <tr>
+              <td class="mono" data-label="File">data/lexicon.json</td>
+              <td class="num" data-label="Size">1.7 MB</td>
+              <td class="num" data-label="Documents">n/a</td>
+              <td class="num" data-label="Word tokens">61,872 forms</td>
+              <td class="num" data-label="Types">61,872</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p><strong>Why this matters.</strong> A corpus where a quarter of test tokens are unseen is exactly the setting in which a tokenizer's handling of composition could matter. It is also the setting in which a frequency tokenizer is hardest to beat.</p>
+    </section>
+
+    <section id="splits">
+      <h2>The splits</h2>
+      <p>What is trained on, tuned on and scored on.</p>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Sentences per stream</span>
+          <span class="card-unit">sentences</span>
+        </div>
+        <div class="hbars">
+          <div class="hbar">
+            <span class="hbar-label">Grid training</span>
+            <span class="hbar-track"><span class="hbar-fill" style="width:100%"></span></span>
+            <span class="hbar-value">64,361</span>
+          </div>
+          <div class="hbar">
+            <span class="hbar-label">Dev carve-out</span>
+            <span class="hbar-track"><span class="hbar-fill is-soft" style="width:3.1%"></span></span>
+            <span class="hbar-value">2,000</span>
+          </div>
+          <div class="hbar">
+            <span class="hbar-label">Test</span>
+            <span class="hbar-track"><span class="hbar-fill is-accent" style="width:2.1%"></span></span>
+            <span class="hbar-value">1,338</span>
+          </div>
+        </div>
+        <p class="card-note">One scale for all three. Dev and test together are 5.2 percent of the training stream, which is why a one percent difference on test is not the same quantity as a one percent difference on training.</p>
+      </div>
+
+      <div class="table-card">
+        <table class="split-table">
+          <caption>Every stream used in the reported results</caption>
+          <thead>
+            <tr>
+              <th>Split</th>
+              <th class="num">Size</th>
+              <th>Definition</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Split"><strong>Grid training</strong></td>
+              <td class="num" data-label="Size">64,361 sentences</td>
+              <td data-label="Definition">Full training corpus minus the dev carve-out</td>
+            </tr>
+            <tr>
+              <td data-label="Split"><strong>Dev carve-out</strong></td>
+              <td class="num" data-label="Size">2,000 sentences</td>
+              <td data-label="Definition">Fixed seed 29. The only stream used for tuning</td>
+            </tr>
+            <tr>
+              <td data-label="Split"><strong>Test</strong></td>
+              <td class="num" data-label="Size">1,338 sentences / 69 documents</td>
+              <td data-label="Definition">Held out by document. None of the 69 documents contributes text to training</td>
+            </tr>
+            <tr>
+              <td data-label="Split"><strong>Recombination</strong></td>
+              <td class="num" data-label="Size">80 words</td>
+              <td data-label="Definition">Held-out combinations of seen stems with seen endings</td>
+            </tr>
+            <tr>
+              <td data-label="Split"><strong>Held-out stems</strong></td>
+              <td class="num" data-label="Size">77 words</td>
+              <td data-label="Definition">Words whose stem never appears in training</td>
+            </tr>
+            <tr>
+              <td data-label="Split"><strong>Key 5-fold</strong></td>
+              <td class="num" data-label="Size">463 words / 190 stems</td>
+              <td data-label="Definition">Grouped by stem, greedy balance, folds of 93 / 93 / 93 / 92 / 92</td>
+            </tr>
+            <tr>
+              <td data-label="Split"><strong>Unseen-form benchmark</strong></td>
+              <td class="num" data-label="Size">1,578 forms / 471 contexts</td>
+              <td data-label="Definition">FST-validated forms, each placed in a part-of-speech matched context</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Scoring uses 1,338 of the 1,890 sentences in the released test file, taken from the 69 documents that appear nowhere in training, which is 168,851 characters. The other 552 sentences sit in documents that also contribute to training, so they are never scored.</p>
+    </section>
+
+    <section id="key">
+      <h2>The human key</h2>
+      <p>The split sheet collects printed word divisions from the sources listed under the table. A row is kept only when its printed pieces concatenate exactly to the printed word. Of 903 rows, 469 are Plains Cree, covering 463 distinct words. The rest are Woods Cree and Swampy Cree and are excluded from every Plains Cree score.</p>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Pieces per printed split</span>
+          <span class="card-unit">rows, of 903</span>
+        </div>
+        <div class="vbars">
+          <div class="vbar"><div class="vbar-col" style="height:100%"><span class="vbar-value">571</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:42%"><span class="vbar-value">240</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:11.7%"><span class="vbar-value">67</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:2.3%"><span class="vbar-value">13</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:1.4%"><span class="vbar-value">8</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:0.5%"><span class="vbar-value">3</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:0.2%"><span class="vbar-value">1</span><span class="vbar-fill"></span></div></div>
+        </div>
+        <div class="vlabels">
+          <span>2<br><i>pieces</i></span>
+          <span>3</span>
+          <span>4</span>
+          <span>5</span>
+          <span>6</span>
+          <span>7</span>
+          <span>8</span>
+        </div>
+        <p class="card-note">Most printed words divide once. Nearly two thirds of the sheet is a two-piece word, and only 25 rows need five pieces or more, so the key measures the shallow end of Cree morphology far more heavily than the deep end.</p>
+      </div>
+
+      <div class="table-card">
+        <table class="key-table">
+          <caption>Composition of data/human_key/cree_splits.csv</caption>
+          <thead>
+            <tr>
+              <th>Dialect</th>
+              <th class="num">Rows</th>
+              <th class="num">Words</th>
+              <th>Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Dialect"><strong>Plains Cree</strong></td>
+              <td class="num" data-label="Rows">469</td>
+              <td class="num" data-label="Words">463</td>
+              <td data-label="Use">Scoring only</td>
+            </tr>
+            <tr>
+              <td data-label="Dialect">Woods Cree</td>
+              <td class="num" data-label="Rows">432</td>
+              <td class="num" data-label="Words">378</td>
+              <td data-label="Use">Excluded</td>
+            </tr>
+            <tr>
+              <td data-label="Dialect">Swampy Cree</td>
+              <td class="num" data-label="Rows">2</td>
+              <td class="num" data-label="Words">2</td>
+              <td data-label="Use">Excluded</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Rows are also tagged by lineage: 417 from the team that built the analyser and 486 independent. The independent subset is the harder test, because the analyser's authors were not the only people deciding where a word breaks. The reported independent subset is 48 Plains Cree words, 42 of which the analyser can read.</p>
+      <p>The definition of a stem here is mechanical: <strong>every chunk but the last</strong>. Prefixes therefore stay inside the stem. That makes the recombination and held-out-stem streams tests of chunk reuse, not tests of root generalisation, and the reports say so.</p>
+
+      <div class="paper-note">
+        <p><strong>What the key is not.</strong> It is not speaker-validated. There are zero human verdicts on the splits and no second analyser. It measures agreement with printed textbook boundaries, not morphological truth.</p>
+      </div>
+    </section>
+
+    <section id="analyser">
+      <h2>The analyser</h2>
+      <p>The GiellaLT <span class="mono-inline">lang-crk</span> finite-state transducer (build 2026-11-19) is a hand-written morphological grammar with a dictionary. It is not a model trained here. It does three jobs: it validates the gold data, it supplies the answer key for the 1,578-form benchmark, and it gives a second opinion on the human key. That second opinion is not independent, because 417 of the 903 key rows come from the team that built the transducer. Its coverage is reported rather than assumed, because a boundary score computed only on analysable words can flatter itself. On the human key it analyses 315 of 463 words, 68.0 percent, and scores 0.8823 boundary F1 on those. Counting the words it cannot analyse as missed boundaries drops it to 0.6758, below the 0.95 threshold the project registered before scoring. That gap is why the analyser is a secondary instrument and why the 1,578-form benchmark stays descriptive.</p>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Where the morphology actually is</span>
+          <span class="card-unit">percent of 57,890 morpheme occurrences</span>
+        </div>
+                                        <svg class="curve" viewBox="0 0 1000 380" role="img" aria-label="Cumulative share of morpheme occurrences by morpheme rank, rising from 5.6 percent for the most frequent surface to 100 percent across 7,559 surfaces">
+          <defs>
+            <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d9a552" stop-opacity="0.26"/>
+              <stop offset="1" stop-color="#d9a552" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="1">
+            <line x1="104" y1="320.0" x2="968" y2="320.0"/>
+            <line x1="104" y1="246.5" x2="968" y2="246.5"/>
+            <line x1="104" y1="173.0" x2="968" y2="173.0"/>
+            <line x1="104" y1="99.5" x2="968" y2="99.5"/>
+            <line x1="104" y1="26.0" x2="968" y2="26.0"/>
+          </g>
+          <g fill="#75726c" text-anchor="end">
+            <text class="tick t-0" x="88" y="324.0">0%</text>
+            <text class="tick t-25" x="88" y="250.5">25%</text>
+            <text class="tick t-50" x="88" y="177.0">50%</text>
+            <text class="tick t-75" x="88" y="103.5">75%</text>
+            <text class="tick t-100" x="88" y="30.0">100%</text>
+          </g>
+          <g fill="#75726c">
+            <text class="tick t-1" x="104.0" y="345" text-anchor="start">1</text>
+            <text class="tick t-10" x="326.8" y="345" text-anchor="middle">10</text>
+            <text class="tick t-100" x="549.5" y="345" text-anchor="middle">100</text>
+            <text class="tick t-1000" x="772.3" y="345" text-anchor="middle">1,000</text>
+            <text class="tick t-7559" x="968.0" y="345" text-anchor="end">7,559</text>
+          </g>
+          <path d="M104.0 303.6 L171.1 295.3 L210.3 288.0 L238.1 280.9 L259.7 274.0 L277.3 267.1 L292.3 260.8 L305.2 255.6 L316.6 250.6 L326.8 246.0 L336.0 241.9 L344.4 237.9 L352.2 234.7 L366.0 228.4 L372.2 225.3 L383.6 219.7 L393.8 214.3 L403.0 209.4 L411.5 204.6 L419.2 200.8 L429.8 196.1 L439.3 192.2 L450.7 188.1 L458.4 185.4 L467.9 182.0 L478.5 178.0 L488.1 174.7 L496.8 171.9 L507.9 168.5 L516.4 165.9 L526.7 162.9 L536.1 160.2 L545.6 157.5 L555.2 154.8 L564.7 152.0 L574.2 149.1 L584.1 146.0 L593.8 143.1 L603.1 140.4 L612.6 137.7 L622.2 135.0 L632.2 132.1 L641.6 129.4 L651.2 126.5 L660.9 123.7 L670.5 120.9 L680.0 118.1 L689.5 115.3 L699.3 112.4 L708.9 109.5 L718.4 106.6 L728.1 103.6 L737.7 100.6 L747.1 97.6 L756.8 94.5 L766.4 91.4 L776.0 88.4 L785.6 85.1 L795.2 82.1 L804.8 78.8 L814.4 75.8 L824.0 72.6 L833.6 69.3 L843.2 66.3 L852.8 63.0 L862.4 59.5 L872.0 56.8 L881.6 53.8 L891.2 50.5 L900.8 46.9 L910.4 43.2 L920.0 41.0 L929.6 38.6 L939.2 35.9 L948.8 32.9 L958.4 29.6 L968.0 26.0 L968 320.0 L104 320.0 Z" fill="url(#curveFill)"/>
+          <path d="M104.0 303.6 L171.1 295.3 L210.3 288.0 L238.1 280.9 L259.7 274.0 L277.3 267.1 L292.3 260.8 L305.2 255.6 L316.6 250.6 L326.8 246.0 L336.0 241.9 L344.4 237.9 L352.2 234.7 L366.0 228.4 L372.2 225.3 L383.6 219.7 L393.8 214.3 L403.0 209.4 L411.5 204.6 L419.2 200.8 L429.8 196.1 L439.3 192.2 L450.7 188.1 L458.4 185.4 L467.9 182.0 L478.5 178.0 L488.1 174.7 L496.8 171.9 L507.9 168.5 L516.4 165.9 L526.7 162.9 L536.1 160.2 L545.6 157.5 L555.2 154.8 L564.7 152.0 L574.2 149.1 L584.1 146.0 L593.8 143.1 L603.1 140.4 L612.6 137.7 L622.2 135.0 L632.2 132.1 L641.6 129.4 L651.2 126.5 L660.9 123.7 L670.5 120.9 L680.0 118.1 L689.5 115.3 L699.3 112.4 L708.9 109.5 L718.4 106.6 L728.1 103.6 L737.7 100.6 L747.1 97.6 L756.8 94.5 L766.4 91.4 L776.0 88.4 L785.6 85.1 L795.2 82.1 L804.8 78.8 L814.4 75.8 L824.0 72.6 L833.6 69.3 L843.2 66.3 L852.8 63.0 L862.4 59.5 L872.0 56.8 L881.6 53.8 L891.2 50.5 L900.8 46.9 L910.4 43.2 L920.0 41.0 L929.6 38.6 L939.2 35.9 L948.8 32.9 L958.4 29.6 L968.0 26.0" fill="none" stroke="#d9a552" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+          <circle class="ann" cx="549.5" cy="156.4" r="3.6" fill="#f2e4c6" stroke="#0c0a07" stroke-width="1.5"/>
+          <text class="ann" x="539.5" y="144.4" fill="#c9c5bc" text-anchor="end">the first 100 surfaces: 56%</text>
+          <circle class="ann" cx="772.3" cy="89.6" r="3.6" fill="#f2e4c6" stroke="#0c0a07" stroke-width="1.5"/>
+          <text class="ann" x="762.3" y="77.6" fill="#c9c5bc" text-anchor="end">the first 1,000: 78%</text>
+        </svg>
+        <p class="card-note">The inventory holds 7,559 distinct morpheme surfaces across 23,568 analysed types. Read along the curve: the 100 most produced surfaces carry 56 percent of every morpheme occurrence in the corpus, the first 1,000 carry 78 percent, and the remaining 2,559 surfaces, a third of the inventory, carry 4.4 percent. A model that learns the head and not the tail has learnt most of what it will be scored against.</p>
+      </div>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Boundaries a benchmark word needs</span>
+          <span class="card-unit">forms, of 1,578</span>
+        </div>
+        <div class="vbars">
+          <div class="vbar"><div class="vbar-col" style="height:100%"><span class="vbar-value">372</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:97.0%"><span class="vbar-value">361</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:84.7%"><span class="vbar-value">315</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:72.8%"><span class="vbar-value">271</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:41.3%"><span class="vbar-value">163</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:22.8%"><span class="vbar-value">90</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:1.5%"><span class="vbar-value">6</span><span class="vbar-fill"></span></div></div>
+        </div>
+        <div class="vlabels">
+          <span>0<br><i>none</i></span>
+          <span>1</span>
+          <span>2</span>
+          <span>3</span>
+          <span>4</span>
+          <span>5</span>
+          <span>6</span>
+        </div>
+        <p class="card-note">Boundaries marked by the released analysis of each held-out form. The benchmark is not a set of long words: 372 of the 1,578 forms are a single unbroken surface, and 1,319 need three boundaries or fewer.</p>
+      </div>
+
+      <div class="data-card">
+        <div class="card-head">
+          <span class="card-title">Coverage of the training text</span>
+          <span class="card-unit">percent, full scale 35</span>
+        </div>
+        <div class="vbars">
+          <div class="vbar"><div class="vbar-col" style="height:36%"><span class="vbar-value">12.6</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:52.3%"><span class="vbar-value">18.3</span><span class="vbar-fill is-soft"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:76.9%"><span class="vbar-value">26.9</span><span class="vbar-fill"></span></div></div>
+          <div class="vbar"><div class="vbar-col" style="height:86%"><span class="vbar-value">30.1</span><span class="vbar-fill is-soft"></span></div></div>
+        </div>
+        <div class="vlabels">
+          <span>Types<br><i>strict</i></span>
+          <span>Types<br><i>relaxed</i></span>
+          <span>Tokens<br><i>strict</i></span>
+          <span>Tokens<br><i>relaxed</i></span>
+        </div>
+        <p class="card-note">The comparison is the point. Tokens are analysable at about twice the rate of types, because the words a corpus repeats are the ones the transducer knows. Relaxing the rule adds 5.7 points of types but only 3.2 points of tokens, so the strict figures are a conservative floor rather than a wrong number.</p>
+      </div>
+
+      <p>The relaxations were audited one by one. Loosening the analyser raises coverage but weakens the claim that a match is a genuine morphological analysis. The strict numbers are the ones used wherever the result depends on it.</p>
+    </section>
+
+    <section id="sources">
+      <h2>Where the text comes from</h2>
+      <p>Every collection behind the 68,251 documents, with what each one contributes to training and to test. The line under each name is the prefix in the corpus's own <span class="mono-inline">source</span> field, and the identifier that follows it in the data names the book, story or page. Licences are the values recorded on the documents themselves.</p>
+
+      <div class="table-card">
+        <table class="source-table">
+          <caption>Text collections, counted across both splits</caption>
+          <thead>
+            <tr>
+              <th>Collection</th>
+              <th class="num">Train</th>
+              <th class="num">Test</th>
+              <th>Licence</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Collection"><strong>FinePDFs</strong><span class="src-note"><span class="mono-inline">finepdfs/crk_Latn</span>, the Cree text layer of a PDF crawl</span></td>
+              <td class="num" data-label="Train">47,865</td>
+              <td class="num" data-label="Test">1,296</td>
+              <td data-label="Licence">ODC-BY 1.0</td>
+              <td data-label="Link"><a href="https://huggingface.co/datasets/HuggingFaceFW/finepdfs" target="_blank" rel="noopener">huggingface.co/finepdfs</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>Bloomfield, in Standard Roman Orthography</strong><span class="src-note"><span class="mono-inline">figurative/pct-…</span> and <span class="mono-inline">sacred-stories-…</span>, plus 7,552 sentence segments filed as <span class="mono-inline">figurative-silver</span>: <em>Plains Cree Texts</em> (1934) and <em>Sacred Stories of the Sweet Grass Cree</em> (1930)</span></td>
+              <td class="num" data-label="Train">7,723</td>
+              <td class="num" data-label="Test">9</td>
+              <td data-label="Licence">CC BY 4.0</td>
+              <td data-label="Link"><a href="https://bloomfield.kiyanaw.net/" target="_blank" rel="noopener">bloomfield.kiyanaw.net</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>Internet Archive books</strong><span class="src-note"><span class="mono-inline">archive/&lt;item id&gt;</span>, public-domain volumes published before 1935; the item id is in every row, and <span class="mono-inline">P005757</span> is Bloomfield's <em>Plains Cree Texts</em></span></td>
+              <td class="num" data-label="Train">5,690</td>
+              <td class="num" data-label="Test">303</td>
+              <td data-label="Licence">Public domain</td>
+              <td data-label="Link"><a href="https://archive.org/details/P005757" target="_blank" rel="noopener">archive.org/details/P005757</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>FineWeb-2</strong><span class="src-note"><span class="mono-inline">fineweb2/crk_Latn</span>, Cree web text from CommonCrawl</span></td>
+              <td class="num" data-label="Train">4,145</td>
+              <td class="num" data-label="Test">256</td>
+              <td data-label="Licence">ODC-BY 1.0</td>
+              <td data-label="Link"><a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb-2" target="_blank" rel="noopener">huggingface.co/fineweb-2</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>EdTeKLA Cree corpus</strong><span class="src-note"><span class="mono-inline">edtekla/…</span>, community, educational and children's texts collected at the University of Alberta</span></td>
+              <td class="num" data-label="Train">341</td>
+              <td class="num" data-label="Test">17</td>
+              <td data-label="Licence">CC BY-NC-SA 4.0</td>
+              <td data-label="Link"><a href="https://github.com/EdTeKLA/IndigenousLanguages_Corpora" target="_blank" rel="noopener">github.com/EdTeKLA</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>GlotCC v1</strong><span class="src-note"><span class="mono-inline">glotcc/crk-Latn</span>, language-identified CommonCrawl documents</span></td>
+              <td class="num" data-label="Train">205</td>
+              <td class="num" data-label="Test">0</td>
+              <td data-label="Licence">ODC-BY 1.0</td>
+              <td data-label="Link"><a href="https://huggingface.co/datasets/cis-lmu/GlotCC-v1" target="_blank" rel="noopener">huggingface.co/GlotCC-v1</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>Storybooks</strong><span class="src-note"><span class="mono-inline">storybook</span>, the Cree stories of Little Cree Books as republished in GlotStoryBook</span></td>
+              <td class="num" data-label="Train">159</td>
+              <td class="num" data-label="Test">7</td>
+              <td data-label="Licence">CC BY-NC-SA</td>
+              <td data-label="Link"><a href="https://huggingface.co/datasets/cis-lmu/GlotStoryBook" target="_blank" rel="noopener">huggingface.co/GlotStoryBook</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>GiellaLT public texts</strong><span class="src-note"><span class="mono-inline">giellalt/public-texts</span>, the sample texts shipped with the language repository that also builds the analyser</span></td>
+              <td class="num" data-label="Train">159</td>
+              <td class="num" data-label="Test">0</td>
+              <td data-label="Licence">AGPL-3.0</td>
+              <td data-label="Link"><a href="https://github.com/giellalt/lang-crk" target="_blank" rel="noopener">github.com/giellalt/lang-crk</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>Cree Wikipedia</strong><span class="src-note"><span class="mono-inline">wikipedia</span>, article text</span></td>
+              <td class="num" data-label="Train">69</td>
+              <td class="num" data-label="Test">1</td>
+              <td data-label="Licence">CC BY-SA 4.0</td>
+              <td data-label="Link"><a href="https://cr.wikipedia.org/" target="_blank" rel="noopener">cr.wikipedia.org</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>Tatoeba</strong><span class="src-note"><span class="mono-inline">tatoeba</span>, six contributed sentences</span></td>
+              <td class="num" data-label="Train">5</td>
+              <td class="num" data-label="Test">1</td>
+              <td data-label="Licence">CC BY 2.0 FR</td>
+              <td data-label="Link"><a href="https://tatoeba.org/" target="_blank" rel="noopener">tatoeba.org</a></td>
+            </tr>
+            <tr>
+              <td data-label="Collection"><strong>Total</strong></td>
+              <td class="num" data-label="Train">66,361</td>
+              <td class="num" data-label="Test">1,890</td>
+              <td data-label="Licence"></td>
+              <td data-label="Link"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Two of the collections are crawls. FinePDFs and FineWeb-2 supply 53,562 documents between them, and a document there is a page a crawler found rather than a text someone chose to include. The selected sources are far smaller: 7,723 Bloomfield segments, 5,993 scanned books, 341 EdTeKLA documents, 166 storybook pages, 159 GiellaLT lines, 70 Wikipedia articles and 6 Tatoeba sentences. The corpus is a sample of published Cree, not a balanced sample of the language, and the coverage figures are what that sample can support.</p>
+
+      <h3>Analyser, lexicon and evaluation data</h3>
+
+      <div class="table-card">
+        <table class="tools-table">
+          <caption>Everything the numbers on this site are computed with</caption>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>What it does here</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Item"><strong>Analyser</strong><span class="src-note"><span class="mono-inline">analyser-gt-desc.hfstol</span>, GiellaLT lang-crk build 2026-11-19</span></td>
+              <td data-label="What it does here">Analyses every word that gets an analysis in the gold data, the benchmark and the coverage tables.</td>
+              <td data-label="Link"><a href="https://github.com/giellalt/lang-crk/releases/tag/analyser-crk%2Fdev-latest" target="_blank" rel="noopener">lang-crk release</a></td>
+            </tr>
+            <tr>
+              <td data-label="Item"><strong>Generator</strong><span class="src-note"><span class="mono-inline">generator-gt-desc.borders.hfstol</span>, same build</span></td>
+              <td data-label="What it does here">Rebuilds each word from its morphemes. A row is accepted only if the rebuilt word matches the printed one exactly.</td>
+              <td data-label="Link"><a href="https://github.com/giellalt/lang-crk/releases/tag/analyser-crk%2Fdev-latest" target="_blank" rel="noopener">lang-crk release</a></td>
+            </tr>
+            <tr>
+              <td data-label="Item"><strong>Lexicon</strong><span class="src-note">61,872 surface forms the analyser accepts</span></td>
+              <td data-label="What it does here">Defines the candidate space for the benchmark, which is drawn only from forms absent from both splits.</td>
+              <td data-label="Link">Built in this repository</td>
+            </tr>
+            <tr>
+              <td data-label="Item"><strong>UniMorph <span class="mono-inline">cre</span></strong><span class="src-note">9,577 inflected forms, CC BY-SA 3.0</span></td>
+              <td data-label="What it does here">Used only for the external key check. It carries no segmentation and never enters training.</td>
+              <td data-label="Link"><a href="https://github.com/unimorph/cre" target="_blank" rel="noopener">github.com/unimorph/cre</a></td>
+            </tr>
+            <tr>
+              <td data-label="Item"><strong>itwêwina</strong><span class="src-note">dictionary entries over Wolvengrey's <em>Cree: Words</em></span></td>
+              <td data-label="What it does here">Read for its entries; its analyses come from the same transducer, so its rows are marked as lineage and kept out of the key.</td>
+              <td data-label="Link"><a href="https://itwewina.altlab.app/" target="_blank" rel="noopener">itwewina.altlab.app</a></td>
+            </tr>
+            <tr>
+              <td data-label="Item"><strong>Gold dataset</strong><span class="src-note">23,568 analysed training types and the 1,578-item benchmark</span></td>
+              <td data-label="What it does here">Built here from the analyser and the generator, with the acceptance rule above; no human has audited it.</td>
+              <td data-label="Link">Built in this repository</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="licences">
+      <h2>Licences</h2>
+      <p>Why the corpus is not one downloadable file.</p>
+
+      <div class="table-card">
+        <table class="licence-table">
+          <caption>Per-document licence counts across 68,251 source documents</caption>
+          <thead>
+            <tr>
+              <th>Licence</th>
+              <th class="num">Documents</th>
+              <th>Redistribution</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-label="Licence">ODC-BY 1.0</td><td class="num" data-label="Documents">53,767</td><td data-label="Redistribution">Permitted with attribution</td></tr>
+            <tr><td data-label="Licence">CC BY 4.0</td><td class="num" data-label="Documents">7,732</td><td data-label="Redistribution">Permitted with attribution</td></tr>
+            <tr><td data-label="Licence">Public domain</td><td class="num" data-label="Documents">5,993</td><td data-label="Redistribution">Unrestricted</td></tr>
+            <tr><td data-label="Licence">CC BY-NC-SA</td><td class="num" data-label="Documents">524</td><td data-label="Redistribution">Non-commercial, share-alike</td></tr>
+            <tr><td data-label="Licence">AGPL-3.0 repository</td><td class="num" data-label="Documents">159</td><td data-label="Redistribution">Repository terms apply</td></tr>
+            <tr><td data-label="Licence">CC BY-SA 4.0</td><td class="num" data-label="Documents">70</td><td data-label="Redistribution">Share-alike</td></tr>
+            <tr><td data-label="Licence">CC BY 2.0 FR</td><td class="num" data-label="Documents">6</td><td data-label="Redistribution">Permitted with attribution</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>683 documents carry non-commercial or share-alike terms. The corpus is therefore not redistributable as a single file under a single licence. The public archive is built to exclude it, and reproduction needs the original sources rather than a copy of the training data.</p>
+      <p>Cree text remains with its authors. Nothing on this site grants a licence to it.</p>
+    </section>
+
+    <section id="key-sources">
+      <h2>Where the key comes from</h2>
+      <p>The 903 rows of author-printed splits, with where each one comes from. Every row keeps its page or table number in the CSV, and the source notes record what was left out and why. No split in the key was produced by the analyser, and no row is used for training.</p>
+
+      <div class="table-card">
+        <table class="key-source-table">
+          <caption>Human key sources, rows contributed, and their exact locations</caption>
+          <thead>
+            <tr>
+              <th>Source</th>
+              <th>Rows</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Source"><strong>Dacanay 2024</strong>, <em>Woods Cree (nîhithawîwin): A Grammatical Description and Computational Modelling</em><span class="src-note">All 432 Woods Cree rows, from the interlinear examples. Kept apart from Plains Cree in every evaluation.</span></td>
+              <td data-label="Rows">432</td>
+              <td data-label="Link"><a href="https://era.library.ualberta.ca/items/6dfa8f9c-5ccb-4c4f-a84c-4719a11bb949" target="_blank" rel="noopener">era.library.ualberta.ca</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Okimāsis</strong>, <em>Cree: Language of the Plains</em>, textbook and workbook<span class="src-note">324 rows from the textbook's paradigm tables and worked examples, 22 from the workbook's drill sentences. CC BY-NC-ND 4.0, so only short cited excerpts are kept.</span></td>
+              <td data-label="Rows">346</td>
+              <td data-label="Link"><a href="https://ctl.uregina.ca/assets/creelanguageoftheplainstextbook.pdf" target="_blank" rel="noopener">textbook</a>, <a href="https://ctl.uregina.ca/assets/creelanguageoftheplainsworkbook.pdf" target="_blank" rel="noopener">workbook</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Harrigan, Schmirler, Arppe et al. 2017</strong>, <em>Learning from the computational modelling of the Plains Cree verb</em><span class="src-note">Table 1 and the hyphenated verb forms. The authors built the analyser, so these rows carry the fst_team lineage mark.</span></td>
+              <td data-label="Rows">67</td>
+              <td data-label="Link"><a href="https://doi.org/10.1007/s11525-017-9315-x" target="_blank" rel="noopener">doi.org/10.1007/s11525-017-9315-x</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Wolfart &amp; Carroll 1981</strong>, <em>Meet Cree: A Guide to the Cree Language</em><span class="src-note">45 paradigm rows read from the page images, because the PDF's text layer loses the long vowels.</span></td>
+              <td data-label="Rows">45</td>
+              <td data-label="Link"><a href="https://archive.org/details/uap_9781772124125" target="_blank" rel="noopener">archive.org/details/uap_9781772124125</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Schmirler, Harrigan, Arppe &amp; Wolvengrey 2020</strong>, <em>Plains Cree Verbal Derivational Morphology</em><span class="src-note">Examples (1) and (2), the hyphenated preverb strings, and three root and medial breakdowns.</span></td>
+              <td data-label="Rows">15</td>
+              <td data-label="Link"><a href="https://altlab.ualberta.ca/wp-content/uploads/2020/01/PAC48_Schmirler_et_al.pdf" target="_blank" rel="noopener">altlab.ualberta.ca, PAC48</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Oxford</strong>, &ldquo;Algonquian&rdquo;, Routledge handbook chapter<span class="src-note">Ten interlinear lines, 8 Plains and 2 Swampy, the first Swampy rows in the key.</span></td>
+              <td data-label="Rows">10</td>
+              <td data-label="Link"><a href="https://home.cc.umanitoba.ca/~oxfordwr/papers/Oxford_Algonquian_Routledge.pdf" target="_blank" rel="noopener">home.cc.umanitoba.ca</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Arppe, Schmirler, Harrigan &amp; Wolvengrey 2019</strong>, <em>A Morphosyntactically Tagged Corpus for Plains Cree</em><span class="src-note">Example (1) and the hyphenated forms cited in the text. The verified analyses themselves are not published as data.</span></td>
+              <td data-label="Rows">9</td>
+              <td data-label="Link"><a href="https://altlab.ualberta.ca/wp-content/uploads/2019/05/Arppe_et_al_PAC49.pdf" target="_blank" rel="noopener">altlab.ualberta.ca, PAC49</a></td>
+            </tr>
+            <tr>
+              <td data-label="Source"><strong>Snoek et al. 2014</strong>, <em>Modeling the Noun Morphology of Plains Cree</em><span class="src-note">One row. Two further examples are underlying analyses whose pieces do not concatenate to the printed word.</span></td>
+              <td data-label="Rows">1</td>
+              <td data-label="Link"><a href="https://aclanthology.org/W14-2205.pdf" target="_blank" rel="noopener">aclanthology.org/W14-2205</a></td>
+            </tr>
+                                                                                                                                                                      </tbody>
+        </table>
+      </div>
+
+      <p>These sources produced every row of the key. The 432 Woods Cree rows are never pooled with Plains Cree: the evaluation filters on dialect before it scores anything. Okimāsis, Harrigan, Schmirler, Arppe and Snoek rows are marked <span class="mono-inline">fst_team</span> lineage, because those authors built or worked with the analyser, and the evaluation reports the independent subset separately.</p>
+    </section>
+
+  </article>
+</main>
+
+</body>
+</html>

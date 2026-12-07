@@ -1,0 +1,492 @@
+{
+  "buckets": {
+    "monomorphemic": 395,
+    "both_known": 731,
+    "suffix_only": 437,
+    "stem_only": 15
+  },
+  "steps": {
+    "2000": {
+      "arms": {
+        "standard": {
+          "both_known": 5.0352,
+          "monomorphemic": 4.6611,
+          "stem_only": 4.8505,
+          "suffix_only": 5.0666,
+          "_total": 4.9628,
+          "_n": 10
+        },
+        "morphvocab": {
+          "both_known": 4.6049,
+          "monomorphemic": 4.4511,
+          "stem_only": 4.6367,
+          "suffix_only": 4.809,
+          "_total": 4.6313,
+          "_n": 3
+        },
+        "morphhybrid": {
+          "both_known": 4.7754,
+          "monomorphemic": 4.6383,
+          "stem_only": 4.7766,
+          "suffix_only": 5.0016,
+          "_total": 4.8112,
+          "_n": 10
+        },
+        "morphallo": {
+          "both_known": 4.7831,
+          "monomorphemic": 4.6487,
+          "stem_only": 4.859,
+          "suffix_only": 4.9172,
+          "_total": 4.7942,
+          "_n": 3
+        }
+      },
+      "deltas": {
+        "morphvocab": {
+          "by_bucket": {
+            "both_known": {
+              "mean_delta": -0.4363,
+              "t": -7.72,
+              "contribution": -0.2135
+            },
+            "monomorphemic": {
+              "mean_delta": -0.2043,
+              "t": -5.4,
+              "contribution": -0.043
+            },
+            "stem_only": {
+              "mean_delta": -0.2623,
+              "t": -1.62,
+              "contribution": -0.0036
+            },
+            "suffix_only": {
+              "mean_delta": -0.27,
+              "t": -16.95,
+              "contribution": -0.0772
+            }
+          },
+          "weighted_total": -0.3373,
+          "total_mean": -0.3374,
+          "total_t": -10.49,
+          "n": 3,
+          "total_per_seed": [
+            4.685,
+            4.6319,
+            4.5771
+          ],
+          "baseline_total_per_seed": [
+            5.0059,
+            4.9237,
+            4.9766
+          ]
+        },
+        "morphhybrid": {
+          "by_bucket": {
+            "both_known": {
+              "mean_delta": -0.2598,
+              "t": -9.2,
+              "contribution": -0.1272
+            },
+            "monomorphemic": {
+              "mean_delta": -0.0228,
+              "t": -1.52,
+              "contribution": -0.0048
+            },
+            "stem_only": {
+              "mean_delta": -0.0739,
+              "t": -1.8,
+              "contribution": -0.001
+            },
+            "suffix_only": {
+              "mean_delta": -0.065,
+              "t": -2.88,
+              "contribution": -0.0186
+            }
+          },
+          "weighted_total": -0.1516,
+          "total_mean": -0.1516,
+          "total_t": -6.91,
+          "n": 10,
+          "total_per_seed": [
+            4.7987,
+            4.8703,
+            4.8271,
+            4.7292,
+            4.8183,
+            4.8199,
+            4.7527,
+            4.8525,
+            4.8627,
+            4.781
+          ],
+          "baseline_total_per_seed": [
+            5.0059,
+            4.9237,
+            4.9766,
+            4.9658,
+            4.9143,
+            4.9725,
+            5.004,
+            4.9692,
+            5.0515,
+            4.8445
+          ]
+        },
+        "morphallo": {
+          "by_bucket": {
+            "both_known": {
+              "mean_delta": -0.258,
+              "t": -3.09,
+              "contribution": -0.1263
+            },
+            "monomorphemic": {
+              "mean_delta": -0.0067,
+              "t": -0.06,
+              "contribution": -0.0014
+            },
+            "stem_only": {
+              "mean_delta": -0.0401,
+              "t": -0.44,
+              "contribution": -0.0006
+            },
+            "suffix_only": {
+              "mean_delta": -0.1618,
+              "t": -2.39,
+              "contribution": -0.0463
+            }
+          },
+          "weighted_total": -0.1746,
+          "total_mean": -0.1745,
+          "total_t": -2.06,
+          "n": 3,
+          "total_per_seed": [
+            4.8409,
+            4.8912,
+            4.6505
+          ],
+          "baseline_total_per_seed": [
+            5.0059,
+            4.9237,
+            4.9766
+          ]
+        }
+      },
+      "heldout": {
+        "morphvocab": {
+          "bits_per_char_all": {
+            "mean": 3.7406,
+            "mean_delta": -0.0458,
+            "t": -4.54
+          },
+          "bits_per_char_unseen": {
+            "mean": 4.3271,
+            "mean_delta": -0.054,
+            "t": -3.11
+          }
+        },
+        "morphhybrid": {
+          "bits_per_char_all": {
+            "mean": 3.7597,
+            "mean_delta": -0.0217,
+            "t": -1.99
+          },
+          "bits_per_char_unseen": {
+            "mean": 4.3856,
+            "mean_delta": 0.0012,
+            "t": 0.09
+          }
+        },
+        "morphallo": {
+          "bits_per_char_all": {
+            "mean": 3.8049,
+            "mean_delta": 0.0185,
+            "t": 0.42
+          },
+          "bits_per_char_unseen": {
+            "mean": 4.3917,
+            "mean_delta": 0.0105,
+            "t": 0.14
+          }
+        }
+      }
+    },
+    "4000": {
+      "arms": {
+        "standard": {
+          "both_known": 4.3603,
+          "monomorphemic": 4.3081,
+          "stem_only": 4.4721,
+          "suffix_only": 4.5145,
+          "_total": 4.3949,
+          "_n": 10
+        },
+        "morphvocab": {
+          "both_known": 4.3017,
+          "monomorphemic": 4.45,
+          "stem_only": 4.3424,
+          "suffix_only": 4.6675,
+          "_total": 4.4382,
+          "_n": 3
+        },
+        "morphhybrid": {
+          "both_known": 4.1548,
+          "monomorphemic": 4.2247,
+          "stem_only": 4.3566,
+          "suffix_only": 4.4336,
+          "_total": 4.2521,
+          "_n": 10
+        },
+        "morphallo": {
+          "both_known": 4.3622,
+          "monomorphemic": 4.5079,
+          "stem_only": 4.5565,
+          "suffix_only": 4.687,
+          "_total": 4.4885,
+          "_n": 3
+        }
+      },
+      "deltas": {
+        "morphvocab": {
+          "by_bucket": {
+            "both_known": {
+              "mean_delta": 0.0233,
+              "t": 0.32,
+              "contribution": 0.0114
+            },
+            "monomorphemic": {
+              "mean_delta": 0.1813,
+              "t": 2.32,
+              "contribution": 0.0382
+            },
+            "stem_only": {
+              "mean_delta": -0.0279,
+              "t": -0.45,
+              "contribution": -0.0004
+            },
+            "suffix_only": {
+              "mean_delta": 0.2224,
+              "t": 2.77,
+              "contribution": 0.0636
+            }
+          },
+          "weighted_total": 0.1128,
+          "total_mean": 0.1128,
+          "total_t": 1.53,
+          "n": 3,
+          "total_per_seed": [
+            4.4481,
+            4.5018,
+            4.3646
+          ],
+          "baseline_total_per_seed": [
+            4.2566,
+            4.3201,
+            4.3994
+          ]
+        },
+        "morphhybrid": {
+          "by_bucket": {
+            "both_known": {
+              "mean_delta": -0.2055,
+              "t": -6.82,
+              "contribution": -0.1006
+            },
+            "monomorphemic": {
+              "mean_delta": -0.0834,
+              "t": -4.2,
+              "contribution": -0.0176
+            },
+            "stem_only": {
+              "mean_delta": -0.1156,
+              "t": -2.47,
+              "contribution": -0.0016
+            },
+            "suffix_only": {
+              "mean_delta": -0.0809,
+              "t": -3.0,
+              "contribution": -0.0231
+            }
+          },
+          "weighted_total": -0.1429,
+          "total_mean": -0.1429,
+          "total_t": -5.75,
+          "n": 10,
+          "total_per_seed": [
+            4.1639,
+            4.3439,
+            4.2753,
+            4.1915,
+            4.2443,
+            4.2311,
+            4.2835,
+            4.2999,
+            4.2726,
+            4.2147
+          ],
+          "baseline_total_per_seed": [
+            4.2566,
+            4.3201,
+            4.3994,
+            4.3907,
+            4.4762,
+            4.478,
+            4.4096,
+            4.4069,
+            4.4539,
+            4.3578
+          ]
+        },
+        "morphallo": {
+          "by_bucket": {
+            "both_known": {
+              "mean_delta": 0.0838,
+              "t": 4.39,
+              "contribution": 0.041
+            },
+            "monomorphemic": {
+              "mean_delta": 0.2392,
+              "t": 7.8,
+              "contribution": 0.0504
+            },
+            "stem_only": {
+              "mean_delta": 0.1862,
+              "t": 4.16,
+              "contribution": 0.0026
+            },
+            "suffix_only": {
+              "mean_delta": 0.2418,
+              "t": 13.59,
+              "contribution": 0.0692
+            }
+          },
+          "weighted_total": 0.1632,
+          "total_mean": 0.1632,
+          "total_t": 21.41,
+          "n": 3,
+          "total_per_seed": [
+            4.4128,
+            4.4985,
+            4.5544
+          ],
+          "baseline_total_per_seed": [
+            4.2566,
+            4.3201,
+            4.3994
+          ]
+        }
+      },
+      "heldout": {
+        "morphvocab": {
+          "bits_per_char_all": {
+            "mean": 3.7892,
+            "mean_delta": 0.3717,
+            "t": 8.37
+          },
+          "bits_per_char_unseen": {
+            "mean": 4.2832,
+            "mean_delta": 0.3159,
+            "t": 4.29
+          }
+        },
+        "morphhybrid": {
+          "bits_per_char_all": {
+            "mean": 3.4708,
+            "mean_delta": 0.0157,
+            "t": 1.01
+          },
+          "bits_per_char_unseen": {
+            "mean": 4.0059,
+            "mean_delta": -0.0178,
+            "t": -0.77
+          }
+        },
+        "morphallo": {
+          "bits_per_char_all": {
+            "mean": 3.7796,
+            "mean_delta": 0.3621,
+            "t": 42.1
+          },
+          "bits_per_char_unseen": {
+            "mean": 4.286,
+            "mean_delta": 0.3188,
+            "t": 19.5
+          }
+        }
+      }
+    }
+  },
+  "seeds": {
+    "2000": {
+      "standard": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "morphvocab": [
+        0,
+        1,
+        2
+      ],
+      "morphhybrid": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "morphallo": [
+        0,
+        1,
+        2
+      ]
+    },
+    "4000": {
+      "standard": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "morphvocab": [
+        0,
+        1,
+        2
+      ],
+      "morphhybrid": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "morphallo": [
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}
